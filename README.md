@@ -103,9 +103,10 @@ jeda antar request, faktor damping, opsi satu domain, dan opsi abaikan navigasi.
 Hasilnya ditampilkan dalam lima tab: ranking PageRank, graph, matriks adjacency,
 unduhan data, dan catatan.
 
-Contoh crawl yang tersimpan di `output/` memuat 100 halaman dan 907 busur.
-Halaman depan serta halaman kategori menempati urutan atas. Skor bisa berubah
-kalau jumlah halaman, kedalaman, atau opsi abaikan navigasi diubah.
+Contoh crawl yang tersimpan di `output/` memuat 100 halaman dan 907 busur. Tiga
+halaman teratas adalah halaman depan, kebijakan cookie, dan kategori headlines.
+Skor bisa berubah kalau jumlah halaman, kedalaman, atau opsi abaikan navigasi
+diubah.
 
 ### 5.2 Modul jaringan paper
 
