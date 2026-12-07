@@ -1,0 +1,9 @@
+services:
+  webmining:
+    build: .
+    container_name: webmining-9006
+    restart: unless-stopped
+    ports:
+      - "9006:8501"
+    environment:
+      - TZ=Asia/Jakarta

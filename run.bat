@@ -3,7 +3,7 @@ chcp 65001 >nul
 cd /d "%~dp0"
 
 echo =========================================
-echo    Menjalankan Crawler + PageRank
+echo    Menjalankan Aplikasi Web Mining
 echo =========================================
 echo.
 
