@@ -1,0 +1,1192 @@
+{
+ "doi": "10.1109/tr.2026.3691451",
+ "status": "openalex",
+ "input": {
+  "source": "WoS",
+  "title": "Joint Optimization of Maintenance, Inventory, and Remanufacturing for Multiunit Systems: A Deep Reinforcement Learning Approach",
+  "abstract": "The joint optimization of maintenance and spare parts inventory enables overall cost-effective decisions by integrating both system condition monitoring data and real-time inventory information. As sustainable manufacturing continues to evolve, remanufacturing is emerging as an essential strategy for extending component lifecycles and reducing environmental and economic costs. Nevertheless, recent studies have rarely integrated component remanufacturing into a dynamic decision framework for condition-based maintenance (CBM) and spare parts provisioning driven by system states, which will result in increased computational complexity. This paper investigates the joint optimization of CBM, spare parts inventory, and component remanufacturing for a multi unit system with degradation randomness. Firstly, we formulate this joint decision-making problem as a Markov Decision Process (MDP) that incorporates system states with degradation randomness and spare parts inventory accounting for multi-lifecycle remanufacturing. Building upon widely adopted threshold control methodologies, we design a heuristic Threshold-Based Policy to derive simple solutions to joint maintenance-inventory control with remanufacturing. However, the computational complexity induced by degradation randomness and remanufacturing severely limits the solution efficiency of the Threshold Based Policy. To further reduce computational time, we propose a Threshold-Optimized Deep Reinforcement Learning (TDRL) algorithm that integrates a threshold initialized policy, maintenance action filtering, and state standardization. A case study on a ball screw system demonstrates that the proposed TDRL algorithm outperforms the Threshold-Based Policy in terms of both cost and computational time. Sensitivity analyses are conducted to analyze the impact of key factors on the benefits of the remanufacturing policy within the joint optimization framework.",
+  "abstract_source": "OpenAlex",
+  "authors": "Zhu, YX; Zheng, MM; Wang, D",
+  "year": "2026",
+  "journal": "IEEE TRANSACTIONS ON RELIABILITY",
+  "doi": "10.1109/tr.2026.3691451",
+  "issn": "0018-9529",
+  "eissn": "1558-1721",
+  "doc_type": "Article",
+  "keywords": "Costing; Costs; Optimization; Maintenance; Degradation; Joints; Modeling; Timing; Algorithms; Measurement units; Condition-based maintenance (CBM); joint optimization; reinforcement learning; remanufacturing",
+  "source_id": "WOS:001783589200002"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7160603022",
+  "doi": "https://doi.org/10.1109/tr.2026.3691451",
+  "title": "Joint Optimization of Maintenance, Inventory, and Remanufacturing for Multiunit Systems: A Deep Reinforcement Learning Approach",
+  "display_name": "Joint Optimization of Maintenance, Inventory, and Remanufacturing for Multiunit Systems: A Deep Reinforcement Learning Approach",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W7160603022",
+   "doi": "https://doi.org/10.1109/tr.2026.3691451"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/tr.2026.3691451",
+   "doi": "https://doi.org/10.1109/tr.2026.3691451",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tr.2026.3691451",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S87725633",
+    "display_name": "IEEE Transactions on Reliability",
+    "issn_l": "0018-9529",
+    "issn": [
+     "0018-9529",
+     "1558-1721"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "ccf-c",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Reliability",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7160603022"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5033670999",
+     "display_name": "Yunxin Zhu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-0606-8029",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-0606-8029"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183067930",
+      "display_name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yunxin Zhu",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0008-0606-8029",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5037131247",
+     "display_name": "Meimei Zheng",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3961-7481",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3961-7481"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183067930",
+      "display_name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Meimei Zheng",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3961-7481",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5135664359",
+     "display_name": "Dong Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4872-4860",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4872-4860"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183067930",
+      "display_name": "Shanghai Jiao Tong University",
+      "ror": "https://ror.org/0220qvk04",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dong Wang",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4872-4860",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Mechanical Engineering, Shanghai Jiao Tong University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I183067930"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I183067930"
+  ],
+  "apc_list": {
+   "value": 2645,
+   "currency": "USD",
+   "value_usd": 2645
+  },
+  "apc_paid": null,
+  "fwci": 2.2462,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.81436077,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 90,
+   "max": 95
+  },
+  "biblio": {
+   "volume": "75",
+   "issue": null,
+   "first_page": "1964",
+   "last_page": "1978"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10780",
+   "display_name": "Reliability and Maintenance Optimization",
+   "score": 0.9937000274658203,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2213",
+    "display_name": "Safety, Risk, Reliability and Quality"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10780",
+    "display_name": "Reliability and Maintenance Optimization",
+    "score": 0.9937000274658203,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2213",
+     "display_name": "Safety, Risk, Reliability and Quality"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.003800000064074993,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14014",
+    "display_name": "Transportation Systems and Infrastructure",
+    "score": 0.0007999999797903001,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1405",
+     "display_name": "Management of Technology and Innovation"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/condition-based-maintenance",
+    "display_name": "condition-based maintenance",
+    "score": 0.824999988079071
+   },
+   {
+    "id": "https://openalex.org/keywords/spare-parts-inventory",
+    "display_name": "spare parts inventory",
+    "score": 0.9860000014305115
+   },
+   {
+    "id": "https://openalex.org/keywords/deep-reinforcement-learning",
+    "display_name": "deep reinforcement learning",
+    "score": 0.7739999890327454
+   },
+   {
+    "id": "https://openalex.org/keywords/threshold-policy",
+    "display_name": "threshold policy",
+    "score": 0.8730000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/markov-decision-process",
+    "display_name": "Markov decision process",
+    "score": 0.8199999928474426
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2778738845",
+    "wikidata": "https://www.wikidata.org/wiki/Q1521829",
+    "display_name": "Remanufacturing",
+    "level": 2,
+    "score": 0.8432999849319458
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.637499988079071
+   },
+   {
+    "id": "https://openalex.org/C18555067",
+    "wikidata": "https://www.wikidata.org/wiki/Q8375051",
+    "display_name": "Joint (building)",
+    "level": 2,
+    "score": 0.5975000262260437
+   },
+   {
+    "id": "https://openalex.org/C43214815",
+    "wikidata": "https://www.wikidata.org/wiki/Q7310987",
+    "display_name": "Reliability (semiconductor)",
+    "level": 3,
+    "score": 0.4562999904155731
+   },
+   {
+    "id": "https://openalex.org/C97541855",
+    "wikidata": "https://www.wikidata.org/wiki/Q830687",
+    "display_name": "Reinforcement learning",
+    "level": 2,
+    "score": 0.42559999227523804
+   },
+   {
+    "id": "https://openalex.org/C201729545",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability theory",
+    "level": 3,
+    "score": 0.3456999957561493
+   },
+   {
+    "id": "https://openalex.org/C147764199",
+    "wikidata": "https://www.wikidata.org/wiki/Q6865248",
+    "display_name": "Minification",
+    "level": 2,
+    "score": 0.3395000100135803
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.3280999958515167
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.3262999951839447
+   },
+   {
+    "id": "https://openalex.org/C2775960376",
+    "wikidata": "https://www.wikidata.org/wiki/Q1435859",
+    "display_name": "Grippers",
+    "level": 2,
+    "score": 0.3167000114917755
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.314300000667572
+   },
+   {
+    "id": "https://openalex.org/C133731056",
+    "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+    "display_name": "Control engineering",
+    "level": 1,
+    "score": 0.2854999899864197
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.26510000228881836
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/tr.2026.3691451",
+    "doi": "https://doi.org/10.1109/tr.2026.3691451",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/tr.2026.3691451",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S87725633",
+     "display_name": "IEEE Transactions on Reliability",
+     "issn_l": "0018-9529",
+     "issn": [
+      "0018-9529",
+      "1558-1721"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "ccf-c",
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Transactions on Reliability",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.7207000255584717,
+    "id": "https://metadata.un.org/sdg/9"
+   },
+   {
+    "display_name": "Responsible consumption and production",
+    "score": 0.6000000238418579,
+    "id": "https://metadata.un.org/sdg/12"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G5529613682",
+    "display_name": null,
+    "funder_award_id": "#72271162",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G7922740120",
+    "display_name": null,
+    "funder_award_id": "52475112",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 45,
+  "referenced_works": [
+   "https://openalex.org/W1919463553",
+   "https://openalex.org/W1994459310",
+   "https://openalex.org/W2067266460",
+   "https://openalex.org/W2076267951",
+   "https://openalex.org/W2086120938",
+   "https://openalex.org/W2145339207",
+   "https://openalex.org/W2155968351",
+   "https://openalex.org/W2490630380",
+   "https://openalex.org/W2526572669",
+   "https://openalex.org/W2586704709",
+   "https://openalex.org/W2779676471",
+   "https://openalex.org/W2898561100",
+   "https://openalex.org/W2920238156",
+   "https://openalex.org/W2942978268",
+   "https://openalex.org/W2971863365",
+   "https://openalex.org/W3015277253",
+   "https://openalex.org/W3015730656",
+   "https://openalex.org/W3037319445",
+   "https://openalex.org/W3049743399",
+   "https://openalex.org/W3128465969",
+   "https://openalex.org/W3184504011",
+   "https://openalex.org/W3197686284",
+   "https://openalex.org/W3199652046",
+   "https://openalex.org/W3203293603",
+   "https://openalex.org/W4212794678",
+   "https://openalex.org/W4220723856",
+   "https://openalex.org/W4225930603",
+   "https://openalex.org/W4281286350",
+   "https://openalex.org/W4282942110",
+   "https://openalex.org/W4292974472",
+   "https://openalex.org/W4293875653",
+   "https://openalex.org/W4295747500",
+   "https://openalex.org/W4306928730",
+   "https://openalex.org/W4312848218",
+   "https://openalex.org/W4313478562",
+   "https://openalex.org/W4315628856",
+   "https://openalex.org/W4323794377",
+   "https://openalex.org/W4382119654",
+   "https://openalex.org/W4384562883",
+   "https://openalex.org/W4385489554",
+   "https://openalex.org/W4391620759",
+   "https://openalex.org/W4396523165",
+   "https://openalex.org/W4401972351",
+   "https://openalex.org/W4405024418",
+   "https://openalex.org/W4412345688"
+  ],
+  "related_works": [
+   "https://openalex.org/W4413975382",
+   "https://openalex.org/W4323926265",
+   "https://openalex.org/W2158476787",
+   "https://openalex.org/W2145933778",
+   "https://openalex.org/W2896280914",
+   "https://openalex.org/W2020348759",
+   "https://openalex.org/W2151198077",
+   "https://openalex.org/W4396523165",
+   "https://openalex.org/W3193478283",
+   "https://openalex.org/W4406871016"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "joint": [
+    1,
+    83,
+    105,
+    147,
+    244
+   ],
+   "optimization": [
+    2,
+    84,
+    245
+   ],
+   "of": [
+    3,
+    85,
+    167,
+    218,
+    232,
+    238
+   ],
+   "maintenance": [
+    4,
+    62,
+    192
+   ],
+   "and": [
+    5,
+    20,
+    41,
+    44,
+    64,
+    90,
+    121,
+    160,
+    195,
+    221
+   ],
+   "spare": [
+    6,
+    65,
+    87,
+    122
+   ],
+   "parts": [
+    7,
+    66,
+    88,
+    123
+   ],
+   "inventory": [
+    8,
+    22,
+    124
+   ],
+   "enables": [
+    9
+   ],
+   "overall": [
+    10
+   ],
+   "cost-effective": [
+    11
+   ],
+   "decisions": [
+    12
+   ],
+   "by": [
+    13,
+    69,
+    157
+   ],
+   "integrating": [
+    14
+   ],
+   "both": [
+    15,
+    219
+   ],
+   "system": [
+    16,
+    70,
+    97,
+    116,
+    205
+   ],
+   "condition": [
+    17
+   ],
+   "monitoring": [
+    18
+   ],
+   "data": [
+    19
+   ],
+   "real-time": [
+    21
+   ],
+   "information.": [
+    23
+   ],
+   "As": [
+    24
+   ],
+   "sustainable": [
+    25
+   ],
+   "manufacturing": [
+    26
+   ],
+   "continues": [
+    27
+   ],
+   "to": [
+    28,
+    142,
+    146,
+    228
+   ],
+   "evolve,": [
+    29
+   ],
+   "remanufacturing": [
+    30,
+    54,
+    92,
+    161,
+    240
+   ],
+   "is": [
+    31
+   ],
+   "emerging": [
+    32
+   ],
+   "as": [
+    33,
+    108
+   ],
+   "an": [
+    34
+   ],
+   "essential": [
+    35
+   ],
+   "strategy": [
+    36
+   ],
+   "for": [
+    37,
+    60,
+    93,
+    126
+   ],
+   "extending": [
+    38
+   ],
+   "component": [
+    39,
+    53,
+    91
+   ],
+   "lifecycles": [
+    40
+   ],
+   "reducing": [
+    42
+   ],
+   "environmental": [
+    43
+   ],
+   "economic": [
+    45
+   ],
+   "costs.": [
+    46
+   ],
+   "Nevertheless,": [
+    47
+   ],
+   "recent": [
+    48
+   ],
+   "studies": [
+    49
+   ],
+   "have": [
+    50
+   ],
+   "rarely": [
+    51
+   ],
+   "integrated": [
+    52
+   ],
+   "into": [
+    55
+   ],
+   "a": [
+    56,
+    94,
+    109,
+    138,
+    179,
+    188,
+    202
+   ],
+   "dynamic": [
+    57
+   ],
+   "decision": [
+    58
+   ],
+   "framework": [
+    59
+   ],
+   "condition-based": [
+    61
+   ],
+   "(CBM)": [
+    63
+   ],
+   "provisioning": [
+    67
+   ],
+   "driven": [
+    68
+   ],
+   "states,": [
+    71
+   ],
+   "which": [
+    72
+   ],
+   "will": [
+    73
+   ],
+   "result": [
+    74
+   ],
+   "in": [
+    75,
+    216
+   ],
+   "increased": [
+    76
+   ],
+   "computational": [
+    77,
+    154,
+    175,
+    222
+   ],
+   "complexity.": [
+    78
+   ],
+   "This": [
+    79
+   ],
+   "paper": [
+    80
+   ],
+   "investigates": [
+    81
+   ],
+   "the": [
+    82,
+    153,
+    164,
+    168,
+    208,
+    213,
+    230,
+    236,
+    239,
+    243
+   ],
+   "CBM,": [
+    86
+   ],
+   "inventory,": [
+    89
+   ],
+   "multi": [
+    95
+   ],
+   "unit": [
+    96
+   ],
+   "with": [
+    98,
+    118,
+    150
+   ],
+   "degradation": [
+    99,
+    119,
+    158
+   ],
+   "randomness.": [
+    100
+   ],
+   "Firstly,": [
+    101
+   ],
+   "we": [
+    102,
+    136,
+    177
+   ],
+   "formulate": [
+    103
+   ],
+   "this": [
+    104
+   ],
+   "decision-making": [
+    106
+   ],
+   "problem": [
+    107
+   ],
+   "Markov": [
+    110
+   ],
+   "Decision": [
+    111
+   ],
+   "Process": [
+    112
+   ],
+   "(MDP)": [
+    113
+   ],
+   "that": [
+    114,
+    186,
+    207
+   ],
+   "incorporates": [
+    115
+   ],
+   "states": [
+    117
+   ],
+   "randomness": [
+    120,
+    159
+   ],
+   "accounting": [
+    125
+   ],
+   "multi-lifecycle": [
+    127
+   ],
+   "remanufacturing.": [
+    128,
+    151
+   ],
+   "Building": [
+    129
+   ],
+   "upon": [
+    130
+   ],
+   "widely": [
+    131
+   ],
+   "adopted": [
+    132
+   ],
+   "threshold": [
+    133,
+    189
+   ],
+   "control": [
+    134,
+    149
+   ],
+   "methodologies,": [
+    135
+   ],
+   "design": [
+    137
+   ],
+   "heuristic": [
+    139
+   ],
+   "Threshold-Based": [
+    140,
+    214
+   ],
+   "Policy": [
+    141,
+    215
+   ],
+   "derive": [
+    143
+   ],
+   "simple": [
+    144
+   ],
+   "solutions": [
+    145
+   ],
+   "maintenance-inventory": [
+    148
+   ],
+   "However,": [
+    152
+   ],
+   "complexity": [
+    155
+   ],
+   "induced": [
+    156
+   ],
+   "severely": [
+    162
+   ],
+   "limits": [
+    163
+   ],
+   "solution": [
+    165
+   ],
+   "efficiency": [
+    166
+   ],
+   "Threshold": [
+    169
+   ],
+   "Based": [
+    170
+   ],
+   "Policy.": [
+    171
+   ],
+   "To": [
+    172
+   ],
+   "further": [
+    173
+   ],
+   "reduce": [
+    174
+   ],
+   "time,": [
+    176
+   ],
+   "propose": [
+    178
+   ],
+   "Threshold-Optimized": [
+    180
+   ],
+   "Deep": [
+    181
+   ],
+   "Reinforcement": [
+    182
+   ],
+   "Learning": [
+    183
+   ],
+   "(TDRL)": [
+    184
+   ],
+   "algorithm": [
+    185,
+    211
+   ],
+   "integrates": [
+    187
+   ],
+   "initialized": [
+    190
+   ],
+   "policy,": [
+    191
+   ],
+   "action": [
+    193
+   ],
+   "filtering,": [
+    194
+   ],
+   "state": [
+    196
+   ],
+   "standardization.": [
+    197
+   ],
+   "A": [
+    198
+   ],
+   "case": [
+    199
+   ],
+   "study": [
+    200
+   ],
+   "on": [
+    201,
+    235
+   ],
+   "ball": [
+    203
+   ],
+   "screw": [
+    204
+   ],
+   "demonstrates": [
+    206
+   ],
+   "proposed": [
+    209
+   ],
+   "TDRL": [
+    210
+   ],
+   "outperforms": [
+    212
+   ],
+   "terms": [
+    217
+   ],
+   "cost": [
+    220
+   ],
+   "time.": [
+    223
+   ],
+   "Sensitivity": [
+    224
+   ],
+   "analyses": [
+    225
+   ],
+   "are": [
+    226
+   ],
+   "conducted": [
+    227
+   ],
+   "analyze": [
+    229
+   ],
+   "impact": [
+    231
+   ],
+   "key": [
+    233
+   ],
+   "factors": [
+    234
+   ],
+   "benefits": [
+    237
+   ],
+   "policy": [
+    241
+   ],
+   "within": [
+    242
+   ],
+   "framework.": [
+    246
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7160603022",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-12-01T09:48:08.866793",
+  "created_date": "2026-05-09T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:14+07:00"
+}

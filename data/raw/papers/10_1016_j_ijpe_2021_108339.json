@@ -1,0 +1,909 @@
+{
+ "doi": "10.1016/j.ijpe.2021.108339",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Age-based preventive maintenance with multiple printing options",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Lolli F.",
+  "year": "2022",
+  "journal": "International Journal of Production Economics",
+  "doi": "10.1016/j.ijpe.2021.108339",
+  "issn": "09255273",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85118549755"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W3208662492",
+  "doi": "https://doi.org/10.1016/j.ijpe.2021.108339",
+  "title": "Age-based preventive maintenance with multiple printing options",
+  "display_name": "Age-based preventive maintenance with multiple printing options",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-10-29",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W3208662492",
+   "doi": "https://doi.org/10.1016/j.ijpe.2021.108339",
+   "mag": "3208662492"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.ijpe.2021.108339",
+   "doi": "https://doi.org/10.1016/j.ijpe.2021.108339",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.ijpe.2021.108339",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184816971",
+    "display_name": "International Journal of Production Economics",
+    "issn_l": "0925-5273",
+    "issn": [
+     "0925-5273",
+     "1873-7579"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-2",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Economics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W3208662492"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "http://hdl.handle.net/11380/1274521",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5024155850",
+     "display_name": "Francesco Lolli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3967-091X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3967-091X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122346577",
+      "display_name": "University of Modena and Reggio Emilia",
+      "ror": "https://ror.org/02d4c4y02",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122346577"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Francesco Lolli",
+    "raw_affiliation_strings": [
+     "Department of Sciences and Methods for Engineering (DISMI), University of Modena and Reggio Emilia, Via Amendola 2 – Padiglione Morselli, 42100, Reggio Emilia, Italy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sciences and Methods for Engineering (DISMI), University of Modena and Reggio Emilia, Via Amendola 2 – Padiglione Morselli, 42100, Reggio Emilia, Italy",
+      "institution_ids": [
+       "https://openalex.org/I122346577"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5032854686",
+     "display_name": "Antonio Maria Coruzzolo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9252-4260",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9252-4260"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I122346577",
+      "display_name": "University of Modena and Reggio Emilia",
+      "ror": "https://ror.org/02d4c4y02",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I122346577"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Antonio Maria Coruzzolo",
+    "raw_affiliation_strings": [
+     "Department of Sciences and Methods for Engineering (DISMI), University of Modena and Reggio Emilia, Via Amendola 2 – Padiglione Morselli, 42100, Reggio Emilia, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9252-4260",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sciences and Methods for Engineering (DISMI), University of Modena and Reggio Emilia, Via Amendola 2 – Padiglione Morselli, 42100, Reggio Emilia, Italy",
+      "institution_ids": [
+       "https://openalex.org/I122346577"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5039087263",
+     "display_name": "Mirco Peron",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6857-8392",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6857-8392"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204778367",
+      "display_name": "Norwegian University of Science and Technology",
+      "ror": "https://ror.org/05xg72x27",
+      "country_code": "NO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204778367"
+      ]
+     }
+    ],
+    "countries": [
+     "NO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mirco Peron",
+    "raw_affiliation_strings": [
+     "Department of Mechanical and Industrial Engineering, Norwegian University of Science and Technology, S P Andersens V 3, 7031, Trondheim, Norway"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical and Industrial Engineering, Norwegian University of Science and Technology, S P Andersens V 3, 7031, Trondheim, Norway",
+      "institution_ids": [
+       "https://openalex.org/I204778367"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5037991456",
+     "display_name": "Fabio Sgarbossa",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9541-3515",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9541-3515"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204778367",
+      "display_name": "Norwegian University of Science and Technology",
+      "ror": "https://ror.org/05xg72x27",
+      "country_code": "NO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204778367"
+      ]
+     }
+    ],
+    "countries": [
+     "NO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fabio Sgarbossa",
+    "raw_affiliation_strings": [
+     "Department of Mechanical and Industrial Engineering, Norwegian University of Science and Technology, S P Andersens V 3, 7031, Trondheim, Norway"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical and Industrial Engineering, Norwegian University of Science and Technology, S P Andersens V 3, 7031, Trondheim, Norway",
+      "institution_ids": [
+       "https://openalex.org/I204778367"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5024155850"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I122346577"
+  ],
+  "apc_list": {
+   "value": 3150,
+   "currency": "USD",
+   "value_usd": 3150
+  },
+  "apc_paid": null,
+  "fwci": 7.0197,
+  "has_fulltext": false,
+  "cited_by_count": 69,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.97914632,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 97,
+   "max": 98
+  },
+  "biblio": {
+   "volume": "243",
+   "issue": null,
+   "first_page": "108339",
+   "last_page": "108339"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10780",
+   "display_name": "Reliability and Maintenance Optimization",
+   "score": 0.986299991607666,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2213",
+    "display_name": "Safety, Risk, Reliability and Quality"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10780",
+    "display_name": "Reliability and Maintenance Optimization",
+    "score": 0.986299991607666,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2213",
+     "display_name": "Safety, Risk, Reliability and Quality"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.007799999788403511,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.0013000000035390258,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/additive-manufacturing",
+    "display_name": "additive manufacturing",
+    "score": 0.9819999933242798
+   },
+   {
+    "id": "https://openalex.org/keywords/spare-parts-inventory-management",
+    "display_name": "spare parts inventory management",
+    "score": 0.9419999718666077
+   },
+   {
+    "id": "https://openalex.org/keywords/decision-support-system",
+    "display_name": "decision support system",
+    "score": 0.8220000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/backorder-costs",
+    "display_name": "backorder costs",
+    "score": 0.7979999780654907
+   },
+   {
+    "id": "https://openalex.org/keywords/mean-time-to-failure",
+    "display_name": "mean time to failure",
+    "score": 0.8309999704360962
+   },
+   {
+    "id": "https://openalex.org/keywords/maintenance-strategy",
+    "display_name": "maintenance strategy",
+    "score": 0.3499999940395355
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C24090081",
+    "wikidata": "https://www.wikidata.org/wiki/Q1043452",
+    "display_name": "Preventive maintenance",
+    "level": 2,
+    "score": 0.9136792421340942
+   },
+   {
+    "id": "https://openalex.org/C180591934",
+    "wikidata": "https://www.wikidata.org/wiki/Q1253369",
+    "display_name": "Downtime",
+    "level": 2,
+    "score": 0.862781822681427
+   },
+   {
+    "id": "https://openalex.org/C194648553",
+    "wikidata": "https://www.wikidata.org/wiki/Q1364774",
+    "display_name": "Spare part",
+    "level": 2,
+    "score": 0.8127508163452148
+   },
+   {
+    "id": "https://openalex.org/C2779343474",
+    "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+    "display_name": "Context (archaeology)",
+    "level": 2,
+    "score": 0.6007257699966431
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5798144936561584
+   },
+   {
+    "id": "https://openalex.org/C43214815",
+    "wikidata": "https://www.wikidata.org/wiki/Q7310987",
+    "display_name": "Reliability (semiconductor)",
+    "level": 3,
+    "score": 0.5620952844619751
+   },
+   {
+    "id": "https://openalex.org/C44154001",
+    "wikidata": "https://www.wikidata.org/wiki/Q754940",
+    "display_name": "Mean time between failures",
+    "level": 3,
+    "score": 0.5424479246139526
+   },
+   {
+    "id": "https://openalex.org/C70452415",
+    "wikidata": "https://www.wikidata.org/wiki/Q3182448",
+    "display_name": "Predictive maintenance",
+    "level": 2,
+    "score": 0.5344485640525818
+   },
+   {
+    "id": "https://openalex.org/C112930515",
+    "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+    "display_name": "Risk analysis (engineering)",
+    "level": 1,
+    "score": 0.518288791179657
+   },
+   {
+    "id": "https://openalex.org/C141417316",
+    "wikidata": "https://www.wikidata.org/wiki/Q3278390",
+    "display_name": "Proactive maintenance",
+    "level": 3,
+    "score": 0.5172489285469055
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.5109614133834839
+   },
+   {
+    "id": "https://openalex.org/C4402595",
+    "wikidata": "https://www.wikidata.org/wiki/Q1043452",
+    "display_name": "Planned maintenance",
+    "level": 2,
+    "score": 0.4968467056751251
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.4709925055503845
+   },
+   {
+    "id": "https://openalex.org/C129529059",
+    "wikidata": "https://www.wikidata.org/wiki/Q2291518",
+    "display_name": "Corrective maintenance",
+    "level": 3,
+    "score": 0.4549427330493927
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.43975135684013367
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.4382796287536621
+   },
+   {
+    "id": "https://openalex.org/C2780154230",
+    "wikidata": "https://www.wikidata.org/wiki/Q513420",
+    "display_name": "Undo",
+    "level": 2,
+    "score": 0.42768988013267517
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.29677724838256836
+   },
+   {
+    "id": "https://openalex.org/C163164238",
+    "wikidata": "https://www.wikidata.org/wiki/Q2737027",
+    "display_name": "Failure rate",
+    "level": 2,
+    "score": 0.20986557006835938
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.15516746044158936
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.10817962884902954
+   },
+   {
+    "id": "https://openalex.org/C62520636",
+    "wikidata": "https://www.wikidata.org/wiki/Q944",
+    "display_name": "Quantum mechanics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C121332964",
+    "wikidata": "https://www.wikidata.org/wiki/Q413",
+    "display_name": "Physics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C151730666",
+    "wikidata": "https://www.wikidata.org/wiki/Q7205",
+    "display_name": "Paleontology",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C163258240",
+    "wikidata": "https://www.wikidata.org/wiki/Q25342",
+    "display_name": "Power (physics)",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 4,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.ijpe.2021.108339",
+    "doi": "https://doi.org/10.1016/j.ijpe.2021.108339",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.ijpe.2021.108339",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S184816971",
+     "display_name": "International Journal of Production Economics",
+     "issn_l": "0925-5273",
+     "issn": [
+      "0925-5273",
+      "1873-7579"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Production Economics",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:https://api.nva.unit.no/publication/0198cc4b8e94-c17b8254-632c-4e73-aee1-60d7ca539086",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://hdl.handle.net/11250/4415701",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407153562",
+     "display_name": "NVA (Nasjonalt vitenarkiv)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   },
+   {
+    "id": "pmh:oai:RePEc:eee:proeco:v:243:y:2022:i:c:s0925527321003157",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://www.sciencedirect.com/science/article/pii/S0925527321003157",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:iris.unimore.it:11380/1274521",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://hdl.handle.net/11380/1274521",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400718",
+     "display_name": "IRIS UNIMORE (University of Modena and Reggio Emilia)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I122346577",
+     "host_organization_name": "University of Modena and Reggio Emilia",
+     "host_organization_lineage": [
+      "https://openalex.org/I122346577"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "pmh:oai:iris.unimore.it:11380/1274521",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "http://hdl.handle.net/11380/1274521",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400718",
+    "display_name": "IRIS UNIMORE (University of Modena and Reggio Emilia)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I122346577",
+    "host_organization_name": "University of Modena and Reggio Emilia",
+    "host_organization_lineage": [
+     "https://openalex.org/I122346577"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 0.7207000255584717,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 59,
+  "referenced_works": [
+   "https://openalex.org/W1968687534",
+   "https://openalex.org/W1971260403",
+   "https://openalex.org/W1973431472",
+   "https://openalex.org/W1989787309",
+   "https://openalex.org/W2018330198",
+   "https://openalex.org/W2024666582",
+   "https://openalex.org/W2028255430",
+   "https://openalex.org/W2030445492",
+   "https://openalex.org/W2035072927",
+   "https://openalex.org/W2039933121",
+   "https://openalex.org/W2041684917",
+   "https://openalex.org/W2055316895",
+   "https://openalex.org/W2058524613",
+   "https://openalex.org/W2061150000",
+   "https://openalex.org/W2072800660",
+   "https://openalex.org/W2077688272",
+   "https://openalex.org/W2083633770",
+   "https://openalex.org/W2090621848",
+   "https://openalex.org/W2094100331",
+   "https://openalex.org/W2095178121",
+   "https://openalex.org/W2109281751",
+   "https://openalex.org/W2134048500",
+   "https://openalex.org/W2164456059",
+   "https://openalex.org/W2168567312",
+   "https://openalex.org/W2200477759",
+   "https://openalex.org/W2226586567",
+   "https://openalex.org/W2520902477",
+   "https://openalex.org/W2546767727",
+   "https://openalex.org/W2559276821",
+   "https://openalex.org/W2568514500",
+   "https://openalex.org/W2587047313",
+   "https://openalex.org/W2596589373",
+   "https://openalex.org/W2598729529",
+   "https://openalex.org/W2610198364",
+   "https://openalex.org/W2620514866",
+   "https://openalex.org/W2737862659",
+   "https://openalex.org/W2737917991",
+   "https://openalex.org/W2765195035",
+   "https://openalex.org/W2766516863",
+   "https://openalex.org/W2795022093",
+   "https://openalex.org/W2804074391",
+   "https://openalex.org/W2807933658",
+   "https://openalex.org/W2890625754",
+   "https://openalex.org/W2897329377",
+   "https://openalex.org/W2913029281",
+   "https://openalex.org/W2914019083",
+   "https://openalex.org/W2916777490",
+   "https://openalex.org/W2919717181",
+   "https://openalex.org/W2938241692",
+   "https://openalex.org/W2942676690",
+   "https://openalex.org/W2961604913",
+   "https://openalex.org/W2963760156",
+   "https://openalex.org/W2963901008",
+   "https://openalex.org/W2968505343",
+   "https://openalex.org/W2998216256",
+   "https://openalex.org/W3096408037",
+   "https://openalex.org/W3110101970",
+   "https://openalex.org/W3134118125",
+   "https://openalex.org/W6903579788"
+  ],
+  "related_works": [
+   "https://openalex.org/W6903579788",
+   "https://openalex.org/W4306836477",
+   "https://openalex.org/W4413947527",
+   "https://openalex.org/W4313166336",
+   "https://openalex.org/W4312809923",
+   "https://openalex.org/W3110101970",
+   "https://openalex.org/W3137015985",
+   "https://openalex.org/W2048214162",
+   "https://openalex.org/W4404736160",
+   "https://openalex.org/W4312759709"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3208662492",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 9
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 17
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 14
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 14
+   },
+   {
+    "year": 2022,
+    "cited_by_count": 15
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2021-11-08T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:49+07:00"
+}

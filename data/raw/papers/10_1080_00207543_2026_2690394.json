@@ -1,0 +1,1095 @@
+{
+ "doi": "10.1080/00207543.2026.2690394",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Investigating total closed-loop supply chain variance amplification using a Monte-Carlo system dynamics method",
+  "abstract": "Unwanted fluctuations and instability in operations can significantly increase the operational costs of closed-loop supply chains (CLSCs). Given the coexistence of variance amplifications of order, on-hand inventory, and work-in-process inventory in CLSCs, measuring the overall system variance amplification to support coordinated production and inventory decisions can support performance improvement. However, existing research has largely focused on variance amplification in order and on-hand inventory volumes, ignoring work-in-process variance which can also have significant economic implications. Also, most relevant studies examined the behaviour of each variance separately or adopted a weighted average of inventory and order variances with fixed, predetermined weights. Motivated by these gaps, we propose a novel System Dynamics Stochastic rank Index (SDSI) approach to analyse the total variance amplification of CLSCs. The results showed that different inventory control strategies should be implemented based on different weights among variance amplifications. However, the values of manufacturing lead times, remanufacturing lead times, and return rate that minimise the total variance amplification remain similar under different relative weights. Furthermore, the lead time and yield paradox phenomena were observed under the SDSI framework, suggesting relevant trade-offs between economic and sustainable operations in CLSCs.",
+  "abstract_source": "OpenAlex",
+  "authors": "Huang S.",
+  "year": "2026",
+  "journal": "International Journal of Production Research",
+  "doi": "10.1080/00207543.2026.2690394",
+  "issn": "00207543",
+  "eissn": "1366588X",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105043285257"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7165619136",
+  "doi": "https://doi.org/10.1080/00207543.2026.2690394",
+  "title": "Investigating total closed-loop supply chain variance amplification using a Monte-Carlo system dynamics method",
+  "display_name": "Investigating total closed-loop supply chain variance amplification using a Monte-Carlo system dynamics method",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-06-23",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7165619136",
+   "doi": "https://doi.org/10.1080/00207543.2026.2690394"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1080/00207543.2026.2690394",
+   "doi": "https://doi.org/10.1080/00207543.2026.2690394",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1080/00207543.2026.2690394",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S65690446",
+    "display_name": "International Journal of Production Research",
+    "issn_l": "0020-7543",
+    "issn": [
+     "0020-7543",
+     "1366-588X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-2",
+     "jufo-2",
+     "ki-jl-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Research",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7165619136"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5027903791",
+     "display_name": "Shupeng Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5008-7157",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5008-7157"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I31595395",
+      "display_name": "Chengdu University of Technology",
+      "ror": "https://ror.org/05pejbw21",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I31595395"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shupeng Huang",
+    "raw_affiliation_strings": [
+     "Chengdu University of Technology, Chengdu, People’s Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chengdu University of Technology, Chengdu, People’s Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I31595395"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074197979",
+     "display_name": "Junyi Lin",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-0632-4262",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-0632-4262"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I69356397",
+      "display_name": "Xi’an Jiaotong-Liverpool University",
+      "ror": "https://ror.org/03zmrmn05",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I69356397"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Junyi Lin",
+    "raw_affiliation_strings": [
+     "Xi’an Jiaotong-Liverpool University, Suzhou, People’s Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Xi’an Jiaotong-Liverpool University, Suzhou, People’s Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I69356397"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5061709783",
+     "display_name": "Borja Ponte",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3985-0400",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3985-0400"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165339363",
+      "display_name": "Universidad de Oviedo",
+      "ror": "https://ror.org/006gksa02",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165339363"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Borja Ponte",
+    "raw_affiliation_strings": [
+     "University of Oviedo, Oviedo, Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Oviedo, Oviedo, Spain",
+      "institution_ids": [
+       "https://openalex.org/I165339363"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5074197979"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I69356397"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "64",
+   "issue": "23",
+   "first_page": "10499",
+   "last_page": "10528"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.8931000232696533,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.8931000232696533,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.10119999945163727,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11810",
+    "display_name": "Complex Systems and Decision Making",
+    "score": 0.0010999999940395355,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/closed-loop-supply-chain",
+    "display_name": "closed-loop supply chain",
+    "score": 0.9620000123977661
+   },
+   {
+    "id": "https://openalex.org/keywords/variance-amplification",
+    "display_name": "variance amplification",
+    "score": 0.9900000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/work-in-progress",
+    "display_name": "work-in-process inventory",
+    "score": 0.9210000038146973
+   },
+   {
+    "id": "https://openalex.org/keywords/on-hand-inventory",
+    "display_name": "on-hand inventory",
+    "score": 0.843999981880188
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-control-strategies",
+    "display_name": "inventory control strategies",
+    "score": 0.9330000281333923
+   },
+   {
+    "id": "https://openalex.org/keywords/return-rate",
+    "display_name": "return rate",
+    "score": 0.75
+   },
+   {
+    "id": "https://openalex.org/keywords/sustainable-operations",
+    "display_name": "sustainable operations",
+    "score": 0.6000000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/operating-costs",
+    "display_name": "operating costs",
+    "score": 0.33799999952316284
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.5764999985694885
+   },
+   {
+    "id": "https://openalex.org/C196083921",
+    "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+    "display_name": "Variance (accounting)",
+    "level": 2,
+    "score": 0.5206000208854675
+   },
+   {
+    "id": "https://openalex.org/C77405623",
+    "wikidata": "https://www.wikidata.org/wiki/Q598451",
+    "display_name": "System dynamics",
+    "level": 2,
+    "score": 0.5048999786376953
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4383000135421753
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.40369999408721924
+   },
+   {
+    "id": "https://openalex.org/C145912823",
+    "wikidata": "https://www.wikidata.org/wiki/Q113558",
+    "display_name": "Dynamics (music)",
+    "level": 2,
+    "score": 0.3686000108718872
+   },
+   {
+    "id": "https://openalex.org/C199185054",
+    "wikidata": "https://www.wikidata.org/wiki/Q552299",
+    "display_name": "Chain (unit)",
+    "level": 2,
+    "score": 0.35899999737739563
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.3422999978065491
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.31049999594688416
+   },
+   {
+    "id": "https://openalex.org/C47446073",
+    "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+    "display_name": "Control theory (sociology)",
+    "level": 3,
+    "score": 0.296999990940094
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.29339998960494995
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.2808000147342682
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.27410000562667847
+   },
+   {
+    "id": "https://openalex.org/C119247159",
+    "wikidata": "https://www.wikidata.org/wiki/Q1366192",
+    "display_name": "System identification",
+    "level": 3,
+    "score": 0.26910001039505005
+   },
+   {
+    "id": "https://openalex.org/C18762648",
+    "wikidata": "https://www.wikidata.org/wiki/Q42213",
+    "display_name": "Work (physics)",
+    "level": 2,
+    "score": 0.2563999891281128
+   },
+   {
+    "id": "https://openalex.org/C149782125",
+    "wikidata": "https://www.wikidata.org/wiki/Q160039",
+    "display_name": "Econometrics",
+    "level": 1,
+    "score": 0.2513999938964844
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1080/00207543.2026.2690394",
+    "doi": "https://doi.org/10.1080/00207543.2026.2690394",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/00207543.2026.2690394",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S65690446",
+     "display_name": "International Journal of Production Research",
+     "issn_l": "0020-7543",
+     "issn": [
+      "0020-7543",
+      "1366-588X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-2",
+      "ki-jl-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Production Research",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12",
+    "score": 0.7811999917030334
+   },
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.5378999710083008
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320324032",
+    "display_name": "Xi’an Jiaotong-Liverpool University",
+    "ror": "https://ror.org/03zmrmn05"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 55,
+  "referenced_works": [
+   "https://openalex.org/W1676099465",
+   "https://openalex.org/W1970573054",
+   "https://openalex.org/W1971130437",
+   "https://openalex.org/W1979741209",
+   "https://openalex.org/W1985455340",
+   "https://openalex.org/W2007606266",
+   "https://openalex.org/W2009014321",
+   "https://openalex.org/W2022032472",
+   "https://openalex.org/W2039400833",
+   "https://openalex.org/W2041822549",
+   "https://openalex.org/W2056801379",
+   "https://openalex.org/W2061868700",
+   "https://openalex.org/W2088217445",
+   "https://openalex.org/W2092522339",
+   "https://openalex.org/W2092708425",
+   "https://openalex.org/W2101014446",
+   "https://openalex.org/W2104925392",
+   "https://openalex.org/W2123594576",
+   "https://openalex.org/W2138550366",
+   "https://openalex.org/W2142244173",
+   "https://openalex.org/W2156505654",
+   "https://openalex.org/W2257219398",
+   "https://openalex.org/W2481463970",
+   "https://openalex.org/W2514197907",
+   "https://openalex.org/W2536381871",
+   "https://openalex.org/W2728784071",
+   "https://openalex.org/W2901435174",
+   "https://openalex.org/W2903938048",
+   "https://openalex.org/W2942157089",
+   "https://openalex.org/W2988934653",
+   "https://openalex.org/W3024729151",
+   "https://openalex.org/W3038737696",
+   "https://openalex.org/W3093678126",
+   "https://openalex.org/W3119747670",
+   "https://openalex.org/W3156894835",
+   "https://openalex.org/W3169873667",
+   "https://openalex.org/W3193294345",
+   "https://openalex.org/W3205250673",
+   "https://openalex.org/W3205998826",
+   "https://openalex.org/W3210337606",
+   "https://openalex.org/W3217049625",
+   "https://openalex.org/W3217548823",
+   "https://openalex.org/W4308192865",
+   "https://openalex.org/W4319985125",
+   "https://openalex.org/W4323038887",
+   "https://openalex.org/W4376870456",
+   "https://openalex.org/W4387662486",
+   "https://openalex.org/W4390651283",
+   "https://openalex.org/W4391482734",
+   "https://openalex.org/W4392519950",
+   "https://openalex.org/W4400850289",
+   "https://openalex.org/W4402083867",
+   "https://openalex.org/W4403118415",
+   "https://openalex.org/W4409644907",
+   "https://openalex.org/W7123362934"
+  ],
+  "related_works": [
+   "https://openalex.org/W2257219398",
+   "https://openalex.org/W2971258060",
+   "https://openalex.org/W4281400554",
+   "https://openalex.org/W2481463970",
+   "https://openalex.org/W4232660099",
+   "https://openalex.org/W2007606266",
+   "https://openalex.org/W2963266012",
+   "https://openalex.org/W3024729151",
+   "https://openalex.org/W2113078669",
+   "https://openalex.org/W1792999512"
+  ],
+  "abstract_inverted_index": {
+   "Unwanted": [
+    0
+   ],
+   "fluctuations": [
+    1
+   ],
+   "and": [
+    2,
+    27,
+    42,
+    60,
+    92,
+    150,
+    169,
+    184
+   ],
+   "instability": [
+    3
+   ],
+   "in": [
+    4,
+    30,
+    58,
+    187
+   ],
+   "operations": [
+    5,
+    186
+   ],
+   "can": [
+    6,
+    45,
+    68
+   ],
+   "significantly": [
+    7
+   ],
+   "increase": [
+    8
+   ],
+   "the": [
+    9,
+    18,
+    33,
+    79,
+    116,
+    141,
+    155,
+    166,
+    176
+   ],
+   "operational": [
+    10
+   ],
+   "costs": [
+    11
+   ],
+   "of": [
+    12,
+    20,
+    23,
+    81,
+    90,
+    120,
+    143
+   ],
+   "closed-loop": [
+    13
+   ],
+   "supply": [
+    14
+   ],
+   "chains": [
+    15
+   ],
+   "(CLSCs).": [
+    16
+   ],
+   "Given": [
+    17
+   ],
+   "coexistence": [
+    19
+   ],
+   "variance": [
+    21,
+    36,
+    56,
+    66,
+    83,
+    118,
+    138,
+    157
+   ],
+   "amplifications": [
+    22
+   ],
+   "order,": [
+    24
+   ],
+   "on-hand": [
+    25,
+    61
+   ],
+   "inventory,": [
+    26
+   ],
+   "work-in-process": [
+    28,
+    65
+   ],
+   "inventory": [
+    29,
+    43,
+    62,
+    91,
+    127
+   ],
+   "CLSCs,": [
+    31
+   ],
+   "measuring": [
+    32
+   ],
+   "overall": [
+    34
+   ],
+   "system": [
+    35
+   ],
+   "amplification": [
+    37,
+    57,
+    119,
+    158
+   ],
+   "to": [
+    38,
+    114
+   ],
+   "support": [
+    39,
+    46
+   ],
+   "coordinated": [
+    40
+   ],
+   "production": [
+    41
+   ],
+   "decisions": [
+    44
+   ],
+   "performance": [
+    47
+   ],
+   "improvement.": [
+    48
+   ],
+   "However,": [
+    49,
+    140
+   ],
+   "existing": [
+    50
+   ],
+   "research": [
+    51
+   ],
+   "has": [
+    52
+   ],
+   "largely": [
+    53
+   ],
+   "focused": [
+    54
+   ],
+   "on": [
+    55,
+    134
+   ],
+   "order": [
+    59,
+    93
+   ],
+   "volumes,": [
+    63
+   ],
+   "ignoring": [
+    64
+   ],
+   "which": [
+    67
+   ],
+   "also": [
+    69
+   ],
+   "have": [
+    70
+   ],
+   "significant": [
+    71
+   ],
+   "economic": [
+    72,
+    183
+   ],
+   "implications.": [
+    73
+   ],
+   "Also,": [
+    74
+   ],
+   "most": [
+    75
+   ],
+   "relevant": [
+    76,
+    180
+   ],
+   "studies": [
+    77
+   ],
+   "examined": [
+    78
+   ],
+   "behaviour": [
+    80
+   ],
+   "each": [
+    82
+   ],
+   "separately": [
+    84
+   ],
+   "or": [
+    85
+   ],
+   "adopted": [
+    86
+   ],
+   "a": [
+    87,
+    105
+   ],
+   "weighted": [
+    88
+   ],
+   "average": [
+    89
+   ],
+   "variances": [
+    94
+   ],
+   "with": [
+    95
+   ],
+   "fixed,": [
+    96
+   ],
+   "predetermined": [
+    97
+   ],
+   "weights.": [
+    98,
+    164
+   ],
+   "Motivated": [
+    99
+   ],
+   "by": [
+    100
+   ],
+   "these": [
+    101
+   ],
+   "gaps,": [
+    102
+   ],
+   "we": [
+    103
+   ],
+   "propose": [
+    104
+   ],
+   "novel": [
+    106
+   ],
+   "System": [
+    107
+   ],
+   "Dynamics": [
+    108
+   ],
+   "Stochastic": [
+    109
+   ],
+   "rank": [
+    110
+   ],
+   "Index": [
+    111
+   ],
+   "(SDSI)": [
+    112
+   ],
+   "approach": [
+    113
+   ],
+   "analyse": [
+    115
+   ],
+   "total": [
+    117,
+    156
+   ],
+   "CLSCs.": [
+    121,
+    188
+   ],
+   "The": [
+    122
+   ],
+   "results": [
+    123
+   ],
+   "showed": [
+    124
+   ],
+   "that": [
+    125,
+    153
+   ],
+   "different": [
+    126,
+    135,
+    162
+   ],
+   "control": [
+    128
+   ],
+   "strategies": [
+    129
+   ],
+   "should": [
+    130
+   ],
+   "be": [
+    131
+   ],
+   "implemented": [
+    132
+   ],
+   "based": [
+    133
+   ],
+   "weights": [
+    136
+   ],
+   "among": [
+    137
+   ],
+   "amplifications.": [
+    139
+   ],
+   "values": [
+    142
+   ],
+   "manufacturing": [
+    144
+   ],
+   "lead": [
+    145,
+    148,
+    167
+   ],
+   "times,": [
+    146,
+    149
+   ],
+   "remanufacturing": [
+    147
+   ],
+   "return": [
+    151
+   ],
+   "rate": [
+    152
+   ],
+   "minimise": [
+    154
+   ],
+   "remain": [
+    159
+   ],
+   "similar": [
+    160
+   ],
+   "under": [
+    161,
+    175
+   ],
+   "relative": [
+    163
+   ],
+   "Furthermore,": [
+    165
+   ],
+   "time": [
+    168
+   ],
+   "yield": [
+    170
+   ],
+   "paradox": [
+    171
+   ],
+   "phenomena": [
+    172
+   ],
+   "were": [
+    173
+   ],
+   "observed": [
+    174
+   ],
+   "SDSI": [
+    177
+   ],
+   "framework,": [
+    178
+   ],
+   "suggesting": [
+    179
+   ],
+   "trade-offs": [
+    181
+   ],
+   "between": [
+    182
+   ],
+   "sustainable": [
+    185
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7165619136",
+  "counts_by_year": [],
+  "updated_date": "2026-11-24T14:10:38.155754",
+  "created_date": "2026-06-24T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:02+07:00"
+}

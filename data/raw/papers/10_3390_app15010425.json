@@ -1,0 +1,1611 @@
+{
+ "doi": "10.3390/app15010425",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Machine Selection for Inventory Tracking with a Continuous Intuitionistic Fuzzy Approach",
+  "abstract": "Today, businesses are adopting digital transformation strategies to make their production processes more agile, efficient, and sustainable. At the same time, lean manufacturing principles aim to create value by reducing waste in production processes. In this context, it is important that the machine to be selected for inventory tracking can meet both the technological features suitable for digital transformation goals and the operational efficiency criteria required by lean manufacturing. In this study, multi-criteria decision-making methods were used to select the most suitable machine for inventory tracking based on digital transformation and lean manufacturing perspectives. This study applies a framework that integrates the Continuous Intuitionistic Fuzzy Analytic Hierarchy Process (CINFU AHP) and the Continuous Intuitionistic Fuzzy Combinative Distance-Based Assessment (CINFU CODAS) methods to select the most suitable machine for inventory tracking. The framework contributes to lean manufacturing by providing actionable insights and robust sensitivity analyses, ensuring decision-making reliability under fluctuating conditions. The CINFU AHP method determines the relative importance of each criterion by incorporating expert opinions. Six criteria, Speed (C1), Setup Time (C2), Ease to Operate and Move (C3), Ability to Handle Multiple Operations (C4), Maintenance and Energy Cost (C5), and Lifetime (C6), were considered in the study. The most important criteria were C1 and C4, with scores of 0.25 and 0.23, respectively. Following the criteria weighting, the CINFU CODAS method ranks the alternative machines based on their performance across the weighted criteria. Four alternative machines (High-Speed Automated Scanner (A1), Multi-Functional Robotic Arm (A2), Mobile Inventory Tracker (A3), and Cost-Efficient Fixed Inventory Counter (A4)) are evaluated based on the criteria selected. The results indicate that Alternative A1 ranked first because of its superior speed and operational efficiency, while Alternative A3 ranked last due to its high initial cost despite being cost-effective. Finally, a sensitivity analysis further examines the impact of varying criteria weights on the alternative rankings. Quantitative findings demonstrate how the applied CINFU AHP&CODAS methodology influenced the rankings of alternatives and their sensitivity to criteria weights. The results revealed that C1 and C4 were the most essential criteria, and Machine A2 outperformed others under varying weights. Sensitivity results indicate that the changes in criterion weights may affect the alternative ranking.",
+  "abstract_source": "OpenAlex",
+  "authors": "Cebeci U.",
+  "year": "2025",
+  "journal": "Applied Sciences Switzerland",
+  "doi": "10.3390/app15010425",
+  "issn": "",
+  "eissn": "20763417",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85214496614"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4406099590",
+  "doi": "https://doi.org/10.3390/app15010425",
+  "title": "Machine Selection for Inventory Tracking with a Continuous Intuitionistic Fuzzy Approach",
+  "display_name": "Machine Selection for Inventory Tracking with a Continuous Intuitionistic Fuzzy Approach",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-01-05",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4406099590",
+   "doi": "https://doi.org/10.3390/app15010425"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3390/app15010425",
+   "doi": "https://doi.org/10.3390/app15010425",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/app15010425",
+   "pdf_url": "https://www.mdpi.com/2076-3417/15/1/425/pdf?version=1736143904",
+   "source": {
+    "id": "https://openalex.org/S4210205812",
+    "display_name": "Applied Sciences",
+    "issn_l": "2076-3417",
+    "issn": [
+     "2076-3417"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Applied Sciences",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4406099590"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2076-3417/15/1/425/pdf?version=1736143904",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5005581553",
+     "display_name": "Ufuk Cebeci",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4367-6206",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4367-6206"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48912391",
+      "display_name": "Istanbul Technical University",
+      "ror": "https://ror.org/059636586",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48912391"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ufuk Cebeci",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Istanbul Technical University, 34367 Istanbul, Türkiye"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Istanbul Technical University, 34367 Istanbul, Türkiye",
+      "institution_ids": [
+       "https://openalex.org/I48912391"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5011956606",
+     "display_name": "Uğur Şimşir",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0948-6364",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0948-6364"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ugur Simsir",
+    "raw_affiliation_strings": [
+     "Milteksan CNC A.S., Basibuyuk Mh. Sureyyapaşa Basibuyuk Yolu Sk. No:4/1, 34854 Istanbul, Türkiye"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Milteksan CNC A.S., Basibuyuk Mh. Sureyyapaşa Basibuyuk Yolu Sk. No:4/1, 34854 Istanbul, Türkiye",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5024167658",
+     "display_name": "Onur Doğan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3543-4012",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3543-4012"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I138689650",
+      "display_name": "University of Padua",
+      "ror": "https://ror.org/00240q980",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I138689650"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387152504",
+      "display_name": "Bakırçay Üniversitesi",
+      "ror": "https://ror.org/017v96566",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4387152504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT",
+     "TR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Onur Dogan",
+    "raw_affiliation_strings": [
+     "Department of Management Information Systems, Izmir Bakircay University, 35665 Izmir, Türkiye",
+     "Department of Mathematics, University of Padua, 35131 Padua, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3543-4012",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Management Information Systems, Izmir Bakircay University, 35665 Izmir, Türkiye",
+      "institution_ids": [
+       "https://openalex.org/I4387152504"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Mathematics, University of Padua, 35131 Padua, Italy",
+      "institution_ids": [
+       "https://openalex.org/I138689650"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5024167658"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I138689650",
+   "https://openalex.org/I4387152504"
+  ],
+  "apc_list": {
+   "value": 2400,
+   "currency": "CHF",
+   "value_usd": 2896
+  },
+  "apc_paid": {
+   "value": 2400,
+   "currency": "CHF",
+   "value_usd": 2896
+  },
+  "fwci": 0.7296,
+  "has_fulltext": true,
+  "cited_by_count": 2,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.65980852,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 79,
+   "max": 84
+  },
+  "biblio": {
+   "volume": "15",
+   "issue": "1",
+   "first_page": "425",
+   "last_page": "425"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10050",
+   "display_name": "Multi-Criteria Decision Making",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10050",
+    "display_name": "Multi-Criteria Decision Making",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/machinery-selection",
+    "display_name": "machine selection",
+    "score": 0.9919999837875366
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-tracking",
+    "display_name": "inventory tracking",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-criteria-decision-making",
+    "display_name": "multi-criteria decision making",
+    "score": 0.9020000100135803
+   },
+   {
+    "id": "https://openalex.org/keywords/lean-manufacturing",
+    "display_name": "lean manufacturing",
+    "score": 0.8730000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/digital-transformation",
+    "display_name": "digital transformation",
+    "score": 0.9300000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/sensitivity-analysis",
+    "display_name": "sensitivity analysis",
+    "score": 0.6769999861717224
+   },
+   {
+    "id": "https://openalex.org/keywords/robot-manipulators",
+    "display_name": "robot manipulators",
+    "score": 0.8370000123977661
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6379231214523315
+   },
+   {
+    "id": "https://openalex.org/C87345402",
+    "wikidata": "https://www.wikidata.org/wiki/Q485202",
+    "display_name": "Analytic hierarchy process",
+    "level": 2,
+    "score": 0.6277568936347961
+   },
+   {
+    "id": "https://openalex.org/C183115368",
+    "wikidata": "https://www.wikidata.org/wiki/Q856577",
+    "display_name": "Weighting",
+    "level": 2,
+    "score": 0.6202669739723206
+   },
+   {
+    "id": "https://openalex.org/C137335462",
+    "wikidata": "https://www.wikidata.org/wiki/Q380772",
+    "display_name": "Lean manufacturing",
+    "level": 2,
+    "score": 0.588094174861908
+   },
+   {
+    "id": "https://openalex.org/C126082660",
+    "wikidata": "https://www.wikidata.org/wiki/Q4252370",
+    "display_name": "Digital transformation",
+    "level": 2,
+    "score": 0.4978156089782715
+   },
+   {
+    "id": "https://openalex.org/C13736549",
+    "wikidata": "https://www.wikidata.org/wiki/Q4489420",
+    "display_name": "Industrial engineering",
+    "level": 1,
+    "score": 0.4974243938922882
+   },
+   {
+    "id": "https://openalex.org/C2780615885",
+    "wikidata": "https://www.wikidata.org/wiki/Q4692546",
+    "display_name": "Agile manufacturing",
+    "level": 3,
+    "score": 0.45009854435920715
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.3966684937477112
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3924878239631653
+   },
+   {
+    "id": "https://openalex.org/C14185376",
+    "wikidata": "https://www.wikidata.org/wiki/Q30232",
+    "display_name": "Agile software development",
+    "level": 2,
+    "score": 0.36345183849334717
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.339261531829834
+   },
+   {
+    "id": "https://openalex.org/C119857082",
+    "wikidata": "https://www.wikidata.org/wiki/Q2539",
+    "display_name": "Machine learning",
+    "level": 1,
+    "score": 0.33793991804122925
+   },
+   {
+    "id": "https://openalex.org/C124101348",
+    "wikidata": "https://www.wikidata.org/wiki/Q172491",
+    "display_name": "Data mining",
+    "level": 1,
+    "score": 0.32542717456817627
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.3222966194152832
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.17473721504211426
+   },
+   {
+    "id": "https://openalex.org/C115903868",
+    "wikidata": "https://www.wikidata.org/wiki/Q80993",
+    "display_name": "Software engineering",
+    "level": 1,
+    "score": 0.07999873161315918
+   },
+   {
+    "id": "https://openalex.org/C71924100",
+    "wikidata": "https://www.wikidata.org/wiki/Q11190",
+    "display_name": "Medicine",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C136764020",
+    "wikidata": "https://www.wikidata.org/wiki/Q466",
+    "display_name": "World Wide Web",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C126838900",
+    "wikidata": "https://www.wikidata.org/wiki/Q77604",
+    "display_name": "Radiology",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 4,
+  "locations": [
+   {
+    "id": "doi:10.3390/app15010425",
+    "doi": "https://doi.org/10.3390/app15010425",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/app15010425",
+    "pdf_url": "https://www.mdpi.com/2076-3417/15/1/425/pdf?version=1736143904",
+    "source": {
+     "id": "https://openalex.org/S4210205812",
+     "display_name": "Applied Sciences",
+     "issn_l": "2076-3417",
+     "issn": [
+      "2076-3417"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Applied Sciences",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:7bc08211-cd96-4df7-8c79-1406608d2e81",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://avesis.acibadem.edu.tr/publication/details/7bc08211-cd96-4df7-8c79-1406608d2e81/oai",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407155032",
+     "display_name": "Acıbadem University - AVESIS",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I322491407",
+     "host_organization_name": "Acıbadem University",
+     "host_organization_lineage": [
+      "https://openalex.org/I322491407"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:eebefde3e8aa4962baf6e2437a487d0d",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/eebefde3e8aa4962baf6e2437a487d0d",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Applied Sciences, Vol 15, Iss 1, p 425 (2025)",
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:polen.itu.edu.tr:11527/63936",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://hdl.handle.net/11527/63936",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400460",
+     "display_name": "Istanbul Technical University Academic Open Archive (Istanbul Technical University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I48912391",
+     "host_organization_name": "Istanbul Technical University",
+     "host_organization_lineage": [
+      "https://openalex.org/I48912391"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3390/app15010425",
+   "doi": "https://doi.org/10.3390/app15010425",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/app15010425",
+   "pdf_url": "https://www.mdpi.com/2076-3417/15/1/425/pdf?version=1736143904",
+   "source": {
+    "id": "https://openalex.org/S4210205812",
+    "display_name": "Applied Sciences",
+    "issn_l": "2076-3417",
+    "issn": [
+     "2076-3417"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Applied Sciences",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   },
+   {
+    "score": 0.5925999879837036,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4406099590.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4406099590.grobid-xml"
+  },
+  "referenced_works_count": 41,
+  "referenced_works": [
+   "https://openalex.org/W2043078016",
+   "https://openalex.org/W2044223248",
+   "https://openalex.org/W2079457935",
+   "https://openalex.org/W2079767857",
+   "https://openalex.org/W2093070358",
+   "https://openalex.org/W2170866269",
+   "https://openalex.org/W2616864023",
+   "https://openalex.org/W2902602775",
+   "https://openalex.org/W2903466805",
+   "https://openalex.org/W2997318768",
+   "https://openalex.org/W3174437654",
+   "https://openalex.org/W3193485388",
+   "https://openalex.org/W4213199576",
+   "https://openalex.org/W4214523660",
+   "https://openalex.org/W4220859481",
+   "https://openalex.org/W4245152641",
+   "https://openalex.org/W4304607407",
+   "https://openalex.org/W4307888978",
+   "https://openalex.org/W4313287844",
+   "https://openalex.org/W4315781614",
+   "https://openalex.org/W4327546980",
+   "https://openalex.org/W4382655234",
+   "https://openalex.org/W4385273769",
+   "https://openalex.org/W4385883435",
+   "https://openalex.org/W4386416167",
+   "https://openalex.org/W4387638480",
+   "https://openalex.org/W4388004022",
+   "https://openalex.org/W4390702654",
+   "https://openalex.org/W4391506552",
+   "https://openalex.org/W4391848797",
+   "https://openalex.org/W4396641407",
+   "https://openalex.org/W4399082301",
+   "https://openalex.org/W4400495607",
+   "https://openalex.org/W4401285135",
+   "https://openalex.org/W4402014088",
+   "https://openalex.org/W4402115017",
+   "https://openalex.org/W4402448297",
+   "https://openalex.org/W4402939661",
+   "https://openalex.org/W4403570936",
+   "https://openalex.org/W4403604069",
+   "https://openalex.org/W4403616133"
+  ],
+  "related_works": [
+   "https://openalex.org/W4405739375",
+   "https://openalex.org/W2186821374",
+   "https://openalex.org/W2148973022",
+   "https://openalex.org/W4388004022",
+   "https://openalex.org/W3033706365",
+   "https://openalex.org/W7220840987",
+   "https://openalex.org/W2100334652",
+   "https://openalex.org/W2325025792",
+   "https://openalex.org/W4205634277",
+   "https://openalex.org/W2950053695"
+  ],
+  "abstract_inverted_index": {
+   "Today,": [
+    0
+   ],
+   "businesses": [
+    1
+   ],
+   "are": [
+    2,
+    253
+   ],
+   "adopting": [
+    3
+   ],
+   "digital": [
+    4,
+    57,
+    88
+   ],
+   "transformation": [
+    5,
+    58,
+    89
+   ],
+   "strategies": [
+    6
+   ],
+   "to": [
+    7,
+    25,
+    43,
+    77,
+    121,
+    133,
+    173,
+    179,
+    282,
+    323
+   ],
+   "make": [
+    8
+   ],
+   "their": [
+    9,
+    226,
+    321
+   ],
+   "production": [
+    10,
+    32
+   ],
+   "processes": [
+    11
+   ],
+   "more": [
+    12
+   ],
+   "agile,": [
+    13
+   ],
+   "efficient,": [
+    14
+   ],
+   "and": [
+    15,
+    60,
+    90,
+    110,
+    140,
+    175,
+    185,
+    189,
+    203,
+    209,
+    247,
+    273,
+    320,
+    331,
+    338
+   ],
+   "sustainable.": [
+    16
+   ],
+   "At": [
+    17
+   ],
+   "the": [
+    18,
+    41,
+    52,
+    61,
+    79,
+    101,
+    111,
+    123,
+    155,
+    195,
+    213,
+    216,
+    221,
+    229,
+    257,
+    296,
+    303,
+    310,
+    316,
+    334,
+    350,
+    357
+   ],
+   "same": [
+    19
+   ],
+   "time,": [
+    20
+   ],
+   "lean": [
+    21,
+    67,
+    91,
+    134
+   ],
+   "manufacturing": [
+    22,
+    92,
+    135
+   ],
+   "principles": [
+    23
+   ],
+   "aim": [
+    24
+   ],
+   "create": [
+    26
+   ],
+   "value": [
+    27
+   ],
+   "by": [
+    28,
+    66,
+    136,
+    161
+   ],
+   "reducing": [
+    29
+   ],
+   "waste": [
+    30
+   ],
+   "in": [
+    31,
+    194,
+    352
+   ],
+   "processes.": [
+    33
+   ],
+   "In": [
+    34,
+    69
+   ],
+   "this": [
+    35,
+    70
+   ],
+   "context,": [
+    36
+   ],
+   "it": [
+    37
+   ],
+   "is": [
+    38
+   ],
+   "important": [
+    39,
+    199
+   ],
+   "that": [
+    40,
+    99,
+    263,
+    329,
+    349
+   ],
+   "machine": [
+    42,
+    82,
+    126
+   ],
+   "be": [
+    44
+   ],
+   "selected": [
+    45
+   ],
+   "for": [
+    46,
+    56,
+    83,
+    127
+   ],
+   "inventory": [
+    47,
+    84,
+    128
+   ],
+   "tracking": [
+    48,
+    85
+   ],
+   "can": [
+    49
+   ],
+   "meet": [
+    50
+   ],
+   "both": [
+    51
+   ],
+   "technological": [
+    53
+   ],
+   "features": [
+    54
+   ],
+   "suitable": [
+    55,
+    81,
+    125
+   ],
+   "goals": [
+    59
+   ],
+   "operational": [
+    62,
+    274
+   ],
+   "efficiency": [
+    63
+   ],
+   "criteria": [
+    64,
+    200,
+    214,
+    258,
+    300,
+    324
+   ],
+   "required": [
+    65
+   ],
+   "manufacturing.": [
+    68
+   ],
+   "study,": [
+    71
+   ],
+   "multi-criteria": [
+    72
+   ],
+   "decision-making": [
+    73,
+    145
+   ],
+   "methods": [
+    74,
+    120
+   ],
+   "were": [
+    75,
+    192,
+    201,
+    333
+   ],
+   "used": [
+    76
+   ],
+   "select": [
+    78,
+    122
+   ],
+   "most": [
+    80,
+    124,
+    198,
+    335
+   ],
+   "based": [
+    86,
+    224,
+    255
+   ],
+   "on": [
+    87,
+    225,
+    256,
+    302
+   ],
+   "perspectives.": [
+    93
+   ],
+   "This": [
+    94
+   ],
+   "study": [
+    95
+   ],
+   "applies": [
+    96
+   ],
+   "a": [
+    97,
+    291
+   ],
+   "framework": [
+    98,
+    131
+   ],
+   "integrates": [
+    100
+   ],
+   "Continuous": [
+    102,
+    112
+   ],
+   "Intuitionistic": [
+    103,
+    113
+   ],
+   "Fuzzy": [
+    104,
+    114
+   ],
+   "Analytic": [
+    105
+   ],
+   "Hierarchy": [
+    106
+   ],
+   "Process": [
+    107
+   ],
+   "(CINFU": [
+    108,
+    118
+   ],
+   "AHP)": [
+    109
+   ],
+   "Combinative": [
+    115
+   ],
+   "Distance-Based": [
+    116
+   ],
+   "Assessment": [
+    117
+   ],
+   "CODAS)": [
+    119
+   ],
+   "tracking.": [
+    129
+   ],
+   "The": [
+    130,
+    150,
+    197,
+    260,
+    326
+   ],
+   "contributes": [
+    132
+   ],
+   "providing": [
+    137
+   ],
+   "actionable": [
+    138
+   ],
+   "insights": [
+    139
+   ],
+   "robust": [
+    141
+   ],
+   "sensitivity": [
+    142,
+    292,
+    322
+   ],
+   "analyses,": [
+    143
+   ],
+   "ensuring": [
+    144
+   ],
+   "reliability": [
+    146
+   ],
+   "under": [
+    147,
+    343
+   ],
+   "fluctuating": [
+    148
+   ],
+   "conditions.": [
+    149
+   ],
+   "CINFU": [
+    151,
+    217,
+    312
+   ],
+   "AHP": [
+    152
+   ],
+   "method": [
+    153,
+    219
+   ],
+   "determines": [
+    154
+   ],
+   "relative": [
+    156
+   ],
+   "importance": [
+    157
+   ],
+   "of": [
+    158,
+    207,
+    269,
+    298,
+    318
+   ],
+   "each": [
+    159
+   ],
+   "criterion": [
+    160,
+    353
+   ],
+   "incorporating": [
+    162
+   ],
+   "expert": [
+    163
+   ],
+   "opinions.": [
+    164
+   ],
+   "Six": [
+    165
+   ],
+   "criteria,": [
+    166,
+    337
+   ],
+   "Speed": [
+    167
+   ],
+   "(C1),": [
+    168
+   ],
+   "Setup": [
+    169
+   ],
+   "Time": [
+    170
+   ],
+   "(C2),": [
+    171
+   ],
+   "Ease": [
+    172
+   ],
+   "Operate": [
+    174
+   ],
+   "Move": [
+    176
+   ],
+   "(C3),": [
+    177
+   ],
+   "Ability": [
+    178
+   ],
+   "Handle": [
+    180
+   ],
+   "Multiple": [
+    181
+   ],
+   "Operations": [
+    182
+   ],
+   "(C4),": [
+    183
+   ],
+   "Maintenance": [
+    184
+   ],
+   "Energy": [
+    186
+   ],
+   "Cost": [
+    187
+   ],
+   "(C5),": [
+    188
+   ],
+   "Lifetime": [
+    190
+   ],
+   "(C6),": [
+    191
+   ],
+   "considered": [
+    193
+   ],
+   "study.": [
+    196
+   ],
+   "C1": [
+    202,
+    330
+   ],
+   "C4,": [
+    204
+   ],
+   "with": [
+    205
+   ],
+   "scores": [
+    206
+   ],
+   "0.25": [
+    208
+   ],
+   "0.23,": [
+    210
+   ],
+   "respectively.": [
+    211
+   ],
+   "Following": [
+    212
+   ],
+   "weighting,": [
+    215
+   ],
+   "CODAS": [
+    218
+   ],
+   "ranks": [
+    220
+   ],
+   "alternative": [
+    222,
+    233,
+    304,
+    358
+   ],
+   "machines": [
+    223,
+    234
+   ],
+   "performance": [
+    227
+   ],
+   "across": [
+    228
+   ],
+   "weighted": [
+    230
+   ],
+   "criteria.": [
+    231
+   ],
+   "Four": [
+    232
+   ],
+   "(High-Speed": [
+    235
+   ],
+   "Automated": [
+    236
+   ],
+   "Scanner": [
+    237
+   ],
+   "(A1),": [
+    238
+   ],
+   "Multi-Functional": [
+    239
+   ],
+   "Robotic": [
+    240
+   ],
+   "Arm": [
+    241
+   ],
+   "(A2),": [
+    242
+   ],
+   "Mobile": [
+    243
+   ],
+   "Inventory": [
+    244,
+    250
+   ],
+   "Tracker": [
+    245
+   ],
+   "(A3),": [
+    246
+   ],
+   "Cost-Efficient": [
+    248
+   ],
+   "Fixed": [
+    249
+   ],
+   "Counter": [
+    251
+   ],
+   "(A4))": [
+    252
+   ],
+   "evaluated": [
+    254
+   ],
+   "selected.": [
+    259
+   ],
+   "results": [
+    261,
+    327,
+    347
+   ],
+   "indicate": [
+    262,
+    348
+   ],
+   "Alternative": [
+    264,
+    277
+   ],
+   "A1": [
+    265
+   ],
+   "ranked": [
+    266,
+    279
+   ],
+   "first": [
+    267
+   ],
+   "because": [
+    268
+   ],
+   "its": [
+    270,
+    283
+   ],
+   "superior": [
+    271
+   ],
+   "speed": [
+    272
+   ],
+   "efficiency,": [
+    275
+   ],
+   "while": [
+    276
+   ],
+   "A3": [
+    278
+   ],
+   "last": [
+    280
+   ],
+   "due": [
+    281
+   ],
+   "high": [
+    284
+   ],
+   "initial": [
+    285
+   ],
+   "cost": [
+    286
+   ],
+   "despite": [
+    287
+   ],
+   "being": [
+    288
+   ],
+   "cost-effective.": [
+    289
+   ],
+   "Finally,": [
+    290
+   ],
+   "analysis": [
+    293
+   ],
+   "further": [
+    294
+   ],
+   "examines": [
+    295
+   ],
+   "impact": [
+    297
+   ],
+   "varying": [
+    299,
+    344
+   ],
+   "weights": [
+    301,
+    354
+   ],
+   "rankings.": [
+    305
+   ],
+   "Quantitative": [
+    306
+   ],
+   "findings": [
+    307
+   ],
+   "demonstrate": [
+    308
+   ],
+   "how": [
+    309
+   ],
+   "applied": [
+    311
+   ],
+   "AHP&CODAS": [
+    313
+   ],
+   "methodology": [
+    314
+   ],
+   "influenced": [
+    315
+   ],
+   "rankings": [
+    317
+   ],
+   "alternatives": [
+    319
+   ],
+   "weights.": [
+    325,
+    345
+   ],
+   "revealed": [
+    328
+   ],
+   "C4": [
+    332
+   ],
+   "essential": [
+    336
+   ],
+   "Machine": [
+    339
+   ],
+   "A2": [
+    340
+   ],
+   "outperformed": [
+    341
+   ],
+   "others": [
+    342
+   ],
+   "Sensitivity": [
+    346
+   ],
+   "changes": [
+    351
+   ],
+   "may": [
+    355
+   ],
+   "affect": [
+    356
+   ],
+   "ranking.": [
+    359
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4406099590",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-28T09:27:14.034486",
+  "created_date": "2025-01-07T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:36+07:00"
+}

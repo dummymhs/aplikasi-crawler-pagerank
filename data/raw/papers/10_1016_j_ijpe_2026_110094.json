@@ -1,0 +1,1572 @@
+{
+ "doi": "10.1016/j.ijpe.2026.110094",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Artificial intelligence-enabled generative design for additive manufacturing inventory pooling: An economic and environmental sustainability analysis in aviation spare parts supply chain",
+  "abstract": "The potential for artificial intelligence (AI)-enabled generative design (GD) algorithms for additive manufacturing (AM) is vast. By employing GD, parts are optimized for material efficiency, structural performance, longevity, and reduced waste, aligning with circular economy principles. This study provides a quantitative comparison of the cost and environmental impacts of conventional manufacturing (CM) and generatively designed additive manufacturing (GDAM) within the context of centralized spare-parts supply chain (SPSC) inventory pooling in the aviation industry. We analyze two scenarios and estimate the total annual and lifecycle costs of each using a cost model that integrates established inventory management models. Our sensitivity analysis shows that, assuming equal part longevity, the GDAM scenario becomes cost-competitive when the weight reduction exceeds approximately 84% of the CM part’s weight. We also discovered that part durability is a more influential driver for the GDAM scenario than lightweighting. In the GDAM scenario, we observed that when the part is 53% lighter than the CM part, if the GDAM part can also deliver a 100% increase in longevity compared to the CM part, then the result is a 24.6% cost advantage for the GDAM scenario relative to the CM scenario. Moreover, the GDAM scenario is shown to offer substantial sustainability advantages, including reductions in fuel consumption, CO 2 emissions and raw material use. These environmental benefits become increasingly evident under high weight-reduction scenarios. This paper contributes to the literature by integrating GDAM into SPSC cost analysis. We propose a cost model for GDAM utilization in a centralized SPSC pool in the airline industry and compare its cost components, using a jet-engine bracket case study, with those of a CM-based centralized SPSC pool. We also provide insights into when GDAM production-capacity pooling can be viable, particularly for non-critical-to-flight parts. These findings inform strategic decisions for supply chain managers and policymakers by quantifying the economic and environmental trade-offs associated with adopting GDAM-based inventory pooling in aviation.",
+  "abstract_source": "OpenAlex",
+  "authors": "Farshadfar Z.",
+  "year": "2026",
+  "journal": "International Journal of Production Economics",
+  "doi": "10.1016/j.ijpe.2026.110094",
+  "issn": "09255273",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105041028637"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7162852960",
+  "doi": "https://doi.org/10.1016/j.ijpe.2026.110094",
+  "title": "Artificial intelligence-enabled generative design for additive manufacturing inventory pooling: An economic and environmental sustainability analysis in aviation spare parts supply chain",
+  "display_name": "Artificial intelligence-enabled generative design for additive manufacturing inventory pooling: An economic and environmental sustainability analysis in aviation spare parts supply chain",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-05-30",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7162852960",
+   "doi": "https://doi.org/10.1016/j.ijpe.2026.110094"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.ijpe.2026.110094",
+   "doi": "https://doi.org/10.1016/j.ijpe.2026.110094",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ijpe.2026.110094",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184816971",
+    "display_name": "International Journal of Production Economics",
+    "issn_l": "0925-5273",
+    "issn": [
+     "0925-5273",
+     "1873-7579"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-2",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Economics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7162852960"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "hybrid",
+   "oa_url": "https://doi.org/10.1016/j.ijpe.2026.110094",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5057781157",
+     "display_name": "Zeinab Farshadfar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6999-8652",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6999-8652"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I9927081",
+      "display_name": "Aalto University",
+      "ror": "https://ror.org/020hwjq30",
+      "country_code": "FI",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ],
+    "countries": [
+     "FI"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Zeinab Farshadfar",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6999-8652",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland",
+      "institution_ids": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5115803517",
+     "display_name": "Siavash H Khajavi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I9927081",
+      "display_name": "Aalto University",
+      "ror": "https://ror.org/020hwjq30",
+      "country_code": "FI",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ],
+    "countries": [
+     "FI"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Siavash H. Khajavi",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland",
+      "institution_ids": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5023602455",
+     "display_name": "Kari Tanskanen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0837-3667",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0837-3667"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I9927081",
+      "display_name": "Aalto University",
+      "ror": "https://ror.org/020hwjq30",
+      "country_code": "FI",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ],
+    "countries": [
+     "FI"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kari Tanskanen",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering and Management, School of Science, Aalto University, Maarintie 8, 02150, Espoo, Finland",
+      "institution_ids": [
+       "https://openalex.org/I9927081"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5057781157"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I9927081"
+  ],
+  "apc_list": {
+   "value": 4420,
+   "currency": "USD",
+   "value_usd": 4420
+  },
+  "apc_paid": {
+   "value": 4420,
+   "currency": "USD",
+   "value_usd": 4420
+  },
+  "fwci": 4.3468,
+  "has_fulltext": false,
+  "cited_by_count": 2,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.91479071,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 95,
+   "max": 97
+  },
+  "biblio": {
+   "volume": "300",
+   "issue": null,
+   "first_page": "110094",
+   "last_page": "110094"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10539",
+   "display_name": "Sustainable Supply Chain Management",
+   "score": 0.4916999936103821,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1408",
+    "display_name": "Strategy and Management"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.4916999936103821,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.27250000834465027,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10783",
+    "display_name": "Additive Manufacturing and 3D Printing Technologies",
+    "score": 0.2069000005722046,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/generative-design",
+    "display_name": "generative design",
+    "score": 0.9940000176429749
+   },
+   {
+    "id": "https://openalex.org/keywords/additive-manufacturing",
+    "display_name": "additive manufacturing",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-pooling",
+    "display_name": "inventory pooling",
+    "score": 0.8939999938011169
+   },
+   {
+    "id": "https://openalex.org/keywords/spare-parts-supply-chain",
+    "display_name": "spare parts supply chain",
+    "score": 0.5659999847412109
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.3779999911785126
+   },
+   {
+    "id": "https://openalex.org/keywords/cost-model",
+    "display_name": "cost model",
+    "score": 0.4659999907016754
+   },
+   {
+    "id": "https://openalex.org/keywords/life-cycle-cost",
+    "display_name": "life cycle cost",
+    "score": 0.6779999732971191
+   },
+   {
+    "id": "https://openalex.org/keywords/weight-loss",
+    "display_name": "weight loss",
+    "score": 0.6100000143051147
+   },
+   {
+    "id": "https://openalex.org/keywords/part-durability",
+    "display_name": "part durability",
+    "score": 0.828000009059906
+   },
+   {
+    "id": "https://openalex.org/keywords/fuel-consumption",
+    "display_name": "fuel consumption",
+    "score": 0.578000009059906
+   },
+   {
+    "id": "https://openalex.org/keywords/co2-emissions",
+    "display_name": "CO2 emissions",
+    "score": 0.9980000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/raw-material-use",
+    "display_name": "raw material use",
+    "score": 0.8349999785423279
+   },
+   {
+    "id": "https://openalex.org/keywords/circular-economy",
+    "display_name": "circular economy",
+    "score": 0.890999972820282
+   },
+   {
+    "id": "https://openalex.org/keywords/economic-environmental-trade-off",
+    "display_name": "economic-environmental trade-off",
+    "score": 0.7799999713897705
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C194648553",
+    "wikidata": "https://www.wikidata.org/wiki/Q1364774",
+    "display_name": "Spare part",
+    "level": 2,
+    "score": 0.8274000287055969
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.6284999847412109
+   },
+   {
+    "id": "https://openalex.org/C2779343474",
+    "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+    "display_name": "Context (archaeology)",
+    "level": 2,
+    "score": 0.6172999739646912
+   },
+   {
+    "id": "https://openalex.org/C74448152",
+    "wikidata": "https://www.wikidata.org/wiki/Q765633",
+    "display_name": "Aviation",
+    "level": 2,
+    "score": 0.5758000016212463
+   },
+   {
+    "id": "https://openalex.org/C70437156",
+    "wikidata": "https://www.wikidata.org/wiki/Q7228652",
+    "display_name": "Pooling",
+    "level": 2,
+    "score": 0.5446000099182129
+   },
+   {
+    "id": "https://openalex.org/C66204764",
+    "wikidata": "https://www.wikidata.org/wiki/Q219416",
+    "display_name": "Sustainability",
+    "level": 2,
+    "score": 0.5256999731063843
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4090999960899353
+   },
+   {
+    "id": "https://openalex.org/C95821633",
+    "wikidata": "https://www.wikidata.org/wiki/Q973302",
+    "display_name": "Cost driver",
+    "level": 2,
+    "score": 0.40310001373291016
+   },
+   {
+    "id": "https://openalex.org/C182299520",
+    "wikidata": "https://www.wikidata.org/wiki/Q1289588",
+    "display_name": "Total cost",
+    "level": 2,
+    "score": 0.3456999957561493
+   },
+   {
+    "id": "https://openalex.org/C2778820799",
+    "wikidata": "https://www.wikidata.org/wiki/Q3454688",
+    "display_name": "Cost reduction",
+    "level": 2,
+    "score": 0.3447999954223633
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3255000114440918
+   },
+   {
+    "id": "https://openalex.org/C164749845",
+    "wikidata": "https://www.wikidata.org/wiki/Q320389",
+    "display_name": "Environmental impact assessment",
+    "level": 2,
+    "score": 0.3212999999523163
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.3165000081062317
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.3133000135421753
+   },
+   {
+    "id": "https://openalex.org/C167966045",
+    "wikidata": "https://www.wikidata.org/wiki/Q5532625",
+    "display_name": "Generative model",
+    "level": 3,
+    "score": 0.311599999666214
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.3073999881744385
+   },
+   {
+    "id": "https://openalex.org/C154742593",
+    "wikidata": "https://www.wikidata.org/wiki/Q6753121",
+    "display_name": "Manufacturing operations",
+    "level": 2,
+    "score": 0.2953999936580658
+   },
+   {
+    "id": "https://openalex.org/C175700187",
+    "wikidata": "https://www.wikidata.org/wiki/Q187939",
+    "display_name": "Manufacturing",
+    "level": 2,
+    "score": 0.2847999930381775
+   },
+   {
+    "id": "https://openalex.org/C2778337023",
+    "wikidata": "https://www.wikidata.org/wiki/Q6753108",
+    "display_name": "Manufacturing cost",
+    "level": 2,
+    "score": 0.2727000117301941
+   },
+   {
+    "id": "https://openalex.org/C12725497",
+    "wikidata": "https://www.wikidata.org/wiki/Q810247",
+    "display_name": "Baseline (sea)",
+    "level": 2,
+    "score": 0.27239999175071716
+   },
+   {
+    "id": "https://openalex.org/C2779439359",
+    "wikidata": "https://www.wikidata.org/wiki/Q317088",
+    "display_name": "Commodity",
+    "level": 2,
+    "score": 0.26420000195503235
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.2590999901294708
+   },
+   {
+    "id": "https://openalex.org/C21200559",
+    "wikidata": "https://www.wikidata.org/wiki/Q7451068",
+    "display_name": "Sensitivity (control systems)",
+    "level": 2,
+    "score": 0.2535000145435333
+   },
+   {
+    "id": "https://openalex.org/C198531522",
+    "wikidata": "https://www.wikidata.org/wiki/Q485146",
+    "display_name": "Sample (material)",
+    "level": 2,
+    "score": 0.25130000710487366
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.ijpe.2026.110094",
+    "doi": "https://doi.org/10.1016/j.ijpe.2026.110094",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ijpe.2026.110094",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S184816971",
+     "display_name": "International Journal of Production Economics",
+     "issn_l": "0925-5273",
+     "issn": [
+      "0925-5273",
+      "1873-7579"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-2",
+      "jufo-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Production Economics",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "doi:10.2139/ssrn.5374157",
+    "doi": "https://doi.org/10.2139/ssrn.5374157",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2139/ssrn.5374157",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   {
+    "id": "pmh:oai:aaltodoc.aalto.fi:123456789/146254",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://research.aalto.fi/en/publications/64bbd129-898e-4b91-83ff-fb536a7fc459",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401662",
+     "display_name": "Aaltodoc (Aalto University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I9927081",
+     "host_organization_name": "Aalto University",
+     "host_organization_lineage": [
+      "https://openalex.org/I9927081"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1016/j.ijpe.2026.110094",
+   "doi": "https://doi.org/10.1016/j.ijpe.2026.110094",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ijpe.2026.110094",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184816971",
+    "display_name": "International Journal of Production Economics",
+    "issn_l": "0925-5273",
+    "issn": [
+     "0925-5273",
+     "1873-7579"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-2",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Economics",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   },
+   {
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 65,
+  "referenced_works": [
+   "https://openalex.org/W121865847",
+   "https://openalex.org/W1971260403",
+   "https://openalex.org/W1972102832",
+   "https://openalex.org/W1974330842",
+   "https://openalex.org/W1986847700",
+   "https://openalex.org/W2058473590",
+   "https://openalex.org/W2067233243",
+   "https://openalex.org/W2072628256",
+   "https://openalex.org/W2099938754",
+   "https://openalex.org/W2143499340",
+   "https://openalex.org/W2145769891",
+   "https://openalex.org/W2403892375",
+   "https://openalex.org/W2482083089",
+   "https://openalex.org/W2534102097",
+   "https://openalex.org/W2579921723",
+   "https://openalex.org/W2610547820",
+   "https://openalex.org/W2611200807",
+   "https://openalex.org/W2752488458",
+   "https://openalex.org/W2779320419",
+   "https://openalex.org/W2795085995",
+   "https://openalex.org/W2897913817",
+   "https://openalex.org/W2931948226",
+   "https://openalex.org/W2948416141",
+   "https://openalex.org/W2966456179",
+   "https://openalex.org/W2967669528",
+   "https://openalex.org/W2973666464",
+   "https://openalex.org/W3004936536",
+   "https://openalex.org/W3013330377",
+   "https://openalex.org/W3016091674",
+   "https://openalex.org/W3033935802",
+   "https://openalex.org/W3035014030",
+   "https://openalex.org/W3049618663",
+   "https://openalex.org/W3095388982",
+   "https://openalex.org/W3096205062",
+   "https://openalex.org/W3120514145",
+   "https://openalex.org/W3120923283",
+   "https://openalex.org/W3132543071",
+   "https://openalex.org/W3136746861",
+   "https://openalex.org/W3160094755",
+   "https://openalex.org/W4224020136",
+   "https://openalex.org/W4225013331",
+   "https://openalex.org/W4280559662",
+   "https://openalex.org/W4285089539",
+   "https://openalex.org/W4290711230",
+   "https://openalex.org/W4296626309",
+   "https://openalex.org/W4304128914",
+   "https://openalex.org/W4366298704",
+   "https://openalex.org/W4377235005",
+   "https://openalex.org/W4383555165",
+   "https://openalex.org/W4385759139",
+   "https://openalex.org/W4387463068",
+   "https://openalex.org/W4388179111",
+   "https://openalex.org/W4392599801",
+   "https://openalex.org/W4396700035",
+   "https://openalex.org/W4399238252",
+   "https://openalex.org/W4400408994",
+   "https://openalex.org/W4402279840",
+   "https://openalex.org/W4403626215",
+   "https://openalex.org/W4404399591",
+   "https://openalex.org/W4405204281",
+   "https://openalex.org/W4406231998",
+   "https://openalex.org/W4407060510",
+   "https://openalex.org/W6987370166",
+   "https://openalex.org/W7024504658",
+   "https://openalex.org/W7071979233"
+  ],
+  "related_works": [
+   "https://openalex.org/W4412902927",
+   "https://openalex.org/W4313197685",
+   "https://openalex.org/W2947376826",
+   "https://openalex.org/W3046137505",
+   "https://openalex.org/W4401115095",
+   "https://openalex.org/W1972102832",
+   "https://openalex.org/W2523354200",
+   "https://openalex.org/W2947804838",
+   "https://openalex.org/W4368617434"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "potential": [
+    1
+   ],
+   "for": [
+    2,
+    10,
+    22,
+    134,
+    182,
+    242,
+    286,
+    294
+   ],
+   "artificial": [
+    3
+   ],
+   "intelligence": [
+    4
+   ],
+   "(AI)-enabled": [
+    5
+   ],
+   "generative": [
+    6
+   ],
+   "design": [
+    7
+   ],
+   "(GD)": [
+    8
+   ],
+   "algorithms": [
+    9
+   ],
+   "additive": [
+    11,
+    55
+   ],
+   "manufacturing": [
+    12,
+    50,
+    56
+   ],
+   "(AM)": [
+    13
+   ],
+   "is": [
+    14,
+    129,
+    150,
+    177,
+    195
+   ],
+   "vast.": [
+    15
+   ],
+   "By": [
+    16
+   ],
+   "employing": [
+    17
+   ],
+   "GD,": [
+    18
+   ],
+   "parts": [
+    19
+   ],
+   "are": [
+    20
+   ],
+   "optimized": [
+    21
+   ],
+   "material": [
+    23,
+    212
+   ],
+   "efficiency,": [
+    24
+   ],
+   "structural": [
+    25
+   ],
+   "performance,": [
+    26
+   ],
+   "longevity,": [
+    27,
+    105
+   ],
+   "and": [
+    28,
+    45,
+    52,
+    77,
+    82,
+    210,
+    254,
+    298,
+    304
+   ],
+   "reduced": [
+    29
+   ],
+   "waste,": [
+    30
+   ],
+   "aligning": [
+    31
+   ],
+   "with": [
+    32,
+    265,
+    308
+   ],
+   "circular": [
+    33
+   ],
+   "economy": [
+    34
+   ],
+   "principles.": [
+    35
+   ],
+   "This": [
+    36,
+    224
+   ],
+   "study": [
+    37
+   ],
+   "provides": [
+    38
+   ],
+   "a": [
+    39,
+    88,
+    130,
+    164,
+    178,
+    239,
+    246,
+    260,
+    268
+   ],
+   "quantitative": [
+    40
+   ],
+   "comparison": [
+    41
+   ],
+   "of": [
+    42,
+    48,
+    61,
+    85,
+    118,
+    267
+   ],
+   "the": [
+    43,
+    59,
+    70,
+    79,
+    106,
+    112,
+    119,
+    135,
+    141,
+    148,
+    154,
+    158,
+    171,
+    175,
+    183,
+    188,
+    192,
+    228,
+    251,
+    302
+   ],
+   "cost": [
+    44,
+    89,
+    180,
+    235,
+    240,
+    257
+   ],
+   "environmental": [
+    46,
+    215,
+    305
+   ],
+   "impacts": [
+    47
+   ],
+   "conventional": [
+    49
+   ],
+   "(CM)": [
+    51
+   ],
+   "generatively": [
+    53
+   ],
+   "designed": [
+    54
+   ],
+   "(GDAM)": [
+    57
+   ],
+   "within": [
+    58
+   ],
+   "context": [
+    60
+   ],
+   "centralized": [
+    62,
+    247,
+    270
+   ],
+   "spare-parts": [
+    63
+   ],
+   "supply": [
+    64,
+    295
+   ],
+   "chain": [
+    65,
+    296
+   ],
+   "(SPSC)": [
+    66
+   ],
+   "inventory": [
+    67,
+    94,
+    311
+   ],
+   "pooling": [
+    68,
+    281,
+    312
+   ],
+   "in": [
+    69,
+    167,
+    204,
+    245,
+    250,
+    313
+   ],
+   "aviation": [
+    71
+   ],
+   "industry.": [
+    72
+   ],
+   "We": [
+    73,
+    123,
+    237,
+    273
+   ],
+   "analyze": [
+    74
+   ],
+   "two": [
+    75
+   ],
+   "scenarios": [
+    76
+   ],
+   "estimate": [
+    78
+   ],
+   "total": [
+    80
+   ],
+   "annual": [
+    81
+   ],
+   "lifecycle": [
+    83
+   ],
+   "costs": [
+    84
+   ],
+   "each": [
+    86
+   ],
+   "using": [
+    87,
+    259
+   ],
+   "model": [
+    90,
+    241
+   ],
+   "that": [
+    91,
+    126,
+    146
+   ],
+   "integrates": [
+    92
+   ],
+   "established": [
+    93
+   ],
+   "management": [
+    95
+   ],
+   "models.": [
+    96
+   ],
+   "Our": [
+    97
+   ],
+   "sensitivity": [
+    98
+   ],
+   "analysis": [
+    99
+   ],
+   "shows": [
+    100
+   ],
+   "that,": [
+    101
+   ],
+   "assuming": [
+    102
+   ],
+   "equal": [
+    103
+   ],
+   "part": [
+    104,
+    127,
+    149,
+    160
+   ],
+   "GDAM": [
+    107,
+    136,
+    142,
+    159,
+    184,
+    193,
+    232,
+    243,
+    279
+   ],
+   "scenario": [
+    108,
+    137,
+    185,
+    194
+   ],
+   "becomes": [
+    109
+   ],
+   "cost-competitive": [
+    110
+   ],
+   "when": [
+    111,
+    147,
+    278
+   ],
+   "weight": [
+    113
+   ],
+   "reduction": [
+    114
+   ],
+   "exceeds": [
+    115
+   ],
+   "approximately": [
+    116
+   ],
+   "84%": [
+    117
+   ],
+   "CM": [
+    120,
+    155,
+    172,
+    189
+   ],
+   "part’s": [
+    121
+   ],
+   "weight.": [
+    122
+   ],
+   "also": [
+    124,
+    162,
+    274
+   ],
+   "discovered": [
+    125
+   ],
+   "durability": [
+    128
+   ],
+   "more": [
+    131
+   ],
+   "influential": [
+    132
+   ],
+   "driver": [
+    133
+   ],
+   "than": [
+    138,
+    153
+   ],
+   "lightweighting.": [
+    139
+   ],
+   "In": [
+    140
+   ],
+   "scenario,": [
+    143
+   ],
+   "we": [
+    144
+   ],
+   "observed": [
+    145
+   ],
+   "53%": [
+    151
+   ],
+   "lighter": [
+    152
+   ],
+   "part,": [
+    156,
+    173
+   ],
+   "if": [
+    157
+   ],
+   "can": [
+    161,
+    282
+   ],
+   "deliver": [
+    163
+   ],
+   "100%": [
+    165
+   ],
+   "increase": [
+    166
+   ],
+   "longevity": [
+    168
+   ],
+   "compared": [
+    169
+   ],
+   "to": [
+    170,
+    187,
+    197,
+    227
+   ],
+   "then": [
+    174
+   ],
+   "result": [
+    176
+   ],
+   "24.6%": [
+    179
+   ],
+   "advantage": [
+    181
+   ],
+   "relative": [
+    186
+   ],
+   "scenario.": [
+    190
+   ],
+   "Moreover,": [
+    191
+   ],
+   "shown": [
+    196
+   ],
+   "offer": [
+    198
+   ],
+   "substantial": [
+    199
+   ],
+   "sustainability": [
+    200
+   ],
+   "advantages,": [
+    201
+   ],
+   "including": [
+    202
+   ],
+   "reductions": [
+    203
+   ],
+   "fuel": [
+    205
+   ],
+   "consumption,": [
+    206
+   ],
+   "CO": [
+    207
+   ],
+   "2": [
+    208
+   ],
+   "emissions": [
+    209
+   ],
+   "raw": [
+    211
+   ],
+   "use.": [
+    213
+   ],
+   "These": [
+    214,
+    289
+   ],
+   "benefits": [
+    216
+   ],
+   "become": [
+    217
+   ],
+   "increasingly": [
+    218
+   ],
+   "evident": [
+    219
+   ],
+   "under": [
+    220
+   ],
+   "high": [
+    221
+   ],
+   "weight-reduction": [
+    222
+   ],
+   "scenarios.": [
+    223
+   ],
+   "paper": [
+    225
+   ],
+   "contributes": [
+    226
+   ],
+   "literature": [
+    229
+   ],
+   "by": [
+    230,
+    300
+   ],
+   "integrating": [
+    231
+   ],
+   "into": [
+    233,
+    277
+   ],
+   "SPSC": [
+    234,
+    248,
+    271
+   ],
+   "analysis.": [
+    236
+   ],
+   "propose": [
+    238
+   ],
+   "utilization": [
+    244
+   ],
+   "pool": [
+    249
+   ],
+   "airline": [
+    252
+   ],
+   "industry": [
+    253
+   ],
+   "compare": [
+    255
+   ],
+   "its": [
+    256
+   ],
+   "components,": [
+    258
+   ],
+   "jet-engine": [
+    261
+   ],
+   "bracket": [
+    262
+   ],
+   "case": [
+    263
+   ],
+   "study,": [
+    264
+   ],
+   "those": [
+    266
+   ],
+   "CM-based": [
+    269
+   ],
+   "pool.": [
+    272
+   ],
+   "provide": [
+    275
+   ],
+   "insights": [
+    276
+   ],
+   "production-capacity": [
+    280
+   ],
+   "be": [
+    283
+   ],
+   "viable,": [
+    284
+   ],
+   "particularly": [
+    285
+   ],
+   "non-critical-to-flight": [
+    287
+   ],
+   "parts.": [
+    288
+   ],
+   "findings": [
+    290
+   ],
+   "inform": [
+    291
+   ],
+   "strategic": [
+    292
+   ],
+   "decisions": [
+    293
+   ],
+   "managers": [
+    297
+   ],
+   "policymakers": [
+    299
+   ],
+   "quantifying": [
+    301
+   ],
+   "economic": [
+    303
+   ],
+   "trade-offs": [
+    306
+   ],
+   "associated": [
+    307
+   ],
+   "adopting": [
+    309
+   ],
+   "GDAM-based": [
+    310
+   ],
+   "aviation.": [
+    314
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7162852960",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2026-05-31T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:41+07:00"
+}

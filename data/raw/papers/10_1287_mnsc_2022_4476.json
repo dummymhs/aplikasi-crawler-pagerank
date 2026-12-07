@@ -1,0 +1,1726 @@
+{
+ "doi": "10.1287/mnsc.2022.4476",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Manufacturing Productivity with Worker Turnover",
+  "abstract": "To maximize productivity, manufacturers must organize and equip their workforces to efficiently handle variable workloads. Their success depends on their ability to assign experienced and skilled workers to specialized tasks and coordinate work on production lines. Worker turnover may disrupt such efforts. We use staffing, productivity, and pay data from within a major consumer electronics manufacturer’s supply chain to study how firms should manage worker turnover and its effects using production decisions, wages, and inventory. We find that worker turnover impedes coordination between assembly line coworkers by weakening knowledge sharing and relationships. Publicly available unit-cost estimates imply that worker turnover accounts for $206–274 million in added direct expenses alone from defectively assembled units failing the firm’s stringent quality control. To evaluate managerial alternatives, we structurally estimate a dynamic equilibrium model (an Experience-Based Equilibrium) encompassing (1) workers’ endogenous turnover decisions and (2) the firm’s weekly planning of its production scheduling and staffing in response. In counterfactual analyses, a less turnover-prone, hence more productive, workforce significantly benefits the firm, reducing its variable production costs by 4.5%, or an estimated $928 million for the studied product. Such benefits justify paying higher efficiency wages even to less skilled workforces; furthermore, interestingly, rational inventory management policies incentivize self-interested firms to reduce rather than tolerate turnover. This paper was accepted by Vishal Gaur, operations management. Funding: The authors gratefully acknowledge support from the data sponsor, and K. Moon gratefully acknowledges support from the Wharton Dean’s Research Fund and the Claude Marion Endowed Faculty Scholar Award of the Wharton School. Supplemental Material: The online appendices are available at https://doi.org/10.1287/mnsc.2022.4476 .",
+  "abstract_source": "OpenAlex",
+  "authors": "Moon K.",
+  "year": "2023",
+  "journal": "Management Science",
+  "doi": "10.1287/mnsc.2022.4476",
+  "issn": "00251909",
+  "eissn": "15265501",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85156134069"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4297816545",
+  "doi": "https://doi.org/10.1287/mnsc.2022.4476",
+  "title": "Manufacturing Productivity with Worker Turnover",
+  "display_name": "Manufacturing Productivity with Worker Turnover",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-08-09",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4297816545",
+   "doi": "https://doi.org/10.1287/mnsc.2022.4476"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1287/mnsc.2022.4476",
+   "doi": "https://doi.org/10.1287/mnsc.2022.4476",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1287/mnsc.2022.4476",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S33323087",
+    "display_name": "Management Science",
+    "issn_l": "0025-1909",
+    "issn": [
+     "0025-1909",
+     "1526-5501"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a-star",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-1-star",
+     "ft50",
+     "jufo-3",
+     "ki-jl-1",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "utd24",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315699",
+    "host_organization_name": "Institute for Operations Research and the Management Sciences",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315699"
+    ],
+    "host_organization_lineage_names": [
+     "Institute for Operations Research and the Management Sciences"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Management Science",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4297816545"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://doi.org/10.2139/ssrn.3248075",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5041740942",
+     "display_name": "Ken Moon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2529-7122",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2529-7122"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79576946",
+      "display_name": "University of Pennsylvania",
+      "ror": "https://ror.org/00b30xv10",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79576946"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ken Moon",
+    "raw_affiliation_strings": [
+     "The Wharton School, University of Pennsylvania, Philadelphia, Pennsylvania 19104;"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2529-7122",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The Wharton School, University of Pennsylvania, Philadelphia, Pennsylvania 19104;",
+      "institution_ids": [
+       "https://openalex.org/I79576946"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5046393353",
+     "display_name": "Patrick Bergemann",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2238-3191",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2238-3191"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I204250578",
+      "display_name": "University of California, Irvine",
+      "ror": "https://ror.org/04gyf1771",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204250578"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Patrick Bergemann",
+    "raw_affiliation_strings": [
+     "The Paul Merage School of Business, University of California–Irvine, Irvine, California 92607;"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2238-3191",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The Paul Merage School of Business, University of California–Irvine, Irvine, California 92607;",
+      "institution_ids": [
+       "https://openalex.org/I204250578"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087776665",
+     "display_name": "Daniel Brown",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3818-8112",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3818-8112"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Daniel Brown",
+    "raw_affiliation_strings": [
+     "Elevance Health, Palo Alto, California;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Elevance Health, Palo Alto, California;",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Andrew Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210153776",
+      "display_name": "Apple (United States)",
+      "ror": "https://ror.org/059hsda18",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4210153776"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Andrew Chen",
+    "raw_affiliation_strings": [
+     "Apple, Inc., Cupertino, California 95014;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Apple, Inc., Cupertino, California 95014;",
+      "institution_ids": [
+       "https://openalex.org/I4210153776"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5020462137",
+     "display_name": "James Chu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2702-470X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2702-470X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I78577930",
+      "display_name": "Columbia University",
+      "ror": "https://ror.org/00hj8s172",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "James Chu",
+    "raw_affiliation_strings": [
+     "Department of Sociology, Columbia University, New York 10027;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sociology, Columbia University, New York 10027;",
+      "institution_ids": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5024816418",
+     "display_name": "Ellen A. Eisen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5114-5264",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5114-5264"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ellen A. Eisen",
+    "raw_affiliation_strings": [
+     "Elevance Health, Palo Alto, California;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Elevance Health, Palo Alto, California;",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090739103",
+     "display_name": "Gregory Fischer",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gregory M. Fischer",
+    "raw_affiliation_strings": [
+     "School of Public Health, University of California–Berkeley, Berkeley, California 94720;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Public Health, University of California–Berkeley, Berkeley, California 94720;",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065948900",
+     "display_name": "Prashant Kumar Loyalka",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0640-6074",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0640-6074"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I78577930",
+      "display_name": "Columbia University",
+      "ror": "https://ror.org/00hj8s172",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Prashant Loyalka",
+    "raw_affiliation_strings": [
+     "Department of Sociology, Columbia University, New York 10027;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sociology, Columbia University, New York 10027;",
+      "institution_ids": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5004229797",
+     "display_name": "Sungmin Rho",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4401726965",
+      "display_name": "Boston Consulting Group (United States)",
+      "ror": "https://ror.org/01526xe10",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4401726965"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sungmin Rho",
+    "raw_affiliation_strings": [
+     "Boston Consulting Group, London, United Kingdom;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Boston Consulting Group, London, United Kingdom;",
+      "institution_ids": [
+       "https://openalex.org/I4401726965"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Joshua Cohen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Joshua Cohen",
+    "raw_affiliation_strings": [
+     "Stanford Graduate School of Education, Stanford, California 94305;"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford Graduate School of Education, Stanford, California 94305;",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 7,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 5.9082,
+  "has_fulltext": false,
+  "cited_by_count": 86,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.97168085,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 98,
+   "max": 99
+  },
+  "biblio": {
+   "volume": "69",
+   "issue": "4",
+   "first_page": "1995",
+   "last_page": "2015"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.4772999882698059,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.4772999882698059,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.19760000705718994,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10208",
+    "display_name": "Labor market dynamics and wage inequality",
+    "score": 0.059300001710653305,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2002",
+     "display_name": "Economics and Econometrics"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/20",
+     "display_name": "Economics, Econometrics and Finance"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/employee-turnover",
+    "display_name": "employee turnover",
+    "score": 0.9980000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/manufacturing-productivity",
+    "display_name": "manufacturing productivity",
+    "score": 0.9200000166893005
+   },
+   {
+    "id": "https://openalex.org/keywords/knowledge-sharing",
+    "display_name": "knowledge sharing",
+    "score": 0.8460000157356262
+   },
+   {
+    "id": "https://openalex.org/keywords/production-scheduling",
+    "display_name": "production scheduling",
+    "score": 0.6740000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/staffing-decisions",
+    "display_name": "staffing decisions",
+    "score": 0.8180000185966492
+   },
+   {
+    "id": "https://openalex.org/keywords/efficiency-wages",
+    "display_name": "efficiency wages",
+    "score": 0.843999981880188
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9679999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/consumer-electronics-manufacturing",
+    "display_name": "consumer electronics manufacturing",
+    "score": 0.6970000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/quality-control",
+    "display_name": "quality control",
+    "score": 0.5170000195503235
+   },
+   {
+    "id": "https://openalex.org/keywords/defect-costs",
+    "display_name": "cost of defects",
+    "score": 0.5270000100135803
+   },
+   {
+    "id": "https://openalex.org/keywords/counterfactual-analysis",
+    "display_name": "counterfactual analysis",
+    "score": 0.6489999890327454
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2777512617",
+    "wikidata": "https://www.wikidata.org/wiki/Q1783605",
+    "display_name": "Staffing",
+    "level": 2,
+    "score": 0.6740227937698364
+   },
+   {
+    "id": "https://openalex.org/C204983608",
+    "wikidata": "https://www.wikidata.org/wiki/Q2111958",
+    "display_name": "Productivity",
+    "level": 2,
+    "score": 0.6320002675056458
+   },
+   {
+    "id": "https://openalex.org/C2778139618",
+    "wikidata": "https://www.wikidata.org/wiki/Q13440398",
+    "display_name": "Workforce",
+    "level": 2,
+    "score": 0.6124459505081177
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.543557345867157
+   },
+   {
+    "id": "https://openalex.org/C26077564",
+    "wikidata": "https://www.wikidata.org/wiki/Q1910318",
+    "display_name": "Turnover",
+    "level": 2,
+    "score": 0.5113844275474548
+   },
+   {
+    "id": "https://openalex.org/C108650721",
+    "wikidata": "https://www.wikidata.org/wiki/Q1783253",
+    "display_name": "Counterfactual thinking",
+    "level": 2,
+    "score": 0.4788348972797394
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.44237959384918213
+   },
+   {
+    "id": "https://openalex.org/C145236788",
+    "wikidata": "https://www.wikidata.org/wiki/Q28161",
+    "display_name": "Labour economics",
+    "level": 1,
+    "score": 0.4345892369747162
+   },
+   {
+    "id": "https://openalex.org/C40700",
+    "wikidata": "https://www.wikidata.org/wiki/Q1411783",
+    "display_name": "Industrial organization",
+    "level": 1,
+    "score": 0.4113313853740692
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.3791426420211792
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.33317089080810547
+   },
+   {
+    "id": "https://openalex.org/C175444787",
+    "wikidata": "https://www.wikidata.org/wiki/Q39072",
+    "display_name": "Microeconomics",
+    "level": 1,
+    "score": 0.26147031784057617
+   },
+   {
+    "id": "https://openalex.org/C187736073",
+    "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+    "display_name": "Management",
+    "level": 1,
+    "score": 0.10889267921447754
+   },
+   {
+    "id": "https://openalex.org/C111472728",
+    "wikidata": "https://www.wikidata.org/wiki/Q9471",
+    "display_name": "Epistemology",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C50522688",
+    "wikidata": "https://www.wikidata.org/wiki/Q189833",
+    "display_name": "Economic growth",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C138885662",
+    "wikidata": "https://www.wikidata.org/wiki/Q5891",
+    "display_name": "Philosophy",
+    "level": 0,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1287/mnsc.2022.4476",
+    "doi": "https://doi.org/10.1287/mnsc.2022.4476",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1287/mnsc.2022.4476",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S33323087",
+     "display_name": "Management Science",
+     "issn_l": "0025-1909",
+     "issn": [
+      "0025-1909",
+      "1526-5501"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a-star",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "erih-plus",
+      "fnege-1-star",
+      "ft50",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "utd24",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310315699",
+     "host_organization_name": "Institute for Operations Research and the Management Sciences",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310315699"
+     ],
+     "host_organization_lineage_names": [
+      "Institute for Operations Research and the Management Sciences"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Management Science",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "doi:10.2139/ssrn.3248075",
+    "doi": "https://doi.org/10.2139/ssrn.3248075",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.2139/ssrn.3248075",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172589",
+     "display_name": "SSRN Electronic Journal",
+     "issn_l": "1556-5068",
+     "issn": [
+      "1556-5068"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1318003438",
+     "host_organization_name": "RELX Group (Netherlands)",
+     "host_organization_lineage": [
+      "https://openalex.org/I1318003438"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   {
+    "id": "pmh:oai:repository.graduateinstitute.ch:319972",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://repository.graduateinstitute.ch/record/319972",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402451",
+     "display_name": "Graduate Institute Geneva Institutional Repository (Graduate Institute of International and Development Studies)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I951315",
+     "host_organization_name": "Graduate Institute of International and Development Studies",
+     "host_organization_lineage": [
+      "https://openalex.org/I951315"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "http://repository.graduateinstitute.ch/record/319972",
+    "raw_type": "Text"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.2139/ssrn.3248075",
+   "doi": "https://doi.org/10.2139/ssrn.3248075",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.3248075",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/8",
+    "score": 1.0,
+    "display_name": "Decent work and economic growth"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 59,
+  "referenced_works": [
+   "https://openalex.org/W122374401",
+   "https://openalex.org/W1573090856",
+   "https://openalex.org/W1745373831",
+   "https://openalex.org/W1815823489",
+   "https://openalex.org/W1993162634",
+   "https://openalex.org/W1994622376",
+   "https://openalex.org/W2024244171",
+   "https://openalex.org/W2025169019",
+   "https://openalex.org/W2045657900",
+   "https://openalex.org/W2060514481",
+   "https://openalex.org/W2080210079",
+   "https://openalex.org/W2083955576",
+   "https://openalex.org/W2089762011",
+   "https://openalex.org/W2095592448",
+   "https://openalex.org/W2096292805",
+   "https://openalex.org/W2097585929",
+   "https://openalex.org/W2100131857",
+   "https://openalex.org/W2100658058",
+   "https://openalex.org/W2101091157",
+   "https://openalex.org/W2104588996",
+   "https://openalex.org/W2110162191",
+   "https://openalex.org/W2112034264",
+   "https://openalex.org/W2120762929",
+   "https://openalex.org/W2121848940",
+   "https://openalex.org/W2123130943",
+   "https://openalex.org/W2124739050",
+   "https://openalex.org/W2127490812",
+   "https://openalex.org/W2130158558",
+   "https://openalex.org/W2145476691",
+   "https://openalex.org/W2147088137",
+   "https://openalex.org/W2150183973",
+   "https://openalex.org/W2157307214",
+   "https://openalex.org/W2158171202",
+   "https://openalex.org/W2158479468",
+   "https://openalex.org/W2160018425",
+   "https://openalex.org/W2160449301",
+   "https://openalex.org/W2163577601",
+   "https://openalex.org/W2164499305",
+   "https://openalex.org/W2168189930",
+   "https://openalex.org/W2168972258",
+   "https://openalex.org/W2171651124",
+   "https://openalex.org/W2256975931",
+   "https://openalex.org/W2262603336",
+   "https://openalex.org/W2294151403",
+   "https://openalex.org/W2307741919",
+   "https://openalex.org/W2793317277",
+   "https://openalex.org/W2974778612",
+   "https://openalex.org/W3010446592",
+   "https://openalex.org/W3025669945",
+   "https://openalex.org/W3035518080",
+   "https://openalex.org/W3121849323",
+   "https://openalex.org/W3121972867",
+   "https://openalex.org/W3122125999",
+   "https://openalex.org/W3122276354",
+   "https://openalex.org/W3123260353",
+   "https://openalex.org/W3123501020",
+   "https://openalex.org/W3123715808",
+   "https://openalex.org/W4231029393",
+   "https://openalex.org/W4248242548"
+  ],
+  "related_works": [
+   "https://openalex.org/W3005838138",
+   "https://openalex.org/W3122132060",
+   "https://openalex.org/W2131644091",
+   "https://openalex.org/W2208388193",
+   "https://openalex.org/W2964228483",
+   "https://openalex.org/W2907944738",
+   "https://openalex.org/W2267238991",
+   "https://openalex.org/W2338015583",
+   "https://openalex.org/W2080210079",
+   "https://openalex.org/W2160119197"
+  ],
+  "abstract_inverted_index": {
+   "To": [
+    0,
+    119
+   ],
+   "maximize": [
+    1
+   ],
+   "productivity,": [
+    2,
+    45
+   ],
+   "manufacturers": [
+    3
+   ],
+   "must": [
+    4
+   ],
+   "organize": [
+    5
+   ],
+   "and": [
+    6,
+    24,
+    30,
+    46,
+    66,
+    73,
+    90,
+    139,
+    149,
+    229,
+    241
+   ],
+   "equip": [
+    7
+   ],
+   "their": [
+    8,
+    19
+   ],
+   "workforces": [
+    9
+   ],
+   "to": [
+    10,
+    21,
+    27,
+    58,
+    191,
+    204
+   ],
+   "efficiently": [
+    11
+   ],
+   "handle": [
+    12
+   ],
+   "variable": [
+    13,
+    169
+   ],
+   "workloads.": [
+    14
+   ],
+   "Their": [
+    15
+   ],
+   "success": [
+    16
+   ],
+   "depends": [
+    17
+   ],
+   "on": [
+    18,
+    33
+   ],
+   "ability": [
+    20
+   ],
+   "assign": [
+    22
+   ],
+   "experienced": [
+    23
+   ],
+   "skilled": [
+    25,
+    193
+   ],
+   "workers": [
+    26
+   ],
+   "specialized": [
+    28
+   ],
+   "tasks": [
+    29
+   ],
+   "coordinate": [
+    31
+   ],
+   "work": [
+    32
+   ],
+   "production": [
+    34,
+    70,
+    147,
+    170
+   ],
+   "lines.": [
+    35
+   ],
+   "Worker": [
+    36
+   ],
+   "turnover": [
+    37,
+    65,
+    79,
+    99,
+    137
+   ],
+   "may": [
+    38
+   ],
+   "disrupt": [
+    39
+   ],
+   "such": [
+    40
+   ],
+   "efforts.": [
+    41
+   ],
+   "We": [
+    42,
+    75
+   ],
+   "use": [
+    43
+   ],
+   "staffing,": [
+    44
+   ],
+   "pay": [
+    47
+   ],
+   "data": [
+    48,
+    227
+   ],
+   "from": [
+    49,
+    109,
+    225,
+    235
+   ],
+   "within": [
+    50
+   ],
+   "a": [
+    51,
+    126,
+    156
+   ],
+   "major": [
+    52
+   ],
+   "consumer": [
+    53
+   ],
+   "electronics": [
+    54
+   ],
+   "manufacturer’s": [
+    55
+   ],
+   "supply": [
+    56
+   ],
+   "chain": [
+    57
+   ],
+   "study": [
+    59
+   ],
+   "how": [
+    60
+   ],
+   "firms": [
+    61,
+    203
+   ],
+   "should": [
+    62
+   ],
+   "manage": [
+    63
+   ],
+   "worker": [
+    64,
+    78,
+    98
+   ],
+   "its": [
+    67,
+    146,
+    168
+   ],
+   "effects": [
+    68
+   ],
+   "using": [
+    69
+   ],
+   "decisions,": [
+    71
+   ],
+   "wages,": [
+    72
+   ],
+   "inventory.": [
+    74
+   ],
+   "find": [
+    76
+   ],
+   "that": [
+    77,
+    97
+   ],
+   "impedes": [
+    80
+   ],
+   "coordination": [
+    81
+   ],
+   "between": [
+    82
+   ],
+   "assembly": [
+    83
+   ],
+   "line": [
+    84
+   ],
+   "coworkers": [
+    85
+   ],
+   "by": [
+    86,
+    172,
+    214
+   ],
+   "weakening": [
+    87
+   ],
+   "knowledge": [
+    88
+   ],
+   "sharing": [
+    89
+   ],
+   "relationships.": [
+    91
+   ],
+   "Publicly": [
+    92
+   ],
+   "available": [
+    93,
+    259
+   ],
+   "unit-cost": [
+    94
+   ],
+   "estimates": [
+    95
+   ],
+   "imply": [
+    96
+   ],
+   "accounts": [
+    100
+   ],
+   "for": [
+    101,
+    179
+   ],
+   "$206–274": [
+    102
+   ],
+   "million": [
+    103,
+    178
+   ],
+   "in": [
+    104,
+    151
+   ],
+   "added": [
+    105
+   ],
+   "direct": [
+    106
+   ],
+   "expenses": [
+    107
+   ],
+   "alone": [
+    108
+   ],
+   "defectively": [
+    110
+   ],
+   "assembled": [
+    111
+   ],
+   "units": [
+    112
+   ],
+   "failing": [
+    113
+   ],
+   "the": [
+    114,
+    141,
+    165,
+    180,
+    226,
+    236,
+    242,
+    250
+   ],
+   "firm’s": [
+    115,
+    142
+   ],
+   "stringent": [
+    116
+   ],
+   "quality": [
+    117
+   ],
+   "control.": [
+    118
+   ],
+   "evaluate": [
+    120
+   ],
+   "managerial": [
+    121
+   ],
+   "alternatives,": [
+    122
+   ],
+   "we": [
+    123
+   ],
+   "structurally": [
+    124
+   ],
+   "estimate": [
+    125
+   ],
+   "dynamic": [
+    127
+   ],
+   "equilibrium": [
+    128
+   ],
+   "model": [
+    129
+   ],
+   "(an": [
+    130
+   ],
+   "Experience-Based": [
+    131
+   ],
+   "Equilibrium)": [
+    132
+   ],
+   "encompassing": [
+    133
+   ],
+   "(1)": [
+    134
+   ],
+   "workers’": [
+    135
+   ],
+   "endogenous": [
+    136
+   ],
+   "decisions": [
+    138
+   ],
+   "(2)": [
+    140
+   ],
+   "weekly": [
+    143
+   ],
+   "planning": [
+    144
+   ],
+   "of": [
+    145,
+    249
+   ],
+   "scheduling": [
+    148
+   ],
+   "staffing": [
+    150
+   ],
+   "response.": [
+    152
+   ],
+   "In": [
+    153
+   ],
+   "counterfactual": [
+    154
+   ],
+   "analyses,": [
+    155
+   ],
+   "less": [
+    157,
+    192
+   ],
+   "turnover-prone,": [
+    158
+   ],
+   "hence": [
+    159
+   ],
+   "more": [
+    160
+   ],
+   "productive,": [
+    161
+   ],
+   "workforce": [
+    162
+   ],
+   "significantly": [
+    163
+   ],
+   "benefits": [
+    164,
+    184
+   ],
+   "firm,": [
+    166
+   ],
+   "reducing": [
+    167
+   ],
+   "costs": [
+    171
+   ],
+   "4.5%,": [
+    173
+   ],
+   "or": [
+    174
+   ],
+   "an": [
+    175
+   ],
+   "estimated": [
+    176
+   ],
+   "$928": [
+    177
+   ],
+   "studied": [
+    181
+   ],
+   "product.": [
+    182
+   ],
+   "Such": [
+    183
+   ],
+   "justify": [
+    185
+   ],
+   "paying": [
+    186
+   ],
+   "higher": [
+    187
+   ],
+   "efficiency": [
+    188
+   ],
+   "wages": [
+    189
+   ],
+   "even": [
+    190
+   ],
+   "workforces;": [
+    194
+   ],
+   "furthermore,": [
+    195
+   ],
+   "interestingly,": [
+    196
+   ],
+   "rational": [
+    197
+   ],
+   "inventory": [
+    198
+   ],
+   "management": [
+    199
+   ],
+   "policies": [
+    200
+   ],
+   "incentivize": [
+    201
+   ],
+   "self-interested": [
+    202
+   ],
+   "reduce": [
+    205
+   ],
+   "rather": [
+    206
+   ],
+   "than": [
+    207
+   ],
+   "tolerate": [
+    208
+   ],
+   "turnover.": [
+    209
+   ],
+   "This": [
+    210
+   ],
+   "paper": [
+    211
+   ],
+   "was": [
+    212
+   ],
+   "accepted": [
+    213
+   ],
+   "Vishal": [
+    215
+   ],
+   "Gaur,": [
+    216
+   ],
+   "operations": [
+    217
+   ],
+   "management.": [
+    218
+   ],
+   "Funding:": [
+    219
+   ],
+   "The": [
+    220,
+    255
+   ],
+   "authors": [
+    221
+   ],
+   "gratefully": [
+    222,
+    232
+   ],
+   "acknowledge": [
+    223
+   ],
+   "support": [
+    224,
+    234
+   ],
+   "sponsor,": [
+    228
+   ],
+   "K.": [
+    230
+   ],
+   "Moon": [
+    231
+   ],
+   "acknowledges": [
+    233
+   ],
+   "Wharton": [
+    237,
+    251
+   ],
+   "Dean’s": [
+    238
+   ],
+   "Research": [
+    239
+   ],
+   "Fund": [
+    240
+   ],
+   "Claude": [
+    243
+   ],
+   "Marion": [
+    244
+   ],
+   "Endowed": [
+    245
+   ],
+   "Faculty": [
+    246
+   ],
+   "Scholar": [
+    247
+   ],
+   "Award": [
+    248
+   ],
+   "School.": [
+    252
+   ],
+   "Supplemental": [
+    253
+   ],
+   "Material:": [
+    254
+   ],
+   "online": [
+    256
+   ],
+   "appendices": [
+    257
+   ],
+   "are": [
+    258
+   ],
+   "at": [
+    260
+   ],
+   "https://doi.org/10.1287/mnsc.2022.4476": [
+    261
+   ],
+   ".": [
+    262
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4297816545",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 24
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 26
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 15
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 8
+   },
+   {
+    "year": 2022,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2021,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2020,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2019,
+    "cited_by_count": 3
+   }
+  ],
+  "updated_date": "2026-12-02T15:51:56.393564",
+  "created_date": "2022-10-01T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:59+07:00"
+}

@@ -1,0 +1,894 @@
+{
+ "doi": "10.1109/emes58375.2023.10171766",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Big Data Based Schedule Attainment Improvement Of Test And Measurement Manufacturing Area",
+  "abstract": "Production Planning is a key element of a manufacturing company. It helps with inventory management, shipping scheduling, resource management, total proceeds forecasting, etc. Schedule Attainment is a key metric of production which represents how successfully can the operation meet the targets of planning. However, if the plan is inaccurate, the operation has no control over the key performance indicator. In this article we have examined a situation where a high-mix, low volume electronic manufacturing company was not able to give correct production plan and failed to identify the root cause of the problem with standard statistical and analytical tools. With the help of the latest innovations of information technology, we were able to build an architecture that collects every available data of production and made a big data based analysis to be able to achieve better schedule attainment.",
+  "abstract_source": "OpenAlex",
+  "authors": "Kovacs B.",
+  "year": "2023",
+  "journal": "2023 17th International Conference on Engineering of Modern Electric Systems Emes 2023",
+  "doi": "10.1109/emes58375.2023.10171766",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85166312449"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4383746311",
+  "doi": "https://doi.org/10.1109/emes58375.2023.10171766",
+  "title": "Big Data Based Schedule Attainment Improvement Of Test And Measurement Manufacturing Area",
+  "display_name": "Big Data Based Schedule Attainment Improvement Of Test And Measurement Manufacturing Area",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-06-09",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4383746311",
+   "doi": "https://doi.org/10.1109/emes58375.2023.10171766"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/emes58375.2023.10171766",
+   "doi": "https://doi.org/10.1109/emes58375.2023.10171766",
+   "is_oa": false,
+   "landing_page_url": "http://dx.doi.org/10.1109/emes58375.2023.10171766",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306419439",
+    "display_name": "International Conference on Engineering of Modern Electric Systems",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2023 17th International Conference on Engineering of Modern Electric Systems (EMES)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4383753866",
+    "display_name": "2023 17th International Conference on Engineering of Modern Electric Systems (EMES)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4383746311",
+   "https://openalex.org/W4383753866"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102928541",
+     "display_name": "Bence Kovács",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-9959-2806",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-9959-2806"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I132735039",
+      "display_name": "University of Debrecen",
+      "ror": "https://ror.org/02xf66n48",
+      "country_code": "HU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I132735039"
+      ]
+     }
+    ],
+    "countries": [
+     "HU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bence Kovács",
+    "raw_affiliation_strings": [
+     "Doctoral School of Informatics, University of Debrecen, Debrecen, Hungary"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Doctoral School of Informatics, University of Debrecen, Debrecen, Hungary",
+      "institution_ids": [
+       "https://openalex.org/I132735039"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5059584895",
+     "display_name": "Géza Husi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9373-0189",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9373-0189"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I132735039",
+      "display_name": "University of Debrecen",
+      "ror": "https://ror.org/02xf66n48",
+      "country_code": "HU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I132735039"
+      ]
+     }
+    ],
+    "countries": [
+     "HU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Géza Husi",
+    "raw_affiliation_strings": [
+     "University of Debrecen,Department of Air- and Road Vehicles,Debrecen,Hungary",
+     "Department of Air- and Road Vehicles, University of Debrecen, Debrecen, Hungary"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Debrecen,Department of Air- and Road Vehicles,Debrecen,Hungary",
+      "institution_ids": [
+       "https://openalex.org/I132735039"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Air- and Road Vehicles, University of Debrecen, Debrecen, Hungary",
+      "institution_ids": [
+       "https://openalex.org/I132735039"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I132735039"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.3233,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.43471103,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 53,
+   "max": 63
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "4"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10763",
+   "display_name": "Digital Transformation in Industry",
+   "score": 0.4106000065803528,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10763",
+    "display_name": "Digital Transformation in Industry",
+    "score": 0.4106000065803528,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.20559999346733093,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11891",
+    "display_name": "Big Data and Business Intelligence",
+    "score": 0.1784999966621399,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1404",
+     "display_name": "Management Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/production-planning",
+    "display_name": "production planning",
+    "score": 0.984000027179718
+   },
+   {
+    "id": "https://openalex.org/keywords/big-data-analytics",
+    "display_name": "big data analytics",
+    "score": 0.7879999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/high-mix-low-volume-manufacturing",
+    "display_name": "high-mix low-volume production",
+    "score": 0.8309999704360962
+   },
+   {
+    "id": "https://openalex.org/keywords/electronic-manufacturing",
+    "display_name": "electronic manufacturing",
+    "score": 0.8960000276565552
+   },
+   {
+    "id": "https://openalex.org/keywords/root-cause-analysis",
+    "display_name": "root cause analysis",
+    "score": 0.7429999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/key-performance-indicators",
+    "display_name": "key performance indicators",
+    "score": 0.6460000276565552
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C68387754",
+    "wikidata": "https://www.wikidata.org/wiki/Q7271585",
+    "display_name": "Schedule",
+    "level": 2,
+    "score": 0.6072826981544495
+   },
+   {
+    "id": "https://openalex.org/C26517878",
+    "wikidata": "https://www.wikidata.org/wiki/Q228039",
+    "display_name": "Key (lock)",
+    "level": 2,
+    "score": 0.5830510258674622
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.566758394241333
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5618267059326172
+   },
+   {
+    "id": "https://openalex.org/C2776505523",
+    "wikidata": "https://www.wikidata.org/wiki/Q4785468",
+    "display_name": "Plan (archaeology)",
+    "level": 2,
+    "score": 0.5090022087097168
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.508169412612915
+   },
+   {
+    "id": "https://openalex.org/C123657996",
+    "wikidata": "https://www.wikidata.org/wiki/Q12271",
+    "display_name": "Architecture",
+    "level": 2,
+    "score": 0.4512273371219635
+   },
+   {
+    "id": "https://openalex.org/C2778420936",
+    "wikidata": "https://www.wikidata.org/wiki/Q7247843",
+    "display_name": "Production schedule",
+    "level": 3,
+    "score": 0.44027841091156006
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3507060408592224
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.32923799753189087
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.31212446093559265
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2580665946006775
+   },
+   {
+    "id": "https://openalex.org/C38652104",
+    "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+    "display_name": "Computer security",
+    "level": 1,
+    "score": 0.09101688861846924
+   },
+   {
+    "id": "https://openalex.org/C166957645",
+    "wikidata": "https://www.wikidata.org/wiki/Q23498",
+    "display_name": "Archaeology",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C142362112",
+    "wikidata": "https://www.wikidata.org/wiki/Q735",
+    "display_name": "Art",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C153349607",
+    "wikidata": "https://www.wikidata.org/wiki/Q36649",
+    "display_name": "Visual arts",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C95457728",
+    "wikidata": "https://www.wikidata.org/wiki/Q309",
+    "display_name": "History",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/emes58375.2023.10171766",
+    "doi": "https://doi.org/10.1109/emes58375.2023.10171766",
+    "is_oa": false,
+    "landing_page_url": "http://dx.doi.org/10.1109/emes58375.2023.10171766",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306419439",
+     "display_name": "International Conference on Engineering of Modern Electric Systems",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2023 17th International Conference on Engineering of Modern Electric Systems (EMES)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.8970999717712402,
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 14,
+  "referenced_works": [
+   "https://openalex.org/W1918839972",
+   "https://openalex.org/W1973747955",
+   "https://openalex.org/W2099242680",
+   "https://openalex.org/W2160200253",
+   "https://openalex.org/W2291320274",
+   "https://openalex.org/W2744118205",
+   "https://openalex.org/W3119341250",
+   "https://openalex.org/W3124472998",
+   "https://openalex.org/W3172939376",
+   "https://openalex.org/W4285272316",
+   "https://openalex.org/W4294763697",
+   "https://openalex.org/W4296344446",
+   "https://openalex.org/W4304944425",
+   "https://openalex.org/W4312117002"
+  ],
+  "related_works": [
+   "https://openalex.org/W4224223490",
+   "https://openalex.org/W2880786533",
+   "https://openalex.org/W4391079270",
+   "https://openalex.org/W3112807518",
+   "https://openalex.org/W2769201020",
+   "https://openalex.org/W4388874206",
+   "https://openalex.org/W2604881377",
+   "https://openalex.org/W2809855180",
+   "https://openalex.org/W4389305040",
+   "https://openalex.org/W4210846404"
+  ],
+  "abstract_inverted_index": {
+   "Production": [
+    0
+   ],
+   "Planning": [
+    1
+   ],
+   "is": [
+    2,
+    25,
+    47
+   ],
+   "a": [
+    3,
+    7,
+    26,
+    65,
+    68,
+    125
+   ],
+   "key": [
+    4,
+    27,
+    56
+   ],
+   "element": [
+    5
+   ],
+   "of": [
+    6,
+    29,
+    41,
+    90,
+    102,
+    106,
+    121
+   ],
+   "manufacturing": [
+    8,
+    73
+   ],
+   "company.": [
+    9
+   ],
+   "It": [
+    10
+   ],
+   "helps": [
+    11
+   ],
+   "with": [
+    12,
+    93
+   ],
+   "inventory": [
+    13
+   ],
+   "management,": [
+    14,
+    18
+   ],
+   "shipping": [
+    15
+   ],
+   "scheduling,": [
+    16
+   ],
+   "resource": [
+    17
+   ],
+   "total": [
+    19
+   ],
+   "proceeds": [
+    20
+   ],
+   "forecasting,": [
+    21
+   ],
+   "etc.": [
+    22
+   ],
+   "Schedule": [
+    23
+   ],
+   "Attainment": [
+    24
+   ],
+   "metric": [
+    28
+   ],
+   "production": [
+    30,
+    81,
+    122
+   ],
+   "which": [
+    31
+   ],
+   "represents": [
+    32
+   ],
+   "how": [
+    33
+   ],
+   "successfully": [
+    34
+   ],
+   "can": [
+    35
+   ],
+   "the": [
+    36,
+    39,
+    45,
+    49,
+    55,
+    87,
+    91,
+    100,
+    103
+   ],
+   "operation": [
+    37,
+    50
+   ],
+   "meet": [
+    38
+   ],
+   "targets": [
+    40
+   ],
+   "planning.": [
+    42
+   ],
+   "However,": [
+    43
+   ],
+   "if": [
+    44
+   ],
+   "plan": [
+    46,
+    82
+   ],
+   "inaccurate,": [
+    48
+   ],
+   "has": [
+    51
+   ],
+   "no": [
+    52
+   ],
+   "control": [
+    53
+   ],
+   "over": [
+    54
+   ],
+   "performance": [
+    57
+   ],
+   "indicator.": [
+    58
+   ],
+   "In": [
+    59
+   ],
+   "this": [
+    60
+   ],
+   "article": [
+    61
+   ],
+   "we": [
+    62,
+    109
+   ],
+   "have": [
+    63
+   ],
+   "examined": [
+    64
+   ],
+   "situation": [
+    66
+   ],
+   "where": [
+    67
+   ],
+   "high-mix,": [
+    69
+   ],
+   "low": [
+    70
+   ],
+   "volume": [
+    71
+   ],
+   "electronic": [
+    72
+   ],
+   "company": [
+    74
+   ],
+   "was": [
+    75
+   ],
+   "not": [
+    76
+   ],
+   "able": [
+    77,
+    111,
+    132
+   ],
+   "to": [
+    78,
+    85,
+    112,
+    130,
+    133
+   ],
+   "give": [
+    79
+   ],
+   "correct": [
+    80
+   ],
+   "and": [
+    83,
+    96,
+    123
+   ],
+   "failed": [
+    84
+   ],
+   "identify": [
+    86
+   ],
+   "root": [
+    88
+   ],
+   "cause": [
+    89
+   ],
+   "problem": [
+    92
+   ],
+   "standard": [
+    94
+   ],
+   "statistical": [
+    95
+   ],
+   "analytical": [
+    97
+   ],
+   "tools.": [
+    98
+   ],
+   "With": [
+    99
+   ],
+   "help": [
+    101
+   ],
+   "latest": [
+    104
+   ],
+   "innovations": [
+    105
+   ],
+   "information": [
+    107
+   ],
+   "technology,": [
+    108
+   ],
+   "were": [
+    110
+   ],
+   "build": [
+    113
+   ],
+   "an": [
+    114
+   ],
+   "architecture": [
+    115
+   ],
+   "that": [
+    116
+   ],
+   "collects": [
+    117
+   ],
+   "every": [
+    118
+   ],
+   "available": [
+    119
+   ],
+   "data": [
+    120,
+    127
+   ],
+   "made": [
+    124
+   ],
+   "big": [
+    126
+   ],
+   "based": [
+    128
+   ],
+   "analysis": [
+    129
+   ],
+   "be": [
+    131
+   ],
+   "achieve": [
+    134
+   ],
+   "better": [
+    135
+   ],
+   "schedule": [
+    136
+   ],
+   "attainment.": [
+    137
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4383746311",
+  "counts_by_year": [
+   {
+    "year": 2024,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-30T10:53:49.223530",
+  "created_date": "2023-07-11T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:02+07:00"
+}

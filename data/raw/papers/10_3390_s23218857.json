@@ -1,0 +1,1511 @@
+{
+ "doi": "10.3390/s23218857",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Conductive Polymer-Based Interactive Shelving System for Real-Time Inventory Management",
+  "abstract": "Stockouts constitute a major challenge in the retail industry. Stockouts are caused by errors related to manual stockkeeping and by the misplacement of items on shelves. Such errors account for up to 4% of lost sales. Real-time inventory management systems for misplaced items or missing stock detection in retail stores are limited. Accordingly, a conductive polymer-based interactive shelving system for real-time inventory management is developed. The system comprises an 80 × 48 sensor array fabricated by screen-printing a piezoresistive carbon-based conductive polymer layer onto gold interdigitated electrodes deposited on a flexible substrate. Each sensing pixel has dimensions of 5 mm × 5 mm and a sensing area of 4 mm × 4 mm. The sensor mat can detect the shape and weight features of stockkeeping units (SKUs), which can then be analyzed by a TensorFlow model for SKU identification. The developed system is characterized for functional resistance range, uniformity, repeatability, and durability. The accuracy of SKU identification achieved using shape features only and the accuracy of SKU identification achieved using both shape and weight features is 95% and 99.2%, respectively. The key novelty of the work is the development of a deep learning-embedded interactive smart shelving system for retail inventory management by using the shape and weight features of SKU. Also, the developed system helps to detect the SKU if they are stacked one over the other. Furthermore, multiple sensor mats implemented on various shelves in a retail store can be modularized and integrated for monitoring under the control of a single PC. Accordingly, the proposed retail inventory tracking system can facilitate the development of automated \"humanless\" shops.",
+  "abstract_source": "OpenAlex",
+  "authors": "Sikkandhar M.",
+  "year": "2023",
+  "journal": "Sensors Basel Switzerland",
+  "doi": "10.3390/s23218857",
+  "issn": "",
+  "eissn": "14248220",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85176897758"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4388041977",
+  "doi": "https://doi.org/10.3390/s23218857",
+  "title": "Conductive Polymer-Based Interactive Shelving System for Real-Time Inventory Management",
+  "display_name": "Conductive Polymer-Based Interactive Shelving System for Real-Time Inventory Management",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-10-31",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4388041977",
+   "doi": "https://doi.org/10.3390/s23218857",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37960556",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10650812"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3390/s23218857",
+   "doi": "https://doi.org/10.3390/s23218857",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/s23218857",
+   "pdf_url": "https://www.mdpi.com/1424-8220/23/21/8857/pdf?version=1698739726",
+   "source": {
+    "id": "https://openalex.org/S101949793",
+    "display_name": "Sensors",
+    "issn_l": "1424-8220",
+    "issn": [
+     "1424-8220"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Sensors",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4388041977"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj",
+   "pubmed"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/1424-8220/23/21/8857/pdf?version=1698739726",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5070337834",
+     "display_name": "Musafargani Sikkandhar",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I115228651",
+      "display_name": "Agency for Science, Technology and Research",
+      "ror": "https://ror.org/036wvzt09",
+      "country_code": "SG",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I115228651"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210090209",
+      "display_name": "Institute of Microelectronics",
+      "ror": "https://ror.org/009rw8n36",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Musafargani Sikkandhar",
+    "raw_affiliation_strings": [
+     "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5031307597",
+     "display_name": "Ruiqi Lim",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-7081-9918",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-7081-9918"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I115228651",
+      "display_name": "Agency for Science, Technology and Research",
+      "ror": "https://ror.org/036wvzt09",
+      "country_code": "SG",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I115228651"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210090209",
+      "display_name": "Institute of Microelectronics",
+      "ror": "https://ror.org/009rw8n36",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Ruiqi Lim",
+    "raw_affiliation_strings": [
+     "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5085469605",
+     "display_name": "Ramona Damalerio",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3119-9545",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3119-9545"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I115228651",
+      "display_name": "Agency for Science, Technology and Research",
+      "ror": "https://ror.org/036wvzt09",
+      "country_code": "SG",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I115228651"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210090209",
+      "display_name": "Institute of Microelectronics",
+      "ror": "https://ror.org/009rw8n36",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ramona B. Damalerio",
+    "raw_affiliation_strings": [
+     "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3119-9545",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5043923249",
+     "display_name": "Wei Da Toh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I115228651",
+      "display_name": "Agency for Science, Technology and Research",
+      "ror": "https://ror.org/036wvzt09",
+      "country_code": "SG",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I115228651"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210090209",
+      "display_name": "Institute of Microelectronics",
+      "ror": "https://ror.org/009rw8n36",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei Da Toh",
+    "raw_affiliation_strings": [
+     "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5029453614",
+     "display_name": "Ming‐Yuan Cheng",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6322-1255",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6322-1255"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I115228651",
+      "display_name": "Agency for Science, Technology and Research",
+      "ror": "https://ror.org/036wvzt09",
+      "country_code": "SG",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I115228651"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210090209",
+      "display_name": "Institute of Microelectronics",
+      "ror": "https://ror.org/009rw8n36",
+      "country_code": "SG",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209",
+       "https://openalex.org/I91275662"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Ming-Yuan Cheng",
+    "raw_affiliation_strings": [
+     "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6322-1255",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Microelectronics, A*STAR (Agency for Science, Technology and Research), Singapore 138634, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I115228651",
+       "https://openalex.org/I4210090209"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5029453614"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I115228651",
+   "https://openalex.org/I4210090209"
+  ],
+  "apc_list": {
+   "value": 2400,
+   "currency": "CHF",
+   "value_usd": 2669
+  },
+  "apc_paid": {
+   "value": 2400,
+   "currency": "CHF",
+   "value_usd": 2669
+  },
+  "fwci": 0.7306,
+  "has_fulltext": true,
+  "cited_by_count": 11,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.6264636,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 86,
+   "max": 87
+  },
+  "biblio": {
+   "volume": "23",
+   "issue": "21",
+   "first_page": "8857",
+   "last_page": "8857"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11523",
+   "display_name": "Nanomaterials and Printing Technologies",
+   "score": 0.54830002784729,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11523",
+    "display_name": "Nanomaterials and Printing Technologies",
+    "score": 0.54830002784729,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10338",
+    "display_name": "Advanced Sensor and Energy Harvesting Materials",
+    "score": 0.2167000025510788,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2204",
+     "display_name": "Biomedical Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12564",
+    "display_name": "Sensor Technology and Measurement Systems",
+    "score": 0.0575999990105629,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3105",
+     "display_name": "Instrumentation"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/31",
+     "display_name": "Physics and Astronomy"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/conducting-polymers",
+    "display_name": "conducting polymers",
+    "score": 0.8180000185966492
+   },
+   {
+    "id": "https://openalex.org/keywords/piezoresistive-sensors",
+    "display_name": "piezoresistive sensors",
+    "score": 0.843999981880188
+   },
+   {
+    "id": "https://openalex.org/keywords/real-time-inventory-management",
+    "display_name": "real-time inventory management",
+    "score": 0.8450000286102295
+   },
+   {
+    "id": "https://openalex.org/keywords/screen-printed-sensors",
+    "display_name": "screen-printed sensors",
+    "score": 0.6790000200271606
+   },
+   {
+    "id": "https://openalex.org/keywords/interdigitated-electrodes",
+    "display_name": "interdigitated electrodes",
+    "score": 0.8299999833106995
+   },
+   {
+    "id": "https://openalex.org/keywords/flexible-substrates",
+    "display_name": "flexible substrates",
+    "score": 0.7670000195503235
+   },
+   {
+    "id": "https://openalex.org/keywords/deep-learning",
+    "display_name": "deep learning",
+    "score": 0.5320000052452087
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C50601946",
+    "wikidata": "https://www.wikidata.org/wiki/Q962928",
+    "display_name": "Stockout",
+    "level": 2,
+    "score": 0.6024170517921448
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.47650662064552307
+   },
+   {
+    "id": "https://openalex.org/C202374169",
+    "wikidata": "https://www.wikidata.org/wiki/Q124291",
+    "display_name": "Electrical conductor",
+    "level": 2,
+    "score": 0.46418800950050354
+   },
+   {
+    "id": "https://openalex.org/C116834253",
+    "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+    "display_name": "Identification (biology)",
+    "level": 2,
+    "score": 0.44288286566734314
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.3712773323059082
+   },
+   {
+    "id": "https://openalex.org/C119599485",
+    "wikidata": "https://www.wikidata.org/wiki/Q43035",
+    "display_name": "Electrical engineering",
+    "level": 1,
+    "score": 0.35458606481552124
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2808971703052521
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.15597930550575256
+   },
+   {
+    "id": "https://openalex.org/C59822182",
+    "wikidata": "https://www.wikidata.org/wiki/Q441",
+    "display_name": "Botany",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 4,
+  "locations": [
+   {
+    "id": "doi:10.3390/s23218857",
+    "doi": "https://doi.org/10.3390/s23218857",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/s23218857",
+    "pdf_url": "https://www.mdpi.com/1424-8220/23/21/8857/pdf?version=1698739726",
+    "source": {
+     "id": "https://openalex.org/S101949793",
+     "display_name": "Sensors",
+     "issn_l": "1424-8220",
+     "issn": [
+      "1424-8220"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sensors",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:pubmedcentral.nih.gov:10650812",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10650812",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650812/pdf/sensors-23-08857.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sensors (Basel)",
+    "raw_type": "Text"
+   },
+   {
+    "id": "pmid:37960556",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37960556",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Sensors (Basel, Switzerland)",
+    "raw_type": "Journal Article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:e5200a5b8a2b4d95b4d0e76f435b47c8",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/e5200a5b8a2b4d95b4d0e76f435b47c8",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Sensors, Vol 23, Iss 21, p 8857 (2023)",
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3390/s23218857",
+   "doi": "https://doi.org/10.3390/s23218857",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/s23218857",
+   "pdf_url": "https://www.mdpi.com/1424-8220/23/21/8857/pdf?version=1698739726",
+   "source": {
+    "id": "https://openalex.org/S101949793",
+    "display_name": "Sensors",
+    "issn_l": "1424-8220",
+    "issn": [
+     "1424-8220"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "medline",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Sensors",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G6993167106",
+    "display_name": null,
+    "funder_award_id": "ACCL-19-GAP038-R20A",
+    "funder_id": "https://openalex.org/F4320320696",
+    "funder_display_name": "Agency for Science, Technology and Research"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320320696",
+    "display_name": "Agency for Science, Technology and Research",
+    "ror": "https://ror.org/036wvzt09"
+   }
+  ],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4388041977.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4388041977.grobid-xml"
+  },
+  "referenced_works_count": 27,
+  "referenced_works": [
+   "https://openalex.org/W2016435500",
+   "https://openalex.org/W2040569507",
+   "https://openalex.org/W2045184937",
+   "https://openalex.org/W2056452690",
+   "https://openalex.org/W2119350773",
+   "https://openalex.org/W2127045241",
+   "https://openalex.org/W2375548658",
+   "https://openalex.org/W2765534963",
+   "https://openalex.org/W2794619653",
+   "https://openalex.org/W2897222536",
+   "https://openalex.org/W2899571450",
+   "https://openalex.org/W2921056832",
+   "https://openalex.org/W2972479760",
+   "https://openalex.org/W2972574632",
+   "https://openalex.org/W3035883408",
+   "https://openalex.org/W3042748877",
+   "https://openalex.org/W3082071844",
+   "https://openalex.org/W3126984323",
+   "https://openalex.org/W3138412014",
+   "https://openalex.org/W3166787193",
+   "https://openalex.org/W4212858913",
+   "https://openalex.org/W4281787175",
+   "https://openalex.org/W4285103202",
+   "https://openalex.org/W4287148536",
+   "https://openalex.org/W4310396487",
+   "https://openalex.org/W4313443747",
+   "https://openalex.org/W4386569845"
+  ],
+  "related_works": [
+   "https://openalex.org/W4200161265",
+   "https://openalex.org/W3001972873",
+   "https://openalex.org/W7089127295",
+   "https://openalex.org/W3129156430",
+   "https://openalex.org/W4415294440",
+   "https://openalex.org/W3093526239",
+   "https://openalex.org/W4413056638",
+   "https://openalex.org/W7133557374",
+   "https://openalex.org/W4281554381",
+   "https://openalex.org/W4400146573"
+  ],
+  "abstract_inverted_index": {
+   "Stockouts": [
+    0,
+    9
+   ],
+   "constitute": [
+    1
+   ],
+   "a": [
+    2,
+    53,
+    77,
+    89,
+    104,
+    133,
+    190,
+    236,
+    250
+   ],
+   "major": [
+    3
+   ],
+   "challenge": [
+    4
+   ],
+   "in": [
+    5,
+    47,
+    235
+   ],
+   "the": [
+    6,
+    20,
+    118,
+    163,
+    184,
+    187,
+    203,
+    211,
+    217,
+    225,
+    247,
+    254,
+    262
+   ],
+   "retail": [
+    7,
+    48,
+    198,
+    237,
+    256
+   ],
+   "industry.": [
+    8
+   ],
+   "are": [
+    10,
+    50,
+    221
+   ],
+   "caused": [
+    11
+   ],
+   "by": [
+    12,
+    19,
+    75,
+    132,
+    201
+   ],
+   "errors": [
+    13,
+    27
+   ],
+   "related": [
+    14
+   ],
+   "to": [
+    15,
+    31,
+    215
+   ],
+   "manual": [
+    16
+   ],
+   "stockkeeping": [
+    17,
+    124
+   ],
+   "and": [
+    18,
+    103,
+    120,
+    150,
+    162,
+    172,
+    177,
+    205,
+    242
+   ],
+   "misplacement": [
+    21
+   ],
+   "of": [
+    22,
+    33,
+    97,
+    107,
+    123,
+    154,
+    165,
+    183,
+    189,
+    208,
+    249,
+    264
+   ],
+   "items": [
+    23,
+    42
+   ],
+   "on": [
+    24,
+    88,
+    232
+   ],
+   "shelves.": [
+    25
+   ],
+   "Such": [
+    26
+   ],
+   "account": [
+    28
+   ],
+   "for": [
+    29,
+    40,
+    59,
+    136,
+    144,
+    197,
+    244
+   ],
+   "up": [
+    30
+   ],
+   "4%": [
+    32
+   ],
+   "lost": [
+    34
+   ],
+   "sales.": [
+    35
+   ],
+   "Real-time": [
+    36
+   ],
+   "inventory": [
+    37,
+    61,
+    199,
+    257
+   ],
+   "management": [
+    38,
+    62,
+    200
+   ],
+   "systems": [
+    39
+   ],
+   "misplaced": [
+    41
+   ],
+   "or": [
+    43
+   ],
+   "missing": [
+    44
+   ],
+   "stock": [
+    45
+   ],
+   "detection": [
+    46
+   ],
+   "stores": [
+    49
+   ],
+   "limited.": [
+    51
+   ],
+   "Accordingly,": [
+    52,
+    253
+   ],
+   "conductive": [
+    54,
+    80
+   ],
+   "polymer-based": [
+    55
+   ],
+   "interactive": [
+    56,
+    193
+   ],
+   "shelving": [
+    57,
+    195
+   ],
+   "system": [
+    58,
+    66,
+    141,
+    196,
+    213,
+    259
+   ],
+   "real-time": [
+    60
+   ],
+   "is": [
+    63,
+    142,
+    175,
+    186
+   ],
+   "developed.": [
+    64
+   ],
+   "The": [
+    65,
+    113,
+    139,
+    152,
+    180
+   ],
+   "comprises": [
+    67
+   ],
+   "an": [
+    68
+   ],
+   "80": [
+    69
+   ],
+   "×": [
+    70,
+    100,
+    110
+   ],
+   "48": [
+    71
+   ],
+   "sensor": [
+    72,
+    114,
+    229
+   ],
+   "array": [
+    73
+   ],
+   "fabricated": [
+    74
+   ],
+   "screen-printing": [
+    76
+   ],
+   "piezoresistive": [
+    78
+   ],
+   "carbon-based": [
+    79
+   ],
+   "polymer": [
+    81
+   ],
+   "layer": [
+    82
+   ],
+   "onto": [
+    83
+   ],
+   "gold": [
+    84
+   ],
+   "interdigitated": [
+    85
+   ],
+   "electrodes": [
+    86
+   ],
+   "deposited": [
+    87
+   ],
+   "flexible": [
+    90
+   ],
+   "substrate.": [
+    91
+   ],
+   "Each": [
+    92
+   ],
+   "sensing": [
+    93,
+    105
+   ],
+   "pixel": [
+    94
+   ],
+   "has": [
+    95
+   ],
+   "dimensions": [
+    96
+   ],
+   "5": [
+    98,
+    101
+   ],
+   "mm": [
+    99,
+    102,
+    109
+   ],
+   "area": [
+    106
+   ],
+   "4": [
+    108,
+    111
+   ],
+   "mm.": [
+    112
+   ],
+   "mat": [
+    115
+   ],
+   "can": [
+    116,
+    128,
+    239,
+    260
+   ],
+   "detect": [
+    117,
+    216
+   ],
+   "shape": [
+    119,
+    159,
+    171,
+    204
+   ],
+   "weight": [
+    121,
+    173,
+    206
+   ],
+   "features": [
+    122,
+    160,
+    174,
+    207
+   ],
+   "units": [
+    125
+   ],
+   "(SKUs),": [
+    126
+   ],
+   "which": [
+    127
+   ],
+   "then": [
+    129
+   ],
+   "be": [
+    130,
+    240
+   ],
+   "analyzed": [
+    131
+   ],
+   "TensorFlow": [
+    134
+   ],
+   "model": [
+    135
+   ],
+   "SKU": [
+    137,
+    155,
+    166,
+    218
+   ],
+   "identification.": [
+    138
+   ],
+   "developed": [
+    140,
+    212
+   ],
+   "characterized": [
+    143
+   ],
+   "functional": [
+    145
+   ],
+   "resistance": [
+    146
+   ],
+   "range,": [
+    147
+   ],
+   "uniformity,": [
+    148
+   ],
+   "repeatability,": [
+    149
+   ],
+   "durability.": [
+    151
+   ],
+   "accuracy": [
+    153,
+    164
+   ],
+   "identification": [
+    156,
+    167
+   ],
+   "achieved": [
+    157,
+    168
+   ],
+   "using": [
+    158,
+    169,
+    202
+   ],
+   "only": [
+    161
+   ],
+   "both": [
+    170
+   ],
+   "95%": [
+    176
+   ],
+   "99.2%,": [
+    178
+   ],
+   "respectively.": [
+    179
+   ],
+   "key": [
+    181
+   ],
+   "novelty": [
+    182
+   ],
+   "work": [
+    185
+   ],
+   "development": [
+    188,
+    263
+   ],
+   "deep": [
+    191
+   ],
+   "learning-embedded": [
+    192
+   ],
+   "smart": [
+    194
+   ],
+   "SKU.": [
+    209
+   ],
+   "Also,": [
+    210
+   ],
+   "helps": [
+    214
+   ],
+   "if": [
+    219
+   ],
+   "they": [
+    220
+   ],
+   "stacked": [
+    222
+   ],
+   "one": [
+    223
+   ],
+   "over": [
+    224
+   ],
+   "other.": [
+    226
+   ],
+   "Furthermore,": [
+    227
+   ],
+   "multiple": [
+    228
+   ],
+   "mats": [
+    230
+   ],
+   "implemented": [
+    231
+   ],
+   "various": [
+    233
+   ],
+   "shelves": [
+    234
+   ],
+   "store": [
+    238
+   ],
+   "modularized": [
+    241
+   ],
+   "integrated": [
+    243
+   ],
+   "monitoring": [
+    245
+   ],
+   "under": [
+    246
+   ],
+   "control": [
+    248
+   ],
+   "single": [
+    251
+   ],
+   "PC.": [
+    252
+   ],
+   "proposed": [
+    255
+   ],
+   "tracking": [
+    258
+   ],
+   "facilitate": [
+    261
+   ],
+   "automated": [
+    265
+   ],
+   "\"humanless\"": [
+    266
+   ],
+   "shops.": [
+    267
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4388041977",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 6
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-12-03T09:09:56.398399",
+  "created_date": "2023-11-01T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:56+07:00"
+}

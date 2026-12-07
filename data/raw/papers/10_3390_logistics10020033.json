@@ -1,0 +1,1498 @@
+{
+ "doi": "10.3390/logistics10020033",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "Automatic Inventory of Wiring Harness Components Using UHF RFID Technology",
+  "abstract": "Background: Integrating Radio Frequency Identification (RFID) technology into storage areas within the wiring harness manufacturing industry enables real-time component traceability and supports the implementation of fully automated inventory processes. While RFID systems provide continuous data regarding component type, quantity, and location, periodic inventory validation is still required to verify and correct records in the warehouse management system. Methods: This study examines the feasibility of passive ultra-high-frequency (UHF) RFID technology for automatic inventory management in a components warehouse. It also reviews relevant scientific literature on autonomous RFID signal measurement and Synthetic Aperture Radar (SAR)-based localization methods, which are subsequently adapted for inventory applications. An experimental setup is developed to characterize the reading field, hysteresis effects, and the influence of distance and tag orientation on detection performance. Results: The findings indicate that RFID-based automatic inventory is achievable with high accuracy and stability, especially when tag trajectories correspond to areas of high detection probability and antenna polarization is optimally configured. Conclusions: The proposed RFID-based system can be implemented with minimal hardware changes and low investment, thereby improving stock accuracy, traceability, and operational efficiency in automotive component logistics.",
+  "abstract_source": "OpenAlex",
+  "authors": "Iorga, I; Popa, CL; Popescu, CA; Chiscop, F; Dobrescu, TG; Cotet, CE",
+  "year": "2026",
+  "journal": "Logistics",
+  "doi": "10.3390/logistics10020033",
+  "issn": "",
+  "eissn": "23056290",
+  "doc_type": "Article",
+  "keywords": "RFID UHF; automatic inventory; wiring harness logistics; SAR-based localization; hysteresis analysis; industrial automation; warehouse management",
+  "source_id": "2-s2.0-105031388439"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7127124131",
+  "doi": "https://doi.org/10.3390/logistics10020033",
+  "title": "Automatic Inventory of Wiring Harness Components Using UHF RFID Technology",
+  "display_name": "Automatic Inventory of Wiring Harness Components Using UHF RFID Technology",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-02-02",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7127124131",
+   "doi": "https://doi.org/10.3390/logistics10020033"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3390/logistics10020033",
+   "doi": "https://doi.org/10.3390/logistics10020033",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/logistics10020033",
+   "pdf_url": "https://www.mdpi.com/2305-6290/10/2/33/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210191619",
+    "display_name": "Logistics",
+    "issn_l": "2305-6290",
+    "issn": [
+     "2305-6290"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Logistics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7127124131"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2305-6290/10/2/33/pdf",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5114315424",
+     "display_name": "Ioana Iorga",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Ioana Iorga",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5091762277",
+     "display_name": "Cicerone Laurențiu Popa",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4939-6750",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4939-6750"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Cicerone Laurentiu Popa",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4939-6750",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029559491",
+     "display_name": "Constantin-Adrian Popescu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4789-3929",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4789-3929"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Constantin-Adrian Popescu",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5037455379",
+     "display_name": "Florina Chiscop",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-1698-242X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-1698-242X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Florina Chiscop",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0001-1698-242X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5069307237",
+     "display_name": "Tiberiu Gabriel Dobrescu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7545-0482",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7545-0482"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Tiberiu Gabriel Dobrescu",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7545-0482",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5008808886",
+     "display_name": "Costel Emil Coteț",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8719-2743",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8719-2743"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61641377",
+      "display_name": "Universitatea Națională de Știință și Tehnologie Politehnica București",
+      "ror": "https://ror.org/0558j5q12",
+      "country_code": "RO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ],
+    "countries": [
+     "RO"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Costel Emil Cotet",
+    "raw_affiliation_strings": [
+     "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8719-2743",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Robots and Production System Department, National University of Science and Technology POLITEHNICA Bucharest, Splaiul Independenței 313, 060041 Bucharest, Romania",
+      "institution_ids": [
+       "https://openalex.org/I61641377"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5091762277"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I61641377"
+  ],
+  "apc_list": {
+   "value": 1400,
+   "currency": "CHF",
+   "value_usd": 1689
+  },
+  "apc_paid": {
+   "value": 1400,
+   "currency": "CHF",
+   "value_usd": 1689
+  },
+  "fwci": 1.3965,
+  "has_fulltext": true,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.78531574,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 90,
+   "max": 95
+  },
+  "biblio": {
+   "volume": "10",
+   "issue": "2",
+   "first_page": "33",
+   "last_page": "33"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10986",
+   "display_name": "RFID technology advancements",
+   "score": 1.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10986",
+    "display_name": "RFID technology advancements",
+    "score": 1.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1705",
+     "display_name": "Computer Networks and Communications"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10326",
+    "display_name": "Indoor and Outdoor Localization Technologies",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/uhf-rfid",
+    "display_name": "UHF RFID",
+    "score": 0.9290000200271606
+   },
+   {
+    "id": "https://openalex.org/keywords/warehouse-management",
+    "display_name": "warehouse management",
+    "score": 0.7310000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/component-traceability",
+    "display_name": "component traceability",
+    "score": 0.8220000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/antenna-polarization",
+    "display_name": "antenna polarization",
+    "score": 0.6940000057220459
+   },
+   {
+    "id": "https://openalex.org/keywords/tag-orientation",
+    "display_name": "tag orientation",
+    "score": 0.5929999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/hysteresis",
+    "display_name": "hysteresis",
+    "score": 0.781000018119812
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-validation",
+    "display_name": "inventory validation",
+    "score": 0.46299999952316284
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C96122199",
+    "wikidata": "https://www.wikidata.org/wiki/Q628096",
+    "display_name": "Ultra high frequency",
+    "level": 2,
+    "score": 0.7556999921798706
+   },
+   {
+    "id": "https://openalex.org/C153876917",
+    "wikidata": "https://www.wikidata.org/wiki/Q899704",
+    "display_name": "Traceability",
+    "level": 2,
+    "score": 0.6417999863624573
+   },
+   {
+    "id": "https://openalex.org/C204222849",
+    "wikidata": "https://www.wikidata.org/wiki/Q104954",
+    "display_name": "Radio-frequency identification",
+    "level": 2,
+    "score": 0.6064000129699707
+   },
+   {
+    "id": "https://openalex.org/C168167062",
+    "wikidata": "https://www.wikidata.org/wiki/Q1117970",
+    "display_name": "Component (thermodynamics)",
+    "level": 2,
+    "score": 0.5701000094413757
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5561000108718872
+   },
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.5074999928474426
+   },
+   {
+    "id": "https://openalex.org/C526921623",
+    "wikidata": "https://www.wikidata.org/wiki/Q190117",
+    "display_name": "Automotive industry",
+    "level": 2,
+    "score": 0.46790000796318054
+   },
+   {
+    "id": "https://openalex.org/C79403827",
+    "wikidata": "https://www.wikidata.org/wiki/Q3988",
+    "display_name": "Real-time computing",
+    "level": 1,
+    "score": 0.3871999979019165
+   },
+   {
+    "id": "https://openalex.org/C180761244",
+    "wikidata": "https://www.wikidata.org/wiki/Q354262",
+    "display_name": "Cable harness",
+    "level": 3,
+    "score": 0.37689998745918274
+   },
+   {
+    "id": "https://openalex.org/C9390403",
+    "wikidata": "https://www.wikidata.org/wiki/Q3966",
+    "display_name": "Computer hardware",
+    "level": 1,
+    "score": 0.36410000920295715
+   },
+   {
+    "id": "https://openalex.org/C115901376",
+    "wikidata": "https://www.wikidata.org/wiki/Q184199",
+    "display_name": "Automation",
+    "level": 2,
+    "score": 0.35910001397132874
+   },
+   {
+    "id": "https://openalex.org/C105339364",
+    "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+    "display_name": "Software deployment",
+    "level": 2,
+    "score": 0.3582000136375427
+   },
+   {
+    "id": "https://openalex.org/C80156102",
+    "wikidata": "https://www.wikidata.org/wiki/Q788036",
+    "display_name": "Resolver",
+    "level": 3,
+    "score": 0.34060001373291016
+   },
+   {
+    "id": "https://openalex.org/C81060104",
+    "wikidata": "https://www.wikidata.org/wiki/Q11653",
+    "display_name": "Electronic component",
+    "level": 2,
+    "score": 0.3391000032424927
+   },
+   {
+    "id": "https://openalex.org/C554190296",
+    "wikidata": "https://www.wikidata.org/wiki/Q47528",
+    "display_name": "Radar",
+    "level": 2,
+    "score": 0.33000001311302185
+   },
+   {
+    "id": "https://openalex.org/C149635348",
+    "wikidata": "https://www.wikidata.org/wiki/Q193040",
+    "display_name": "Embedded system",
+    "level": 1,
+    "score": 0.32989999651908875
+   },
+   {
+    "id": "https://openalex.org/C116834253",
+    "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+    "display_name": "Identification (biology)",
+    "level": 2,
+    "score": 0.3264999985694885
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.303600013256073
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2953000068664551
+   },
+   {
+    "id": "https://openalex.org/C87360688",
+    "wikidata": "https://www.wikidata.org/wiki/Q740686",
+    "display_name": "Synthetic aperture radar",
+    "level": 2,
+    "score": 0.2736000120639801
+   },
+   {
+    "id": "https://openalex.org/C146997752",
+    "wikidata": "https://www.wikidata.org/wiki/Q787197",
+    "display_name": "Automatic Identification System",
+    "level": 2,
+    "score": 0.2689000070095062
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.25870001316070557
+   },
+   {
+    "id": "https://openalex.org/C555944384",
+    "wikidata": "https://www.wikidata.org/wiki/Q249",
+    "display_name": "Wireless",
+    "level": 2,
+    "score": 0.2572000026702881
+   },
+   {
+    "id": "https://openalex.org/C24326235",
+    "wikidata": "https://www.wikidata.org/wiki/Q126095",
+    "display_name": "Electronic engineering",
+    "level": 1,
+    "score": 0.25540000200271606
+   },
+   {
+    "id": "https://openalex.org/C58754882",
+    "wikidata": "https://www.wikidata.org/wiki/Q1502887",
+    "display_name": "Geodetic datum",
+    "level": 2,
+    "score": 0.2549000084400177
+   },
+   {
+    "id": "https://openalex.org/C201995342",
+    "wikidata": "https://www.wikidata.org/wiki/Q682496",
+    "display_name": "Systems engineering",
+    "level": 1,
+    "score": 0.250900000333786
+   }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.3390/logistics10020033",
+    "doi": "https://doi.org/10.3390/logistics10020033",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/logistics10020033",
+    "pdf_url": "https://www.mdpi.com/2305-6290/10/2/33/pdf",
+    "source": {
+     "id": "https://openalex.org/S4210191619",
+     "display_name": "Logistics",
+     "issn_l": "2305-6290",
+     "issn": [
+      "2305-6290"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Logistics",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:2f8cddfb37224f8ea652e071a63b6593",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/2f8cddfb37224f8ea652e071a63b6593",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Logistics, Vol 10, Iss 2, p 33 (2026)",
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3390/logistics10020033",
+   "doi": "https://doi.org/10.3390/logistics10020033",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/logistics10020033",
+   "pdf_url": "https://www.mdpi.com/2305-6290/10/2/33/pdf",
+   "source": {
+    "id": "https://openalex.org/S4210191619",
+    "display_name": "Logistics",
+    "issn_l": "2305-6290",
+    "issn": [
+     "2305-6290"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Logistics",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W7127124131.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W7127124131.grobid-xml"
+  },
+  "referenced_works_count": 20,
+  "referenced_works": [
+   "https://openalex.org/W2773661721",
+   "https://openalex.org/W2895508213",
+   "https://openalex.org/W2950630171",
+   "https://openalex.org/W3039775635",
+   "https://openalex.org/W3049248059",
+   "https://openalex.org/W3095578429",
+   "https://openalex.org/W3112014845",
+   "https://openalex.org/W3132318667",
+   "https://openalex.org/W3204220570",
+   "https://openalex.org/W4221078941",
+   "https://openalex.org/W4242013970",
+   "https://openalex.org/W4288058082",
+   "https://openalex.org/W4292767433",
+   "https://openalex.org/W4306643347",
+   "https://openalex.org/W4317727226",
+   "https://openalex.org/W4360616224",
+   "https://openalex.org/W4387473804",
+   "https://openalex.org/W4392553987",
+   "https://openalex.org/W4400418812",
+   "https://openalex.org/W4406331689"
+  ],
+  "related_works": [
+   "https://openalex.org/W4281398298",
+   "https://openalex.org/W2783849586",
+   "https://openalex.org/W4413946169",
+   "https://openalex.org/W4312820183",
+   "https://openalex.org/W1420948121",
+   "https://openalex.org/W2281760227",
+   "https://openalex.org/W7162243798",
+   "https://openalex.org/W2531789209",
+   "https://openalex.org/W2673135913",
+   "https://openalex.org/W4417279475"
+  ],
+  "abstract_inverted_index": {
+   "Background:": [
+    0
+   ],
+   "Integrating": [
+    1
+   ],
+   "Radio": [
+    2
+   ],
+   "Frequency": [
+    3
+   ],
+   "Identification": [
+    4
+   ],
+   "(RFID)": [
+    5
+   ],
+   "technology": [
+    6,
+    68
+   ],
+   "into": [
+    7
+   ],
+   "storage": [
+    8
+   ],
+   "areas": [
+    9,
+    146
+   ],
+   "within": [
+    10
+   ],
+   "the": [
+    11,
+    22,
+    53,
+    61,
+    109,
+    115
+   ],
+   "wiring": [
+    12
+   ],
+   "harness": [
+    13
+   ],
+   "manufacturing": [
+    14
+   ],
+   "industry": [
+    15
+   ],
+   "enables": [
+    16
+   ],
+   "real-time": [
+    17
+   ],
+   "component": [
+    18,
+    36,
+    182
+   ],
+   "traceability": [
+    19
+   ],
+   "and": [
+    20,
+    39,
+    49,
+    88,
+    114,
+    119,
+    138,
+    151,
+    169,
+    177
+   ],
+   "supports": [
+    21
+   ],
+   "implementation": [
+    23
+   ],
+   "of": [
+    24,
+    63,
+    117,
+    147
+   ],
+   "fully": [
+    25
+   ],
+   "automated": [
+    26
+   ],
+   "inventory": [
+    27,
+    42,
+    71,
+    100,
+    132
+   ],
+   "processes.": [
+    28
+   ],
+   "While": [
+    29
+   ],
+   "RFID": [
+    30,
+    67,
+    85
+   ],
+   "systems": [
+    31
+   ],
+   "provide": [
+    32
+   ],
+   "continuous": [
+    33
+   ],
+   "data": [
+    34
+   ],
+   "regarding": [
+    35
+   ],
+   "type,": [
+    37
+   ],
+   "quantity,": [
+    38
+   ],
+   "location,": [
+    40
+   ],
+   "periodic": [
+    41
+   ],
+   "validation": [
+    43
+   ],
+   "is": [
+    44,
+    105,
+    133,
+    154
+   ],
+   "still": [
+    45
+   ],
+   "required": [
+    46
+   ],
+   "to": [
+    47,
+    107,
+    145
+   ],
+   "verify": [
+    48
+   ],
+   "correct": [
+    50
+   ],
+   "records": [
+    51
+   ],
+   "in": [
+    52,
+    73,
+    180
+   ],
+   "warehouse": [
+    54
+   ],
+   "management": [
+    55,
+    72
+   ],
+   "system.": [
+    56
+   ],
+   "Methods:": [
+    57
+   ],
+   "This": [
+    58
+   ],
+   "study": [
+    59
+   ],
+   "examines": [
+    60
+   ],
+   "feasibility": [
+    62
+   ],
+   "passive": [
+    64
+   ],
+   "ultra-high-frequency": [
+    65
+   ],
+   "(UHF)": [
+    66
+   ],
+   "for": [
+    69,
+    99
+   ],
+   "automatic": [
+    70,
+    131
+   ],
+   "a": [
+    74
+   ],
+   "components": [
+    75
+   ],
+   "warehouse.": [
+    76
+   ],
+   "It": [
+    77
+   ],
+   "also": [
+    78
+   ],
+   "reviews": [
+    79
+   ],
+   "relevant": [
+    80
+   ],
+   "scientific": [
+    81
+   ],
+   "literature": [
+    82
+   ],
+   "on": [
+    83,
+    122
+   ],
+   "autonomous": [
+    84
+   ],
+   "signal": [
+    86
+   ],
+   "measurement": [
+    87
+   ],
+   "Synthetic": [
+    89
+   ],
+   "Aperture": [
+    90
+   ],
+   "Radar": [
+    91
+   ],
+   "(SAR)-based": [
+    92
+   ],
+   "localization": [
+    93
+   ],
+   "methods,": [
+    94
+   ],
+   "which": [
+    95
+   ],
+   "are": [
+    96
+   ],
+   "subsequently": [
+    97
+   ],
+   "adapted": [
+    98
+   ],
+   "applications.": [
+    101
+   ],
+   "An": [
+    102
+   ],
+   "experimental": [
+    103
+   ],
+   "setup": [
+    104
+   ],
+   "developed": [
+    106
+   ],
+   "characterize": [
+    108
+   ],
+   "reading": [
+    110
+   ],
+   "field,": [
+    111
+   ],
+   "hysteresis": [
+    112
+   ],
+   "effects,": [
+    113
+   ],
+   "influence": [
+    116
+   ],
+   "distance": [
+    118
+   ],
+   "tag": [
+    120,
+    142
+   ],
+   "orientation": [
+    121
+   ],
+   "detection": [
+    123,
+    149
+   ],
+   "performance.": [
+    124
+   ],
+   "Results:": [
+    125
+   ],
+   "The": [
+    126,
+    158
+   ],
+   "findings": [
+    127
+   ],
+   "indicate": [
+    128
+   ],
+   "that": [
+    129
+   ],
+   "RFID-based": [
+    130,
+    160
+   ],
+   "achievable": [
+    134
+   ],
+   "with": [
+    135,
+    165
+   ],
+   "high": [
+    136,
+    148
+   ],
+   "accuracy": [
+    137
+   ],
+   "stability,": [
+    139
+   ],
+   "especially": [
+    140
+   ],
+   "when": [
+    141
+   ],
+   "trajectories": [
+    143
+   ],
+   "correspond": [
+    144
+   ],
+   "probability": [
+    150
+   ],
+   "antenna": [
+    152
+   ],
+   "polarization": [
+    153
+   ],
+   "optimally": [
+    155
+   ],
+   "configured.": [
+    156
+   ],
+   "Conclusions:": [
+    157
+   ],
+   "proposed": [
+    159
+   ],
+   "system": [
+    161
+   ],
+   "can": [
+    162
+   ],
+   "be": [
+    163
+   ],
+   "implemented": [
+    164
+   ],
+   "minimal": [
+    166
+   ],
+   "hardware": [
+    167
+   ],
+   "changes": [
+    168
+   ],
+   "low": [
+    170
+   ],
+   "investment,": [
+    171
+   ],
+   "thereby": [
+    172
+   ],
+   "improving": [
+    173
+   ],
+   "stock": [
+    174
+   ],
+   "accuracy,": [
+    175
+   ],
+   "traceability,": [
+    176
+   ],
+   "operational": [
+    178
+   ],
+   "efficiency": [
+    179
+   ],
+   "automotive": [
+    181
+   ],
+   "logistics.": [
+    183
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7127124131",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2026-02-03T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:49+07:00"
+}

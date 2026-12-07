@@ -1,0 +1,1240 @@
+{
+ "doi": "10.1080/23311975.2023.2298535",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An assessment of the effect of inventory control systems on organisational performance in the mining sector in Zimbabwe",
+  "abstract": "This paper aims to assess the effect of inventory control systems on performance of mining firms in Zimbabwe. A systematic literature review was used to review current and relevant scholarly work. The paper used a quantitative survey approach where a survey questionnaire was utilized to collect quantitative primary data from 203 respondents in mining companies. IBM SPSS AMOS version 22 statistical tool was used to conduct Structural Equation Modelling and Confirmatory Factor Analysis. SEM was used to test the formulated hypotheses and CFA was used to determine convergent and discriminant validities of measurement models. The results of this research reveal a positive direct and positive indirect effect of inventory control systems on performance of mining firms in Zimbabwe. Therefore, the research concludes that inventory control systems are used to optimize inventory levels to avoid high inventory ordering and holding costs and stockouts of raw materials and spare parts in mining firms. Thus, mining firms are recommended to use inventory control systems mentioned in this paper to optimize inventories of raw materials and spare parts to improve their performances. This paper also suggests the implementation of modern computerised inventory control systems for effective inventory control in mining firms in Zimbabwe.",
+  "abstract_source": "OpenAlex",
+  "authors": "Mawonde D.",
+  "year": "2024",
+  "journal": "Cogent Business and Management",
+  "doi": "10.1080/23311975.2023.2298535",
+  "issn": "",
+  "eissn": "23311975",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85183010565"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4391225009",
+  "doi": "https://doi.org/10.1080/23311975.2023.2298535",
+  "title": "An assessment of the effect of inventory control systems on organisational performance in the mining sector in Zimbabwe",
+  "display_name": "An assessment of the effect of inventory control systems on organisational performance in the mining sector in Zimbabwe",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-01-25",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4391225009",
+   "doi": "https://doi.org/10.1080/23311975.2023.2298535"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1080/23311975.2023.2298535",
+   "doi": "https://doi.org/10.1080/23311975.2023.2298535",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/23311975.2023.2298535",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2023.2298535?download=true",
+   "source": {
+    "id": "https://openalex.org/S2738076829",
+    "display_name": "Cogent Business & Management",
+    "issn_l": "2331-1975",
+    "issn": [
+     "2331-1975"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-c",
+     "cwts-core",
+     "doaj",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311767",
+    "host_organization_name": "Cogent OA",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311767",
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Cogent OA",
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Cogent Business &amp; Management",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4391225009"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2023.2298535?download=true",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5028821269",
+     "display_name": "Dumisani Mawonde",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6465-632X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6465-632X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111908491",
+      "display_name": "Women's University in Africa",
+      "ror": "https://ror.org/05hdq6q33",
+      "country_code": "ZW",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111908491"
+      ]
+     }
+    ],
+    "countries": [
+     "ZW"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dumisani Mawonde",
+    "raw_affiliation_strings": [
+     "Faculty of Management and Entrepreneurial Sciences, Department of Business and Management, Women’s University in Africa, Harare, Zimbabwe"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6465-632X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Management and Entrepreneurial Sciences, Department of Business and Management, Women’s University in Africa, Harare, Zimbabwe",
+      "institution_ids": [
+       "https://openalex.org/I111908491"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5019004792",
+     "display_name": "Josphat Nyoni",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111908491",
+      "display_name": "Women's University in Africa",
+      "ror": "https://ror.org/05hdq6q33",
+      "country_code": "ZW",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111908491"
+      ]
+     }
+    ],
+    "countries": [
+     "ZW"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Josphat Nyoni",
+    "raw_affiliation_strings": [
+     "Faculty of Management and Entrepreneurial Sciences, Department of Business and Management, Women’s University in Africa, Harare, Zimbabwe"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Management and Entrepreneurial Sciences, Department of Business and Management, Women’s University in Africa, Harare, Zimbabwe",
+      "institution_ids": [
+       "https://openalex.org/I111908491"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093787859",
+     "display_name": "Percy Mabwe",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I72341686",
+      "display_name": "Midlands State University",
+      "ror": "https://ror.org/02gv1gw80",
+      "country_code": "ZW",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I72341686"
+      ]
+     }
+    ],
+    "countries": [
+     "ZW"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Percy Mabwe",
+    "raw_affiliation_strings": [
+     "Faculty of Business Sciences, Department of Supply Chain, Insurance and Risk Sciences, Midlands State University, Gweru, Zimbabwe",
+     "Gweru, Zimbabwe"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Business Sciences, Department of Supply Chain, Insurance and Risk Sciences, Midlands State University, Gweru, Zimbabwe",
+      "institution_ids": [
+       "https://openalex.org/I72341686"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Gweru, Zimbabwe",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5093787860",
+     "display_name": "Lillian Kamvumbi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I215330179",
+      "display_name": "Lupane State University",
+      "ror": "https://ror.org/05fzhrv79",
+      "country_code": "ZW",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I215330179"
+      ]
+     }
+    ],
+    "countries": [
+     "ZW"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lillian Kamvumbi",
+    "raw_affiliation_strings": [
+     "Department of Commerce and Business Management, Lupane State University, Bulawayo, Zimbabwe",
+     "Bulawayo, Zimbabwe"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Commerce and Business Management, Lupane State University, Bulawayo, Zimbabwe",
+      "institution_ids": [
+       "https://openalex.org/I215330179"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Bulawayo, Zimbabwe",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5028821269"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I111908491"
+  ],
+  "apc_list": {
+   "value": 950,
+   "currency": "GBP",
+   "value_usd": 1165
+  },
+  "apc_paid": {
+   "value": 950,
+   "currency": "GBP",
+   "value_usd": 1165
+  },
+  "fwci": 1.8911,
+  "has_fulltext": true,
+  "cited_by_count": 11,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.85114398,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 89,
+   "max": 90
+  },
+  "biblio": {
+   "volume": "11",
+   "issue": "1",
+   "first_page": "2298535",
+   "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9761000275611877,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9761000275611877,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14121",
+    "display_name": "Business Logistics and Inventory Control",
+    "score": 0.010099999606609344,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10164",
+    "display_name": "Quality and Supply Management",
+    "score": 0.008100000210106373,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/inventory-management-system",
+    "display_name": "inventory management system",
+    "score": 1.0
+   },
+   {
+    "id": "https://openalex.org/keywords/organizational-performance",
+    "display_name": "organizational performance",
+    "score": 0.9900000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/mining-companies",
+    "display_name": "mining companies",
+    "score": 0.8669999837875366
+   },
+   {
+    "id": "https://openalex.org/keywords/raw-material-inventory",
+    "display_name": "raw material inventory",
+    "score": 0.7699999809265137
+   },
+   {
+    "id": "https://openalex.org/keywords/spare-parts",
+    "display_name": "spare parts",
+    "score": 0.6859999895095825
+   },
+   {
+    "id": "https://openalex.org/keywords/holding-cost",
+    "display_name": "holding cost",
+    "score": 0.7289999723434448
+   },
+   {
+    "id": "https://openalex.org/keywords/stockouts",
+    "display_name": "stockouts",
+    "score": 0.8130000233650208
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2775924081",
+    "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+    "display_name": "Control (management)",
+    "level": 2,
+    "score": 0.5863125920295715
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.5286410450935364
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.4448520839214325
+   },
+   {
+    "id": "https://openalex.org/C40700",
+    "wikidata": "https://www.wikidata.org/wiki/Q1411783",
+    "display_name": "Industrial organization",
+    "level": 1,
+    "score": 0.4353080987930298
+   },
+   {
+    "id": "https://openalex.org/C195094911",
+    "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+    "display_name": "Process management",
+    "level": 1,
+    "score": 0.4255504608154297
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.42482465505599976
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.3087822496891022
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.23241034150123596
+   },
+   {
+    "id": "https://openalex.org/C187736073",
+    "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+    "display_name": "Management",
+    "level": 1,
+    "score": 0.16338273882865906
+   }
+  ],
+  "mesh": [],
+  "locations_count": 5,
+  "locations": [
+   {
+    "id": "doi:10.1080/23311975.2023.2298535",
+    "doi": "https://doi.org/10.1080/23311975.2023.2298535",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1080/23311975.2023.2298535",
+    "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2023.2298535?download=true",
+    "source": {
+     "id": "https://openalex.org/S2738076829",
+     "display_name": "Cogent Business & Management",
+     "issn_l": "2331-1975",
+     "issn": [
+      "2331-1975"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-c",
+      "cwts-core",
+      "doaj",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311767",
+     "host_organization_name": "Cogent OA",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311767",
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Cogent OA",
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Cogent Business &amp; Management",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:econstor.eu:10419/325971",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hdl.handle.net/10419/325971",
+    "pdf_url": "https://www.econstor.eu/bitstream/10419/325971/1/10.1080_23311975.2023.2298535.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306401696",
+     "display_name": "Econstor (Econstor)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "doc-type:article"
+   },
+   {
+    "id": "pmh:oai:RePEc:taf:oabmxx:v:11:y:2024:i:1:p:2298535",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://hdl.handle.net/10.1080/23311975.2023.2298535",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:c40188e2f59d40ddb11a22795aed624f",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/c40188e2f59d40ddb11a22795aed624f",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Cogent Business & Management, Vol 11, Iss 1 (2024)",
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:dspacecris-nc1.mandela.ac.za:10948/2047575",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://hdl.handle.net/10948/2047575",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407089438",
+     "display_name": "Nelson Mandela University Research Repository",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Journal Article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1080/23311975.2023.2298535",
+   "doi": "https://doi.org/10.1080/23311975.2023.2298535",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/23311975.2023.2298535",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23311975.2023.2298535?download=true",
+   "source": {
+    "id": "https://openalex.org/S2738076829",
+    "display_name": "Cogent Business & Management",
+    "issn_l": "2331-1975",
+    "issn": [
+     "2331-1975"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-c",
+     "cwts-core",
+     "doaj",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311767",
+    "host_organization_name": "Cogent OA",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311767",
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Cogent OA",
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Cogent Business &amp; Management",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 0.651199996471405,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [
+   {
+    "id": "https://openalex.org/study-designs/observational-study",
+    "display_name": "Observational Study"
+   }
+  ],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320317841",
+    "display_name": "Bindura University of Science Education",
+    "ror": "https://ror.org/042zvmz29"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": true,
+   "pdf": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4391225009.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4391225009.grobid-xml"
+  },
+  "referenced_works_count": 42,
+  "referenced_works": [
+   "https://openalex.org/W265695573",
+   "https://openalex.org/W965426612",
+   "https://openalex.org/W1527311855",
+   "https://openalex.org/W2007063968",
+   "https://openalex.org/W2049293002",
+   "https://openalex.org/W2054491534",
+   "https://openalex.org/W2085179141",
+   "https://openalex.org/W2118515278",
+   "https://openalex.org/W2144719505",
+   "https://openalex.org/W2510535838",
+   "https://openalex.org/W2538190682",
+   "https://openalex.org/W2605345523",
+   "https://openalex.org/W2790228549",
+   "https://openalex.org/W2791965041",
+   "https://openalex.org/W2803867048",
+   "https://openalex.org/W2884642275",
+   "https://openalex.org/W2950507166",
+   "https://openalex.org/W2976658975",
+   "https://openalex.org/W2983315232",
+   "https://openalex.org/W2990405914",
+   "https://openalex.org/W2995576379",
+   "https://openalex.org/W2995828536",
+   "https://openalex.org/W3025799032",
+   "https://openalex.org/W3035431288",
+   "https://openalex.org/W3044725450",
+   "https://openalex.org/W3045412101",
+   "https://openalex.org/W3112523124",
+   "https://openalex.org/W3115802448",
+   "https://openalex.org/W3133395039",
+   "https://openalex.org/W3199398592",
+   "https://openalex.org/W3207102210",
+   "https://openalex.org/W4200526391",
+   "https://openalex.org/W4205876885",
+   "https://openalex.org/W4223530461",
+   "https://openalex.org/W4285122903",
+   "https://openalex.org/W4299959099",
+   "https://openalex.org/W4322490297",
+   "https://openalex.org/W4327521873",
+   "https://openalex.org/W4365813373",
+   "https://openalex.org/W4376640144",
+   "https://openalex.org/W4378072347",
+   "https://openalex.org/W6990547615"
+  ],
+  "related_works": [
+   "https://openalex.org/W4210820986",
+   "https://openalex.org/W7083803409",
+   "https://openalex.org/W3173573915",
+   "https://openalex.org/W7090688543",
+   "https://openalex.org/W2618332342",
+   "https://openalex.org/W2023513187",
+   "https://openalex.org/W3016199034",
+   "https://openalex.org/W2085179141",
+   "https://openalex.org/W4226451286",
+   "https://openalex.org/W7000175140"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    178
+   ],
+   "paper": [
+    1,
+    32,
+    164,
+    179
+   ],
+   "aims": [
+    2
+   ],
+   "to": [
+    3,
+    24,
+    44,
+    64,
+    76,
+    85,
+    128,
+    132,
+    156,
+    165,
+    174
+   ],
+   "assess": [
+    4
+   ],
+   "the": [
+    5,
+    78,
+    119,
+    182
+   ],
+   "effect": [
+    6,
+    106
+   ],
+   "of": [
+    7,
+    13,
+    91,
+    96,
+    107,
+    113,
+    142,
+    168,
+    184
+   ],
+   "inventory": [
+    8,
+    108,
+    123,
+    130,
+    135,
+    158,
+    187,
+    192
+   ],
+   "control": [
+    9,
+    109,
+    124,
+    159,
+    188,
+    193
+   ],
+   "systems": [
+    10,
+    110,
+    125,
+    160,
+    189
+   ],
+   "on": [
+    11,
+    111
+   ],
+   "performance": [
+    12,
+    112
+   ],
+   "mining": [
+    14,
+    53,
+    114,
+    149,
+    152,
+    195
+   ],
+   "firms": [
+    15,
+    115,
+    153,
+    196
+   ],
+   "in": [
+    16,
+    52,
+    116,
+    148,
+    162,
+    194,
+    197
+   ],
+   "Zimbabwe.": [
+    17,
+    117,
+    198
+   ],
+   "A": [
+    18
+   ],
+   "systematic": [
+    19
+   ],
+   "literature": [
+    20
+   ],
+   "review": [
+    21,
+    25
+   ],
+   "was": [
+    22,
+    42,
+    62,
+    74,
+    83
+   ],
+   "used": [
+    23,
+    33,
+    63,
+    75,
+    84,
+    127
+   ],
+   "current": [
+    26
+   ],
+   "and": [
+    27,
+    69,
+    81,
+    88,
+    103,
+    137,
+    140,
+    145,
+    171
+   ],
+   "relevant": [
+    28
+   ],
+   "scholarly": [
+    29
+   ],
+   "work.": [
+    30
+   ],
+   "The": [
+    31,
+    94
+   ],
+   "a": [
+    34,
+    39,
+    100
+   ],
+   "quantitative": [
+    35,
+    46
+   ],
+   "survey": [
+    36,
+    40
+   ],
+   "approach": [
+    37
+   ],
+   "where": [
+    38
+   ],
+   "questionnaire": [
+    41
+   ],
+   "utilized": [
+    43
+   ],
+   "collect": [
+    45
+   ],
+   "primary": [
+    47
+   ],
+   "data": [
+    48
+   ],
+   "from": [
+    49
+   ],
+   "203": [
+    50
+   ],
+   "respondents": [
+    51
+   ],
+   "companies.": [
+    54
+   ],
+   "IBM": [
+    55
+   ],
+   "SPSS": [
+    56
+   ],
+   "AMOS": [
+    57
+   ],
+   "version": [
+    58
+   ],
+   "22": [
+    59
+   ],
+   "statistical": [
+    60
+   ],
+   "tool": [
+    61
+   ],
+   "conduct": [
+    65
+   ],
+   "Structural": [
+    66
+   ],
+   "Equation": [
+    67
+   ],
+   "Modelling": [
+    68
+   ],
+   "Confirmatory": [
+    70
+   ],
+   "Factor": [
+    71
+   ],
+   "Analysis.": [
+    72
+   ],
+   "SEM": [
+    73
+   ],
+   "test": [
+    77
+   ],
+   "formulated": [
+    79
+   ],
+   "hypotheses": [
+    80
+   ],
+   "CFA": [
+    82
+   ],
+   "determine": [
+    86
+   ],
+   "convergent": [
+    87
+   ],
+   "discriminant": [
+    89
+   ],
+   "validities": [
+    90
+   ],
+   "measurement": [
+    92
+   ],
+   "models.": [
+    93
+   ],
+   "results": [
+    95
+   ],
+   "this": [
+    97,
+    163
+   ],
+   "research": [
+    98,
+    120
+   ],
+   "reveal": [
+    99
+   ],
+   "positive": [
+    101,
+    104
+   ],
+   "direct": [
+    102
+   ],
+   "indirect": [
+    105
+   ],
+   "Therefore,": [
+    118
+   ],
+   "concludes": [
+    121
+   ],
+   "that": [
+    122
+   ],
+   "are": [
+    126,
+    154
+   ],
+   "optimize": [
+    129,
+    166
+   ],
+   "levels": [
+    131
+   ],
+   "avoid": [
+    133
+   ],
+   "high": [
+    134
+   ],
+   "ordering": [
+    136
+   ],
+   "holding": [
+    138
+   ],
+   "costs": [
+    139
+   ],
+   "stockouts": [
+    141
+   ],
+   "raw": [
+    143,
+    169
+   ],
+   "materials": [
+    144,
+    170
+   ],
+   "spare": [
+    146,
+    172
+   ],
+   "parts": [
+    147,
+    173
+   ],
+   "firms.": [
+    150
+   ],
+   "Thus,": [
+    151
+   ],
+   "recommended": [
+    155
+   ],
+   "use": [
+    157
+   ],
+   "mentioned": [
+    161
+   ],
+   "inventories": [
+    167
+   ],
+   "improve": [
+    175
+   ],
+   "their": [
+    176
+   ],
+   "performances.": [
+    177
+   ],
+   "also": [
+    180
+   ],
+   "suggests": [
+    181
+   ],
+   "implementation": [
+    183
+   ],
+   "modern": [
+    185
+   ],
+   "computerised": [
+    186
+   ],
+   "for": [
+    190
+   ],
+   "effective": [
+    191
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4391225009",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 5
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2024-01-26T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:09+07:00"
+}

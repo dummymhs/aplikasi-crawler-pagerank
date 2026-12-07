@@ -1,0 +1,991 @@
+{
+ "doi": "10.1109/ccwc57344.2023.10099136",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Cable-Driven Parallel Robot for Warehouse Monitoring Tasks",
+  "abstract": "Present manufacturing processes demand innovative methods for inventory management. Unmanned aerial and ground vehicles (UAVs and UGVs) have been shown to be potential solutions as heightened mobility and wide areas of operation are provided. However, they struggle with battery life, physical restrictions, and highly trained operators. A feasible alternative is offered through cable driven parallel robots. They provide low inertia, high payload-to-weight ratios, and a large operation volume. In order to design any given CDPR system, the static behavior must be understood and is presented. This paper also integrates actuation, camera stabilization mechanisms, and computer vision into a singular CDPR system. Being modular and reconfigurable, this system may quickly and accurately scan storage racks within a warehouse.",
+  "abstract_source": "OpenAlex",
+  "authors": "Zargari A.",
+  "year": "2023",
+  "journal": "2023 IEEE 13th Annual Computing and Communication Workshop and Conference Ccwc 2023",
+  "doi": "10.1109/ccwc57344.2023.10099136",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85156257677"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4366259359",
+  "doi": "https://doi.org/10.1109/ccwc57344.2023.10099136",
+  "title": "Cable-Driven Parallel Robot for Warehouse Monitoring Tasks",
+  "display_name": "Cable-Driven Parallel Robot for Warehouse Monitoring Tasks",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-03-08",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4366259359",
+   "doi": "https://doi.org/10.1109/ccwc57344.2023.10099136"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/ccwc57344.2023.10099136",
+   "doi": "https://doi.org/10.1109/ccwc57344.2023.10099136",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/ccwc57344.2023.10099136",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4363608098",
+    "display_name": "IEEE Annual Computing and Communication Workshop and Conference (CCWC)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4366310796",
+    "display_name": "2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4366259359",
+   "https://openalex.org/W4366310796"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5043823264",
+     "display_name": "Armaun Zargari",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I133999245",
+      "display_name": "University of Nevada, Las Vegas",
+      "ror": "https://ror.org/0406gha72",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Armaun Zargari",
+    "raw_affiliation_strings": [
+     "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+     "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5023757967",
+     "display_name": "Zahir Abram Castrejon",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I133999245",
+      "display_name": "University of Nevada, Las Vegas",
+      "ror": "https://ror.org/0406gha72",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zahir Abram Castrejon",
+    "raw_affiliation_strings": [
+     "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+     "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102002376",
+     "display_name": "Dongbin Kim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5529-1496",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5529-1496"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I192545095",
+      "display_name": "United States Military Academy",
+      "ror": "https://ror.org/01jepya76",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1304082316",
+       "https://openalex.org/I1330347796",
+       "https://openalex.org/I192545095",
+       "https://openalex.org/I4210088792"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dongbin Kim",
+    "raw_affiliation_strings": [
+     "United States Military Academy,Department of Electrical Engineering and Computer Science,West Point,NY,USA",
+     "Department of Electrical Engineering and Computer Science, United States Military Academy, West Point, NY, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "United States Military Academy,Department of Electrical Engineering and Computer Science,West Point,NY,USA",
+      "institution_ids": [
+       "https://openalex.org/I192545095"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, United States Military Academy, West Point, NY, USA",
+      "institution_ids": [
+       "https://openalex.org/I192545095"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5110190609",
+     "display_name": "Paul Oh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I133999245",
+      "display_name": "University of Nevada, Las Vegas",
+      "ror": "https://ror.org/0406gha72",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Paul Y. Oh",
+    "raw_affiliation_strings": [
+     "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+     "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Nevada,Department of Mechanical Engineering,Las Vegas Las Vegas,NV,USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, University of Nevada, Las Vegas Las Vegas, NV, USA",
+      "institution_ids": [
+       "https://openalex.org/I133999245"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 2.5734,
+  "has_fulltext": false,
+  "cited_by_count": 11,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.93560566,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 86,
+   "max": 87
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1085",
+   "last_page": "1090"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10571",
+   "display_name": "Robotic Mechanisms and Dynamics",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2207",
+    "display_name": "Control and Systems Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10571",
+    "display_name": "Robotic Mechanisms and Dynamics",
+    "score": 0.9980000257492065,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2207",
+     "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10868",
+    "display_name": "Soft Robotics and Applications",
+    "score": 0.0006000000284984708,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2204",
+     "display_name": "Biomedical Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11687",
+    "display_name": "Teleoperation and Haptic Systems",
+    "score": 0.00039999998989515007,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2210",
+     "display_name": "Mechanical Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/cable-driven-parallel-robots",
+    "display_name": "cable-driven parallel robots",
+    "score": 0.9070000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/warehouse-monitoring",
+    "display_name": "warehouse monitoring",
+    "score": 0.8119999766349792
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.8650000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/static-analysis",
+    "display_name": "static analysis",
+    "score": 0.6150000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/actuation",
+    "display_name": "actuation",
+    "score": 0.5659999847412109
+   },
+   {
+    "id": "https://openalex.org/keywords/camera-stabilization",
+    "display_name": "camera stabilization",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/computer-vision",
+    "display_name": "computer vision",
+    "score": 0.9789999723434448
+   },
+   {
+    "id": "https://openalex.org/keywords/reconfigurable-robots",
+    "display_name": "reconfigurable robots",
+    "score": 0.6100000143051147
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C134066672",
+    "wikidata": "https://www.wikidata.org/wiki/Q1424639",
+    "display_name": "Payload (computing)",
+    "level": 3,
+    "score": 0.767728328704834
+   },
+   {
+    "id": "https://openalex.org/C101468663",
+    "wikidata": "https://www.wikidata.org/wiki/Q1620158",
+    "display_name": "Modular design",
+    "level": 2,
+    "score": 0.6477248668670654
+   },
+   {
+    "id": "https://openalex.org/C90509273",
+    "wikidata": "https://www.wikidata.org/wiki/Q11012",
+    "display_name": "Robot",
+    "level": 2,
+    "score": 0.6077407002449036
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6059491038322449
+   },
+   {
+    "id": "https://openalex.org/C138094506",
+    "wikidata": "https://www.wikidata.org/wiki/Q12065277",
+    "display_name": "Parallel manipulator",
+    "level": 3,
+    "score": 0.5759751796722412
+   },
+   {
+    "id": "https://openalex.org/C13662910",
+    "wikidata": "https://www.wikidata.org/wiki/Q193139",
+    "display_name": "Trajectory",
+    "level": 2,
+    "score": 0.4553067088127136
+   },
+   {
+    "id": "https://openalex.org/C110407247",
+    "wikidata": "https://www.wikidata.org/wiki/Q122508",
+    "display_name": "Inertia",
+    "level": 2,
+    "score": 0.42179298400878906
+   },
+   {
+    "id": "https://openalex.org/C133731056",
+    "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+    "display_name": "Control engineering",
+    "level": 1,
+    "score": 0.40856388211250305
+   },
+   {
+    "id": "https://openalex.org/C44154836",
+    "wikidata": "https://www.wikidata.org/wiki/Q45045",
+    "display_name": "Simulation",
+    "level": 1,
+    "score": 0.3883606791496277
+   },
+   {
+    "id": "https://openalex.org/C171146098",
+    "wikidata": "https://www.wikidata.org/wiki/Q124192",
+    "display_name": "Automotive engineering",
+    "level": 1,
+    "score": 0.36232954263687134
+   },
+   {
+    "id": "https://openalex.org/C149635348",
+    "wikidata": "https://www.wikidata.org/wiki/Q193040",
+    "display_name": "Embedded system",
+    "level": 1,
+    "score": 0.3360899090766907
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2592829465866089
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.17957913875579834
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.1303127408027649
+   },
+   {
+    "id": "https://openalex.org/C74650414",
+    "wikidata": "https://www.wikidata.org/wiki/Q11397",
+    "display_name": "Classical mechanics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C121332964",
+    "wikidata": "https://www.wikidata.org/wiki/Q413",
+    "display_name": "Physics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C31258907",
+    "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+    "display_name": "Computer network",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C158379750",
+    "wikidata": "https://www.wikidata.org/wiki/Q214111",
+    "display_name": "Network packet",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C1276947",
+    "wikidata": "https://www.wikidata.org/wiki/Q333",
+    "display_name": "Astronomy",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/ccwc57344.2023.10099136",
+    "doi": "https://doi.org/10.1109/ccwc57344.2023.10099136",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/ccwc57344.2023.10099136",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363608098",
+     "display_name": "IEEE Annual Computing and Communication Workshop and Conference (CCWC)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2023 IEEE 13th Annual Computing and Communication Workshop and Conference (CCWC)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.8970999717712402,
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 11,
+  "referenced_works": [
+   "https://openalex.org/W1566907971",
+   "https://openalex.org/W2045946639",
+   "https://openalex.org/W2115068461",
+   "https://openalex.org/W2117928505",
+   "https://openalex.org/W2588196223",
+   "https://openalex.org/W2737746707",
+   "https://openalex.org/W2773380522",
+   "https://openalex.org/W2888434277",
+   "https://openalex.org/W2909793404",
+   "https://openalex.org/W2976635190",
+   "https://openalex.org/W3217195026"
+  ],
+  "related_works": [
+   "https://openalex.org/W4379113265",
+   "https://openalex.org/W4402915419",
+   "https://openalex.org/W3012186947",
+   "https://openalex.org/W4408223457",
+   "https://openalex.org/W4401539007",
+   "https://openalex.org/W4285284892",
+   "https://openalex.org/W4417312316",
+   "https://openalex.org/W3167165316",
+   "https://openalex.org/W2909793404",
+   "https://openalex.org/W2973589506"
+  ],
+  "abstract_inverted_index": {
+   "Present": [
+    0
+   ],
+   "manufacturing": [
+    1
+   ],
+   "processes": [
+    2
+   ],
+   "demand": [
+    3
+   ],
+   "innovative": [
+    4
+   ],
+   "methods": [
+    5
+   ],
+   "for": [
+    6
+   ],
+   "inventory": [
+    7
+   ],
+   "management.": [
+    8
+   ],
+   "Unmanned": [
+    9
+   ],
+   "aerial": [
+    10
+   ],
+   "and": [
+    11,
+    15,
+    27,
+    42,
+    63,
+    82,
+    93,
+    103,
+    109
+   ],
+   "ground": [
+    12
+   ],
+   "vehicles": [
+    13
+   ],
+   "(UAVs": [
+    14
+   ],
+   "UGVs)": [
+    16
+   ],
+   "have": [
+    17
+   ],
+   "been": [
+    18
+   ],
+   "shown": [
+    19
+   ],
+   "to": [
+    20,
+    70
+   ],
+   "be": [
+    21,
+    80
+   ],
+   "potential": [
+    22
+   ],
+   "solutions": [
+    23
+   ],
+   "as": [
+    24
+   ],
+   "heightened": [
+    25
+   ],
+   "mobility": [
+    26
+   ],
+   "wide": [
+    28
+   ],
+   "areas": [
+    29
+   ],
+   "of": [
+    30
+   ],
+   "operation": [
+    31,
+    66
+   ],
+   "are": [
+    32
+   ],
+   "provided.": [
+    33
+   ],
+   "However,": [
+    34
+   ],
+   "they": [
+    35
+   ],
+   "struggle": [
+    36
+   ],
+   "with": [
+    37
+   ],
+   "battery": [
+    38
+   ],
+   "life,": [
+    39
+   ],
+   "physical": [
+    40
+   ],
+   "restrictions,": [
+    41
+   ],
+   "highly": [
+    43
+   ],
+   "trained": [
+    44
+   ],
+   "operators.": [
+    45
+   ],
+   "A": [
+    46
+   ],
+   "feasible": [
+    47
+   ],
+   "alternative": [
+    48
+   ],
+   "is": [
+    49,
+    83
+   ],
+   "offered": [
+    50
+   ],
+   "through": [
+    51
+   ],
+   "cable": [
+    52
+   ],
+   "driven": [
+    53
+   ],
+   "parallel": [
+    54
+   ],
+   "robots.": [
+    55
+   ],
+   "They": [
+    56
+   ],
+   "provide": [
+    57
+   ],
+   "low": [
+    58
+   ],
+   "inertia,": [
+    59
+   ],
+   "high": [
+    60
+   ],
+   "payload-to-weight": [
+    61
+   ],
+   "ratios,": [
+    62
+   ],
+   "a": [
+    64,
+    97,
+    115
+   ],
+   "large": [
+    65
+   ],
+   "volume.": [
+    67
+   ],
+   "In": [
+    68
+   ],
+   "order": [
+    69
+   ],
+   "design": [
+    71
+   ],
+   "any": [
+    72
+   ],
+   "given": [
+    73
+   ],
+   "CDPR": [
+    74,
+    99
+   ],
+   "system,": [
+    75
+   ],
+   "the": [
+    76
+   ],
+   "static": [
+    77
+   ],
+   "behavior": [
+    78
+   ],
+   "must": [
+    79
+   ],
+   "understood": [
+    81
+   ],
+   "presented.": [
+    84
+   ],
+   "This": [
+    85
+   ],
+   "paper": [
+    86
+   ],
+   "also": [
+    87
+   ],
+   "integrates": [
+    88
+   ],
+   "actuation,": [
+    89
+   ],
+   "camera": [
+    90
+   ],
+   "stabilization": [
+    91
+   ],
+   "mechanisms,": [
+    92
+   ],
+   "computer": [
+    94
+   ],
+   "vision": [
+    95
+   ],
+   "into": [
+    96
+   ],
+   "singular": [
+    98
+   ],
+   "system.": [
+    100
+   ],
+   "Being": [
+    101
+   ],
+   "modular": [
+    102
+   ],
+   "reconfigurable,": [
+    104
+   ],
+   "this": [
+    105
+   ],
+   "system": [
+    106
+   ],
+   "may": [
+    107
+   ],
+   "quickly": [
+    108
+   ],
+   "accurately": [
+    110
+   ],
+   "scan": [
+    111
+   ],
+   "storage": [
+    112
+   ],
+   "racks": [
+    113
+   ],
+   "within": [
+    114
+   ],
+   "warehouse.": [
+    116
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4366259359",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2023-04-20T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:04+07:00"
+}

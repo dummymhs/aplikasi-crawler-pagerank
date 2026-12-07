@@ -1,0 +1,831 @@
+{
+ "doi": "10.1016/j.ets.2026.100079",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Economic growth, mobility, and the additive manufacturing in Europe",
+  "abstract": "The present study analyses the interrelationship between the European Union's macroeconomic indicators and the Additive Manufacturing (AM) market. While the EU's GDP and transport sector have demonstrated moderate, linear growth since 1990, the European AM technology market has embarked on an exponential growth trajectory. The research indicates that within the European Union, the automotive and aerospace industries have become the primary drivers of AM adoption, particularly due to the transition to electric mobility and the imperative for weight reduction. Projections indicate that by the year 2030, the AM segment within the EU's transport sector will attain a valuation of 21 billion USD, thereby effecting a substantial reconfiguration of the Union's supply networks through the substitution of physical warehousing with digital inventory management systems.",
+  "abstract_source": "OpenAlex",
+  "authors": "Ficzere P.",
+  "year": "2026",
+  "journal": "European Transport Studies",
+  "doi": "10.1016/j.ets.2026.100079",
+  "issn": "",
+  "eissn": "29502985",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105049095328"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7204156864",
+  "doi": "https://doi.org/10.1016/j.ets.2026.100079",
+  "title": "Economic growth, mobility, and the additive manufacturing in Europe",
+  "display_name": "Economic growth, mobility, and the additive manufacturing in Europe",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-08-25",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7204156864",
+   "doi": "https://doi.org/10.1016/j.ets.2026.100079"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.ets.2026.100079",
+   "doi": "https://doi.org/10.1016/j.ets.2026.100079",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ets.2026.100079",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4404664188",
+    "display_name": "European transport studies.",
+    "issn_l": "2950-2985",
+    "issn": [
+     "2950-2985"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "European Transport Studies",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7204156864"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1016/j.ets.2026.100079",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5010827670",
+     "display_name": "Péter Ficzere",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3207-5501",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3207-5501"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I29770179",
+      "display_name": "Budapest University of Technology and Economics",
+      "ror": "https://ror.org/02w42ss30",
+      "country_code": "HU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I29770179"
+      ]
+     }
+    ],
+    "countries": [
+     "HU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Ficzere",
+    "raw_affiliation_strings": [
+     "Budapest University of Technology and Economics, Departement of Railway Vehicles and Vehicle System Analysis, Műegyetem rkp.3, Budapest, 1111, Hungary"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Budapest University of Technology and Economics, Departement of Railway Vehicles and Vehicle System Analysis, Műegyetem rkp.3, Budapest, 1111, Hungary",
+      "institution_ids": [
+       "https://openalex.org/I29770179"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5010827670"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I29770179"
+  ],
+  "apc_list": {
+   "value": 1100,
+   "currency": "USD",
+   "value_usd": 1100
+  },
+  "apc_paid": {
+   "value": 1100,
+   "currency": "USD",
+   "value_usd": 1100
+  },
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "3",
+   "issue": null,
+   "first_page": "100079",
+   "last_page": "100079"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10783",
+   "display_name": "Additive Manufacturing and 3D Printing Technologies",
+   "score": 0.9965999722480774,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10783",
+    "display_name": "Additive Manufacturing and 3D Printing Technologies",
+    "score": 0.9965999722480774,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12725",
+    "display_name": "Railways and European Transport Policy",
+    "score": 0.0006000000284984708,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3313",
+     "display_name": "Transportation"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/33",
+     "display_name": "Social Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12190",
+    "display_name": "Innovations in Concrete and Construction Materials",
+    "score": 0.00039999998989515007,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2215",
+     "display_name": "Building and Construction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/additive-manufacturing",
+    "display_name": "additive manufacturing",
+    "score": 0.9980000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/3d-printing-market",
+    "display_name": "3D printing market",
+    "score": 0.7559999823570251
+   },
+   {
+    "id": "https://openalex.org/keywords/economic-growth",
+    "display_name": "economic growth",
+    "score": 0.7789999842643738
+   },
+   {
+    "id": "https://openalex.org/keywords/mobility",
+    "display_name": "mobility",
+    "score": 0.6069999933242798
+   },
+   {
+    "id": "https://openalex.org/keywords/electric-vehicles",
+    "display_name": "electric vehicles",
+    "score": 0.8529999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/automotive-industry",
+    "display_name": "automotive industry",
+    "score": 0.9810000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/aerospace-industry",
+    "display_name": "aerospace industry",
+    "score": 0.9959999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/weight-loss",
+    "display_name": "weight loss",
+    "score": 0.7730000019073486
+   },
+   {
+    "id": "https://openalex.org/keywords/transport-sector",
+    "display_name": "transport sector",
+    "score": 0.7829999923706055
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-chain-transformation",
+    "display_name": "supply chain transformation",
+    "score": 0.7049999833106995
+   },
+   {
+    "id": "https://openalex.org/keywords/european-union",
+    "display_name": "European Union",
+    "score": 0.6570000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/macroeconomic-indicators",
+    "display_name": "macroeconomic indicators",
+    "score": 0.6579999923706055
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.44029998779296875
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.35019999742507935
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.3375999927520752
+   },
+   {
+    "id": "https://openalex.org/C40700",
+    "wikidata": "https://www.wikidata.org/wiki/Q1411783",
+    "display_name": "Industrial organization",
+    "level": 1,
+    "score": 0.2849000096321106
+   },
+   {
+    "id": "https://openalex.org/C175700187",
+    "wikidata": "https://www.wikidata.org/wiki/Q187939",
+    "display_name": "Manufacturing",
+    "level": 2,
+    "score": 0.25929999351501465
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.2590000033378601
+   },
+   {
+    "id": "https://openalex.org/C204983608",
+    "wikidata": "https://www.wikidata.org/wiki/Q2111958",
+    "display_name": "Productivity",
+    "level": 2,
+    "score": 0.2581999897956848
+   },
+   {
+    "id": "https://openalex.org/C18762648",
+    "wikidata": "https://www.wikidata.org/wiki/Q42213",
+    "display_name": "Work (physics)",
+    "level": 2,
+    "score": 0.2565999925136566
+   },
+   {
+    "id": "https://openalex.org/C136264566",
+    "wikidata": "https://www.wikidata.org/wiki/Q159810",
+    "display_name": "Economy",
+    "level": 1,
+    "score": 0.24480000138282776
+   },
+   {
+    "id": "https://openalex.org/C175605778",
+    "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+    "display_name": "Natural resource economics",
+    "level": 1,
+    "score": 0.23890000581741333
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.ets.2026.100079",
+    "doi": "https://doi.org/10.1016/j.ets.2026.100079",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ets.2026.100079",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4404664188",
+     "display_name": "European transport studies.",
+     "issn_l": "2950-2985",
+     "issn": [
+      "2950-2985"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "European Transport Studies",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1016/j.ets.2026.100079",
+   "doi": "https://doi.org/10.1016/j.ets.2026.100079",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ets.2026.100079",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4404664188",
+    "display_name": "European transport studies.",
+    "issn_l": "2950-2985",
+    "issn": [
+     "2950-2985"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "European Transport Studies",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/9"
+   },
+   {
+    "display_name": "Decent work and economic growth",
+    "score": 0.7825999855995178,
+    "id": "https://metadata.un.org/sdg/8"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 24,
+  "referenced_works": [
+   "https://openalex.org/W1974272106",
+   "https://openalex.org/W2762367303",
+   "https://openalex.org/W3013474995",
+   "https://openalex.org/W3018317591",
+   "https://openalex.org/W3186352373",
+   "https://openalex.org/W4391225877",
+   "https://openalex.org/W4399117586",
+   "https://openalex.org/W4400955029",
+   "https://openalex.org/W4402526931",
+   "https://openalex.org/W4412070835",
+   "https://openalex.org/W4412070876",
+   "https://openalex.org/W4412192453",
+   "https://openalex.org/W4412397951",
+   "https://openalex.org/W4414844677",
+   "https://openalex.org/W4415720035",
+   "https://openalex.org/W4416101562",
+   "https://openalex.org/W4416785810",
+   "https://openalex.org/W6927396395",
+   "https://openalex.org/W7000339665",
+   "https://openalex.org/W7104458325",
+   "https://openalex.org/W7124468501",
+   "https://openalex.org/W7127386117",
+   "https://openalex.org/W7153340901",
+   "https://openalex.org/W7167036135"
+  ],
+  "related_works": [
+   "https://openalex.org/W7117557912",
+   "https://openalex.org/W7220980486",
+   "https://openalex.org/W7117574784",
+   "https://openalex.org/W7167030647",
+   "https://openalex.org/W7116160884",
+   "https://openalex.org/W2810188230",
+   "https://openalex.org/W7151579658",
+   "https://openalex.org/W7037112316",
+   "https://openalex.org/W7114803532"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    44
+   ],
+   "present": [
+    1
+   ],
+   "study": [
+    2
+   ],
+   "analyses": [
+    3
+   ],
+   "the": [
+    4,
+    7,
+    13,
+    19,
+    32,
+    49,
+    52,
+    59,
+    68,
+    74,
+    83,
+    86,
+    90,
+    108,
+    113
+   ],
+   "interrelationship": [
+    5
+   ],
+   "between": [
+    6
+   ],
+   "European": [
+    8,
+    33,
+    50
+   ],
+   "Union's": [
+    9,
+    109
+   ],
+   "macroeconomic": [
+    10
+   ],
+   "indicators": [
+    11
+   ],
+   "and": [
+    12,
+    22,
+    54,
+    73
+   ],
+   "Additive": [
+    14
+   ],
+   "Manufacturing": [
+    15
+   ],
+   "(AM)": [
+    16
+   ],
+   "market.": [
+    17
+   ],
+   "While": [
+    18
+   ],
+   "EU's": [
+    20,
+    91
+   ],
+   "GDP": [
+    21
+   ],
+   "transport": [
+    23,
+    92
+   ],
+   "sector": [
+    24,
+    93
+   ],
+   "have": [
+    25,
+    57
+   ],
+   "demonstrated": [
+    26
+   ],
+   "moderate,": [
+    27
+   ],
+   "linear": [
+    28
+   ],
+   "growth": [
+    29,
+    42
+   ],
+   "since": [
+    30
+   ],
+   "1990,": [
+    31
+   ],
+   "AM": [
+    34,
+    63,
+    87
+   ],
+   "technology": [
+    35
+   ],
+   "market": [
+    36
+   ],
+   "has": [
+    37
+   ],
+   "embarked": [
+    38
+   ],
+   "on": [
+    39
+   ],
+   "an": [
+    40
+   ],
+   "exponential": [
+    41
+   ],
+   "trajectory.": [
+    43
+   ],
+   "research": [
+    45
+   ],
+   "indicates": [
+    46
+   ],
+   "that": [
+    47,
+    81
+   ],
+   "within": [
+    48,
+    89
+   ],
+   "Union,": [
+    51
+   ],
+   "automotive": [
+    53
+   ],
+   "aerospace": [
+    55
+   ],
+   "industries": [
+    56
+   ],
+   "become": [
+    58
+   ],
+   "primary": [
+    60
+   ],
+   "drivers": [
+    61
+   ],
+   "of": [
+    62,
+    98,
+    107,
+    115
+   ],
+   "adoption,": [
+    64
+   ],
+   "particularly": [
+    65
+   ],
+   "due": [
+    66
+   ],
+   "to": [
+    67,
+    70
+   ],
+   "transition": [
+    69
+   ],
+   "electric": [
+    71
+   ],
+   "mobility": [
+    72
+   ],
+   "imperative": [
+    75
+   ],
+   "for": [
+    76
+   ],
+   "weight": [
+    77
+   ],
+   "reduction.": [
+    78
+   ],
+   "Projections": [
+    79
+   ],
+   "indicate": [
+    80
+   ],
+   "by": [
+    82
+   ],
+   "year": [
+    84
+   ],
+   "2030,": [
+    85
+   ],
+   "segment": [
+    88
+   ],
+   "will": [
+    94
+   ],
+   "attain": [
+    95
+   ],
+   "a": [
+    96,
+    104
+   ],
+   "valuation": [
+    97
+   ],
+   "21": [
+    99
+   ],
+   "billion": [
+    100
+   ],
+   "USD,": [
+    101
+   ],
+   "thereby": [
+    102
+   ],
+   "effecting": [
+    103
+   ],
+   "substantial": [
+    105
+   ],
+   "reconfiguration": [
+    106
+   ],
+   "supply": [
+    110
+   ],
+   "networks": [
+    111
+   ],
+   "through": [
+    112
+   ],
+   "substitution": [
+    114
+   ],
+   "physical": [
+    116
+   ],
+   "warehousing": [
+    117
+   ],
+   "with": [
+    118
+   ],
+   "digital": [
+    119
+   ],
+   "inventory": [
+    120
+   ],
+   "management": [
+    121
+   ],
+   "systems.": [
+    122
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7204156864",
+  "counts_by_year": [],
+  "updated_date": "2026-11-21T10:27:49.728292",
+  "created_date": "2026-08-26T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:40+07:00"
+}

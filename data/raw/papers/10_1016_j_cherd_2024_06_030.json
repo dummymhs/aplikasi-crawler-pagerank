@@ -1,0 +1,1017 @@
+{
+ "doi": "10.1016/j.cherd.2024.06.030",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Improved scheduling model for a multistage biopharmaceutical process in a multiproduct facility",
+  "abstract": "This study critically evaluates deterministic and stochastic/evolutionary strategies for long-term scheduling of multiproduct facilities in batch and continuous biopharmaceutical manufacturing, as reported in existing literature using discrete-time and continuous-time models. It identifies key limitations in literature model/algorithm, including (i) real-time storage violation, (ii) real-time violation of shelf-life due to its calculation over a single event, (iii) minimum campaign length calculated over single events leading to suboptimal use of resources, and (iv) early product deliveries. To overcome these limitations, a deterministic mathematical model is proposed extending the existing unit-specific event-based model(s) with additional features including (i) modified material balances, (ii) new minimum campaign length constraints captured over multiple events, (iii) new shelf-life constraints captured over multiple events, (iv) new setup constraints based on product sequencing, (v) updated tightening constraints, (vi) updated sales and penalty constraints for late deliveries, (vii) updated bounds, and (viii) updated objective function. These improved features lead to better modeling in terms of handling intermediate and final product storage without real-time violations of storage and shelf-life, handling of initial setup in production tasks, and timely delivery of final products. The proposed improved model yields up to 36% increase in profit when applied on four literature examples.",
+  "abstract_source": "OpenAlex",
+  "authors": "Kumar V.",
+  "year": "2024",
+  "journal": "Chemical Engineering Research and Design",
+  "doi": "10.1016/j.cherd.2024.06.030",
+  "issn": "02638762",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85196938107"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4399852732",
+  "doi": "https://doi.org/10.1016/j.cherd.2024.06.030",
+  "title": "Improved scheduling model for a multistage biopharmaceutical process in a multiproduct facility",
+  "display_name": "Improved scheduling model for a multistage biopharmaceutical process in a multiproduct facility",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-06-20",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4399852732",
+   "doi": "https://doi.org/10.1016/j.cherd.2024.06.030"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.cherd.2024.06.030",
+   "doi": "https://doi.org/10.1016/j.cherd.2024.06.030",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.cherd.2024.06.030",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407122749",
+    "display_name": "Chemical Engineering Research and Design",
+    "issn_l": "0263-8762",
+    "issn": [
+     "0263-8762",
+     "1744-3563"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Chemical Engineering Research and Design",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4399852732"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "hybrid",
+   "oa_url": "https://doi.org/10.1016/j.cherd.2024.06.030",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5076142160",
+     "display_name": "Vaibhav Kumar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1257-5499",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1257-5499"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I201726411",
+      "display_name": "United Arab Emirates University",
+      "ror": "https://ror.org/01km6p862",
+      "country_code": "AE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201726411"
+      ]
+     }
+    ],
+    "countries": [
+     "AE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vaibhav Kumar",
+    "raw_affiliation_strings": [
+     "Department of Chemical and Petroleum Engineering, College of Engineering, UAE University, Al Ain, United Arab Emirates"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1257-5499",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemical and Petroleum Engineering, College of Engineering, UAE University, Al Ain, United Arab Emirates",
+      "institution_ids": [
+       "https://openalex.org/I201726411"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5063285811",
+     "display_name": "Munawar A. Shaik",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4364-483X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4364-483X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I201726411",
+      "display_name": "United Arab Emirates University",
+      "ror": "https://ror.org/01km6p862",
+      "country_code": "AE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201726411"
+      ]
+     }
+    ],
+    "countries": [
+     "AE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Munawar A. Shaik",
+    "raw_affiliation_strings": [
+     "Department of Chemical and Petroleum Engineering, College of Engineering, UAE University, Al Ain, United Arab Emirates"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemical and Petroleum Engineering, College of Engineering, UAE University, Al Ain, United Arab Emirates",
+      "institution_ids": [
+       "https://openalex.org/I201726411"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5063285811"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I201726411"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.5427,
+  "has_fulltext": false,
+  "cited_by_count": 5,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.54613337,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 79,
+   "max": 81
+  },
+  "biblio": {
+   "volume": "207",
+   "issue": null,
+   "first_page": "518",
+   "last_page": "538"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11053",
+   "display_name": "Process Optimization and Integration",
+   "score": 0.9672999978065491,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2207",
+    "display_name": "Control and Systems Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11053",
+    "display_name": "Process Optimization and Integration",
+    "score": 0.9672999978065491,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2207",
+     "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.030300000682473183,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 0.0003000000142492354,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/long-term-scheduling",
+    "display_name": "long-term scheduling",
+    "score": 0.7929999828338623
+   },
+   {
+    "id": "https://openalex.org/keywords/biopharmaceutical-manufacturing",
+    "display_name": "biopharmaceutical manufacturing",
+    "score": 0.9240000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/storage-constraints",
+    "display_name": "storage constraints",
+    "score": 0.7089999914169312
+   },
+   {
+    "id": "https://openalex.org/keywords/product-sequencing",
+    "display_name": "product sequencing",
+    "score": 0.6119999885559082
+   },
+   {
+    "id": "https://openalex.org/keywords/discrete-time-models",
+    "display_name": "discrete-time models",
+    "score": 0.49000000953674316
+   },
+   {
+    "id": "https://openalex.org/keywords/continuous-time-models",
+    "display_name": "continuous-time models",
+    "score": 0.8050000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/deterministic-mathematical-model",
+    "display_name": "deterministic mathematical model",
+    "score": 0.44699999690055847
+   },
+   {
+    "id": "https://openalex.org/keywords/profit-maximization",
+    "display_name": "profit maximization",
+    "score": 0.5669999718666077
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2781047461",
+    "wikidata": "https://www.wikidata.org/wiki/Q679692",
+    "display_name": "Biopharmaceutical",
+    "level": 2,
+    "score": 0.8355176448822021
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.5140813589096069
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.49559032917022705
+   },
+   {
+    "id": "https://openalex.org/C98045186",
+    "wikidata": "https://www.wikidata.org/wiki/Q205663",
+    "display_name": "Process (computing)",
+    "level": 2,
+    "score": 0.4456433355808258
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2233087420463562
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.13942918181419373
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.05308052897453308
+   },
+   {
+    "id": "https://openalex.org/C150903083",
+    "wikidata": "https://www.wikidata.org/wiki/Q7108",
+    "display_name": "Biotechnology",
+    "level": 1,
+    "score": 0.046230435371398926
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.cherd.2024.06.030",
+    "doi": "https://doi.org/10.1016/j.cherd.2024.06.030",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.cherd.2024.06.030",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407122749",
+     "display_name": "Chemical Engineering Research and Design",
+     "issn_l": "0263-8762",
+     "issn": [
+      "0263-8762",
+      "1744-3563"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Chemical Engineering Research and Design",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1016/j.cherd.2024.06.030",
+   "doi": "https://doi.org/10.1016/j.cherd.2024.06.030",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.cherd.2024.06.030",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407122749",
+    "display_name": "Chemical Engineering Research and Design",
+    "issn_l": "0263-8762",
+    "issn": [
+     "0263-8762",
+     "1744-3563"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Chemical Engineering Research and Design",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320323593",
+    "display_name": "United Arab Emirates University",
+    "ror": "https://ror.org/01km6p862"
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 19,
+  "referenced_works": [
+   "https://openalex.org/W1978430595",
+   "https://openalex.org/W1985983724",
+   "https://openalex.org/W2015192134",
+   "https://openalex.org/W2024133766",
+   "https://openalex.org/W2043758623",
+   "https://openalex.org/W2047831027",
+   "https://openalex.org/W2062141640",
+   "https://openalex.org/W2063338724",
+   "https://openalex.org/W2072695323",
+   "https://openalex.org/W2076753554",
+   "https://openalex.org/W2078541755",
+   "https://openalex.org/W2334615650",
+   "https://openalex.org/W2338727346",
+   "https://openalex.org/W2509230756",
+   "https://openalex.org/W2595984646",
+   "https://openalex.org/W2767430745",
+   "https://openalex.org/W2891353136",
+   "https://openalex.org/W3214850106",
+   "https://openalex.org/W4251781652"
+  ],
+  "related_works": [
+   "https://openalex.org/W3214850106",
+   "https://openalex.org/W7128957490",
+   "https://openalex.org/W272612673",
+   "https://openalex.org/W7125105301",
+   "https://openalex.org/W2015192134",
+   "https://openalex.org/W2047831027",
+   "https://openalex.org/W146954969",
+   "https://openalex.org/W2338727346",
+   "https://openalex.org/W418709939",
+   "https://openalex.org/W6922520025"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "study": [
+    1
+   ],
+   "critically": [
+    2
+   ],
+   "evaluates": [
+    3
+   ],
+   "deterministic": [
+    4,
+    79
+   ],
+   "and": [
+    5,
+    16,
+    27,
+    69,
+    131,
+    140,
+    157,
+    166,
+    175
+   ],
+   "stochastic/evolutionary": [
+    6
+   ],
+   "strategies": [
+    7
+   ],
+   "for": [
+    8,
+    134
+   ],
+   "long-term": [
+    9
+   ],
+   "scheduling": [
+    10
+   ],
+   "of": [
+    11,
+    45,
+    67,
+    154,
+    164,
+    169,
+    178
+   ],
+   "multiproduct": [
+    12
+   ],
+   "facilities": [
+    13
+   ],
+   "in": [
+    14,
+    22,
+    34,
+    152,
+    172,
+    190
+   ],
+   "batch": [
+    15
+   ],
+   "continuous": [
+    17
+   ],
+   "biopharmaceutical": [
+    18
+   ],
+   "manufacturing,": [
+    19
+   ],
+   "as": [
+    20
+   ],
+   "reported": [
+    21
+   ],
+   "existing": [
+    23,
+    86
+   ],
+   "literature": [
+    24,
+    35,
+    196
+   ],
+   "using": [
+    25
+   ],
+   "discrete-time": [
+    26
+   ],
+   "continuous-time": [
+    28
+   ],
+   "models.": [
+    29
+   ],
+   "It": [
+    30
+   ],
+   "identifies": [
+    31
+   ],
+   "key": [
+    32
+   ],
+   "limitations": [
+    33
+   ],
+   "model/algorithm,": [
+    36
+   ],
+   "including": [
+    37,
+    93
+   ],
+   "(i)": [
+    38,
+    94
+   ],
+   "real-time": [
+    39,
+    43,
+    162
+   ],
+   "storage": [
+    40,
+    160,
+    165
+   ],
+   "violation,": [
+    41
+   ],
+   "(ii)": [
+    42,
+    98
+   ],
+   "violation": [
+    44
+   ],
+   "shelf-life": [
+    46,
+    110
+   ],
+   "due": [
+    47
+   ],
+   "to": [
+    48,
+    64,
+    149,
+    187
+   ],
+   "its": [
+    49
+   ],
+   "calculation": [
+    50
+   ],
+   "over": [
+    51,
+    60,
+    105,
+    113
+   ],
+   "a": [
+    52,
+    78
+   ],
+   "single": [
+    53,
+    61
+   ],
+   "event,": [
+    54
+   ],
+   "(iii)": [
+    55,
+    108
+   ],
+   "minimum": [
+    56,
+    100
+   ],
+   "campaign": [
+    57,
+    101
+   ],
+   "length": [
+    58,
+    102
+   ],
+   "calculated": [
+    59
+   ],
+   "events": [
+    62
+   ],
+   "leading": [
+    63
+   ],
+   "suboptimal": [
+    65
+   ],
+   "use": [
+    66
+   ],
+   "resources,": [
+    68
+   ],
+   "(iv)": [
+    70,
+    116
+   ],
+   "early": [
+    71
+   ],
+   "product": [
+    72,
+    122,
+    159
+   ],
+   "deliveries.": [
+    73
+   ],
+   "To": [
+    74
+   ],
+   "overcome": [
+    75
+   ],
+   "these": [
+    76
+   ],
+   "limitations,": [
+    77
+   ],
+   "mathematical": [
+    80
+   ],
+   "model": [
+    81,
+    184
+   ],
+   "is": [
+    82
+   ],
+   "proposed": [
+    83,
+    182
+   ],
+   "extending": [
+    84
+   ],
+   "the": [
+    85
+   ],
+   "unit-specific": [
+    87
+   ],
+   "event-based": [
+    88
+   ],
+   "model(s)": [
+    89
+   ],
+   "with": [
+    90
+   ],
+   "additional": [
+    91
+   ],
+   "features": [
+    92,
+    147
+   ],
+   "modified": [
+    95
+   ],
+   "material": [
+    96
+   ],
+   "balances,": [
+    97
+   ],
+   "new": [
+    99,
+    109,
+    117
+   ],
+   "constraints": [
+    103,
+    111,
+    119,
+    133
+   ],
+   "captured": [
+    104,
+    112
+   ],
+   "multiple": [
+    106,
+    114
+   ],
+   "events,": [
+    107,
+    115
+   ],
+   "setup": [
+    118,
+    171
+   ],
+   "based": [
+    120
+   ],
+   "on": [
+    121,
+    194
+   ],
+   "sequencing,": [
+    123
+   ],
+   "(v)": [
+    124
+   ],
+   "updated": [
+    125,
+    129,
+    138,
+    142
+   ],
+   "tightening": [
+    126
+   ],
+   "constraints,": [
+    127
+   ],
+   "(vi)": [
+    128
+   ],
+   "sales": [
+    130
+   ],
+   "penalty": [
+    132
+   ],
+   "late": [
+    135
+   ],
+   "deliveries,": [
+    136
+   ],
+   "(vii)": [
+    137
+   ],
+   "bounds,": [
+    139
+   ],
+   "(viii)": [
+    141
+   ],
+   "objective": [
+    143
+   ],
+   "function.": [
+    144
+   ],
+   "These": [
+    145
+   ],
+   "improved": [
+    146,
+    183
+   ],
+   "lead": [
+    148
+   ],
+   "better": [
+    150
+   ],
+   "modeling": [
+    151
+   ],
+   "terms": [
+    153
+   ],
+   "handling": [
+    155,
+    168
+   ],
+   "intermediate": [
+    156
+   ],
+   "final": [
+    158,
+    179
+   ],
+   "without": [
+    161
+   ],
+   "violations": [
+    163
+   ],
+   "shelf-life,": [
+    167
+   ],
+   "initial": [
+    170
+   ],
+   "production": [
+    173
+   ],
+   "tasks,": [
+    174
+   ],
+   "timely": [
+    176
+   ],
+   "delivery": [
+    177
+   ],
+   "products.": [
+    180
+   ],
+   "The": [
+    181
+   ],
+   "yields": [
+    185
+   ],
+   "up": [
+    186
+   ],
+   "36%": [
+    188
+   ],
+   "increase": [
+    189
+   ],
+   "profit": [
+    191
+   ],
+   "when": [
+    192
+   ],
+   "applied": [
+    193
+   ],
+   "four": [
+    195
+   ],
+   "examples.": [
+    197
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399852732",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-28T09:27:14.034486",
+  "created_date": "2024-06-21T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:06+07:00"
+}

@@ -1,0 +1,979 @@
+{
+ "doi": "10.1504/ijise.2022.122244",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Agent-based heuristics model for measuring customer disruption impact on production and inventory replenishment",
+  "abstract": "Agent-based simulation approach in production and inventory environment is capable of responding and adapting to disruptions caused by customers' changing requirements. The impacts of disruptions in production and inventory systems can be measured through learning and decision-making ability of system agents. In this paper, agent-based modelling integrated with heuristic optimisation approach is presented as embedded within a scheduling and rescheduling framework. The proposed approach is implemented in a disrupted OEMs parts manufacturing system. The integration of the framework modules in connection with inventory control helped production planners to manage disruptions by tracking order processing times and quantities and for performance measurement. The proposed approach is compared with the few existing related methods like the sequential method. The proposed approach not only revealed the impact of disruptions in terms of process times and order quantities but offered 'available times' which were applied for production support and inventory replenishment. This demonstrates a valuable and viable resolution strategy responding and adapting to disruptions caused by customers.",
+  "abstract_source": "OpenAlex",
+  "authors": "Al-Bazi A.",
+  "year": "2022",
+  "journal": "International Journal of Industrial and Systems Engineering",
+  "doi": "10.1504/ijise.2022.122244",
+  "issn": "17485037",
+  "eissn": "17485045",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85128867574"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4226542586",
+  "doi": "https://doi.org/10.1504/ijise.2022.122244",
+  "title": "Agent-based heuristics model for measuring customer disruption impact on production and inventory replenishment",
+  "display_name": "Agent-based heuristics model for measuring customer disruption impact on production and inventory replenishment",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4226542586",
+   "doi": "https://doi.org/10.1504/ijise.2022.122244"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1504/ijise.2022.122244",
+   "doi": "https://doi.org/10.1504/ijise.2022.122244",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1504/ijise.2022.122244",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S74265234",
+    "display_name": "International Journal of Industrial and Systems Engineering",
+    "issn_l": "1748-5037",
+    "issn": [
+     "1748-5037",
+     "1748-5045"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310317825",
+    "host_organization_name": "Inderscience Publishers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310317825"
+    ],
+    "host_organization_lineage_names": [
+     "Inderscience Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Industrial and Systems Engineering",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4226542586"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "green",
+   "oa_url": "https://publications.aston.ac.uk/id/eprint/44663/1/Agent_based_heuristics_model_for_measuring_customer_disruption_impact_on_production_and_inventory_replenishment.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5001327486",
+     "display_name": "Ammar Al‐Bazi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5057-4171",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5057-4171"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I73417466",
+      "display_name": "Coventry University",
+      "ror": "https://ror.org/01tgmhj36",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I73417466"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ammar Al Bazi",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Environment and Computing, Coventry University, Coventry, West Midlands, CV1-5FB, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Environment and Computing, Coventry University, Coventry, West Midlands, CV1-5FB, UK",
+      "institution_ids": [
+       "https://openalex.org/I73417466"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5058684578",
+     "display_name": "Tunde Victor Adediran",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0521-6279",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0521-6279"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I73417466",
+      "display_name": "Coventry University",
+      "ror": "https://ror.org/01tgmhj36",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I73417466"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tunde V. Adediran",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Environment and Computing, Coventry University, Coventry, West Midlands, CV1-5FB, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Environment and Computing, Coventry University, Coventry, West Midlands, CV1-5FB, UK",
+      "institution_ids": [
+       "https://openalex.org/I73417466"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I73417466"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": true,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "40",
+   "issue": "3",
+   "first_page": "370",
+   "last_page": "370"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10551",
+   "display_name": "Scheduling and Optimization Algorithms",
+   "score": 0.8705999851226807,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.8705999851226807,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11195",
+    "display_name": "Simulation Techniques and Applications",
+    "score": 0.0706000030040741,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11864",
+    "display_name": "Supply Chain Resilience and Risk Management",
+    "score": 0.01810000091791153,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/production-disruption",
+    "display_name": "production disruption",
+    "score": 0.5789999961853027
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-replenishment",
+    "display_name": "inventory replenishment",
+    "score": 0.9990000128746033
+   },
+   {
+    "id": "https://openalex.org/keywords/agent-based-modeling",
+    "display_name": "agent-based modeling",
+    "score": 0.8550000190734863
+   },
+   {
+    "id": "https://openalex.org/keywords/heuristic-optimization",
+    "display_name": "heuristic optimization",
+    "score": 0.878000020980835
+   },
+   {
+    "id": "https://openalex.org/keywords/production-scheduling",
+    "display_name": "production scheduling",
+    "score": 0.609000027179718
+   },
+   {
+    "id": "https://openalex.org/keywords/rescheduling",
+    "display_name": "rescheduling",
+    "score": 0.9430000185966492
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.8830000162124634
+   },
+   {
+    "id": "https://openalex.org/keywords/order-processing-time",
+    "display_name": "order processing time",
+    "score": 0.7329999804496765
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C127705205",
+    "wikidata": "https://www.wikidata.org/wiki/Q5748245",
+    "display_name": "Heuristics",
+    "level": 2,
+    "score": 0.6969003081321716
+   },
+   {
+    "id": "https://openalex.org/C68694590",
+    "wikidata": "https://www.wikidata.org/wiki/Q267558",
+    "display_name": "Original equipment manufacturer",
+    "level": 2,
+    "score": 0.619694709777832
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.5887572765350342
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.5406093597412109
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5299509763717651
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.5048025846481323
+   },
+   {
+    "id": "https://openalex.org/C98045186",
+    "wikidata": "https://www.wikidata.org/wiki/Q205663",
+    "display_name": "Process (computing)",
+    "level": 2,
+    "score": 0.42362427711486816
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.39355140924453735
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2805694341659546
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.22238662838935852
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1504/ijise.2022.122244",
+    "doi": "https://doi.org/10.1504/ijise.2022.122244",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1504/ijise.2022.122244",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S74265234",
+     "display_name": "International Journal of Industrial and Systems Engineering",
+     "issn_l": "1748-5037",
+     "issn": [
+      "1748-5037",
+      "1748-5045"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-3"
+     ],
+     "host_organization": "https://openalex.org/P4310317825",
+     "host_organization_name": "Inderscience Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317825"
+     ],
+     "host_organization_lineage_names": [
+      "Inderscience Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Industrial and Systems Engineering",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:publications.aston.ac.uk:44663",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://publications.aston.ac.uk/id/eprint/44663/",
+    "pdf_url": "https://publications.aston.ac.uk/id/eprint/44663/1/Agent_based_heuristics_model_for_measuring_customer_disruption_impact_on_production_and_inventory_replenishment.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306400483",
+     "display_name": "Aston Publications Explorer (Aston University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I169199633",
+     "host_organization_name": "Aston University",
+     "host_organization_lineage": [
+      "https://openalex.org/I169199633"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "International Journal of Industrial and Systems Engineering",
+    "raw_type": "journal article"
+   },
+   {
+    "id": "pmh:oai:RePEc:ids:ijisen:v:40:y:2022:i:3:p:370-398",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://www.inderscience.com/link.php?id=122244",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "pmh:oai:publications.aston.ac.uk:44663",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://publications.aston.ac.uk/id/eprint/44663/",
+   "pdf_url": "https://publications.aston.ac.uk/id/eprint/44663/1/Agent_based_heuristics_model_for_measuring_customer_disruption_impact_on_production_and_inventory_replenishment.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306400483",
+    "display_name": "Aston Publications Explorer (Aston University)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I169199633",
+    "host_organization_name": "Aston University",
+    "host_organization_lineage": [
+     "https://openalex.org/I169199633"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "International Journal of Industrial and Systems Engineering",
+   "raw_type": "journal article"
+  },
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.5378999710083008,
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4226542586.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4226542586.grobid-xml"
+  },
+  "referenced_works_count": 11,
+  "referenced_works": [
+   "https://openalex.org/W1903038810",
+   "https://openalex.org/W1987514906",
+   "https://openalex.org/W2002095326",
+   "https://openalex.org/W2074063818",
+   "https://openalex.org/W2079305564",
+   "https://openalex.org/W2476272619",
+   "https://openalex.org/W2510095229",
+   "https://openalex.org/W2766841593",
+   "https://openalex.org/W2770167501",
+   "https://openalex.org/W2799461714",
+   "https://openalex.org/W4231433197"
+  ],
+  "related_works": [
+   "https://openalex.org/W2943372684",
+   "https://openalex.org/W4311916528",
+   "https://openalex.org/W2794801718",
+   "https://openalex.org/W7065356211",
+   "https://openalex.org/W2898825743",
+   "https://openalex.org/W2766841593",
+   "https://openalex.org/W3184990053",
+   "https://openalex.org/W2979042943",
+   "https://openalex.org/W7026522735"
+  ],
+  "abstract_inverted_index": {
+   "Agent-based": [
+    0
+   ],
+   "simulation": [
+    1
+   ],
+   "approach": [
+    2,
+    50,
+    63,
+    103,
+    118
+   ],
+   "in": [
+    3,
+    25,
+    66,
+    79,
+    126
+   ],
+   "production": [
+    4,
+    26,
+    85,
+    142
+   ],
+   "and": [
+    5,
+    12,
+    27,
+    35,
+    58,
+    95,
+    97,
+    131,
+    144,
+    151,
+    156
+   ],
+   "inventory": [
+    6,
+    28,
+    82,
+    145
+   ],
+   "environment": [
+    7
+   ],
+   "is": [
+    8,
+    51,
+    64,
+    104
+   ],
+   "capable": [
+    9
+   ],
+   "of": [
+    10,
+    23,
+    38,
+    75,
+    124,
+    128
+   ],
+   "responding": [
+    11,
+    155
+   ],
+   "adapting": [
+    13,
+    157
+   ],
+   "to": [
+    14,
+    87,
+    158
+   ],
+   "disruptions": [
+    15,
+    24,
+    89,
+    125,
+    159
+   ],
+   "caused": [
+    16,
+    160
+   ],
+   "by": [
+    17,
+    90,
+    161
+   ],
+   "customers'": [
+    18
+   ],
+   "changing": [
+    19
+   ],
+   "requirements.": [
+    20
+   ],
+   "The": [
+    21,
+    61,
+    73,
+    101,
+    116
+   ],
+   "impacts": [
+    22
+   ],
+   "systems": [
+    29
+   ],
+   "can": [
+    30
+   ],
+   "be": [
+    31
+   ],
+   "measured": [
+    32
+   ],
+   "through": [
+    33
+   ],
+   "learning": [
+    34
+   ],
+   "decision-making": [
+    36
+   ],
+   "ability": [
+    37
+   ],
+   "system": [
+    39
+   ],
+   "agents.": [
+    40
+   ],
+   "In": [
+    41
+   ],
+   "this": [
+    42
+   ],
+   "paper,": [
+    43
+   ],
+   "agent-based": [
+    44
+   ],
+   "modelling": [
+    45
+   ],
+   "integrated": [
+    46
+   ],
+   "with": [
+    47,
+    81,
+    106
+   ],
+   "heuristic": [
+    48
+   ],
+   "optimisation": [
+    49
+   ],
+   "presented": [
+    52
+   ],
+   "as": [
+    53
+   ],
+   "embedded": [
+    54
+   ],
+   "within": [
+    55
+   ],
+   "a": [
+    56,
+    67,
+    149
+   ],
+   "scheduling": [
+    57
+   ],
+   "rescheduling": [
+    59
+   ],
+   "framework.": [
+    60
+   ],
+   "proposed": [
+    62,
+    102,
+    117
+   ],
+   "implemented": [
+    65
+   ],
+   "disrupted": [
+    68
+   ],
+   "OEMs": [
+    69
+   ],
+   "parts": [
+    70
+   ],
+   "manufacturing": [
+    71
+   ],
+   "system.": [
+    72
+   ],
+   "integration": [
+    74
+   ],
+   "the": [
+    76,
+    107,
+    113,
+    122
+   ],
+   "framework": [
+    77
+   ],
+   "modules": [
+    78
+   ],
+   "connection": [
+    80
+   ],
+   "control": [
+    83
+   ],
+   "helped": [
+    84
+   ],
+   "planners": [
+    86
+   ],
+   "manage": [
+    88
+   ],
+   "tracking": [
+    91
+   ],
+   "order": [
+    92,
+    132
+   ],
+   "processing": [
+    93
+   ],
+   "times": [
+    94,
+    130
+   ],
+   "quantities": [
+    96,
+    133
+   ],
+   "for": [
+    98,
+    141
+   ],
+   "performance": [
+    99
+   ],
+   "measurement.": [
+    100
+   ],
+   "compared": [
+    105
+   ],
+   "few": [
+    108
+   ],
+   "existing": [
+    109
+   ],
+   "related": [
+    110
+   ],
+   "methods": [
+    111
+   ],
+   "like": [
+    112
+   ],
+   "sequential": [
+    114
+   ],
+   "method.": [
+    115
+   ],
+   "not": [
+    119
+   ],
+   "only": [
+    120
+   ],
+   "revealed": [
+    121
+   ],
+   "impact": [
+    123
+   ],
+   "terms": [
+    127
+   ],
+   "process": [
+    129
+   ],
+   "but": [
+    134
+   ],
+   "offered": [
+    135
+   ],
+   "'available": [
+    136
+   ],
+   "times'": [
+    137
+   ],
+   "which": [
+    138
+   ],
+   "were": [
+    139
+   ],
+   "applied": [
+    140
+   ],
+   "support": [
+    143
+   ],
+   "replenishment.": [
+    146
+   ],
+   "This": [
+    147
+   ],
+   "demonstrates": [
+    148
+   ],
+   "valuable": [
+    150
+   ],
+   "viable": [
+    152
+   ],
+   "resolution": [
+    153
+   ],
+   "strategy": [
+    154
+   ],
+   "customers.": [
+    162
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4226542586",
+  "counts_by_year": [],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2022-05-05T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:54+07:00"
+}

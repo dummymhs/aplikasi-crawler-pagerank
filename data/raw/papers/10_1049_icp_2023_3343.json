@@ -1,0 +1,1184 @@
+{
+ "doi": "10.1049/icp.2023.3343",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "A System Dynamics Approach of a Laptop Manufacturing Supply Chain Operation Simulation Modelling using AnyLogic",
+  "abstract": "This paper provides a dynamics approach of a laptop manufacturing supply chain operation simulation modelling mechanism to improve the manufacturing process. This research paper studies and examines the impact of effective supply chain management on business performance and overall profitability. Using a laptop manufacturing case study and simulation modelling using a system dynamics approach, this research utilizes AnyLogic simulation software to optimize supply chain operations. The hybrid method combines agent-based simulations with system dynamics diagrams encompassing causal loops and stock-flow models. The methodology of this research is divided into two phases, firstly by developing the supply chain optimization in Excel that encompasses monthly demand forecasts, production planning, inventory management, and overall profit estimation. Second phase of the research is conducted by developing a system dynamics model in AnyLogic which include the creation of causal loop diagram and stock-flow diagram. Through verification and validation processes, this study refines a throughput-based production model, integrating factors like supply, demand, productivity, and various interactions such as employee dynamics, transportation, stock management, and considering financial modelling. A supporting research verification is done by carrying out experimental designs using sensitivity analysis scenarios to obtain knowledge on the dynamic behaviours and impacts to one another of the supply chain operational elements.",
+  "abstract_source": "OpenAlex",
+  "authors": "Meng-Hua L.",
+  "year": "2023",
+  "journal": "Iet Conference Proceedings",
+  "doi": "10.1049/icp.2023.3343",
+  "issn": "",
+  "eissn": "27324494",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85188419717"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4392177594",
+  "doi": "https://doi.org/10.1049/icp.2023.3343",
+  "title": "A system dynamics approach of a laptop manufacturing supply chain operation simulation modelling using AnyLogic",
+  "display_name": "A system dynamics approach of a laptop manufacturing supply chain operation simulation modelling using AnyLogic",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-01-16",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4392177594",
+   "doi": "https://doi.org/10.1049/icp.2023.3343"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1049/icp.2023.3343",
+   "doi": "https://doi.org/10.1049/icp.2023.3343",
+   "is_oa": false,
+   "landing_page_url": "http://dx.doi.org/10.1049/icp.2023.3343",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4404663355",
+    "display_name": "IET conference proceedings.",
+    "issn_l": "2732-4494",
+    "issn": [
+     "2732-4494"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "jufo-1"
+    ],
+    "host_organization": "https://openalex.org/P4310311714",
+    "host_organization_name": "Institution of Engineering and Technology",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311714"
+    ],
+    "host_organization_lineage_names": [
+     "Institution of Engineering and Technology"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IET Conference Proceedings",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4392177594"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "M. -H. Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "M. -H. Li",
+    "raw_affiliation_strings": [
+     "Smart Machinery and Intelligent Manufacturing Research Centre, Department of Industrial Management & Institute of Industrial Engineering and Management, Yunlin, Taiwan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Smart Machinery and Intelligent Manufacturing Research Centre, Department of Industrial Management & Institute of Industrial Engineering and Management, Yunlin, Taiwan",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5094007510",
+     "display_name": "S. Indriastuti",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40689657",
+      "display_name": "National Formosa University",
+      "ror": "https://ror.org/00q523p52",
+      "country_code": "TW",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40689657"
+      ]
+     }
+    ],
+    "countries": [
+     "TW"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "S. Indriastuti",
+    "raw_affiliation_strings": [
+     "Department of Industrial Management, National Formosa University (NFU), Yunlin, Taiwan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Management, National Formosa University (NFU), Yunlin, Taiwan",
+      "institution_ids": [
+       "https://openalex.org/I40689657"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.6445,
+  "has_fulltext": false,
+  "cited_by_count": 2,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.64727081,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 65,
+   "max": 71
+  },
+  "biblio": {
+   "volume": "2023",
+   "issue": "35",
+   "first_page": "210",
+   "last_page": "217"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11810",
+   "display_name": "Complex Systems and Decision Making",
+   "score": 0.8521000146865845,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11810",
+    "display_name": "Complex Systems and Decision Making",
+    "score": 0.8521000146865845,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.06949999928474426,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11195",
+    "display_name": "Simulation Techniques and Applications",
+    "score": 0.060499999672174454,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/supply-chain-management",
+    "display_name": "supply chain management",
+    "score": 0.8389999866485596
+   },
+   {
+    "id": "https://openalex.org/keywords/system-dynamics",
+    "display_name": "system dynamics",
+    "score": 0.6729999780654907
+   },
+   {
+    "id": "https://openalex.org/keywords/anylogic",
+    "display_name": "AnyLogic",
+    "score": 0.7490000128746033
+   },
+   {
+    "id": "https://openalex.org/keywords/agent-based-modeling",
+    "display_name": "agent-based modeling",
+    "score": 0.9309999942779541
+   },
+   {
+    "id": "https://openalex.org/keywords/causal-loop-diagrams",
+    "display_name": "causal loop diagrams",
+    "score": 0.7390000224113464
+   },
+   {
+    "id": "https://openalex.org/keywords/stock-and-flow-diagrams",
+    "display_name": "stock and flow diagrams",
+    "score": 0.8270000219345093
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.8199999928474426
+   },
+   {
+    "id": "https://openalex.org/keywords/production-planning",
+    "display_name": "production planning",
+    "score": 0.8220000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/demand-forecasting",
+    "display_name": "demand forecasting",
+    "score": 0.9950000047683716
+   },
+   {
+    "id": "https://openalex.org/keywords/profitability",
+    "display_name": "profitability",
+    "score": 0.6299999952316284
+   },
+   {
+    "id": "https://openalex.org/keywords/sensitivity-analysis",
+    "display_name": "sensitivity analysis",
+    "score": 0.7699999809265137
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-chain-optimization",
+    "display_name": "supply chain optimization",
+    "score": 0.6029999852180481
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.7771771550178528
+   },
+   {
+    "id": "https://openalex.org/C77405623",
+    "wikidata": "https://www.wikidata.org/wiki/Q598451",
+    "display_name": "System dynamics",
+    "level": 2,
+    "score": 0.6664741039276123
+   },
+   {
+    "id": "https://openalex.org/C2780008327",
+    "wikidata": "https://www.wikidata.org/wiki/Q3962",
+    "display_name": "Laptop",
+    "level": 2,
+    "score": 0.6105192303657532
+   },
+   {
+    "id": "https://openalex.org/C144400606",
+    "wikidata": "https://www.wikidata.org/wiki/Q2412982",
+    "display_name": "Causal loop diagram",
+    "level": 3,
+    "score": 0.5944386124610901
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.5706444382667542
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5644949674606323
+   },
+   {
+    "id": "https://openalex.org/C129361004",
+    "wikidata": "https://www.wikidata.org/wiki/Q2470236",
+    "display_name": "Profitability index",
+    "level": 2,
+    "score": 0.530261218547821
+   },
+   {
+    "id": "https://openalex.org/C181622380",
+    "wikidata": "https://www.wikidata.org/wiki/Q26911",
+    "display_name": "Profit (economics)",
+    "level": 2,
+    "score": 0.4494282603263855
+   },
+   {
+    "id": "https://openalex.org/C147203929",
+    "wikidata": "https://www.wikidata.org/wiki/Q574814",
+    "display_name": "Discrete event simulation",
+    "level": 2,
+    "score": 0.42781734466552734
+   },
+   {
+    "id": "https://openalex.org/C13736549",
+    "wikidata": "https://www.wikidata.org/wiki/Q4489420",
+    "display_name": "Industrial engineering",
+    "level": 1,
+    "score": 0.4044243097305298
+   },
+   {
+    "id": "https://openalex.org/C44154836",
+    "wikidata": "https://www.wikidata.org/wiki/Q45045",
+    "display_name": "Simulation",
+    "level": 1,
+    "score": 0.24412572383880615
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.16526153683662415
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.09273779392242432
+   },
+   {
+    "id": "https://openalex.org/C175444787",
+    "wikidata": "https://www.wikidata.org/wiki/Q39072",
+    "display_name": "Microeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1049/icp.2023.3343",
+    "doi": "https://doi.org/10.1049/icp.2023.3343",
+    "is_oa": false,
+    "landing_page_url": "http://dx.doi.org/10.1049/icp.2023.3343",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4404663355",
+     "display_name": "IET conference proceedings.",
+     "issn_l": "2732-4494",
+     "issn": [
+      "2732-4494"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "jufo-1"
+     ],
+     "host_organization": "https://openalex.org/P4310311714",
+     "host_organization_name": "Institution of Engineering and Technology",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311714"
+     ],
+     "host_organization_lineage_names": [
+      "Institution of Engineering and Technology"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IET Conference Proceedings",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.651199996471405,
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+   "https://openalex.org/W1995691503",
+   "https://openalex.org/W96430786",
+   "https://openalex.org/W2400794988",
+   "https://openalex.org/W4253889139",
+   "https://openalex.org/W2351685804",
+   "https://openalex.org/W2043331640",
+   "https://openalex.org/W7028684182",
+   "https://openalex.org/W109263922",
+   "https://openalex.org/W1984501884",
+   "https://openalex.org/W4403334067"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    21
+   ],
+   "paper": [
+    1,
+    23
+   ],
+   "provides": [
+    2
+   ],
+   "a": [
+    3,
+    7,
+    41,
+    50,
+    122,
+    147
+   ],
+   "dynamics": [
+    4,
+    52,
+    73,
+    124
+   ],
+   "approach": [
+    5
+   ],
+   "of": [
+    6,
+    29,
+    83,
+    115,
+    132,
+    198
+   ],
+   "laptop": [
+    8,
+    42
+   ],
+   "manufacturing": [
+    9,
+    19,
+    43
+   ],
+   "supply": [
+    10,
+    31,
+    62,
+    95,
+    200
+   ],
+   "chain": [
+    11,
+    32,
+    63,
+    96,
+    201
+   ],
+   "operation": [
+    12
+   ],
+   "simulation": [
+    13,
+    47,
+    58
+   ],
+   "modelling": [
+    14,
+    48
+   ],
+   "mechanism": [
+    15
+   ],
+   "to": [
+    16,
+    60,
+    186,
+    195
+   ],
+   "improve": [
+    17
+   ],
+   "the": [
+    18,
+    27,
+    94,
+    116,
+    130,
+    190,
+    199
+   ],
+   "process.": [
+    20
+   ],
+   "research": [
+    22,
+    55,
+    85,
+    117,
+    173
+   ],
+   "studies": [
+    24
+   ],
+   "and": [
+    25,
+    37,
+    46,
+    78,
+    109,
+    136,
+    141,
+    157,
+    167,
+    193
+   ],
+   "examines": [
+    26
+   ],
+   "impact": [
+    28
+   ],
+   "effective": [
+    30
+   ],
+   "management": [
+    33
+   ],
+   "on": [
+    34,
+    189
+   ],
+   "business": [
+    35
+   ],
+   "performance": [
+    36
+   ],
+   "overall": [
+    38,
+    110
+   ],
+   "profitability.": [
+    39
+   ],
+   "Using": [
+    40
+   ],
+   "case": [
+    44
+   ],
+   "study": [
+    45,
+    145
+   ],
+   "using": [
+    49,
+    182
+   ],
+   "system": [
+    51,
+    72,
+    123
+   ],
+   "approach,": [
+    53
+   ],
+   "this": [
+    54,
+    84,
+    144
+   ],
+   "utilizes": [
+    56
+   ],
+   "AnyLogic": [
+    57,
+    127
+   ],
+   "software": [
+    59
+   ],
+   "optimize": [
+    61
+   ],
+   "operations.": [
+    64
+   ],
+   "The": [
+    65,
+    81
+   ],
+   "hybrid": [
+    66
+   ],
+   "method": [
+    67
+   ],
+   "combines": [
+    68
+   ],
+   "agent-based": [
+    69
+   ],
+   "simulations": [
+    70
+   ],
+   "with": [
+    71
+   ],
+   "diagrams": [
+    74
+   ],
+   "encompassing": [
+    75
+   ],
+   "causal": [
+    76,
+    133
+   ],
+   "loops": [
+    77
+   ],
+   "stock-flow": [
+    79,
+    137
+   ],
+   "models.": [
+    80
+   ],
+   "methodology": [
+    82
+   ],
+   "is": [
+    86,
+    118,
+    175
+   ],
+   "divided": [
+    87
+   ],
+   "into": [
+    88
+   ],
+   "two": [
+    89
+   ],
+   "phases,": [
+    90
+   ],
+   "firstly": [
+    91
+   ],
+   "by": [
+    92,
+    120,
+    177
+   ],
+   "developing": [
+    93,
+    121
+   ],
+   "optimization": [
+    97
+   ],
+   "in": [
+    98,
+    126
+   ],
+   "Excel": [
+    99
+   ],
+   "that": [
+    100
+   ],
+   "encompasses": [
+    101
+   ],
+   "monthly": [
+    102
+   ],
+   "demand": [
+    103
+   ],
+   "forecasts,": [
+    104
+   ],
+   "production": [
+    105,
+    149
+   ],
+   "planning,": [
+    106
+   ],
+   "inventory": [
+    107
+   ],
+   "management,": [
+    108,
+    166
+   ],
+   "profit": [
+    111
+   ],
+   "estimation.": [
+    112
+   ],
+   "Second": [
+    113
+   ],
+   "phase": [
+    114
+   ],
+   "conducted": [
+    119
+   ],
+   "model": [
+    125
+   ],
+   "which": [
+    128
+   ],
+   "include": [
+    129
+   ],
+   "creation": [
+    131
+   ],
+   "loop": [
+    134
+   ],
+   "diagram": [
+    135
+   ],
+   "diagram.": [
+    138
+   ],
+   "Through": [
+    139
+   ],
+   "verification": [
+    140,
+    174
+   ],
+   "validation": [
+    142
+   ],
+   "processes,": [
+    143
+   ],
+   "refines": [
+    146
+   ],
+   "throughput-based": [
+    148
+   ],
+   "model,": [
+    150
+   ],
+   "integrating": [
+    151
+   ],
+   "factors": [
+    152
+   ],
+   "like": [
+    153
+   ],
+   "supply,": [
+    154
+   ],
+   "demand,": [
+    155
+   ],
+   "productivity,": [
+    156
+   ],
+   "various": [
+    158
+   ],
+   "interactions": [
+    159
+   ],
+   "such": [
+    160
+   ],
+   "as": [
+    161
+   ],
+   "employee": [
+    162
+   ],
+   "dynamics,": [
+    163
+   ],
+   "transportation,": [
+    164
+   ],
+   "stock": [
+    165
+   ],
+   "considering": [
+    168
+   ],
+   "financial": [
+    169
+   ],
+   "modelling.": [
+    170
+   ],
+   "A": [
+    171
+   ],
+   "supporting": [
+    172
+   ],
+   "done": [
+    176
+   ],
+   "carrying": [
+    178
+   ],
+   "out": [
+    179
+   ],
+   "experimental": [
+    180
+   ],
+   "designs": [
+    181
+   ],
+   "sensitivity": [
+    183
+   ],
+   "analysis": [
+    184
+   ],
+   "scenarios": [
+    185
+   ],
+   "obtain": [
+    187
+   ],
+   "knowledge": [
+    188
+   ],
+   "dynamic": [
+    191
+   ],
+   "behaviours": [
+    192
+   ],
+   "impacts": [
+    194
+   ],
+   "one": [
+    196
+   ],
+   "another": [
+    197
+   ],
+   "operational": [
+    202
+   ],
+   "elements.": [
+    203
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4392177594",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-21T10:27:49.728292",
+  "created_date": "2024-02-27T00:00:00"
+ },
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     20
+    ]
+   ],
+   "date-time": "2026-01-20T03:54:59Z",
+   "timestamp": 1768881299470,
+   "version": "3.49.0"
+  },
+  "reference-count": 0,
+  "publisher": "Institution of Engineering and Technology (IET)",
+  "issue": "35",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IET Conf. Proc."
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     16
+    ]
+   ]
+  },
+  "DOI": "10.1049/icp.2023.3343",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     26
+    ]
+   ],
+   "date-time": "2024-02-26T20:09:01Z",
+   "timestamp": 1708978141000
+  },
+  "page": "210-217",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "A system dynamics approach of a laptop manufacturing supply chain operation simulation modelling using AnyLogic"
+  ],
+  "prefix": "10.1049",
+  "volume": "2023",
+  "author": [
+   {
+    "given": "M. -H.",
+    "family": "Li",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Smart Machinery and Intelligent Manufacturing Research Centre, Department of Industrial Management &amp; Institute of Industrial Engineering and Management, Yunlin, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "S.",
+    "family": "Indriastuti",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Management, National Formosa University (NFU), Yunlin, Taiwan"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "265",
+  "container-title": [
+   "IET Conference Proceedings"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://digital-library.theiet.org/content/conferences/10.1049/icp.2023.3343?crawler=true&mimetype=application/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     11,
+     12
+    ]
+   ],
+   "date-time": "2024-11-12T17:59:54Z",
+   "timestamp": 1731434394000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://digital-library.theiet.org/doi/10.1049/icp.2023.3343"
+   },
+   "secondary": [
+    {
+     "URL": "https://ieeexplore.ieee.org/document/10461289",
+     "label": "Xplore"
+    }
+   ]
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     16
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "35",
+   "published-print": {
+    "date-parts": [
+     [
+      2024,
+      1,
+      16
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "10.1049/icp.2023.3343"
+  ],
+  "URL": "https://doi.org/10.1049/icp.2023.3343",
+  "relation": {},
+  "ISSN": [
+   "2732-4494"
+  ],
+  "issn-type": [
+   {
+    "value": "2732-4494",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     16
+    ]
+   ]
+  }
+ },
+ "diambil_pada": "2026-12-05T17:16:03+07:00"
+}

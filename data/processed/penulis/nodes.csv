@@ -1,0 +1,408 @@
+﻿id,jenis,nama,institusi,negara,jumlah_paper,derajat,bobot_total,pagerank
+A:A5019327918,penulis,Lina Gozali,Tarumanagara University,ID,3,7,8,0.0047995991
+A:A5007613745,penulis,Srikant Gupta,Jaipuria Institute of Management,IN,2,6,6,0.0041537673
+A:A5054201639,penulis,Tedjo Sukmono,Universitas Muhammadiyah Sidoarjo,ID,2,7,8,0.0038125267
+A:A5083499501,penulis,Inggit Marodiyah,Universitas Muhammadiyah Sidoarjo,ID,2,7,8,0.0038125267
+A:A5112269203,penulis,Valery Lukinskiy,National Research University Higher School of Economics,RU,2,6,7,0.0036730994
+A:A5113932608,penulis,Darya Bazhina,National Research University Higher School of Economics,RU,2,6,7,0.0036730994
+A:A5005604844,penulis,Frans Jusuf Daywin,Tarumanagara University,ID,2,5,6,0.0035155217
+A:A5003847848,penulis,Erfan Babaee Tırkolaee,Istinye University,TR,2,6,6,0.0033559737
+A:A5011658703,penulis,Vladimir Šimić,University of Belgrade,RS,1,5,5,0.0026570076
+A:A5005263265,penulis,Svetlana Dabić-Miletić,University of Belgrade,RS,1,5,5,0.0026570076
+A:A5014977207,penulis,Željko Stević,University of East Sarajevo,BA,1,5,5,0.0026570076
+N:ali ala,penulis,Ali Ala,Shanghai Jiao Tong University,CN,1,5,5,0.0026570076
+A:A5070677069,penulis,Arash Amirteimoori,London School of Economics and Political Science,GB,1,5,5,0.0026570076
+A:A5087583107,penulis,Satyananda Swain,Berhampur University,IN,1,1,1,0.0024987506
+A:A5085388539,penulis,Manas Ranjan Patra,Berhampur University,IN,1,1,1,0.0024987506
+A:A5116227715,penulis,Amanda Rodrigues Delfiol,Polytechnique Montréal,CA,1,3,3,0.0024987506
+A:A5061832410,penulis,Camélia Dadouchi,Polytechnique Montréal,CA,1,3,3,0.0024987506
+A:A5025203636,penulis,Bruno Agard,Polytechnique Montréal,CA,1,3,3,0.0024987506
+A:A5074105725,penulis,Philippe St-Aubin,,,1,3,3,0.0024987506
+A:A5040895801,penulis,K. P. Jose,,,1,1,1,0.0024987506
+A:A5091938534,penulis,N. J. Thresiamma,Government of Kerala,IN,1,1,1,0.0024987506
+A:A5093117486,penulis,Patel Nirmal Rajnikant,,,1,1,1,0.0024987506
+A:A5012415245,penulis,Ritu Khanna,,,1,1,1,0.0024987506
+A:A5132645565,penulis,Eduardo Antolín Gutiérrez-Segovia,Instituto Tecnológico de Ciudad Juárez,MX,1,2,2,0.0024987506
+A:A5116554469,penulis,Humberto García-Castellanos,Instituto Tecnológico de Ciudad Juárez,MX,1,2,2,0.0024987506
+A:A5051508340,penulis,Alberto Ochoa-Zezzatti,Universidad Autónoma de Ciudad Juárez; Instituto Tecnológico de Ciudad Juárez,MX,1,2,2,0.0024987506
+A:A5090362711,penulis,S. Sri Gowtham,PSG College of Technology,IN,1,2,2,0.0024987506
+A:A5047564923,penulis,A. Prabukarthi,PSG College of Technology,IN,1,2,2,0.0024987506
+A:A5063699972,penulis,Ritesh Kumar U Ragul,PSG College of Technology,IN,1,2,2,0.0024987506
+A:A5044715942,penulis,Ankur Das,University of Kalyani,IN,2,1,2,0.0024987506
+A:A5101889086,penulis,Santanu Das,University of Kalyani,IN,2,1,2,0.0024987506
+A:A5117349618,penulis,Samuel Ojuri,Teesside University,GB,1,3,3,0.0024987506
+A:A5078366259,penulis,Carla Resendiz-Villasenor,,,1,3,3,0.0024987506
+A:A5035993068,penulis,Farzad Pour Rahimian,Loughborough University,GB,1,3,3,0.0024987506
+A:A5052537136,penulis,Alessandro Di Stefano,Teesside University,GB,1,3,3,0.0024987506
+A:A5054797685,penulis,Ata Allah Taleizadeh,University of Tehran,IR,1,2,2,0.0024987506
+N:reza askari,penulis,Reza Askari,Kharazmi University,IR,1,2,2,0.0024987506
+A:A5031650652,penulis,Ioannis Konstantaras,University of Macedonia,GR,1,2,2,0.0024987506
+A:A5006782594,penulis,Nha-Nghi de la Cruz,Universität Hamburg,DE,1,1,1,0.0024987506
+A:A5075239233,penulis,Hans Daduna,Universität Hamburg,DE,1,1,1,0.0024987506
+A:A5156111007,penulis,Krishan Kumar Yadav,"SRM Institute of Science and Technology; SRM Institute of Science and Technology, Delhi-NCR Campus",IN,1,2,2,0.0024987506
+A:A5080074600,penulis,Ajay Singh Yadav,"SRM Institute of Science and Technology; SRM Institute of Science and Technology, Delhi-NCR Campus",IN,1,2,2,0.0024987506
+A:A5057709664,penulis,Shikha Bansal,"SRM Institute of Science and Technology; SRM Institute of Science and Technology, Delhi-NCR Campus",IN,1,2,2,0.0024987506
+A:A5101982450,penulis,Sunita Sunita,University of Rajasthan,IN,1,1,1,0.0024987506
+A:A5100662632,penulis,Ganesh Kumar,University of Rajasthan,IN,1,1,1,0.0024987506
+A:A5056702605,penulis,Umakanta Mishra,Vellore Institute of Technology University,IN,1,2,2,0.0024987506
+A:A5060335393,penulis,Susanta Kumar Indrajitsingha,National Institute of Science and Technology,IN,1,2,2,0.0024987506
+A:A5024024185,penulis,Wakhid Ahmad Jauhari,Universitas Sebelas Maret,ID,1,2,2,0.0024987506
+A:A5010876283,penulis,Amber Batwara,Symbiosis International (Deemed University),IN,1,2,2,0.0024987506
+A:A5084786637,penulis,Ravindra Asharam Kayande,,,1,2,2,0.0024987506
+A:A5036857683,penulis,Shailesh O. Kediya,,,1,2,2,0.0024987506
+A:A5086691739,penulis,Prabal Das,Assam University,IN,1,6,6,0.0024987506
+A:A5046327670,penulis,Ali Akbar Shaikh,University of Burdwan,IN,1,6,6,0.0024987506
+A:A5000265655,penulis,Nabendu Sen,Assam University,IN,1,6,6,0.0024987506
+A:A5011877967,penulis,Nilanjana Chakrabarty,Assam University,IN,1,6,6,0.0024987506
+A:A5013837607,penulis,Amit Kumar Das,Assam University,IN,1,6,6,0.0024987506
+A:A5103135833,penulis,Deepjyoti Choudhury,Assam University,IN,1,6,6,0.0024987506
+A:A5008628871,penulis,Bishwa Ranjan Roy,Assam University,IN,1,6,6,0.0024987506
+A:A5076142160,penulis,Vaibhav Kumar,United Arab Emirates University,AE,1,1,1,0.0024987506
+A:A5063285811,penulis,Munawar A. Shaik,United Arab Emirates University,AE,1,1,1,0.0024987506
+A:A5027108703,penulis,J. Huang,Northeastern University,CN,1,4,4,0.0024987506
+A:A5101795886,penulis,Ying Meng,Northeastern University,CN,1,4,4,0.0024987506
+A:A5100415332,penulis,Feng Liu,Hasselt University,BE,1,4,4,0.0024987506
+A:A5101699950,penulis,Chang Liu,,,1,4,4,0.0024987506
+A:A5100319230,penulis,Huan Li,,,1,4,4,0.0024987506
+A:A5026464242,penulis,Mani Sharifi,Toronto Metropolitan University; Miami University,CA; US,1,3,3,0.0024987506
+A:A5059636008,penulis,Sharareh Taghipour,Toronto Metropolitan University,CA,1,3,3,0.0024987506
+A:A5006529589,penulis,Abdolreza Abhari,Toronto Metropolitan University,CA,1,3,3,0.0024987506
+A:A5016395673,penulis,Maciej Rysz,Miami University,US,1,3,3,0.0024987506
+A:A5091607528,penulis,Tobias Sprodowski,University of Bremen; Bremer Institut für Produktion und Logistik GmbH,DE,1,2,2,0.0024987506
+A:A5009086655,penulis,Marit Hoff-Hoffmeyer-Zlotnik,University of Bremen; Bremer Institut für Produktion und Logistik GmbH,DE,1,2,2,0.0024987506
+A:A5005165934,penulis,Michael Freitag,University of Bremen,DE,1,2,2,0.0024987506
+A:A5024155850,penulis,Francesco Lolli,University of Modena and Reggio Emilia,IT,1,3,3,0.0024987506
+A:A5032854686,penulis,Antonio Maria Coruzzolo,University of Modena and Reggio Emilia,IT,1,3,3,0.0024987506
+A:A5039087263,penulis,Mirco Peron,Norwegian University of Science and Technology,NO,1,3,3,0.0024987506
+A:A5037991456,penulis,Fabio Sgarbossa,Norwegian University of Science and Technology,NO,1,3,3,0.0024987506
+A:A5002383774,penulis,Bijan Bibak,Koç University,TR,1,1,1,0.0024987506
+A:A5024631146,penulis,Fikri Karaesmen,Koç University,TR,1,1,1,0.0024987506
+A:A5077122637,penulis,Zhuo Jin,Hefei University of Technology,CN,1,2,2,0.0024987506
+A:A5036060359,penulis,Zhixiang Zhou,Hefei University of Technology,CN,1,2,2,0.0024987506
+A:A5008740845,penulis,Huaqing Wu,Hefei University of Technology,CN,1,2,2,0.0024987506
+A:A5057781157,penulis,Zeinab Farshadfar,Aalto University,FI,1,2,2,0.0024987506
+A:A5115803517,penulis,Siavash H Khajavi,Aalto University,FI,1,2,2,0.0024987506
+A:A5023602455,penulis,Kari Tanskanen,Aalto University,FI,1,2,2,0.0024987506
+A:A5043951578,penulis,Michael E. Natarus,,,1,11,11,0.0024987506
+A:A5023021843,penulis,Allison Shaw,,,1,11,11,0.0024987506
+A:A5020692165,penulis,Abbey Studer,,,1,11,11,0.0024987506
+A:A5010954812,penulis,Charles Williams,,,1,11,11,0.0024987506
+A:A5101250000,penulis,Cherie Dominguez,,,1,11,11,0.0024987506
+A:A5114393132,penulis,Holdemar Mangual,,,1,11,11,0.0024987506
+A:A5003654551,penulis,John Olmstead,,,1,11,11,0.0024987506
+A:A5114393133,penulis,Krystal Westmoreland,,,1,11,11,0.0024987506
+N:tasha gill,penulis,Tasha Gill,,,1,11,11,0.0024987506
+A:A5061161020,penulis,W. Zeh Wellington,,,1,11,11,0.0024987506
+A:A5017807208,penulis,Derek S. Wheeler,,,1,11,11,0.0024987506
+A:A5054793775,penulis,Jonathan B. Ida,,,1,11,11,0.0024987506
+A:A5109367373,penulis,Y Yanliu Lin,Shantou University,CN,1,6,6,0.0024987506
+A:A5053544927,penulis,Shaohan Yu,Northeastern University,US,1,6,6,0.0024987506
+A:A5110404957,penulis,Yao J,Shantou University,CN,1,6,6,0.0024987506
+A:A5136561770,penulis,Jianan Guo,Shantou University,CN,1,6,6,0.0024987506
+A:A5136244110,penulis,Madan Kumar,Technion – Israel Institute of Technology; Guangdong Technion-Israel Institute of Technology,CN; IL,1,6,6,0.0024987506
+A:A5103322563,penulis,Hongchao Zhang,Texas Tech University,US,1,6,6,0.0024987506
+A:A5032731281,penulis,Shitong Peng,Shantou University,CN,1,6,6,0.0024987506
+A:A5041888153,penulis,Victoire Vieillard,Centre Hospitalier Universitaire Henri-Mondor; Assistance Publique – Hôpitaux de Paris; Hôpitaux Universitaires Henri-Mondor,FR,1,3,3,0.0024987506
+A:A5099071501,penulis,L. Foulley,,,1,3,3,0.0024987506
+A:A5032309930,penulis,Salim Benkhalifa,,,1,3,3,0.0024987506
+A:A5055014867,penulis,Muriel Paul,Assistance Publique – Hôpitaux de Paris; Hôpitaux Universitaires Henri-Mondor,FR,1,3,3,0.0024987506
+A:A5118213471,penulis,Ignatius Vito W.P. Hapsara,Bandung Institute of Technology,ID,1,2,2,0.0024987506
+A:A5080629322,penulis,Mohammad Mi’radj Isnaini,Bandung Institute of Technology,ID,1,2,2,0.0024987506
+A:A5118213472,penulis,Jeisa R.N. Tarigan,Bandung Institute of Technology,ID,1,2,2,0.0024987506
+A:A5076017353,penulis,Gonçalo Cardeal,University of Lisbon; Instituto Superior Técnico; Instituto Superior Técnico Instituto de Engenharia Mecânica,PT,1,4,4,0.0024987506
+A:A5088367609,penulis,Bruna Ferreira,University of Lisbon; Instituto Superior Técnico; Instituto Superior Técnico Instituto de Engenharia Mecânica,PT,1,4,4,0.0024987506
+A:A5138211450,penulis,Afonso Gonsalves,University of Lisbon; Instituto Superior Técnico; Instituto Superior Técnico Instituto de Engenharia Mecânica,PT,1,4,4,0.0024987506
+A:A5041336289,penulis,Inês Ribeiro,University of Lisbon; Instituto Superior Técnico; Instituto Superior Técnico Instituto de Engenharia Mecânica,PT,1,4,4,0.0024987506
+A:A5043659237,penulis,Marco Leite,University of Lisbon; Instituto Superior Técnico; Instituto Superior Técnico Instituto de Engenharia Mecânica,PT,1,4,4,0.0024987506
+A:A5116422799,penulis,Reyan Abbas,Constructor University,DE,1,1,1,0.0024987506
+A:A5060042814,penulis,Omid Fatahi Valilai,Constructor University,DE,1,1,1,0.0024987506
+N:xiaotong wei,penulis,Xiaotong Wei,Tianjin University,CN,1,4,4,0.0024987506
+A:A5100744976,penulis,Yalong Wang,,,1,4,4,0.0024987506
+A:A5101466853,penulis,Yingdong He,Tianjin University,CN,1,4,4,0.0024987506
+A:A5055831270,penulis,Zixian Liu,Tianjin University,CN,1,4,4,0.0024987506
+A:A5100427769,penulis,Zhen He,Tianjin University,CN,1,4,4,0.0024987506
+A:A5000023640,penulis,Yu Wang,Shanghai Maritime University,CN,1,3,3,0.0024987506
+A:A5061739497,penulis,Renrong Zheng,Tongji University,CN,1,3,3,0.0024987506
+A:A5115592070,penulis,Chengji Liang,Shanghai Maritime University,CN,1,3,3,0.0024987506
+N:jian shi,penulis,Jian Shi,University of Houston,US,1,3,3,0.0024987506
+A:A5087748900,penulis,Alejandro Lamas,NEOMA Business School,FR,1,2,2,0.0024987506
+A:A5072326850,penulis,Mozart B.C. Menezes,NEOMA Business School,FR,1,2,2,0.0024987506
+A:A5092109835,penulis,Sleiman Jradi,NEOMA Business School,FR,1,2,2,0.0024987506
+A:A5102929031,penulis,LI Jin-pei,Sun Yat-sen University; Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),CN,1,6,6,0.0024987506
+A:A5061527925,penulis,Shecheng Gao,Jinan University,CN,1,6,6,0.0024987506
+A:A5069964168,penulis,Jiajing Tu,Jinan University,CN,1,6,6,0.0024987506
+A:A5053061118,penulis,Z. H. Chen,Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),CN,1,6,6,0.0024987506
+N:xifa liang,penulis,XiFa Liang,Sun Yat-sen University,CN,1,6,6,0.0024987506
+A:A5118380433,penulis,QiSui,Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),CN,1,6,6,0.0024987506
+A:A5100376710,penulis,Zhaohui Li,Sun Yat-sen University; Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai),CN,1,6,6,0.0024987506
+N:m. -h. li,penulis,M. -H. Li,,,1,1,1,0.0024987506
+A:A5094007510,penulis,S. Indriastuti,National Formosa University,TW,1,1,1,0.0024987506
+A:A5130240683,penulis,Cesar Flores-Gutierrez,Universidad de Lima,PE,1,2,2,0.0024987506
+A:A5130245860,penulis,Stefano Vecchio-Ostolaza,Universidad de Lima,PE,1,2,2,0.0024987506
+A:A5068429967,penulis,Juan Carlos Quiroz-Flores,Universidad de Lima,PE,1,2,2,0.0024987506
+A:A5027903791,penulis,Shupeng Huang,Chengdu University of Technology,CN,1,2,2,0.0024987506
+A:A5074197979,penulis,Junyi Lin,Xi’an Jiaotong-Liverpool University,CN,1,2,2,0.0024987506
+A:A5061709783,penulis,Borja Ponte,Universidad de Oviedo,ES,1,2,2,0.0024987506
+A:A5100613768,penulis,Hongguang Bo,Dalian University of Technology,CN,1,2,2,0.0024987506
+A:A5108977827,penulis,Shiqi He,Dalian University of Technology,CN,1,2,2,0.0024987506
+A:A5144414715,penulis,Zhongke He,Dalian University of Technology,CN,1,2,2,0.0024987506
+A:A5108979214,penulis,Zhaohe Wang,Northwestern Polytechnical University,CN,1,3,3,0.0024987506
+A:A5103079960,penulis,Bohan Zhang,Ningbo University of Technology,CN,1,3,3,0.0024987506
+A:A5100853003,penulis,Jianghai Zhao,Peking University,CN,1,3,3,0.0024987506
+A:A5059549741,penulis,Jianwu Xue,Northwestern Polytechnical University,CN,1,3,3,0.0024987506
+A:A5001879173,penulis,Hermann Lödding,Hamburg University of Technology,DE,1,2,2,0.0024987506
+A:A5087408198,penulis,Nuno Octávio Garcia Fernandes,Universidade Politécnica de Castelo Branco; University of Minho,PT,1,2,2,0.0024987506
+A:A5004219694,penulis,Matthias Thürer,Chemnitz University of Technology,DE,1,2,2,0.0024987506
+A:A5028821269,penulis,Dumisani Mawonde,Women's University in Africa,ZW,1,3,3,0.0024987506
+A:A5019004792,penulis,Josphat Nyoni,Women's University in Africa,ZW,1,3,3,0.0024987506
+A:A5093787859,penulis,Percy Mabwe,Midlands State University,ZW,1,3,3,0.0024987506
+A:A5093787860,penulis,Lillian Kamvumbi,Lupane State University,ZW,1,3,3,0.0024987506
+A:A5034880533,penulis,Geoffrey A. Chua,Nanyang Technological University,SG,1,3,3,0.0024987506
+A:A5004427885,penulis,Feng Yan,Wuhan Textile University,CN,1,3,3,0.0024987506
+A:A5027515471,penulis,Juan Ramon L. Senga,Nanyang Technological University,SG,1,3,3,0.0024987506
+A:A5102825089,penulis,S. Viswanathan,Nanyang Technological University,SG,1,3,3,0.0024987506
+A:A5028209243,penulis,Tahmid Hasan Pranto,North South University,BD,1,5,5,0.0024987506
+A:A5037624456,penulis,Mohammad Nabiluzzaman Neloy,North South University,BD,1,5,5,0.0024987506
+A:A5061094603,penulis,Abdulla All Noman,Montclair State University,US,1,5,5,0.0024987506
+A:A5002277663,penulis,Sheikh Wasif,North South University,BD,1,5,5,0.0024987506
+N:md. abdul wahab,penulis,Md. Abdul Wahab,North South University,BD,1,5,5,0.0024987506
+A:A5071303493,penulis,Rashedur Mohammad Rahman,North South University,BD,1,5,5,0.0024987506
+A:A5023572446,penulis,Dini Wahyuni,Universitas Sumatera Utara,ID,1,2,2,0.0024987506
+A:A5025286363,penulis,Mohammad Azmi Fadli,Universitas Sumatera Utara,ID,1,2,2,0.0024987506
+A:A5041131860,penulis,Irwan Budiman,Universitas Sumatera Utara,ID,1,2,2,0.0024987506
+A:A5006848363,penulis,Dira Ernawati,University of Pembangunan Nasional Veteran Jawa Timur,ID,1,4,4,0.0024987506
+N:ni ketut sari,penulis,Ni Ketut Sari,University of Pembangunan Nasional Veteran Jawa Timur,ID,1,4,4,0.0024987506
+A:A5074062748,penulis,Yekti Condro Winursito,University of Pembangunan Nasional Veteran Jawa Timur,ID,1,4,4,0.0024987506
+A:A5117760100,penulis,Moch. Annas Hidayatulloh,University of Pembangunan Nasional Veteran Jawa Timur,ID,1,4,4,0.0024987506
+N:alfian rizky maulana,penulis,Alfian Rizky Maulana,University of Pembangunan Nasional Veteran Jawa Timur,ID,1,4,4,0.0024987506
+A:A5030476204,penulis,Carlie Wilke,University of Wisconsin–Madison; University of Wisconsin Health,US,1,4,4,0.0024987506
+A:A5000584907,penulis,Ashley Bowden,University of Utah,US,1,4,4,0.0024987506
+N:tom sanders,penulis,Tom Sanders,University of Utah,US,1,4,4,0.0024987506
+A:A5029782644,penulis,Nancy A. Nickman,University of Utah,US,1,4,4,0.0024987506
+A:A5086377020,penulis,Payson Ashmead,University of Utah,US,1,4,4,0.0024987506
+A:A5042676216,penulis,Serang Bong,Sogang University,KR,1,13,13,0.0024987506
+A:A5043376617,penulis,Chung Bin Park,Sogang University,KR,1,13,13,0.0024987506
+A:A5026925557,penulis,Shin‐Gyu Cho,Sogang University,KR,1,13,13,0.0024987506
+N:jaeyoung bae,penulis,Jaeyoung Bae,Sogang University,KR,1,13,13,0.0024987506
+A:A5082508942,penulis,Natalia Diyah Hapsari,Sogang University; Sanata Dharma University,ID; KR,1,13,13,0.0024987506
+A:A5077679971,penulis,Xuelin Jin,Sogang University; Yanbian University,CN; KR,1,13,13,0.0024987506
+A:A5108749545,penulis,Sujung Heo,Sogang University,KR,1,13,13,0.0024987506
+N:ji-eun lee,penulis,Ji-eun Lee,Sogang University,KR,1,13,13,0.0024987506
+A:A5088280872,penulis,Kaori Hashiya,Kyoto University,JP,1,13,13,0.0024987506
+A:A5102424104,penulis,Toshikazu Bando,Kyoto University,JP,1,13,13,0.0024987506
+A:A5038984650,penulis,Hiroshi Sugiyama,Kyoto University,JP,1,13,13,0.0024987506
+A:A5065943380,penulis,Kwang‐Hwan Jung,Sogang University,KR,1,13,13,0.0024987506
+A:A5024538833,penulis,Bong June Sung,Sogang University,KR,1,13,13,0.0024987506
+A:A5015611571,penulis,Kyubong Jo,Sogang University,KR,1,13,13,0.0024987506
+A:A5004533387,penulis,Mohammed Yaqot,Hamad bin Khalifa University; Qatar Foundation,QA,1,3,3,0.0024987506
+A:A5024970939,penulis,Robert Eduard Franzoi,Princeton University,US,1,3,3,0.0024987506
+A:A5027517223,penulis,Ashhadul Islam,Hamad bin Khalifa University; Qatar Foundation,QA,1,3,3,0.0024987506
+A:A5082709906,penulis,Brenno C. Menezes,Hamad bin Khalifa University; Qatar Foundation,QA,1,3,3,0.0024987506
+A:A5110701375,penulis,Yu Luo,Wuhan University of Science and Technology,CN,1,4,4,0.0024987506
+A:A5050032017,penulis,Jia Ding,East China Normal University,CN,1,4,4,0.0024987506
+A:A5008723084,penulis,Y J Zhang,Wuhan University of Science and Technology,CN,1,4,4,0.0024987506
+A:A5030070065,penulis,Junyang Jin,,,1,4,4,0.0024987506
+A:A5144450378,penulis,Feng Guo,Wuhan University of Science and Technology,CN,1,4,4,0.0024987506
+A:A5101454444,penulis,Sibo Liu,Northeastern University,US,1,1,1,0.0024987506
+A:A5005208212,penulis,Gongshu Wang,,,1,1,1,0.0024987506
+A:A5043823264,penulis,Armaun Zargari,"University of Nevada, Las Vegas",US,1,3,3,0.0024987506
+A:A5023757967,penulis,Zahir Abram Castrejon,"University of Nevada, Las Vegas",US,1,3,3,0.0024987506
+A:A5102002376,penulis,Dongbin Kim,United States Military Academy,US,1,3,3,0.0024987506
+A:A5110190609,penulis,Paul Oh,"University of Nevada, Las Vegas",US,1,3,3,0.0024987506
+A:A5035431031,penulis,Tse-Chuan Hsu,Soochow University,TW,1,1,1,0.0024987506
+A:A5100898091,penulis,Yu‐Chia Cheng,Soochow University,TW,1,1,1,0.0024987506
+A:A5135459115,penulis,Farhat Huda,Telkom University,ID,1,2,2,0.0024987506
+A:A5091935878,penulis,Aswan Munang,Telkom University,ID,1,2,2,0.0024987506
+A:A5135445167,penulis,Faiz Ahmad Dzaky Priyadi,Telkom University,ID,1,2,2,0.0024987506
+A:A5152519068,penulis,Laihui Fu,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5152531607,penulis,Te Sun,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5122141112,penulis,Fuqin Deng,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5152545682,penulis,Wenbo Luo,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5152543329,penulis,Cuilin Ye,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5152535447,penulis,Zibin Deng,Wuyi University; Wuyi University,CN,1,7,7,0.0024987506
+A:A5152550763,penulis,Lei Zhou,Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen),CN,1,7,7,0.0024987506
+A:A5152547577,penulis,Guangjun Huang,Shenzhen University,CN,1,7,7,0.0024987506
+N:aifeng huang,penulis,Aifeng Huang,Dongguan University of Technology,CN,1,3,3,0.0024987506
+N:zongnan zhang,penulis,Zongnan Zhang,Dongguan University of Technology,CN,1,3,3,0.0024987506
+A:A5100576586,penulis,Lei Yang,Dongguan University of Technology,CN,1,3,3,0.0024987506
+N:jingpeng ou,penulis,Jingpeng Ou,Dongguan University of Technology,CN,1,3,3,0.0024987506
+A:A5102928541,penulis,Bence Kovács,University of Debrecen,HU,1,1,1,0.0024987506
+A:A5059584895,penulis,Géza Husi,University of Debrecen,HU,1,1,1,0.0024987506
+A:A5069475953,penulis,Muskan Agarwal,Chitkara University,IN,1,4,4,0.0024987506
+A:A5034063494,penulis,Kanwarpartap Singh Gill,Chitkara University,IN,1,4,4,0.0024987506
+A:A5100696260,penulis,Mukesh Kumar,Graphic Era Hill University,IN,1,4,4,0.0024987506
+A:A5113247113,penulis,Ruchira Rawat,Graphic Era University,IN,1,4,4,0.0024987506
+A:A5060844375,penulis,Kanegonda Ravi Chythanya,SR University,IN,1,4,4,0.0024987506
+A:A5015262029,penulis,RVS Praveen,,,1,5,5,0.0024987506
+A:A5120037330,penulis,RaviTeja Aida,,,1,5,5,0.0024987506
+A:A5120270310,penulis,Ananth Krishna Rambhatla,,,1,5,5,0.0024987506
+A:A5120270311,penulis,Kartik Trakroo,,,1,5,5,0.0024987506
+A:A5018421168,penulis,M. Maran,,,1,5,5,0.0024987506
+A:A5104034255,penulis,Sameer Sharma,"Maharishi Markandeshwar University, Mullana",IN,1,5,5,0.0024987506
+A:A5138555787,penulis,Dianita Dwiyanti,Telkom University,ID,1,2,2,0.0024987506
+A:A5126419890,penulis,Miftahol Arifin,Telkom University,ID,1,2,2,0.0024987506
+A:A5054235869,penulis,Yulinda Uswatun Kasanah,Telkom University,ID,1,2,2,0.0024987506
+N:david villanueva,penulis,David Villanueva,,,1,3,3,0.0024987506
+A:A5093415663,penulis,Juan-Gabino Díaz-Martínez,,,1,3,3,0.0024987506
+A:A5020182452,penulis,G. FLORES-ERAÑA,,,1,3,3,0.0024987506
+A:A5138348102,penulis,Irandi Gutiérrez-Carmona,,,1,3,3,0.0024987506
+A:A5143448336,penulis,Marc Andrei C. Tabadero,Mapúa University,PH,1,2,2,0.0024987506
+A:A5143420750,penulis,Joesef Viene P. Tarroja,Mapúa University,PH,1,2,2,0.0024987506
+A:A5067207486,penulis,Jennifer C. Dela Cruz,Mapúa University,PH,1,2,2,0.0024987506
+A:A5075042243,penulis,Shamsul Sarip,University of Technology Malaysia,MY,1,5,5,0.0024987506
+A:A5065819825,penulis,Rozaimi Che Hasan,University of Technology Malaysia,MY,1,5,5,0.0024987506
+A:A5033951407,penulis,Mohd Nabil Muhtazaruddin,University of Technology Malaysia,MY,1,5,5,0.0024987506
+A:A5102718155,penulis,Istas Fahrurrazi Nusyirwan,University of Technology Malaysia,MY,1,5,5,0.0024987506
+A:A5018817707,penulis,Mohamed Azlan Suhot,University of Technology Malaysia,MY,1,5,5,0.0024987506
+N:sa’ardin abd aziz,penulis,Sa’Ardin Abd Aziz,University of Technology Malaysia,MY,1,5,5,0.0024987506
+A:A5119715028,penulis,Manutsawee Sitatham,"Rajamangala University of Technology Isan, Khon Kaen Campus",TH,1,1,1,0.0024987506
+A:A5072632132,penulis,Kanchit Rongchai,"Rajamangala University of Technology Isan, Khon Kaen Campus",TH,1,1,1,0.0024987506
+A:A5051313636,penulis,Eman Salem,Benha University,EG,1,3,3,0.0024987506
+A:A5006053459,penulis,Shady El Gohary,,,1,3,3,0.0024987506
+A:A5107998553,penulis,Mohamed A. Soliman,Alexandria University,EG,1,3,3,0.0024987506
+A:A5065359774,penulis,Ahmed Khairy Mahmoud,Alexandria University,EG,1,3,3,0.0024987506
+A:A5043432795,penulis,Arsalan Haider,Kempten University of Applied Sciences,DE,1,7,7,0.0024987506
+A:A5028365375,penulis,Abdülkadir Eryıldırım,Infineon Technologies (Austria),AT,1,7,7,0.0024987506
+A:A5059976628,penulis,Marcell Pigniczki,Kempten University of Applied Sciences,DE,1,7,7,0.0024987506
+A:A5058601246,penulis,Lukas Haas,Kempten University of Applied Sciences,DE,1,7,7,0.0024987506
+A:A5012648636,penulis,Birgit Schlager,Virtual Vehicle Research GmbH (Austria),AT,1,7,7,0.0024987506
+A:A5038453288,penulis,Thomas Zeh,Kempten University of Applied Sciences,DE,1,7,7,0.0024987506
+N:david nickel,penulis,David Nickel,,,1,7,7,0.0024987506
+A:A5072750068,penulis,Alexander Walter Koch,Technical University of Munich,DE,1,7,7,0.0024987506
+A:A5115947041,penulis,Vindya Ubayawickrema,University of Colombo,LK,1,4,4,0.0024987506
+A:A5023185677,penulis,Samantha Mathara Arachchi,University of Colombo,LK,1,4,4,0.0024987506
+A:A5104284694,penulis,Pandula Pallewatta,University of Colombo,LK,1,4,4,0.0024987506
+A:A5071519931,penulis,Kasun Thejitha Karunanayaka,University of Colombo,LK,1,4,4,0.0024987506
+A:A5114697755,penulis,Akila Maithripala,University of Colombo,LK,1,4,4,0.0024987506
+A:A5120924968,penulis,Баркалов Вадим Владиславович,Voronezh State University of Engineering Technologies,RU,1,2,2,0.0024987506
+A:A5134684062,penulis,Daniel Ena,Voronezh State University of Engineering Technologies,RU,1,2,2,0.0024987506
+A:A5090362639,penulis,Irina Matytsina,Admiral Makarov State University of Maritime and Inland Shipping,RU,1,2,2,0.0024987506
+A:A5061804463,penulis,Jingjing Wang,Beijing University of Technology,CN,1,2,2,0.0024987506
+A:A5067621763,penulis,Ling Wang,Tsinghua University,CN,1,2,2,0.0024987506
+A:A5072240057,penulis,Honggui Han,Beijing University of Technology,CN,1,2,2,0.0024987506
+A:A5075363094,penulis,Muharrem Ata,Bahçeşehir University,TR,1,1,1,0.0024987506
+A:A5058487532,penulis,Adnan Çorum,Bahçeşehir University,TR,1,1,1,0.0024987506
+A:A5137660286,penulis,Jing Zhu,Southwestern University of Finance and Economics,CN,1,4,4,0.0024987506
+A:A5116301628,penulis,Xingchen Nan,Southwestern University of Finance and Economics,CN,1,4,4,0.0024987506
+A:A5034343163,penulis,Joshua Ignatius,Aston University,GB,1,4,4,0.0024987506
+A:A5118320253,penulis,Phil Walker-Davies,University of Bristol,GB,1,4,4,0.0024987506
+A:A5137677599,penulis,Qi Li,Zhejiang Gongshang University,CN,1,4,4,0.0024987506
+A:A5090271979,penulis,Chong Hu Wu,State Key Laboratory of Digital Manufacturing Equipment and Technology; Huazhong University of Science and Technology,CN,1,5,5,0.0024987506
+A:A5026576589,penulis,Zeyu Gong,State Key Laboratory of Digital Manufacturing Equipment and Technology; Huazhong University of Science and Technology,CN,1,5,5,0.0024987506
+A:A5101764008,penulis,Hao Lu,State Key Laboratory of Digital Manufacturing Equipment and Technology; Huazhong University of Science and Technology,CN,1,5,5,0.0024987506
+A:A5085804922,penulis,Jixuan Zhu,China University of Geosciences,CN,1,5,5,0.0024987506
+A:A5083041554,penulis,Bo Tao,State Key Laboratory of Digital Manufacturing Equipment and Technology; Huazhong University of Science and Technology,CN,1,5,5,0.0024987506
+A:A5053892414,penulis,Zhouping Yin,State Key Laboratory of Digital Manufacturing Equipment and Technology; Huazhong University of Science and Technology,CN,1,5,5,0.0024987506
+A:A5015540792,penulis,Meng Jin,Shanghai Jiao Tong University,CN,1,4,4,0.0024987506
+A:A5100329685,penulis,Kexin Li,Shanghai Jiao Tong University,CN,1,4,4,0.0024987506
+A:A5018442100,penulis,Xiaohua Tian,Shanghai Jiao Tong University,CN,1,4,4,0.0024987506
+A:A5034483183,penulis,Xinbing Wang,Shanghai Jiao Tong University,CN,1,4,4,0.0024987506
+A:A5023919188,penulis,Chenghu Zhou,Chinese Academy of Sciences; Institute of Geographic Sciences and Natural Resources Research,CN,1,4,4,0.0024987506
+A:A5033670999,penulis,Yunxin Zhu,Shanghai Jiao Tong University,CN,1,2,2,0.0024987506
+A:A5037131247,penulis,Meimei Zheng,Shanghai Jiao Tong University,CN,1,2,2,0.0024987506
+A:A5135664359,penulis,Dong Wang,Shanghai Jiao Tong University,CN,1,2,2,0.0024987506
+A:A5157455559,penulis,Michael Campos-Linares,Peruvian University of Applied Sciences,PE,1,2,2,0.0024987506
+A:A5157482195,penulis,Alvaro Ibarcena-Herrera,Peruvian University of Applied Sciences,PE,1,2,2,0.0024987506
+A:A5157556787,penulis,Eduardo Torres-Yokoki,Peruvian University of Applied Sciences,PE,1,2,2,0.0024987506
+A:A5101828081,penulis,Xiaoyan Zhu,University of Chinese Academy of Sciences,CN,1,2,2,0.0024987506
+A:A5086406769,penulis,Ting Zhang,University of Chinese Academy of Sciences,CN,1,2,2,0.0024987506
+A:A5068266104,penulis,Yunzhi Cao,City University of Hong Kong; University of Chinese Academy of Sciences,CN; HK,1,2,2,0.0024987506
+A:A5041740942,penulis,Ken Moon,University of Pennsylvania,US,1,9,9,0.0024987506
+A:A5046393353,penulis,Patrick Bergemann,"University of California, Irvine",US,1,9,9,0.0024987506
+A:A5087776665,penulis,Daniel Brown,,,1,9,9,0.0024987506
+N:andrew chen,penulis,Andrew Chen,Apple (United States),US,1,9,9,0.0024987506
+A:A5020462137,penulis,James Chu,Columbia University,US,1,9,9,0.0024987506
+A:A5024816418,penulis,Ellen A. Eisen,,,1,9,9,0.0024987506
+A:A5090739103,penulis,Gregory Fischer,"University of California, Berkeley",US,1,9,9,0.0024987506
+A:A5065948900,penulis,Prashant Kumar Loyalka,Columbia University,US,1,9,9,0.0024987506
+A:A5004229797,penulis,Sungmin Rho,Boston Consulting Group (United States),US,1,9,9,0.0024987506
+N:joshua cohen,penulis,Joshua Cohen,Stanford University,US,1,9,9,0.0024987506
+A:A5035425968,penulis,Jacob Bergquist,Columbia University,US,1,1,1,0.0024987506
+A:A5005292316,penulis,Adam N. Elmachtoub,Columbia University,US,1,1,1,0.0024987506
+A:A5111982926,penulis,Yu Ming Lin,,,1,1,1,0.0024987506
+N:shih pin chen,penulis,Shih Pin Chen,,,1,1,1,0.0024987506
+A:A5001327486,penulis,Ammar Al‐Bazi,Coventry University,GB,1,1,1,0.0024987506
+A:A5058684578,penulis,Tunde Victor Adediran,Coventry University,GB,1,1,1,0.0024987506
+A:A5040548709,penulis,Firudin Sultanov,,,1,1,1,0.0024987506
+A:A5072008153,penulis,Parviz Hasanov,,,1,1,1,0.0024987506
+A:A5069756163,penulis,Bela Pitria Hakim,Telkom University,ID,1,1,1,0.0024987506
+A:A5108653753,penulis,Muhammad Nashir Ardiansyah,Telkom University,ID,1,1,1,0.0024987506
+A:A5032137161,penulis,Arun Kumar Pinagapani,SASTRA University,IN,1,4,4,0.0024987506
+A:A5000144223,penulis,G. Abhishek,,,1,4,4,0.0024987506
+A:A5115680143,penulis,S Athipathi,,,1,4,4,0.0024987506
+A:A5115680144,penulis,Nithin Karthik R V,,,1,4,4,0.0024987506
+A:A5115680145,penulis,G B Pragatheesh,,,1,4,4,0.0024987506
+A:A5065496185,penulis,Sabrina Ribeiro de Almeida,Universidade Federal da Paraíba,BR,2,2,4,0.0024987506
+A:A5028539992,penulis,Emily Tavares Pessoa Maciel,Universidade Federal da Paraíba,BR,2,2,4,0.0024987506
+A:A5019196736,penulis,Antônio André Cunha Callado,Universidade Federal Rural de Pernambuco,BR,2,2,4,0.0024987506
+A:A5121517112,penulis,K. France,Vinayaka Missions University,IN,1,5,5,0.0024987506
+A:A5121343929,penulis,Deepak Prasad,Vivekananda Global University,IN,1,5,5,0.0024987506
+N:om prakash,penulis,Om Prakash,Noida International University,IN,1,5,5,0.0024987506
+A:A5070701508,penulis,Divya Sharma,Chitkara University,IN,1,5,5,0.0024987506
+A:A5121600625,penulis,Nishant Trivedi,Parul University,IN,1,5,5,0.0024987506
+A:A5121450956,penulis,Anuja Abhijit Phadke,Vishwakarma Institute of Technology,IN,1,5,5,0.0024987506
+A:A5151704051,penulis,Sarocha Wongsatidwiroj,Chulalongkorn University,TH,1,1,1,0.0024987506
+A:A5072602769,penulis,Parames Chutima,Chulalongkorn University; Office of the Royal Society,TH,1,1,1,0.0024987506
+A:A5121907589,penulis,Saurabh Bahuguna,Graphic Era Hill University,IN,1,1,1,0.0024987506
+A:A5024072564,penulis,Shilpy Tayal,Graphic Era Hill University,IN,1,1,1,0.0024987506
+A:A5005581553,penulis,Ufuk Cebeci,Istanbul Technical University,TR,1,2,2,0.0024987506
+A:A5011956606,penulis,Uğur Şimşir,,,1,2,2,0.0024987506
+A:A5024167658,penulis,Onur Doğan,University of Padua; Bakırçay Üniversitesi,IT; TR,1,2,2,0.0024987506
+A:A5023710194,penulis,Yurong Guo,PLA Army Engineering University,CN,1,2,2,0.0024987506
+A:A5101815711,penulis,Quan Shi,PLA Army Engineering University,CN,1,2,2,0.0024987506
+A:A5065680728,penulis,Chiming Guo,PLA Army Engineering University,CN,1,2,2,0.0024987506
+A:A5114315424,penulis,Ioana Iorga,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5091762277,penulis,Cicerone Laurențiu Popa,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5029559491,penulis,Constantin-Adrian Popescu,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5037455379,penulis,Florina Chiscop,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5069307237,penulis,Tiberiu Gabriel Dobrescu,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5008808886,penulis,Costel Emil Coteț,Universitatea Națională de Știință și Tehnologie Politehnica București,RO,1,5,5,0.0024987506
+A:A5126888718,penulis,Nam Anh Quach,Hong Bang International University,VN,1,1,1,0.0024987506
+A:A5101882159,penulis,Xiang Qun Song,University of Portsmouth,GB,1,1,1,0.0024987506
+A:A5070337834,penulis,Musafargani Sikkandhar,"Agency for Science, Technology and Research; Institute of Microelectronics",SG,1,4,4,0.0024987506
+A:A5031307597,penulis,Ruiqi Lim,"Agency for Science, Technology and Research; Institute of Microelectronics",SG,1,4,4,0.0024987506
+A:A5085469605,penulis,Ramona Damalerio,"Agency for Science, Technology and Research; Institute of Microelectronics",SG,1,4,4,0.0024987506
+A:A5043923249,penulis,Wei Da Toh,"Agency for Science, Technology and Research; Institute of Microelectronics",SG,1,4,4,0.0024987506
+A:A5029453614,penulis,Ming‐Yuan Cheng,"Agency for Science, Technology and Research; Institute of Microelectronics",SG,1,4,4,0.0024987506
+A:A5100298406,penulis,Wen Xue,Space Engineering University,CN,1,4,4,0.0024987506
+A:A5051320867,penulis,Min Hu,Space Engineering University,CN,1,4,4,0.0024987506
+A:A5041880016,penulis,Yongjing Ruan,Space Engineering University,CN,1,4,4,0.0024987506
+A:A5100956523,penulis,Wen Guo,Space Engineering University,CN,1,4,4,0.0024987506
+A:A5042126753,penulis,Jun-Ren Lin,Space Engineering University,CN,1,4,4,0.0024987506
+A:A5116095862,penulis,Abhishek Kanodia,,,1,4,4,0.0024987506
+A:A5116095863,penulis,Jayat Rohil,,,1,4,4,0.0024987506
+N:archit jain,penulis,Archit Jain,,,1,4,4,0.0024987506
+A:A5040381807,penulis,Arnav Singh,"Birla Institute of Technology and Science, Pilani",IN,1,4,4,0.0024987506
+A:A5118116628,penulis,Gokula Krishna Tavva,"Birla Institute of Technology and Science, Pilani",IN,1,4,4,0.0024987506
+A:A5005052060,penulis,Lamto Widodo,Tarumanagara University,ID,1,4,4,0.0024048707
+A:A5093444351,penulis,Gracia Maranatha,Tarumanagara University,ID,1,4,4,0.0024048707
+A:A5066710934,penulis,Carla Olyvia Doaly,Tarumanagara University,ID,1,4,4,0.0024048707
+A:A5034477600,penulis,Umar Muhammad Modibbo,Aligarh Muslim University; Modibbo Adama University of Technology,IN; NG,1,3,3,0.0022229145
+A:A5075042691,penulis,Aquil Ahmed,Aligarh Muslim University,IN,1,3,3,0.0022229145
+A:A5052535072,penulis,Irfan Ali,Aligarh Muslim University,IN,1,3,3,0.0022229145
+A:A5103201539,penulis,Sachin Chaudhary,,,1,3,3,0.0022229145
+A:A5087675371,penulis,Prasenjit Chatterjee,,,1,3,3,0.0022229145
+A:A5069319868,penulis,Morteza Yazdani,ESIC University; ESIC Business & Marketing School,ES,1,3,3,0.0022229145
+A:A5073953503,penulis,Vladislav Lukinskiy,National Research University Higher School of Economics,RU,1,4,4,0.0022032191
+A:A5038469045,penulis,Ekaterina Gazizova,National Research University Higher School of Economics,RU,1,4,4,0.0022032191
+A:A5058795675,penulis,Николаевский Николай Николаевич,National Research University Higher School of Economics,RU,1,4,4,0.0022032191
+A:A5092873895,penulis,Moch. Ferdyan Sutanto,Universitas Muhammadiyah Sidoarjo,ID,1,4,4,0.0020608253
+A:A5073090690,penulis,Atikha Sidhi Cahyana,Universitas Muhammadiyah Sidoarjo,ID,1,4,4,0.0020608253
+A:A5087002515,penulis,Sukhrob Babaev,Asia International University,UZ,1,4,4,0.0020608253
+A:A5027485191,penulis,Teguh Santoso,Universitas Muhammadiyah Sidoarjo,ID,1,4,4,0.0020608253
+A:A5052026236,penulis,Boy Isma Putra,Universitas Muhammadiyah Sidoarjo,ID,1,4,4,0.0020608253
+A:A5121940800,penulis,Taniyev Ahmadjon Bahromovich,,,1,4,4,0.0020608253
+A:A5014533195,penulis,Борис Олегович Соколов,National Research University Higher School of Economics,RU,1,3,3,0.0017676991
+A:A5072324607,penulis,Boris Sokolov,Russian Academy of Sciences,RU,1,3,3,0.0017676991
+A:A5090345679,penulis,Vanessa Angelica Budiono,Tarumanagara University,ID,1,2,2,0.001538735
+A:A5066287393,penulis,I Wayan Sukania,Tarumanagara University,ID,1,2,2,0.001538735
+A:A5023059032,penulis,Thomson Richard,Tarumanagara University,ID,1,2,2,0.0013828021
+A:A5070059677,penulis,Ali Görener,Istanbul Commerce University,TR,1,1,1,0.0008502428
+A:A5067308844,penulis,Samir Ouaret,College Ahuntsic,CA,1,0,0,0.0003748126
+A:A5049811892,penulis,Avi Herbon,Bar-Ilan University,IL,1,0,0,0.0003748126
+A:A5010827670,penulis,Péter Ficzere,Budapest University of Technology and Economics,HU,1,0,0,0.0003748126
+A:A5086262173,penulis,Janardan Behera,Ravenshaw University,IN,1,0,0,0.0003748126
+A:A5060747918,penulis,Lotfi Tadj,Alfaisal University,SA,1,0,0,0.0003748126
+A:A5043268402,penulis,Tom Wanyama,,,1,0,0,0.0003748126
+N:ongsiriporn t.,penulis,Ongsiriporn T.,,,1,0,0,0.0003748126
+N:iyer a.,penulis,Iyer A.,,,1,0,0,0.0003748126

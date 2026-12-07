@@ -1,0 +1,1079 @@
+{
+ "doi": "10.1016/j.procir.2025.02.179",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Similarity Identification System Design for Engineer to Order Products with SVD Matrix Factorization",
+  "abstract": "ETO products, characterized by high variation and low quantity, present unique manufacturing challenges. These products are custom designed to meet specific customer needs, leading to a wide range of configurations and features. This customization involves complex raw material processes and inventory management, requiring meticulous documentation of shared materials across products. This research addresses the issue through an empirical analysis within a heavy manufacturing company, proposing a system to identify product similarities based on parameters such as material structure and specific product features. The system incorporates the Singular Value Decomposition (SVD) matrix method to systematically identify product patterns and characteristics. Codification mechanisms based on product feature parameters and matrix matriculation have been developed to identify new products through similarity calculations. The system generates a product network map based on these similarity values, supporting the documentation of shared materials in inventory management. This methodology constructs a similarity matrix using the Frobenius norm and cosine similarity of SVD components from product parameters, revealing the closeness of ETO products, providing insights for manufacturing preparation and potentially improve efficiency in relevant business process activity.",
+  "abstract_source": "OpenAlex",
+  "authors": "Hapsara I.V.W.P.",
+  "year": "2025",
+  "journal": "Procedia CIRP",
+  "doi": "10.1016/j.procir.2025.02.179",
+  "issn": "22128271",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105009408997"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4411342884",
+  "doi": "https://doi.org/10.1016/j.procir.2025.02.179",
+  "title": "Similarity Identification System Design for Engineer to Order Products with SVD Matrix Factorization",
+  "display_name": "Similarity Identification System Design for Engineer to Order Products with SVD Matrix Factorization",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4411342884",
+   "doi": "https://doi.org/10.1016/j.procir.2025.02.179"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.procir.2025.02.179",
+   "doi": "https://doi.org/10.1016/j.procir.2025.02.179",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.procir.2025.02.179",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898565713",
+    "display_name": "Procedia CIRP",
+    "issn_l": "2212-8271",
+    "issn": [
+     "2212-8271"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Procedia CIRP",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4411342884"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.1016/j.procir.2025.02.179",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5118213471",
+     "display_name": "Ignatius Vito W.P. Hapsara",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I134635517",
+      "display_name": "Bandung Institute of Technology",
+      "ror": "https://ror.org/00apj8t60",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ignatius Vito W.P. Hapsara",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5080629322",
+     "display_name": "Mohammad Mi’radj Isnaini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1935-2335",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1935-2335"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I134635517",
+      "display_name": "Bandung Institute of Technology",
+      "ror": "https://ror.org/00apj8t60",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mohammad M. Isnaini",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5118213472",
+     "display_name": "Jeisa R.N. Tarigan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I134635517",
+      "display_name": "Bandung Institute of Technology",
+      "ror": "https://ror.org/00apj8t60",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jeisa R.N. Tarigan",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Industrial Technology, Bandung Institute of Technology, P.O. Box 40132, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I134635517"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5080629322",
+   "https://openalex.org/A5118213471"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I134635517"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "134",
+   "issue": null,
+   "first_page": "657",
+   "last_page": "662"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11729",
+   "display_name": "Product Development and Customization",
+   "score": 0.9965999722480774,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1405",
+    "display_name": "Management of Technology and Innovation"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11729",
+    "display_name": "Product Development and Customization",
+    "score": 0.9965999722480774,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1405",
+     "display_name": "Management of Technology and Innovation"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11159",
+    "display_name": "Manufacturing Process and Optimization",
+    "score": 0.0026000000070780516,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/singular-value-decomposition",
+    "display_name": "singular value decomposition",
+    "score": 0.9810000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/matrix-factorization",
+    "display_name": "matrix factorization",
+    "score": 0.9179999828338623
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9580000042915344
+   },
+   {
+    "id": "https://openalex.org/keywords/frobenius-norm",
+    "display_name": "Frobenius norm",
+    "score": 0.9309999942779541
+   },
+   {
+    "id": "https://openalex.org/keywords/cosine-similarity",
+    "display_name": "cosine similarity",
+    "score": 0.9710000157356262
+   },
+   {
+    "id": "https://openalex.org/keywords/heavy-manufacturing",
+    "display_name": "heavy manufacturing",
+    "score": 0.5569999814033508
+   },
+   {
+    "id": "https://openalex.org/keywords/product-configuration",
+    "display_name": "product configuration",
+    "score": 0.4230000078678131
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C22789450",
+    "wikidata": "https://www.wikidata.org/wiki/Q420904",
+    "display_name": "Singular value decomposition",
+    "level": 2,
+    "score": 0.5894823670387268
+   },
+   {
+    "id": "https://openalex.org/C116834253",
+    "wikidata": "https://www.wikidata.org/wiki/Q2039217",
+    "display_name": "Identification (biology)",
+    "level": 2,
+    "score": 0.5082775950431824
+   },
+   {
+    "id": "https://openalex.org/C103278499",
+    "wikidata": "https://www.wikidata.org/wiki/Q254465",
+    "display_name": "Similarity (geometry)",
+    "level": 3,
+    "score": 0.4885212182998657
+   },
+   {
+    "id": "https://openalex.org/C42355184",
+    "wikidata": "https://www.wikidata.org/wiki/Q1361088",
+    "display_name": "Matrix decomposition",
+    "level": 3,
+    "score": 0.46544966101646423
+   },
+   {
+    "id": "https://openalex.org/C187834632",
+    "wikidata": "https://www.wikidata.org/wiki/Q188804",
+    "display_name": "Factorization",
+    "level": 2,
+    "score": 0.45556947588920593
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.45476892590522766
+   },
+   {
+    "id": "https://openalex.org/C106487976",
+    "wikidata": "https://www.wikidata.org/wiki/Q685816",
+    "display_name": "Matrix (chemical analysis)",
+    "level": 2,
+    "score": 0.4482835829257965
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.43264198303222656
+   },
+   {
+    "id": "https://openalex.org/C136119220",
+    "wikidata": "https://www.wikidata.org/wiki/Q1000660",
+    "display_name": "Algebra over a field",
+    "level": 2,
+    "score": 0.38282305002212524
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.3496205806732178
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.348893404006958
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.34613800048828125
+   },
+   {
+    "id": "https://openalex.org/C199639397",
+    "wikidata": "https://www.wikidata.org/wiki/Q1788588",
+    "display_name": "Engineering drawing",
+    "level": 1,
+    "score": 0.3226587474346161
+   },
+   {
+    "id": "https://openalex.org/C202444582",
+    "wikidata": "https://www.wikidata.org/wiki/Q837863",
+    "display_name": "Pure mathematics",
+    "level": 1,
+    "score": 0.19932624697685242
+   },
+   {
+    "id": "https://openalex.org/C192562407",
+    "wikidata": "https://www.wikidata.org/wiki/Q228736",
+    "display_name": "Materials science",
+    "level": 0,
+    "score": 0.1562514305114746
+   },
+   {
+    "id": "https://openalex.org/C121332964",
+    "wikidata": "https://www.wikidata.org/wiki/Q413",
+    "display_name": "Physics",
+    "level": 0,
+    "score": 0.11462301015853882
+   },
+   {
+    "id": "https://openalex.org/C115961682",
+    "wikidata": "https://www.wikidata.org/wiki/Q860623",
+    "display_name": "Image (mathematics)",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C158693339",
+    "wikidata": "https://www.wikidata.org/wiki/Q190524",
+    "display_name": "Eigenvalues and eigenvectors",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C159985019",
+    "wikidata": "https://www.wikidata.org/wiki/Q181790",
+    "display_name": "Composite material",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C59822182",
+    "wikidata": "https://www.wikidata.org/wiki/Q441",
+    "display_name": "Botany",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C62520636",
+    "wikidata": "https://www.wikidata.org/wiki/Q944",
+    "display_name": "Quantum mechanics",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.procir.2025.02.179",
+    "doi": "https://doi.org/10.1016/j.procir.2025.02.179",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.procir.2025.02.179",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2898565713",
+     "display_name": "Procedia CIRP",
+     "issn_l": "2212-8271",
+     "issn": [
+      "2212-8271"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Procedia CIRP",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1016/j.procir.2025.02.179",
+   "doi": "https://doi.org/10.1016/j.procir.2025.02.179",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.procir.2025.02.179",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898565713",
+    "display_name": "Procedia CIRP",
+    "issn_l": "2212-8271",
+    "issn": [
+     "2212-8271"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Procedia CIRP",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.5378999710083008
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320329091",
+    "display_name": "Institut Teknologi Bandung",
+    "ror": "https://ror.org/00apj8t60"
+   },
+   {
+    "id": "https://openalex.org/F5566091058",
+    "display_name": "Department of Industrial Engineering, School of Engineering, Southern Illinois University Edwardsville",
+    "ror": null
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 11,
+  "referenced_works": [
+   "https://openalex.org/W769662194",
+   "https://openalex.org/W1492158746",
+   "https://openalex.org/W1974519979",
+   "https://openalex.org/W1998148839",
+   "https://openalex.org/W2027475317",
+   "https://openalex.org/W2082112510",
+   "https://openalex.org/W2340448432",
+   "https://openalex.org/W2955142743",
+   "https://openalex.org/W3035934583",
+   "https://openalex.org/W4383648263",
+   "https://openalex.org/W4384789373"
+  ],
+  "related_works": [
+   "https://openalex.org/W2768502083",
+   "https://openalex.org/W2578696731",
+   "https://openalex.org/W193283823",
+   "https://openalex.org/W4206041754",
+   "https://openalex.org/W2366986964",
+   "https://openalex.org/W2057157951",
+   "https://openalex.org/W2616430228",
+   "https://openalex.org/W2000050585",
+   "https://openalex.org/W7222309652",
+   "https://openalex.org/W2034546901"
+  ],
+  "abstract_inverted_index": {
+   "ETO": [
+    0,
+    163
+   ],
+   "products,": [
+    1,
+    164
+   ],
+   "characterized": [
+    2
+   ],
+   "by": [
+    3
+   ],
+   "high": [
+    4
+   ],
+   "variation": [
+    5
+   ],
+   "and": [
+    6,
+    30,
+    39,
+    78,
+    97,
+    106,
+    150,
+    170
+   ],
+   "low": [
+    7
+   ],
+   "quantity,": [
+    8
+   ],
+   "present": [
+    9
+   ],
+   "unique": [
+    10
+   ],
+   "manufacturing": [
+    11,
+    62,
+    168
+   ],
+   "challenges.": [
+    12
+   ],
+   "These": [
+    13
+   ],
+   "products": [
+    14,
+    115
+   ],
+   "are": [
+    15
+   ],
+   "custom": [
+    16
+   ],
+   "designed": [
+    17
+   ],
+   "to": [
+    18,
+    24,
+    67,
+    92,
+    112
+   ],
+   "meet": [
+    19
+   ],
+   "specific": [
+    20,
+    79
+   ],
+   "customer": [
+    21
+   ],
+   "needs,": [
+    22
+   ],
+   "leading": [
+    23
+   ],
+   "a": [
+    25,
+    60,
+    65,
+    122,
+    143
+   ],
+   "wide": [
+    26
+   ],
+   "range": [
+    27
+   ],
+   "of": [
+    28,
+    45,
+    134,
+    153,
+    162
+   ],
+   "configurations": [
+    29
+   ],
+   "features.": [
+    31,
+    81
+   ],
+   "This": [
+    32,
+    50,
+    140
+   ],
+   "customization": [
+    33
+   ],
+   "involves": [
+    34
+   ],
+   "complex": [
+    35
+   ],
+   "raw": [
+    36
+   ],
+   "material": [
+    37,
+    76
+   ],
+   "processes": [
+    38
+   ],
+   "inventory": [
+    40,
+    138
+   ],
+   "management,": [
+    41
+   ],
+   "requiring": [
+    42
+   ],
+   "meticulous": [
+    43
+   ],
+   "documentation": [
+    44,
+    133
+   ],
+   "shared": [
+    46,
+    135
+   ],
+   "materials": [
+    47,
+    136
+   ],
+   "across": [
+    48
+   ],
+   "products.": [
+    49
+   ],
+   "research": [
+    51
+   ],
+   "addresses": [
+    52
+   ],
+   "the": [
+    53,
+    85,
+    132,
+    147,
+    160
+   ],
+   "issue": [
+    54
+   ],
+   "through": [
+    55,
+    116
+   ],
+   "an": [
+    56
+   ],
+   "empirical": [
+    57
+   ],
+   "analysis": [
+    58
+   ],
+   "within": [
+    59
+   ],
+   "heavy": [
+    61
+   ],
+   "company,": [
+    63
+   ],
+   "proposing": [
+    64
+   ],
+   "system": [
+    66,
+    83,
+    120
+   ],
+   "identify": [
+    68,
+    94,
+    113
+   ],
+   "product": [
+    69,
+    80,
+    95,
+    103,
+    123,
+    157
+   ],
+   "similarities": [
+    70
+   ],
+   "based": [
+    71,
+    101,
+    126
+   ],
+   "on": [
+    72,
+    102,
+    127
+   ],
+   "parameters": [
+    73,
+    105
+   ],
+   "such": [
+    74
+   ],
+   "as": [
+    75
+   ],
+   "structure": [
+    77
+   ],
+   "The": [
+    82,
+    119
+   ],
+   "incorporates": [
+    84
+   ],
+   "Singular": [
+    86
+   ],
+   "Value": [
+    87
+   ],
+   "Decomposition": [
+    88
+   ],
+   "(SVD)": [
+    89
+   ],
+   "matrix": [
+    90,
+    107,
+    145
+   ],
+   "method": [
+    91
+   ],
+   "systematically": [
+    93
+   ],
+   "patterns": [
+    96
+   ],
+   "characteristics.": [
+    98
+   ],
+   "Codification": [
+    99
+   ],
+   "mechanisms": [
+    100
+   ],
+   "feature": [
+    104
+   ],
+   "matriculation": [
+    108
+   ],
+   "have": [
+    109
+   ],
+   "been": [
+    110
+   ],
+   "developed": [
+    111
+   ],
+   "new": [
+    114
+   ],
+   "similarity": [
+    117,
+    129,
+    144,
+    152
+   ],
+   "calculations.": [
+    118
+   ],
+   "generates": [
+    121
+   ],
+   "network": [
+    124
+   ],
+   "map": [
+    125
+   ],
+   "these": [
+    128
+   ],
+   "values,": [
+    130
+   ],
+   "supporting": [
+    131
+   ],
+   "in": [
+    137,
+    174
+   ],
+   "management.": [
+    139
+   ],
+   "methodology": [
+    141
+   ],
+   "constructs": [
+    142
+   ],
+   "using": [
+    146
+   ],
+   "Frobenius": [
+    148
+   ],
+   "norm": [
+    149
+   ],
+   "cosine": [
+    151
+   ],
+   "SVD": [
+    154
+   ],
+   "components": [
+    155
+   ],
+   "from": [
+    156
+   ],
+   "parameters,": [
+    158
+   ],
+   "revealing": [
+    159
+   ],
+   "closeness": [
+    161
+   ],
+   "providing": [
+    165
+   ],
+   "insights": [
+    166
+   ],
+   "for": [
+    167
+   ],
+   "preparation": [
+    169
+   ],
+   "potentially": [
+    171
+   ],
+   "improve": [
+    172
+   ],
+   "efficiency": [
+    173
+   ],
+   "relevant": [
+    175
+   ],
+   "business": [
+    176
+   ],
+   "process": [
+    177
+   ],
+   "activity.": [
+    178
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411342884",
+  "counts_by_year": [],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2025-10-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:34+07:00"
+}

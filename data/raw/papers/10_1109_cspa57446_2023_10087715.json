@@ -1,0 +1,1215 @@
+{
+ "doi": "10.1109/cspa57446.2023.10087715",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Management of Raw Material Needs and Safety Stock Based on Data Forecast and System Dynamics Modeling",
+  "abstract": "For companies engaged in the manufacturing industry, procurement and inventory control are significant and play an important role in productivity within the company. The case study that occurred at XYZ Ltd. was the frequent occurrence of shortage of raw material stock in PVC resin which causes the production process of ceiling panels to stop. To eliminate this shortage of raw materials, material requirement planning and safety stock calculation need to be conducted. Therefore, the methodology of this research is by utilizing forecasting verification to find the best forecast method according to the demand data plot and the forecast result, and combining them with safety stock calculation and a variation of material requirement planning methods to determine the best material requirement planning method to obtain the optimal control, then a model could be created using a system dynamics approach to verify the improvements on the increased productivity and the income before tax by including the material requirement planning and safety stock calculations on the initial system. The result of this research is by using a variety of forecasting methods, the best method to forecast future demands is the additive decomposition method, by using the safety stock formula, the safety stock is obtained which is 2649.136 Kg of polyvinyl chloride resin, by using a variety of material requirement planning calculations methods, the best method is silver meal and least unit cost methods because these methods obtained the same result for a total cost of USD 164.07, and lastly, by using the suggested improvement on the system, the company will have an increase in the level of productivity by 67.906 (40%) and an increase in average income before tax by USD 32.480,52 (28 %).",
+  "abstract_source": "OpenAlex",
+  "authors": "Richard T.",
+  "year": "2023",
+  "journal": "2023 19th IEEE International Colloquium on Signal Processing and Its Applications Cspa 2023 Conference Proceedings",
+  "doi": "10.1109/cspa57446.2023.10087715",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85153719836"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4362605331",
+  "doi": "https://doi.org/10.1109/cspa57446.2023.10087715",
+  "title": "Management of Raw Material Needs and Safety Stock Based on Data Forecast and System Dynamics Modeling",
+  "display_name": "Management of Raw Material Needs and Safety Stock Based on Data Forecast and System Dynamics Modeling",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-03-03",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4362605331",
+   "doi": "https://doi.org/10.1109/cspa57446.2023.10087715"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/cspa57446.2023.10087715",
+   "doi": "https://doi.org/10.1109/cspa57446.2023.10087715",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/cspa57446.2023.10087715",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407086098",
+    "display_name": "IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4362646983",
+    "display_name": "2023 19th IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4362605331",
+   "https://openalex.org/W4362646983"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5023059032",
+     "display_name": "Thomson Richard",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thomson Richard",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5019327918",
+     "display_name": "Lina Gozali",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3071-0762",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3071-0762"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lina Gozali",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5005604844",
+     "display_name": "Frans Jusuf Daywin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Frans Jusuf Daywin",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I1102219"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 2.6289,
+  "has_fulltext": false,
+  "cited_by_count": 9,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.89973185,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 83,
+   "max": 85
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "7",
+   "last_page": "12"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9843999743461609,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9843999743461609,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.010900000110268593,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11918",
+    "display_name": "Forecasting Techniques and Applications",
+    "score": 0.002199999988079071,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/raw-material-procurement",
+    "display_name": "raw material procurement",
+    "score": 0.8029999732971191
+   },
+   {
+    "id": "https://openalex.org/keywords/safety-stock",
+    "display_name": "safety stock",
+    "score": 0.8510000109672546
+   },
+   {
+    "id": "https://openalex.org/keywords/material-requirements-planning",
+    "display_name": "material requirements planning",
+    "score": 0.8479999899864197
+   },
+   {
+    "id": "https://openalex.org/keywords/demand-forecasting",
+    "display_name": "demand forecasting",
+    "score": 0.8889999985694885
+   },
+   {
+    "id": "https://openalex.org/keywords/additive-decomposition",
+    "display_name": "additive decomposition",
+    "score": 0.6890000104904175
+   },
+   {
+    "id": "https://openalex.org/keywords/pvc-resin",
+    "display_name": "PVC resin",
+    "score": 0.8240000009536743
+   },
+   {
+    "id": "https://openalex.org/keywords/ceiling-panels",
+    "display_name": "ceiling panels",
+    "score": 0.7160000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9049999713897705
+   },
+   {
+    "id": "https://openalex.org/keywords/system-dynamics-modeling",
+    "display_name": "system dynamics modeling",
+    "score": 0.8700000047683716
+   },
+   {
+    "id": "https://openalex.org/keywords/productivity",
+    "display_name": "productivity",
+    "score": 0.5830000042915344
+   },
+   {
+    "id": "https://openalex.org/keywords/production-cost-reduction",
+    "display_name": "production cost reduction",
+    "score": 0.42800000309944153
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2781437837",
+    "wikidata": "https://www.wikidata.org/wiki/Q2736296",
+    "display_name": "Safety stock",
+    "level": 3,
+    "score": 0.8373491764068604
+   },
+   {
+    "id": "https://openalex.org/C206139338",
+    "wikidata": "https://www.wikidata.org/wiki/Q192355",
+    "display_name": "Raw material",
+    "level": 2,
+    "score": 0.5987659096717834
+   },
+   {
+    "id": "https://openalex.org/C204036174",
+    "wikidata": "https://www.wikidata.org/wiki/Q909380",
+    "display_name": "Stock (firearms)",
+    "level": 2,
+    "score": 0.5559164881706238
+   },
+   {
+    "id": "https://openalex.org/C167523981",
+    "wikidata": "https://www.wikidata.org/wiki/Q1365335",
+    "display_name": "Material requirements planning",
+    "level": 3,
+    "score": 0.5300291180610657
+   },
+   {
+    "id": "https://openalex.org/C50601946",
+    "wikidata": "https://www.wikidata.org/wiki/Q962928",
+    "display_name": "Stockout",
+    "level": 2,
+    "score": 0.5136672854423523
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.4867703914642334
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4691649377346039
+   },
+   {
+    "id": "https://openalex.org/C2777909354",
+    "wikidata": "https://www.wikidata.org/wiki/Q1386523",
+    "display_name": "Production planning",
+    "level": 3,
+    "score": 0.4452112913131714
+   },
+   {
+    "id": "https://openalex.org/C201650216",
+    "wikidata": "https://www.wikidata.org/wiki/Q829492",
+    "display_name": "Procurement",
+    "level": 2,
+    "score": 0.44514933228492737
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.37446829676628113
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.24014946818351746
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.22455784678459167
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.1892063319683075
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.16643169522285461
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.11669117212295532
+   },
+   {
+    "id": "https://openalex.org/C185592680",
+    "wikidata": "https://www.wikidata.org/wiki/Q2329",
+    "display_name": "Chemistry",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C78519656",
+    "wikidata": "https://www.wikidata.org/wiki/Q101333",
+    "display_name": "Mechanical engineering",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C178790620",
+    "wikidata": "https://www.wikidata.org/wiki/Q11351",
+    "display_name": "Organic chemistry",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/cspa57446.2023.10087715",
+    "doi": "https://doi.org/10.1109/cspa57446.2023.10087715",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/cspa57446.2023.10087715",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407086098",
+     "display_name": "IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5378999710083008,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 12,
+  "referenced_works": [
+   "https://openalex.org/W2346971566",
+   "https://openalex.org/W3044186937",
+   "https://openalex.org/W3048443160",
+   "https://openalex.org/W3115036939",
+   "https://openalex.org/W3117151205",
+   "https://openalex.org/W3182787796",
+   "https://openalex.org/W3184018190",
+   "https://openalex.org/W3200572391",
+   "https://openalex.org/W3204546085",
+   "https://openalex.org/W4205550876",
+   "https://openalex.org/W4388484950",
+   "https://openalex.org/W4388506271"
+  ],
+  "related_works": [
+   "https://openalex.org/W7212241761",
+   "https://openalex.org/W2992290536",
+   "https://openalex.org/W4395660590",
+   "https://openalex.org/W2163545069",
+   "https://openalex.org/W4391006171",
+   "https://openalex.org/W7203903626",
+   "https://openalex.org/W2034945452",
+   "https://openalex.org/W4376118338",
+   "https://openalex.org/W4254585673",
+   "https://openalex.org/W7020872570"
+  ],
+  "abstract_inverted_index": {
+   "For": [
+    0
+   ],
+   "companies": [
+    1
+   ],
+   "engaged": [
+    2
+   ],
+   "in": [
+    3,
+    18,
+    41,
+    260,
+    271
+   ],
+   "the": [
+    4,
+    21,
+    32,
+    46,
+    73,
+    85,
+    91,
+    96,
+    116,
+    124,
+    140,
+    143,
+    147,
+    153,
+    162,
+    178,
+    186,
+    192,
+    196,
+    219,
+    234,
+    248,
+    252,
+    254,
+    261
+   ],
+   "manufacturing": [
+    5
+   ],
+   "industry,": [
+    6
+   ],
+   "procurement": [
+    7
+   ],
+   "and": [
+    8,
+    13,
+    64,
+    95,
+    99,
+    106,
+    146,
+    157,
+    225,
+    244,
+    268
+   ],
+   "inventory": [
+    9
+   ],
+   "control": [
+    10
+   ],
+   "are": [
+    11
+   ],
+   "significant": [
+    12
+   ],
+   "play": [
+    14
+   ],
+   "an": [
+    15,
+    258,
+    269
+   ],
+   "important": [
+    16
+   ],
+   "role": [
+    17
+   ],
+   "productivity": [
+    19,
+    145,
+    264
+   ],
+   "within": [
+    20
+   ],
+   "company.": [
+    22
+   ],
+   "The": [
+    23,
+    165
+   ],
+   "case": [
+    24
+   ],
+   "study": [
+    25
+   ],
+   "that": [
+    26
+   ],
+   "occurred": [
+    27
+   ],
+   "at": [
+    28
+   ],
+   "XYZ": [
+    29
+   ],
+   "Ltd.": [
+    30
+   ],
+   "was": [
+    31
+   ],
+   "frequent": [
+    33
+   ],
+   "occurrence": [
+    34
+   ],
+   "of": [
+    35,
+    37,
+    49,
+    58,
+    75,
+    109,
+    167,
+    175,
+    205,
+    213,
+    241,
+    263
+   ],
+   "shortage": [
+    36,
+    57
+   ],
+   "raw": [
+    38,
+    59
+   ],
+   "material": [
+    39,
+    61,
+    110,
+    118,
+    154,
+    214
+   ],
+   "stock": [
+    40,
+    66,
+    104,
+    159,
+    194,
+    198
+   ],
+   "PVC": [
+    42
+   ],
+   "resin": [
+    43
+   ],
+   "which": [
+    44,
+    201
+   ],
+   "causes": [
+    45
+   ],
+   "production": [
+    47
+   ],
+   "process": [
+    48
+   ],
+   "ceiling": [
+    50
+   ],
+   "panels": [
+    51
+   ],
+   "to": [
+    52,
+    69,
+    83,
+    90,
+    114,
+    122,
+    138,
+    181
+   ],
+   "stop.": [
+    53
+   ],
+   "To": [
+    54
+   ],
+   "eliminate": [
+    55
+   ],
+   "this": [
+    56,
+    76,
+    168
+   ],
+   "materials,": [
+    60
+   ],
+   "requirement": [
+    62,
+    111,
+    119,
+    155,
+    215
+   ],
+   "planning": [
+    63,
+    112,
+    120,
+    156,
+    216
+   ],
+   "safety": [
+    65,
+    103,
+    158,
+    193,
+    197
+   ],
+   "calculation": [
+    67,
+    105
+   ],
+   "need": [
+    68
+   ],
+   "be": [
+    70,
+    131
+   ],
+   "conducted.": [
+    71
+   ],
+   "Therefore,": [
+    72
+   ],
+   "methodology": [
+    74
+   ],
+   "research": [
+    77,
+    169
+   ],
+   "is": [
+    78,
+    170,
+    185,
+    199,
+    202,
+    222
+   ],
+   "by": [
+    79,
+    151,
+    171,
+    190,
+    209,
+    246,
+    265,
+    276
+   ],
+   "utilizing": [
+    80
+   ],
+   "forecasting": [
+    81,
+    176
+   ],
+   "verification": [
+    82
+   ],
+   "find": [
+    84
+   ],
+   "best": [
+    86,
+    117,
+    179,
+    220
+   ],
+   "forecast": [
+    87,
+    97,
+    182
+   ],
+   "method": [
+    88,
+    121,
+    180,
+    221
+   ],
+   "according": [
+    89
+   ],
+   "demand": [
+    92
+   ],
+   "data": [
+    93
+   ],
+   "plot": [
+    94
+   ],
+   "result,": [
+    98
+   ],
+   "combining": [
+    100
+   ],
+   "them": [
+    101
+   ],
+   "with": [
+    102
+   ],
+   "a": [
+    107,
+    128,
+    134,
+    173,
+    211,
+    238
+   ],
+   "variation": [
+    108
+   ],
+   "methods": [
+    113,
+    229,
+    232
+   ],
+   "determine": [
+    115
+   ],
+   "obtain": [
+    123
+   ],
+   "optimal": [
+    125
+   ],
+   "control,": [
+    126
+   ],
+   "then": [
+    127
+   ],
+   "model": [
+    129
+   ],
+   "could": [
+    130
+   ],
+   "created": [
+    132
+   ],
+   "using": [
+    133,
+    172,
+    191,
+    210,
+    247
+   ],
+   "system": [
+    135
+   ],
+   "dynamics": [
+    136
+   ],
+   "approach": [
+    137
+   ],
+   "verify": [
+    139
+   ],
+   "improvements": [
+    141
+   ],
+   "on": [
+    142,
+    161,
+    251
+   ],
+   "increased": [
+    144
+   ],
+   "income": [
+    148,
+    273
+   ],
+   "before": [
+    149,
+    274
+   ],
+   "tax": [
+    150,
+    275
+   ],
+   "including": [
+    152
+   ],
+   "calculations": [
+    160,
+    217
+   ],
+   "initial": [
+    163
+   ],
+   "system.": [
+    164
+   ],
+   "result": [
+    166,
+    236
+   ],
+   "variety": [
+    174,
+    212
+   ],
+   "methods,": [
+    177,
+    218
+   ],
+   "future": [
+    183
+   ],
+   "demands": [
+    184
+   ],
+   "additive": [
+    187
+   ],
+   "decomposition": [
+    188
+   ],
+   "method,": [
+    189
+   ],
+   "formula,": [
+    195
+   ],
+   "obtained": [
+    200,
+    233
+   ],
+   "2649.136": [
+    203
+   ],
+   "Kg": [
+    204
+   ],
+   "polyvinyl": [
+    206
+   ],
+   "chloride": [
+    207
+   ],
+   "resin,": [
+    208
+   ],
+   "silver": [
+    223
+   ],
+   "meal": [
+    224
+   ],
+   "least": [
+    226
+   ],
+   "unit": [
+    227
+   ],
+   "cost": [
+    228,
+    240
+   ],
+   "because": [
+    230
+   ],
+   "these": [
+    231
+   ],
+   "same": [
+    235
+   ],
+   "for": [
+    237
+   ],
+   "total": [
+    239
+   ],
+   "USD": [
+    242,
+    277
+   ],
+   "164.07,": [
+    243
+   ],
+   "lastly,": [
+    245
+   ],
+   "suggested": [
+    249
+   ],
+   "improvement": [
+    250
+   ],
+   "system,": [
+    253
+   ],
+   "company": [
+    255
+   ],
+   "will": [
+    256
+   ],
+   "have": [
+    257
+   ],
+   "increase": [
+    259,
+    270
+   ],
+   "level": [
+    262
+   ],
+   "67.906": [
+    266
+   ],
+   "(40%)": [
+    267
+   ],
+   "average": [
+    272
+   ],
+   "32.480,52": [
+    278
+   ],
+   "(28": [
+    279
+   ],
+   "%).": [
+    280
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4362605331",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2023-04-06T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:00+07:00"
+}

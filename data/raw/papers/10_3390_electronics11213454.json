@@ -1,0 +1,1220 @@
+{
+ "doi": "10.3390/electronics11213454",
+ "status": "openalex",
+ "input": {
+  "source": "WoS",
+  "title": "Multi-Period Spare Parts Supply Chain Network Optimization under (T, s, S) Inventory Control Policy with Improved Dynamic Particle Swarm Optimization",
+  "abstract": "Spare parts are the critical operation asset for ensuring a production line keeps going, which significantly improves the performance of manufacturing enterprises. This article pays attention to the joint optimization of spare part management and spare part supply chain network optimization in multiple supply periods. An extended (T, s, S) inventory control strategy is utilized to manage spare parts in customer nodes which can determine supply time, consumption and demand. In this spare part supply chain, the supply environment is different in different periods, so the mathematical model and solution method should be able to respond to and detect the environment change quickly. Hence, a dynamic nonlinear programming model is developed for optimizing inventory control decisions and spare part supply decisions so as to minimize the total cost. Furthermore, an improved self-adaptive dynamic migrating particle swarm optimization algorithm is proposed to solve the optimization problem. In this algorithm, a novel environment change detection and response strategy is applied to deal with the dynamic period in the spare part supply chain network. The results obtained show that the improved algorithm improves the computation time by eight percent and has better computational efficiency compared with the traditional algorithm.",
+  "abstract_source": "OpenAlex",
+  "authors": "Guo, YR; Shi, Q; Guo, CM",
+  "year": "2022",
+  "journal": "ELECTRONICS",
+  "doi": "10.3390/electronics11213454",
+  "issn": "2079-9292",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "dynamic optimization; nonlinear programming; meta-heuristic; spare part management; inventory control policy",
+  "source_id": "WOS:000881012600001"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4307238778",
+  "doi": "https://doi.org/10.3390/electronics11213454",
+  "title": "Multi-Period Spare Parts Supply Chain Network Optimization under (T, s, S) Inventory Control Policy with Improved Dynamic Particle Swarm Optimization",
+  "display_name": "Multi-Period Spare Parts Supply Chain Network Optimization under (T, s, S) Inventory Control Policy with Improved Dynamic Particle Swarm Optimization",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-10-25",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4307238778",
+   "doi": "https://doi.org/10.3390/electronics11213454"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3390/electronics11213454",
+   "doi": "https://doi.org/10.3390/electronics11213454",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/electronics11213454",
+   "pdf_url": "https://www.mdpi.com/2079-9292/11/21/3454/pdf?version=1667133141",
+   "source": {
+    "id": "https://openalex.org/S4210202905",
+    "display_name": "Electronics",
+    "issn_l": "2079-9292",
+    "issn": [
+     "2079-9292"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Electronics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4307238778"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://www.mdpi.com/2079-9292/11/21/3454/pdf?version=1667133141",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5023710194",
+     "display_name": "Yurong Guo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9685-8359",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9685-8359"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210163363",
+      "display_name": "PLA Army Engineering University",
+      "ror": "https://ror.org/05mgp8x93",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     }
+    ],
+    "raw_author_name": "Yurong Guo",
+    "raw_affiliation_strings": [
+     "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China",
+      "institution_ids": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101815711",
+     "display_name": "Quan Shi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4924-6880",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4924-6880",
+      "https://orcid.org/0000-0002-5385-4988"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210163363",
+      "display_name": "PLA Army Engineering University",
+      "ror": "https://ror.org/05mgp8x93",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Quan Shi",
+    "raw_affiliation_strings": [
+     "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China",
+      "institution_ids": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5065680728",
+     "display_name": "Chiming Guo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210163363",
+      "display_name": "PLA Army Engineering University",
+      "ror": "https://ror.org/05mgp8x93",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Chiming Guo",
+    "raw_affiliation_strings": [
+     "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Shijiazhuang Campus, Army Engineering University, Shijiazhuang 050003, China",
+      "institution_ids": [
+       "https://openalex.org/I4210163363"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5101815711"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4210163363"
+  ],
+  "apc_list": {
+   "value": 2000,
+   "currency": "CHF",
+   "value_usd": 2094
+  },
+  "apc_paid": {
+   "value": 2000,
+   "currency": "CHF",
+   "value_usd": 2094
+  },
+  "fwci": 1.569,
+  "has_fulltext": true,
+  "cited_by_count": 17,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.81874314,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 87,
+   "max": 88
+  },
+  "biblio": {
+   "volume": "11",
+   "issue": "21",
+   "first_page": "3454",
+   "last_page": "3454"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9984999895095825,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9984999895095825,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.00039999998989515007,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.00019999999494757503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/spare-parts-management",
+    "display_name": "spare parts management",
+    "score": 0.871999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-chain-network-optimization",
+    "display_name": "supply chain network optimization",
+    "score": 0.8659999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/dynamic-particle-swarm-optimization",
+    "display_name": "dynamic particle swarm optimization",
+    "score": 0.902999997138977
+   },
+   {
+    "id": "https://openalex.org/keywords/nonlinear-programming-model",
+    "display_name": "nonlinear programming model",
+    "score": 0.722000002861023
+   },
+   {
+    "id": "https://openalex.org/keywords/total-cost-minimization",
+    "display_name": "total cost minimization",
+    "score": 0.8519999980926514
+   },
+   {
+    "id": "https://openalex.org/keywords/manufacturing-supply-chains",
+    "display_name": "manufacturing supply chains",
+    "score": 0.4129999876022339
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C194648553",
+    "wikidata": "https://www.wikidata.org/wiki/Q1364774",
+    "display_name": "Spare part",
+    "level": 2,
+    "score": 0.9263584613800049
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.703886866569519
+   },
+   {
+    "id": "https://openalex.org/C85617194",
+    "wikidata": "https://www.wikidata.org/wiki/Q2072794",
+    "display_name": "Particle swarm optimization",
+    "level": 2,
+    "score": 0.6553383469581604
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5873968005180359
+   },
+   {
+    "id": "https://openalex.org/C2778397037",
+    "wikidata": "https://www.wikidata.org/wiki/Q17083947",
+    "display_name": "Supply chain network",
+    "level": 4,
+    "score": 0.5375733971595764
+   },
+   {
+    "id": "https://openalex.org/C192365026",
+    "wikidata": "https://www.wikidata.org/wiki/Q5046829",
+    "display_name": "Holding cost",
+    "level": 2,
+    "score": 0.5174520611763
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.45135438442230225
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.4506814181804657
+   },
+   {
+    "id": "https://openalex.org/C182299520",
+    "wikidata": "https://www.wikidata.org/wiki/Q1289588",
+    "display_name": "Total cost",
+    "level": 2,
+    "score": 0.43895992636680603
+   },
+   {
+    "id": "https://openalex.org/C24373527",
+    "wikidata": "https://www.wikidata.org/wiki/Q252073",
+    "display_name": "Inventory theory",
+    "level": 3,
+    "score": 0.4356975257396698
+   },
+   {
+    "id": "https://openalex.org/C37404715",
+    "wikidata": "https://www.wikidata.org/wiki/Q380679",
+    "display_name": "Dynamic programming",
+    "level": 2,
+    "score": 0.41597625613212585
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.39113178849220276
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.38198137283325195
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2684715986251831
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2427956759929657
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.14874690771102905
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.12410420179367065
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.08493375778198242
+   },
+   {
+    "id": "https://openalex.org/C121955636",
+    "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+    "display_name": "Accounting",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.3390/electronics11213454",
+    "doi": "https://doi.org/10.3390/electronics11213454",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/electronics11213454",
+    "pdf_url": "https://www.mdpi.com/2079-9292/11/21/3454/pdf?version=1667133141",
+    "source": {
+     "id": "https://openalex.org/S4210202905",
+     "display_name": "Electronics",
+     "issn_l": "2079-9292",
+     "issn": [
+      "2079-9292"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Electronics",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3390/electronics11213454",
+   "doi": "https://doi.org/10.3390/electronics11213454",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/electronics11213454",
+   "pdf_url": "https://www.mdpi.com/2079-9292/11/21/3454/pdf?version=1667133141",
+   "source": {
+    "id": "https://openalex.org/S4210202905",
+    "display_name": "Electronics",
+    "issn_l": "2079-9292",
+    "issn": [
+     "2079-9292"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Electronics",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 0.8970999717712402,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G8197787519",
+    "display_name": null,
+    "funder_award_id": "71871220",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   }
+  ],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4307238778.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4307238778.grobid-xml"
+  },
+  "referenced_works_count": 45,
+  "referenced_works": [
+   "https://openalex.org/W1549164152",
+   "https://openalex.org/W1584979000",
+   "https://openalex.org/W1965731287",
+   "https://openalex.org/W1968173975",
+   "https://openalex.org/W1972055403",
+   "https://openalex.org/W1977690098",
+   "https://openalex.org/W1985600209",
+   "https://openalex.org/W1986891241",
+   "https://openalex.org/W1996281818",
+   "https://openalex.org/W1997751003",
+   "https://openalex.org/W2003353625",
+   "https://openalex.org/W2018700453",
+   "https://openalex.org/W2022701856",
+   "https://openalex.org/W2039958546",
+   "https://openalex.org/W2042547533",
+   "https://openalex.org/W2061100365",
+   "https://openalex.org/W2079378868",
+   "https://openalex.org/W2087427584",
+   "https://openalex.org/W2101722167",
+   "https://openalex.org/W2110998995",
+   "https://openalex.org/W2113910661",
+   "https://openalex.org/W2114553080",
+   "https://openalex.org/W2136214397",
+   "https://openalex.org/W2166785688",
+   "https://openalex.org/W2179005124",
+   "https://openalex.org/W2282226143",
+   "https://openalex.org/W2339789432",
+   "https://openalex.org/W2344134522",
+   "https://openalex.org/W2512112464",
+   "https://openalex.org/W2548140816",
+   "https://openalex.org/W2598286865",
+   "https://openalex.org/W2740722011",
+   "https://openalex.org/W2752455195",
+   "https://openalex.org/W2891516870",
+   "https://openalex.org/W2901011374",
+   "https://openalex.org/W2902421512",
+   "https://openalex.org/W2902678500",
+   "https://openalex.org/W2937467530",
+   "https://openalex.org/W2938886060",
+   "https://openalex.org/W2951697918",
+   "https://openalex.org/W2982076604",
+   "https://openalex.org/W3005326119",
+   "https://openalex.org/W3033048642",
+   "https://openalex.org/W3092473843",
+   "https://openalex.org/W3196683256"
+  ],
+  "related_works": [
+   "https://openalex.org/W2982076604",
+   "https://openalex.org/W3196683256",
+   "https://openalex.org/W3005326119",
+   "https://openalex.org/W2891516870",
+   "https://openalex.org/W2320996846",
+   "https://openalex.org/W3216736661",
+   "https://openalex.org/W4328011124",
+   "https://openalex.org/W3034850063",
+   "https://openalex.org/W2996913018",
+   "https://openalex.org/W2941076776"
+  ],
+  "abstract_inverted_index": {
+   "Spare": [
+    0
+   ],
+   "parts": [
+    1,
+    58
+   ],
+   "are": [
+    2
+   ],
+   "the": [
+    3,
+    17,
+    27,
+    76,
+    85,
+    99,
+    125,
+    142,
+    161,
+    165,
+    176,
+    180,
+    193
+   ],
+   "critical": [
+    4
+   ],
+   "operation": [
+    5
+   ],
+   "asset": [
+    6
+   ],
+   "for": [
+    7,
+    111
+   ],
+   "ensuring": [
+    8
+   ],
+   "a": [
+    9,
+    104,
+    148
+   ],
+   "production": [
+    10
+   ],
+   "line": [
+    11
+   ],
+   "keeps": [
+    12
+   ],
+   "going,": [
+    13
+   ],
+   "which": [
+    14,
+    62
+   ],
+   "significantly": [
+    15
+   ],
+   "improves": [
+    16,
+    179
+   ],
+   "performance": [
+    18
+   ],
+   "of": [
+    19,
+    30
+   ],
+   "manufacturing": [
+    20
+   ],
+   "enterprises.": [
+    21
+   ],
+   "This": [
+    22
+   ],
+   "article": [
+    23
+   ],
+   "pays": [
+    24
+   ],
+   "attention": [
+    25
+   ],
+   "to": [
+    26,
+    55,
+    94,
+    96,
+    123,
+    140,
+    158
+   ],
+   "joint": [
+    28
+   ],
+   "optimization": [
+    29,
+    40,
+    136,
+    143
+   ],
+   "spare": [
+    31,
+    35,
+    57,
+    72,
+    117,
+    166
+   ],
+   "part": [
+    32,
+    36,
+    73,
+    118,
+    167
+   ],
+   "management": [
+    33
+   ],
+   "and": [
+    34,
+    68,
+    88,
+    97,
+    116,
+    153,
+    186
+   ],
+   "supply": [
+    37,
+    43,
+    65,
+    74,
+    77,
+    119,
+    168
+   ],
+   "chain": [
+    38,
+    169
+   ],
+   "network": [
+    39
+   ],
+   "in": [
+    41,
+    59,
+    81,
+    164
+   ],
+   "multiple": [
+    42
+   ],
+   "periods.": [
+    44
+   ],
+   "An": [
+    45
+   ],
+   "extended": [
+    46
+   ],
+   "(T,": [
+    47
+   ],
+   "s,": [
+    48
+   ],
+   "S)": [
+    49
+   ],
+   "inventory": [
+    50,
+    113
+   ],
+   "control": [
+    51,
+    114
+   ],
+   "strategy": [
+    52,
+    155
+   ],
+   "is": [
+    53,
+    79,
+    109,
+    138,
+    156
+   ],
+   "utilized": [
+    54
+   ],
+   "manage": [
+    56
+   ],
+   "customer": [
+    60
+   ],
+   "nodes": [
+    61
+   ],
+   "can": [
+    63
+   ],
+   "determine": [
+    64
+   ],
+   "time,": [
+    66
+   ],
+   "consumption": [
+    67
+   ],
+   "demand.": [
+    69
+   ],
+   "In": [
+    70,
+    145
+   ],
+   "this": [
+    71,
+    146
+   ],
+   "chain,": [
+    75
+   ],
+   "environment": [
+    78,
+    100,
+    150
+   ],
+   "different": [
+    80,
+    82
+   ],
+   "periods,": [
+    83
+   ],
+   "so": [
+    84,
+    121
+   ],
+   "mathematical": [
+    86
+   ],
+   "model": [
+    87,
+    108
+   ],
+   "solution": [
+    89
+   ],
+   "method": [
+    90
+   ],
+   "should": [
+    91
+   ],
+   "be": [
+    92
+   ],
+   "able": [
+    93
+   ],
+   "respond": [
+    95
+   ],
+   "detect": [
+    98
+   ],
+   "change": [
+    101,
+    151
+   ],
+   "quickly.": [
+    102
+   ],
+   "Hence,": [
+    103
+   ],
+   "dynamic": [
+    105,
+    132,
+    162
+   ],
+   "nonlinear": [
+    106
+   ],
+   "programming": [
+    107
+   ],
+   "developed": [
+    110
+   ],
+   "optimizing": [
+    112
+   ],
+   "decisions": [
+    115,
+    120
+   ],
+   "as": [
+    122
+   ],
+   "minimize": [
+    124
+   ],
+   "total": [
+    126
+   ],
+   "cost.": [
+    127
+   ],
+   "Furthermore,": [
+    128
+   ],
+   "an": [
+    129
+   ],
+   "improved": [
+    130,
+    177
+   ],
+   "self-adaptive": [
+    131
+   ],
+   "migrating": [
+    133
+   ],
+   "particle": [
+    134
+   ],
+   "swarm": [
+    135
+   ],
+   "algorithm": [
+    137,
+    178
+   ],
+   "proposed": [
+    139
+   ],
+   "solve": [
+    141
+   ],
+   "problem.": [
+    144
+   ],
+   "algorithm,": [
+    147
+   ],
+   "novel": [
+    149
+   ],
+   "detection": [
+    152
+   ],
+   "response": [
+    154
+   ],
+   "applied": [
+    157
+   ],
+   "deal": [
+    159
+   ],
+   "with": [
+    160,
+    192
+   ],
+   "period": [
+    163
+   ],
+   "network.": [
+    170
+   ],
+   "The": [
+    171
+   ],
+   "results": [
+    172
+   ],
+   "obtained": [
+    173
+   ],
+   "show": [
+    174
+   ],
+   "that": [
+    175
+   ],
+   "computation": [
+    181
+   ],
+   "time": [
+    182
+   ],
+   "by": [
+    183
+   ],
+   "eight": [
+    184
+   ],
+   "percent": [
+    185
+   ],
+   "has": [
+    187
+   ],
+   "better": [
+    188
+   ],
+   "computational": [
+    189
+   ],
+   "efficiency": [
+    190
+   ],
+   "compared": [
+    191
+   ],
+   "traditional": [
+    194
+   ],
+   "algorithm.": [
+    195
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4307238778",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 6
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 6
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-11-30T10:53:49.223530",
+  "created_date": "2022-10-30T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:11+07:00"
+}

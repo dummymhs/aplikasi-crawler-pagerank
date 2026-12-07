@@ -1,0 +1,1368 @@
+{
+ "doi": "10.3390/math14183342",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "Endogenous FIFO-Batch Control for Dynamic Yard-to-Ferry Loading: A Deterministic Two-Stage Receding-Horizon Rollout",
+  "abstract": "Dynamic roll-on/roll-off terminals require an executable decision between yard planning and vessel stowage: which yard lane to release, how many accessible vehicles to move, and which ferry lane to receive the ordered batch. We formulate this interface as state-aware FIFO-batch control. Each action selects one yard queue, a FIFO-prefix length, and one receiving lane/deck, while complete enumeration screens compatibility, residual capacities, discharge order, slot continuity, and a dimensionally defined normalized transverse-eccentricity envelope. The proposed beam-restricted two-stage rollout (BTR) optimizes over two batches and executes only the first before state re-observation and replanning: it expands only the W best immediate first actions and thus approximates unrestricted horizon-two minimization without forecasting future arrivals. On 180 paired synthetic paths, it loads 0.46 more vehicles and reduces weighted waiting by 50.38 units relative to myopic endogenous control, but requires 6.8 times the full-path runtime; its median, 99th-percentile, and maximum decision latencies are 0.335, 2.51, and 6.51 s. Beam and exhaustive small-instance studies show that width four preserves mean loaded count and matches the exact loaded count in seven of nine tractable cases, with a 4.56-unit mean waiting gap. Weight ablations confirm that the nominal objective is throughput-dominated, while structural tests expose rapid latency growth at 50–100 receiving lanes. The evidence therefore supports state-dependent batching more strongly than deeper lookahead. All safety statements are limited to the modeled constraints and do not constitute hydrostatic or field validation.",
+  "abstract_source": "OpenAlex",
+  "authors": "Quach, NA; Song, X",
+  "year": "2026",
+  "journal": "Mathematics",
+  "doi": "10.3390/math14183342",
+  "issn": "",
+  "eissn": "22277390",
+  "doc_type": "Article",
+  "keywords": "intelligent transportation systems; Ro-Ro terminal control; endogenous batch sizing; FIFO queues; receding-horizon rollout; maritime logistics; dynamic arrivals; combinatorial optimization",
+  "source_id": "2-s2.0-105052306194"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7213314393",
+  "doi": "https://doi.org/10.3390/math14183342",
+  "title": "Endogenous FIFO-Batch Control for Dynamic Yard-to-Ferry Loading: A Deterministic Two-Stage Receding-Horizon Rollout",
+  "display_name": "Endogenous FIFO-Batch Control for Dynamic Yard-to-Ferry Loading: A Deterministic Two-Stage Receding-Horizon Rollout",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-09-15",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7213314393",
+   "doi": "https://doi.org/10.3390/math14183342"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3390/math14183342",
+   "doi": "https://doi.org/10.3390/math14183342",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/math14183342",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210192031",
+    "display_name": "Mathematics",
+    "issn_l": "2227-7390",
+    "issn": [
+     "2227-7390"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Mathematics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7213314393"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.3390/math14183342",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5126888718",
+     "display_name": "Nam Anh Quach",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-7962-6695",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-7962-6695"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210120055",
+      "display_name": "Hong Bang International University",
+      "ror": "https://ror.org/02v5ef260",
+      "country_code": "VN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210120055"
+      ]
+     }
+    ],
+    "countries": [
+     "VN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing – original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Nam Anh Quach",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering and Technology, Hong Bang International University, Ho Chi Minh City 72320, Vietnam"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-7962-6695",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering and Technology, Hong Bang International University, Ho Chi Minh City 72320, Vietnam",
+      "institution_ids": [
+       "https://openalex.org/I4210120055"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101882159",
+     "display_name": "Xiang Qun Song",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0235-3734",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0235-3734"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63072094",
+      "display_name": "University of Portsmouth",
+      "ror": "https://ror.org/03ykbk197",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63072094"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing – review & editing"
+     }
+    ],
+    "raw_author_name": "Xiang Song",
+    "raw_affiliation_strings": [
+     "Centre of Operational Research and Decision Analysis, School of Computing, Mathematics & Physics, University of Portsmouth, Portsmouth PO1 3HF, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0235-3734",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre of Operational Research and Decision Analysis, School of Computing, Mathematics & Physics, University of Portsmouth, Portsmouth PO1 3HF, UK",
+      "institution_ids": [
+       "https://openalex.org/I63072094"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5126888718"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4210120055"
+  ],
+  "apc_list": {
+   "value": 2600,
+   "currency": "CHF",
+   "value_usd": 3137
+  },
+  "apc_paid": {
+   "value": 2600,
+   "currency": "CHF",
+   "value_usd": 3137
+  },
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "14",
+   "issue": "18",
+   "first_page": "3342",
+   "last_page": "3342"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11223",
+   "display_name": "Maritime Ports and Logistics",
+   "score": 0.989300012588501,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11223",
+    "display_name": "Maritime Ports and Logistics",
+    "score": 0.989300012588501,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10567",
+    "display_name": "Vehicle Routing Optimization Methods",
+    "score": 0.0034000000450760126,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.00139999995008111,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/beam-search",
+    "display_name": "beam search",
+    "score": 0.8999999761581421
+   },
+   {
+    "id": "https://openalex.org/keywords/decision-time",
+    "display_name": "decision time",
+    "score": 0.6510000228881836
+   },
+   {
+    "id": "https://openalex.org/keywords/deterministic-optimization",
+    "display_name": "deterministic optimization",
+    "score": 0.3100000023841858
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C147764199",
+    "wikidata": "https://www.wikidata.org/wiki/Q6865248",
+    "display_name": "Minification",
+    "level": 2,
+    "score": 0.5873000025749207
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5379999876022339
+   },
+   {
+    "id": "https://openalex.org/C94026978",
+    "wikidata": "https://www.wikidata.org/wiki/Q482798",
+    "display_name": "Yard",
+    "level": 2,
+    "score": 0.5322999954223633
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.5001000165939331
+   },
+   {
+    "id": "https://openalex.org/C82876162",
+    "wikidata": "https://www.wikidata.org/wiki/Q17096504",
+    "display_name": "Latency (audio)",
+    "level": 2,
+    "score": 0.45890000462532043
+   },
+   {
+    "id": "https://openalex.org/C155512373",
+    "wikidata": "https://www.wikidata.org/wiki/Q287450",
+    "display_name": "Residual",
+    "level": 2,
+    "score": 0.42989999055862427
+   },
+   {
+    "id": "https://openalex.org/C2992734406",
+    "wikidata": "https://www.wikidata.org/wiki/Q413267",
+    "display_name": "One shot",
+    "level": 2,
+    "score": 0.41589999198913574
+   },
+   {
+    "id": "https://openalex.org/C48103436",
+    "wikidata": "https://www.wikidata.org/wiki/Q599031",
+    "display_name": "State (computer science)",
+    "level": 2,
+    "score": 0.3889999985694885
+   },
+   {
+    "id": "https://openalex.org/C37404715",
+    "wikidata": "https://www.wikidata.org/wiki/Q380679",
+    "display_name": "Dynamic programming",
+    "level": 2,
+    "score": 0.3862999975681305
+   },
+   {
+    "id": "https://openalex.org/C160145156",
+    "wikidata": "https://www.wikidata.org/wiki/Q778586",
+    "display_name": "Executable",
+    "level": 2,
+    "score": 0.3806000053882599
+   },
+   {
+    "id": "https://openalex.org/C91575142",
+    "wikidata": "https://www.wikidata.org/wiki/Q1971426",
+    "display_name": "Optimal control",
+    "level": 2,
+    "score": 0.36820000410079956
+   },
+   {
+    "id": "https://openalex.org/C156340839",
+    "wikidata": "https://www.wikidata.org/wiki/Q2704791",
+    "display_name": "Enumeration",
+    "level": 2,
+    "score": 0.3456999957561493
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.3434000015258789
+   },
+   {
+    "id": "https://openalex.org/C188198153",
+    "wikidata": "https://www.wikidata.org/wiki/Q1613840",
+    "display_name": "Limiting",
+    "level": 2,
+    "score": 0.33820000290870667
+   },
+   {
+    "id": "https://openalex.org/C2775924081",
+    "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+    "display_name": "Control (management)",
+    "level": 2,
+    "score": 0.3257000148296356
+   },
+   {
+    "id": "https://openalex.org/C41045048",
+    "wikidata": "https://www.wikidata.org/wiki/Q202843",
+    "display_name": "Linear programming",
+    "level": 2,
+    "score": 0.32030001282691956
+   },
+   {
+    "id": "https://openalex.org/C112758219",
+    "wikidata": "https://www.wikidata.org/wiki/Q16038819",
+    "display_name": "Duration (music)",
+    "level": 2,
+    "score": 0.3199999928474426
+   },
+   {
+    "id": "https://openalex.org/C47446073",
+    "wikidata": "https://www.wikidata.org/wiki/Q5165890",
+    "display_name": "Control theory (sociology)",
+    "level": 3,
+    "score": 0.31790000200271606
+   },
+   {
+    "id": "https://openalex.org/C88626702",
+    "wikidata": "https://www.wikidata.org/wiki/Q1128903",
+    "display_name": "Continuation",
+    "level": 2,
+    "score": 0.3131999969482422
+   },
+   {
+    "id": "https://openalex.org/C9652623",
+    "wikidata": "https://www.wikidata.org/wiki/Q190109",
+    "display_name": "Field (mathematics)",
+    "level": 2,
+    "score": 0.30489999055862427
+   },
+   {
+    "id": "https://openalex.org/C28901747",
+    "wikidata": "https://www.wikidata.org/wiki/Q177571",
+    "display_name": "Decision theory",
+    "level": 2,
+    "score": 0.29589998722076416
+   },
+   {
+    "id": "https://openalex.org/C77553402",
+    "wikidata": "https://www.wikidata.org/wiki/Q13222579",
+    "display_name": "Upper and lower bounds",
+    "level": 2,
+    "score": 0.28189998865127563
+   },
+   {
+    "id": "https://openalex.org/C79403827",
+    "wikidata": "https://www.wikidata.org/wiki/Q3988",
+    "display_name": "Real-time computing",
+    "level": 1,
+    "score": 0.2728999853134155
+   },
+   {
+    "id": "https://openalex.org/C137836250",
+    "wikidata": "https://www.wikidata.org/wiki/Q984063",
+    "display_name": "Optimization problem",
+    "level": 2,
+    "score": 0.26840001344680786
+   },
+   {
+    "id": "https://openalex.org/C150325174",
+    "wikidata": "https://www.wikidata.org/wiki/Q4335500",
+    "display_name": "Optimal decision",
+    "level": 3,
+    "score": 0.2678999900817871
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.2653000056743622
+   },
+   {
+    "id": "https://openalex.org/C168834538",
+    "wikidata": "https://www.wikidata.org/wiki/Q3705329",
+    "display_name": "Beam (structure)",
+    "level": 2,
+    "score": 0.25209999084472656
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.3390/math14183342",
+    "doi": "https://doi.org/10.3390/math14183342",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3390/math14183342",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210192031",
+     "display_name": "Mathematics",
+     "issn_l": "2227-7390",
+     "issn": [
+      "2227-7390"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "poland-20",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Mathematics",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "doi:10.20944/preprints202608.1746.v1",
+    "doi": "https://doi.org/10.20944/preprints202608.1746.v1",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.20944/preprints202608.1746.v1",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S6309402219",
+     "display_name": "Preprints.org",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310310987",
+     "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310310987"
+     ],
+     "host_organization_lineage_names": [
+      "Multidisciplinary Digital Publishing Institute"
+     ],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "posted-content"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:85caba2d9862405a881ab07091f02ae8",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/85caba2d9862405a881ab07091f02ae8",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Mathematics, Vol 14, Iss 18, p 3342 (2026)",
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3390/math14183342",
+   "doi": "https://doi.org/10.3390/math14183342",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/math14183342",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210192031",
+    "display_name": "Mathematics",
+    "issn_l": "2227-7390",
+    "issn": [
+     "2227-7390"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Mathematics",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.7207000255584717
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 18,
+  "referenced_works": [
+   "https://openalex.org/W1510850782",
+   "https://openalex.org/W2031236641",
+   "https://openalex.org/W2084151985",
+   "https://openalex.org/W2090223354",
+   "https://openalex.org/W2105177639",
+   "https://openalex.org/W2892348263",
+   "https://openalex.org/W3042953019",
+   "https://openalex.org/W4214741562",
+   "https://openalex.org/W4283729661",
+   "https://openalex.org/W4292510839",
+   "https://openalex.org/W4301852635",
+   "https://openalex.org/W4386041287",
+   "https://openalex.org/W4386487901",
+   "https://openalex.org/W4410812171",
+   "https://openalex.org/W4412548971",
+   "https://openalex.org/W4417429611",
+   "https://openalex.org/W7160707016",
+   "https://openalex.org/W7160707505"
+  ],
+  "related_works": [
+   "https://openalex.org/W7203543803",
+   "https://openalex.org/W7203646807",
+   "https://openalex.org/W1224541373",
+   "https://openalex.org/W3042953019",
+   "https://openalex.org/W7167846264",
+   "https://openalex.org/W2393923466",
+   "https://openalex.org/W4298011258",
+   "https://openalex.org/W7160707016",
+   "https://openalex.org/W1882154366",
+   "https://openalex.org/W7112565400"
+  ],
+  "abstract_inverted_index": {
+   "Dynamic": [
+    0
+   ],
+   "roll-on/roll-off": [
+    1
+   ],
+   "terminals": [
+    2
+   ],
+   "require": [
+    3
+   ],
+   "an": [
+    4
+   ],
+   "executable": [
+    5
+   ],
+   "decision": [
+    6,
+    145
+   ],
+   "between": [
+    7
+   ],
+   "yard": [
+    8,
+    14,
+    45
+   ],
+   "planning": [
+    9
+   ],
+   "and": [
+    10,
+    24,
+    50,
+    65,
+    82,
+    90,
+    101,
+    121,
+    143,
+    150,
+    154,
+    166,
+    224
+   ],
+   "vessel": [
+    11
+   ],
+   "stowage:": [
+    12
+   ],
+   "which": [
+    13,
+    25
+   ],
+   "lane": [
+    15,
+    27
+   ],
+   "to": [
+    16,
+    22,
+    28,
+    129,
+    220
+   ],
+   "release,": [
+    17
+   ],
+   "how": [
+    18
+   ],
+   "many": [
+    19
+   ],
+   "accessible": [
+    20
+   ],
+   "vehicles": [
+    21,
+    120
+   ],
+   "move,": [
+    23
+   ],
+   "ferry": [
+    26
+   ],
+   "receive": [
+    29
+   ],
+   "the": [
+    30,
+    85,
+    95,
+    137,
+    168,
+    188,
+    221
+   ],
+   "ordered": [
+    31
+   ],
+   "batch.": [
+    32
+   ],
+   "We": [
+    33
+   ],
+   "formulate": [
+    34
+   ],
+   "this": [
+    35
+   ],
+   "interface": [
+    36
+   ],
+   "as": [
+    37
+   ],
+   "state-aware": [
+    38
+   ],
+   "FIFO-batch": [
+    39
+   ],
+   "control.": [
+    40
+   ],
+   "Each": [
+    41
+   ],
+   "action": [
+    42
+   ],
+   "selects": [
+    43
+   ],
+   "one": [
+    44,
+    51
+   ],
+   "queue,": [
+    46
+   ],
+   "a": [
+    47,
+    66,
+    179
+   ],
+   "FIFO-prefix": [
+    48
+   ],
+   "length,": [
+    49
+   ],
+   "receiving": [
+    52,
+    202
+   ],
+   "lane/deck,": [
+    53
+   ],
+   "while": [
+    54,
+    193
+   ],
+   "complete": [
+    55
+   ],
+   "enumeration": [
+    56
+   ],
+   "screens": [
+    57
+   ],
+   "compatibility,": [
+    58
+   ],
+   "residual": [
+    59
+   ],
+   "capacities,": [
+    60
+   ],
+   "discharge": [
+    61
+   ],
+   "order,": [
+    62
+   ],
+   "slot": [
+    63
+   ],
+   "continuity,": [
+    64
+   ],
+   "dimensionally": [
+    67
+   ],
+   "defined": [
+    68
+   ],
+   "normalized": [
+    69
+   ],
+   "transverse-eccentricity": [
+    70
+   ],
+   "envelope.": [
+    71
+   ],
+   "The": [
+    72,
+    204
+   ],
+   "proposed": [
+    73
+   ],
+   "beam-restricted": [
+    74
+   ],
+   "two-stage": [
+    75
+   ],
+   "rollout": [
+    76
+   ],
+   "(BTR)": [
+    77
+   ],
+   "optimizes": [
+    78
+   ],
+   "over": [
+    79
+   ],
+   "two": [
+    80
+   ],
+   "batches": [
+    81
+   ],
+   "executes": [
+    83
+   ],
+   "only": [
+    84,
+    94
+   ],
+   "first": [
+    86,
+    99
+   ],
+   "before": [
+    87
+   ],
+   "state": [
+    88
+   ],
+   "re-observation": [
+    89
+   ],
+   "replanning:": [
+    91
+   ],
+   "it": [
+    92,
+    116
+   ],
+   "expands": [
+    93
+   ],
+   "W": [
+    96
+   ],
+   "best": [
+    97
+   ],
+   "immediate": [
+    98
+   ],
+   "actions": [
+    100
+   ],
+   "thus": [
+    102
+   ],
+   "approximates": [
+    103
+   ],
+   "unrestricted": [
+    104
+   ],
+   "horizon-two": [
+    105
+   ],
+   "minimization": [
+    106
+   ],
+   "without": [
+    107
+   ],
+   "forecasting": [
+    108
+   ],
+   "future": [
+    109
+   ],
+   "arrivals.": [
+    110
+   ],
+   "On": [
+    111
+   ],
+   "180": [
+    112
+   ],
+   "paired": [
+    113
+   ],
+   "synthetic": [
+    114
+   ],
+   "paths,": [
+    115
+   ],
+   "loads": [
+    117
+   ],
+   "0.46": [
+    118
+   ],
+   "more": [
+    119,
+    210
+   ],
+   "reduces": [
+    122
+   ],
+   "weighted": [
+    123
+   ],
+   "waiting": [
+    124,
+    182
+   ],
+   "by": [
+    125
+   ],
+   "50.38": [
+    126
+   ],
+   "units": [
+    127
+   ],
+   "relative": [
+    128
+   ],
+   "myopic": [
+    130
+   ],
+   "endogenous": [
+    131
+   ],
+   "control,": [
+    132
+   ],
+   "but": [
+    133
+   ],
+   "requires": [
+    134
+   ],
+   "6.8": [
+    135
+   ],
+   "times": [
+    136
+   ],
+   "full-path": [
+    138
+   ],
+   "runtime;": [
+    139
+   ],
+   "its": [
+    140
+   ],
+   "median,": [
+    141
+   ],
+   "99th-percentile,": [
+    142
+   ],
+   "maximum": [
+    144
+   ],
+   "latencies": [
+    146
+   ],
+   "are": [
+    147,
+    218
+   ],
+   "0.335,": [
+    148
+   ],
+   "2.51,": [
+    149
+   ],
+   "6.51": [
+    151
+   ],
+   "s.": [
+    152
+   ],
+   "Beam": [
+    153
+   ],
+   "exhaustive": [
+    155
+   ],
+   "small-instance": [
+    156
+   ],
+   "studies": [
+    157
+   ],
+   "show": [
+    158
+   ],
+   "that": [
+    159,
+    187
+   ],
+   "width": [
+    160
+   ],
+   "four": [
+    161
+   ],
+   "preserves": [
+    162
+   ],
+   "mean": [
+    163,
+    181
+   ],
+   "loaded": [
+    164,
+    170
+   ],
+   "count": [
+    165,
+    171
+   ],
+   "matches": [
+    167
+   ],
+   "exact": [
+    169
+   ],
+   "in": [
+    172
+   ],
+   "seven": [
+    173
+   ],
+   "of": [
+    174
+   ],
+   "nine": [
+    175
+   ],
+   "tractable": [
+    176
+   ],
+   "cases,": [
+    177
+   ],
+   "with": [
+    178
+   ],
+   "4.56-unit": [
+    180
+   ],
+   "gap.": [
+    183
+   ],
+   "Weight": [
+    184
+   ],
+   "ablations": [
+    185
+   ],
+   "confirm": [
+    186
+   ],
+   "nominal": [
+    189
+   ],
+   "objective": [
+    190
+   ],
+   "is": [
+    191
+   ],
+   "throughput-dominated,": [
+    192
+   ],
+   "structural": [
+    194
+   ],
+   "tests": [
+    195
+   ],
+   "expose": [
+    196
+   ],
+   "rapid": [
+    197
+   ],
+   "latency": [
+    198
+   ],
+   "growth": [
+    199
+   ],
+   "at": [
+    200
+   ],
+   "50–100": [
+    201
+   ],
+   "lanes.": [
+    203
+   ],
+   "evidence": [
+    205
+   ],
+   "therefore": [
+    206
+   ],
+   "supports": [
+    207
+   ],
+   "state-dependent": [
+    208
+   ],
+   "batching": [
+    209
+   ],
+   "strongly": [
+    211
+   ],
+   "than": [
+    212
+   ],
+   "deeper": [
+    213
+   ],
+   "lookahead.": [
+    214
+   ],
+   "All": [
+    215
+   ],
+   "safety": [
+    216
+   ],
+   "statements": [
+    217
+   ],
+   "limited": [
+    219
+   ],
+   "modeled": [
+    222
+   ],
+   "constraints": [
+    223
+   ],
+   "do": [
+    225
+   ],
+   "not": [
+    226
+   ],
+   "constitute": [
+    227
+   ],
+   "hydrostatic": [
+    228
+   ],
+   "or": [
+    229
+   ],
+   "field": [
+    230
+   ],
+   "validation.": [
+    231
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7213314393",
+  "counts_by_year": [],
+  "updated_date": "2026-12-03T09:09:56.398399",
+  "created_date": "2026-09-16T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:43+07:00"
+}

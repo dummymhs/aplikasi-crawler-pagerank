@@ -1,0 +1,623 @@
+{
+ "doi": "10.1007/978-3-032-12983-3_25",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Sustainable EOQ Model with Carbon Emission Caps and Renewable Sourcing in Inventory Decisions",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Rajnikant P.N.",
+  "year": "2026",
+  "journal": "Smart Innovation Systems and Technologies",
+  "doi": "10.1007/978-3-032-12983-3_25",
+  "issn": "21903018",
+  "eissn": "21903026",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105028162204"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7118010129",
+  "doi": "https://doi.org/10.1007/978-3-032-12983-3_25",
+  "title": "Sustainable EOQ Model with Carbon Emission Caps and Renewable Sourcing in Inventory Decisions",
+  "display_name": "Sustainable EOQ Model with Carbon Emission Caps and Renewable Sourcing in Inventory Decisions",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-01-02",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7118010129",
+   "doi": "https://doi.org/10.1007/978-3-032-12983-3_25"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/978-3-032-12983-3_25",
+   "doi": "https://doi.org/10.1007/978-3-032-12983-3_25",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/978-3-032-12983-3_25",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172046",
+    "display_name": "Smart innovation, systems and technologies",
+    "issn_l": "2190-3018",
+    "issn": [
+     "2190-3018",
+     "2190-3026"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Smart Innovation, Systems and Technologies",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7117960448",
+    "display_name": "Information Systems for Intelligent Systems: Proceedings of ISBM 2025, Volume 1",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7118010129",
+   "https://openalex.org/W7117960448"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5093117486",
+     "display_name": "Patel Nirmal Rajnikant",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-1278-0379",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-1278-0379"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Patel Nirmal Rajnikant",
+    "raw_affiliation_strings": [
+     "Pacific Academy of Higher Education & Research University, Udaipur, Rajasthan, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Pacific Academy of Higher Education & Research University, Udaipur, Rajasthan, India",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5012415245",
+     "display_name": "Ritu Khanna",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ritu Khanna",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Pacific Academy of Higher Education & Research University, Udaipur, Rajasthan, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Pacific Academy of Higher Education & Research University, Udaipur, Rajasthan, India",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5093117486"
+  ],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "249",
+   "last_page": "277"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.5410000085830688,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.5410000085830688,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.4560999870300293,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10880",
+    "display_name": "Environmental Sustainability in Business",
+    "score": 0.000699999975040555,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1406",
+     "display_name": "Marketing"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/economic-order-quantity",
+    "display_name": "economic order quantity",
+    "score": 0.9430000185966492
+   },
+   {
+    "id": "https://openalex.org/keywords/carbon-emission-cap",
+    "display_name": "carbon emission cap",
+    "score": 0.6800000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/greenhouse-gas-emissions",
+    "display_name": "greenhouse gas emissions",
+    "score": 0.878000020980835
+   },
+   {
+    "id": "https://openalex.org/keywords/green-purchasing",
+    "display_name": "green purchasing",
+    "score": 0.9120000004768372
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-cost-reduction",
+    "display_name": "inventory cost minimization",
+    "score": 0.7749999761581421
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C47737302",
+    "wikidata": "https://www.wikidata.org/wiki/Q167336",
+    "display_name": "Greenhouse gas",
+    "level": 2,
+    "score": 0.7501000165939331
+   },
+   {
+    "id": "https://openalex.org/C66204764",
+    "wikidata": "https://www.wikidata.org/wiki/Q219416",
+    "display_name": "Sustainability",
+    "level": 2,
+    "score": 0.7340999841690063
+   },
+   {
+    "id": "https://openalex.org/C2780936489",
+    "wikidata": "https://www.wikidata.org/wiki/Q310667",
+    "display_name": "Carbon footprint",
+    "level": 3,
+    "score": 0.6858999729156494
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.6577000021934509
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.5356000065803528
+   },
+   {
+    "id": "https://openalex.org/C2778813691",
+    "wikidata": "https://www.wikidata.org/wiki/Q1369832",
+    "display_name": "Purchasing",
+    "level": 2,
+    "score": 0.5266000032424927
+   },
+   {
+    "id": "https://openalex.org/C188573790",
+    "wikidata": "https://www.wikidata.org/wiki/Q12705",
+    "display_name": "Renewable energy",
+    "level": 2,
+    "score": 0.5024999976158142
+   },
+   {
+    "id": "https://openalex.org/C1199943",
+    "wikidata": "https://www.wikidata.org/wiki/Q451299",
+    "display_name": "Economic order quantity",
+    "level": 3,
+    "score": 0.4900999963283539
+   },
+   {
+    "id": "https://openalex.org/C182306322",
+    "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+    "display_name": "Order (exchange)",
+    "level": 2,
+    "score": 0.3950999975204468
+   },
+   {
+    "id": "https://openalex.org/C2778012447",
+    "wikidata": "https://www.wikidata.org/wiki/Q1034415",
+    "display_name": "Scope (computer science)",
+    "level": 2,
+    "score": 0.36910000443458557
+   },
+   {
+    "id": "https://openalex.org/C83516724",
+    "wikidata": "https://www.wikidata.org/wiki/Q234173",
+    "display_name": "Ecological footprint",
+    "level": 3,
+    "score": 0.3686000108718872
+   },
+   {
+    "id": "https://openalex.org/C175605778",
+    "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+    "display_name": "Natural resource economics",
+    "level": 1,
+    "score": 0.35899999737739563
+   },
+   {
+    "id": "https://openalex.org/C2775924081",
+    "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+    "display_name": "Control (management)",
+    "level": 2,
+    "score": 0.3490999937057495
+   },
+   {
+    "id": "https://openalex.org/C164749845",
+    "wikidata": "https://www.wikidata.org/wiki/Q320389",
+    "display_name": "Environmental impact assessment",
+    "level": 2,
+    "score": 0.34130001068115234
+   },
+   {
+    "id": "https://openalex.org/C552854447",
+    "wikidata": "https://www.wikidata.org/wiki/Q131201",
+    "display_name": "Sustainable development",
+    "level": 2,
+    "score": 0.3328999876976013
+   },
+   {
+    "id": "https://openalex.org/C182299520",
+    "wikidata": "https://www.wikidata.org/wiki/Q1289588",
+    "display_name": "Total cost",
+    "level": 2,
+    "score": 0.3319999873638153
+   },
+   {
+    "id": "https://openalex.org/C2778706760",
+    "wikidata": "https://www.wikidata.org/wiki/Q581950",
+    "display_name": "Life-cycle assessment",
+    "level": 3,
+    "score": 0.3199999928474426
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.3167000114917755
+   },
+   {
+    "id": "https://openalex.org/C100405246",
+    "wikidata": "https://www.wikidata.org/wiki/Q8348417",
+    "display_name": "Emissions trading",
+    "level": 3,
+    "score": 0.3091000020503998
+   },
+   {
+    "id": "https://openalex.org/C181622380",
+    "wikidata": "https://www.wikidata.org/wiki/Q26911",
+    "display_name": "Profit (economics)",
+    "level": 2,
+    "score": 0.29670000076293945
+   },
+   {
+    "id": "https://openalex.org/C182365436",
+    "wikidata": "https://www.wikidata.org/wiki/Q50701",
+    "display_name": "Variable (mathematics)",
+    "level": 2,
+    "score": 0.29510000348091125
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.2928999960422516
+   },
+   {
+    "id": "https://openalex.org/C143517461",
+    "wikidata": "https://www.wikidata.org/wiki/Q1138571",
+    "display_name": "Renewable resource",
+    "level": 3,
+    "score": 0.2921000123023987
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.290800005197525
+   },
+   {
+    "id": "https://openalex.org/C107826830",
+    "wikidata": "https://www.wikidata.org/wiki/Q929380",
+    "display_name": "Environmental resource management",
+    "level": 1,
+    "score": 0.28940001130104065
+   },
+   {
+    "id": "https://openalex.org/C2777909354",
+    "wikidata": "https://www.wikidata.org/wiki/Q1386523",
+    "display_name": "Production planning",
+    "level": 3,
+    "score": 0.28839999437332153
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2770000100135803
+   },
+   {
+    "id": "https://openalex.org/C143385712",
+    "wikidata": "https://www.wikidata.org/wiki/Q6059951",
+    "display_name": "Inventory valuation",
+    "level": 2,
+    "score": 0.2653999924659729
+   },
+   {
+    "id": "https://openalex.org/C150325174",
+    "wikidata": "https://www.wikidata.org/wiki/Q4335500",
+    "display_name": "Optimal decision",
+    "level": 3,
+    "score": 0.26249998807907104
+   },
+   {
+    "id": "https://openalex.org/C127454912",
+    "wikidata": "https://www.wikidata.org/wiki/Q942582",
+    "display_name": "Cost–benefit analysis",
+    "level": 2,
+    "score": 0.26019999384880066
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.25220000743865967
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/978-3-032-12983-3_25",
+    "doi": "https://doi.org/10.1007/978-3-032-12983-3_25",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-3-032-12983-3_25",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210172046",
+     "display_name": "Smart innovation, systems and technologies",
+     "issn_l": "2190-3018",
+     "issn": [
+      "2190-3018",
+      "2190-3026"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Smart Innovation, Systems and Technologies",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   },
+   {
+    "score": 0.9786999821662903,
+    "id": "https://metadata.un.org/sdg/13",
+    "display_name": "Climate action"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 34,
+  "referenced_works": [
+   "https://openalex.org/W1576373160",
+   "https://openalex.org/W1975850127",
+   "https://openalex.org/W1976799884",
+   "https://openalex.org/W1993058208",
+   "https://openalex.org/W1996626266",
+   "https://openalex.org/W1996886545",
+   "https://openalex.org/W2010720777",
+   "https://openalex.org/W2017058588",
+   "https://openalex.org/W2034824130",
+   "https://openalex.org/W2036237612",
+   "https://openalex.org/W2037337846",
+   "https://openalex.org/W2046750615",
+   "https://openalex.org/W2055508815",
+   "https://openalex.org/W2058764811",
+   "https://openalex.org/W2070355229",
+   "https://openalex.org/W2071197251",
+   "https://openalex.org/W2073637408",
+   "https://openalex.org/W2082349554",
+   "https://openalex.org/W2095517768",
+   "https://openalex.org/W2114257725",
+   "https://openalex.org/W2296645571",
+   "https://openalex.org/W2330645170",
+   "https://openalex.org/W2605304846",
+   "https://openalex.org/W2738836809",
+   "https://openalex.org/W2765103684",
+   "https://openalex.org/W2775105790",
+   "https://openalex.org/W2784823004",
+   "https://openalex.org/W2790604681",
+   "https://openalex.org/W2906739068",
+   "https://openalex.org/W2937489245",
+   "https://openalex.org/W2943784866",
+   "https://openalex.org/W2946471581",
+   "https://openalex.org/W3089566636",
+   "https://openalex.org/W3197506713"
+  ],
+  "related_works": [
+   "https://openalex.org/W2980976857",
+   "https://openalex.org/W7215034638",
+   "https://openalex.org/W3159440338",
+   "https://openalex.org/W3109092734",
+   "https://openalex.org/W7204052368",
+   "https://openalex.org/W4360998583",
+   "https://openalex.org/W7201883830",
+   "https://openalex.org/W3021156817",
+   "https://openalex.org/W7118480016",
+   "https://openalex.org/W4399609110"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7118010129",
+  "counts_by_year": [],
+  "updated_date": "2026-11-16T12:05:36.265796",
+  "created_date": "2026-01-02T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:54+07:00"
+}

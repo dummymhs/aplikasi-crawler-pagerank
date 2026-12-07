@@ -1,0 +1,1433 @@
+{
+ "doi": "10.3233/atde260680",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "A Comparative Analysis of Task Scheduling for Autonomous Mobile Robots in Smart Electronics Manufacturing",
+  "abstract": "This paper presents a structured approach for internal material transportation, a vital support function in manufacturing systems that directly affects production efficiency and resource utilization. In electronics manufacturing environments, such tasks are often performed manually, resulting in labor inefficiencies and service delays, particularly under high demand. This study investigates the operational performance of a single Autonomous Mobile Robot (AMR) deployed to replace manual cart transport within a production line. A discrete-event simulation model is developed to evaluate system performance under varying task allocation and battery charging strategies. The model incorporates multiple job types with distinct arrival patterns, service durations, and energy constraints, introducing competition for a shared robotic resource. Ten operational scenarios combining dispatching rules and charging policies are assessed over a 24-hour production horizon. The results show that strategies incorporating job prioritization and proactive charging significantly reduce average waiting times compared with a baseline FIFO approach. However, even the best-performing scenario indicates that the AMR operates near full capacity during peak periods, leading to increased queue lengths and service delays. These findings highlight the limitations of single-robot systems under constrained capacity and suggest that additional robotic units may be required to maintain acceptable service levels. The study offers practical insights for optimizing AMR deployment in internal logistics and production environments.",
+  "abstract_source": "OpenAlex",
+  "authors": "Wongsatidwiroj S.",
+  "year": "2026",
+  "journal": "Advances in Transdisciplinary Engineering",
+  "doi": "10.3233/atde260680",
+  "issn": "2352751X",
+  "eissn": "23527528",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105052127027"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7213304000",
+  "doi": "https://doi.org/10.3233/atde260680",
+  "title": "A Comparative Analysis of Task Scheduling for Autonomous Mobile Robots in Smart Electronics Manufacturing",
+  "display_name": "A Comparative Analysis of Task Scheduling for Autonomous Mobile Robots in Smart Electronics Manufacturing",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-09-15",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7213304000",
+   "doi": "https://doi.org/10.3233/atde260680"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.3233/atde260680",
+   "doi": "https://doi.org/10.3233/atde260680",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3233/atde260680",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210187496",
+    "display_name": "Advances in transdisciplinary engineering",
+    "issn_l": "2352-751X",
+    "issn": [
+     "2352-751X",
+     "2352-7528"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310318577",
+    "host_organization_name": "IOS Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310318577",
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "IOS Press",
+     "SAGE Publishing"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Transdisciplinary Engineering",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7213315582",
+    "display_name": "Management Science and Industrial Engineering: Proceedings of the 8th International Conference (MSIE 2026), Krabi, Thailand, 23-25 April 2026",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7213304000",
+   "https://openalex.org/W7213315582"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "book-chapter",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.3233/atde260680",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5151704051",
+     "display_name": "Sarocha Wongsatidwiroj",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I158708052",
+      "display_name": "Chulalongkorn University",
+      "ror": "https://ror.org/028wp3y58",
+      "country_code": "TH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I158708052"
+      ]
+     }
+    ],
+    "countries": [
+     "TH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sarocha Wongsatidwiroj",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand",
+      "institution_ids": [
+       "https://openalex.org/I158708052"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072602769",
+     "display_name": "Parames Chutima",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5755-8775",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5755-8775"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I158708052",
+      "display_name": "Chulalongkorn University",
+      "ror": "https://ror.org/028wp3y58",
+      "country_code": "TH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I158708052"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387154341",
+      "display_name": "Office of the Royal Society",
+      "ror": "https://ror.org/04v9gtz82",
+      "country_code": "TH",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I4387154341"
+      ]
+     }
+    ],
+    "countries": [
+     "TH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Parames Chutima",
+    "raw_affiliation_strings": [
+     "Academy of Science, The Royal Society of Thailand, Thailand",
+     "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Academy of Science, The Royal Society of Thailand, Thailand",
+      "institution_ids": [
+       "https://openalex.org/I4387154341"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand",
+      "institution_ids": [
+       "https://openalex.org/I158708052"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11814",
+   "display_name": "Advanced Manufacturing and Logistics Optimization",
+   "score": 0.98580002784729,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 0.98580002784729,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.009200000204145908,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13382",
+    "display_name": "Robotics and Automated Systems",
+    "score": 0.000699999975040555,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2207",
+     "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/autonomous-mobile-robots",
+    "display_name": "autonomous mobile robots",
+    "score": 0.9929999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/task-scheduling",
+    "display_name": "task scheduling",
+    "score": 0.8650000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/electronics-manufacturing",
+    "display_name": "electronics manufacturing",
+    "score": 0.9599999785423279
+   },
+   {
+    "id": "https://openalex.org/keywords/dispatching-rules",
+    "display_name": "dispatching rules",
+    "score": 0.8320000171661377
+   },
+   {
+    "id": "https://openalex.org/keywords/battery-charging-strategy",
+    "display_name": "battery charging strategy",
+    "score": 0.8679999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/task-prioritization",
+    "display_name": "task prioritization",
+    "score": 0.8920000195503235
+   },
+   {
+    "id": "https://openalex.org/keywords/queueing",
+    "display_name": "queueing",
+    "score": 0.4399999976158142
+   },
+   {
+    "id": "https://openalex.org/keywords/discrete-event-simulation",
+    "display_name": "discrete event simulation",
+    "score": 0.7319999933242798
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C105339364",
+    "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+    "display_name": "Software deployment",
+    "level": 2,
+    "score": 0.5404999852180481
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.527899980545044
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.49320000410079956
+   },
+   {
+    "id": "https://openalex.org/C160403385",
+    "wikidata": "https://www.wikidata.org/wiki/Q220543",
+    "display_name": "Queue",
+    "level": 2,
+    "score": 0.4896000027656555
+   },
+   {
+    "id": "https://openalex.org/C138331895",
+    "wikidata": "https://www.wikidata.org/wiki/Q11650",
+    "display_name": "Electronics",
+    "level": 2,
+    "score": 0.48919999599456787
+   },
+   {
+    "id": "https://openalex.org/C2780451532",
+    "wikidata": "https://www.wikidata.org/wiki/Q759676",
+    "display_name": "Task (project management)",
+    "level": 2,
+    "score": 0.4512999951839447
+   },
+   {
+    "id": "https://openalex.org/C12725497",
+    "wikidata": "https://www.wikidata.org/wiki/Q810247",
+    "display_name": "Baseline (sea)",
+    "level": 2,
+    "score": 0.41449999809265137
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.40869998931884766
+   },
+   {
+    "id": "https://openalex.org/C186967261",
+    "wikidata": "https://www.wikidata.org/wiki/Q5082128",
+    "display_name": "Mobile device",
+    "level": 2,
+    "score": 0.39980000257492065
+   },
+   {
+    "id": "https://openalex.org/C90509273",
+    "wikidata": "https://www.wikidata.org/wiki/Q11012",
+    "display_name": "Robot",
+    "level": 2,
+    "score": 0.39500001072883606
+   },
+   {
+    "id": "https://openalex.org/C2780378061",
+    "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+    "display_name": "Service (business)",
+    "level": 2,
+    "score": 0.3935000002384186
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.3700000047683716
+   },
+   {
+    "id": "https://openalex.org/C22684755",
+    "wikidata": "https://www.wikidata.org/wiki/Q847526",
+    "display_name": "Queueing theory",
+    "level": 2,
+    "score": 0.36910000443458557
+   },
+   {
+    "id": "https://openalex.org/C19966478",
+    "wikidata": "https://www.wikidata.org/wiki/Q4810574",
+    "display_name": "Mobile robot",
+    "level": 3,
+    "score": 0.3646000027656555
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.3643999993801117
+   },
+   {
+    "id": "https://openalex.org/C29202148",
+    "wikidata": "https://www.wikidata.org/wiki/Q287260",
+    "display_name": "Resource allocation",
+    "level": 2,
+    "score": 0.35510000586509705
+   },
+   {
+    "id": "https://openalex.org/C2780165032",
+    "wikidata": "https://www.wikidata.org/wiki/Q16869822",
+    "display_name": "Energy consumption",
+    "level": 2,
+    "score": 0.3246999979019165
+   },
+   {
+    "id": "https://openalex.org/C79581498",
+    "wikidata": "https://www.wikidata.org/wiki/Q1367530",
+    "display_name": "Suite",
+    "level": 2,
+    "score": 0.32109999656677246
+   },
+   {
+    "id": "https://openalex.org/C181889124",
+    "wikidata": "https://www.wikidata.org/wiki/Q380204",
+    "display_name": "Service level",
+    "level": 2,
+    "score": 0.3183000087738037
+   },
+   {
+    "id": "https://openalex.org/C555008776",
+    "wikidata": "https://www.wikidata.org/wiki/Q267298",
+    "display_name": "Battery (electricity)",
+    "level": 3,
+    "score": 0.3163999915122986
+   },
+   {
+    "id": "https://openalex.org/C2780615885",
+    "wikidata": "https://www.wikidata.org/wiki/Q4692546",
+    "display_name": "Agile manufacturing",
+    "level": 3,
+    "score": 0.29409998655319214
+   },
+   {
+    "id": "https://openalex.org/C79403827",
+    "wikidata": "https://www.wikidata.org/wiki/Q3988",
+    "display_name": "Real-time computing",
+    "level": 1,
+    "score": 0.2937000095844269
+   },
+   {
+    "id": "https://openalex.org/C206345919",
+    "wikidata": "https://www.wikidata.org/wiki/Q20380951",
+    "display_name": "Resource (disambiguation)",
+    "level": 2,
+    "score": 0.29159998893737793
+   },
+   {
+    "id": "https://openalex.org/C2777243215",
+    "wikidata": "https://www.wikidata.org/wiki/Q1493226",
+    "display_name": "Job shop",
+    "level": 5,
+    "score": 0.28949999809265137
+   },
+   {
+    "id": "https://openalex.org/C55416958",
+    "wikidata": "https://www.wikidata.org/wiki/Q6206757",
+    "display_name": "Job shop scheduling",
+    "level": 3,
+    "score": 0.2800000011920929
+   },
+   {
+    "id": "https://openalex.org/C2777909354",
+    "wikidata": "https://www.wikidata.org/wiki/Q1386523",
+    "display_name": "Production planning",
+    "level": 3,
+    "score": 0.27090001106262207
+   },
+   {
+    "id": "https://openalex.org/C13736549",
+    "wikidata": "https://www.wikidata.org/wiki/Q4489420",
+    "display_name": "Industrial engineering",
+    "level": 1,
+    "score": 0.2680000066757202
+   },
+   {
+    "id": "https://openalex.org/C14036430",
+    "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+    "display_name": "Function (biology)",
+    "level": 2,
+    "score": 0.26499998569488525
+   },
+   {
+    "id": "https://openalex.org/C2742236",
+    "wikidata": "https://www.wikidata.org/wiki/Q924713",
+    "display_name": "Efficient energy use",
+    "level": 2,
+    "score": 0.2637999951839447
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.2630000114440918
+   },
+   {
+    "id": "https://openalex.org/C2780609101",
+    "wikidata": "https://www.wikidata.org/wiki/Q17156588",
+    "display_name": "Resource management (computing)",
+    "level": 2,
+    "score": 0.2621999979019165
+   },
+   {
+    "id": "https://openalex.org/C44154836",
+    "wikidata": "https://www.wikidata.org/wiki/Q45045",
+    "display_name": "Simulation",
+    "level": 1,
+    "score": 0.25949999690055847
+   },
+   {
+    "id": "https://openalex.org/C7817414",
+    "wikidata": "https://www.wikidata.org/wiki/Q1779504",
+    "display_name": "Energy management",
+    "level": 3,
+    "score": 0.25760000944137573
+   },
+   {
+    "id": "https://openalex.org/C175154964",
+    "wikidata": "https://www.wikidata.org/wiki/Q380077",
+    "display_name": "Task analysis",
+    "level": 3,
+    "score": 0.2574999928474426
+   },
+   {
+    "id": "https://openalex.org/C34413123",
+    "wikidata": "https://www.wikidata.org/wiki/Q170978",
+    "display_name": "Robotics",
+    "level": 3,
+    "score": 0.2572000026702881
+   },
+   {
+    "id": "https://openalex.org/C175700187",
+    "wikidata": "https://www.wikidata.org/wiki/Q187939",
+    "display_name": "Manufacturing",
+    "level": 2,
+    "score": 0.2549000084400177
+   },
+   {
+    "id": "https://openalex.org/C115901376",
+    "wikidata": "https://www.wikidata.org/wiki/Q184199",
+    "display_name": "Automation",
+    "level": 2,
+    "score": 0.2540999948978424
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.3233/atde260680",
+    "doi": "https://doi.org/10.3233/atde260680",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.3233/atde260680",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210187496",
+     "display_name": "Advances in transdisciplinary engineering",
+     "issn_l": "2352-751X",
+     "issn": [
+      "2352-751X",
+      "2352-7528"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4310318577",
+     "host_organization_name": "IOS Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310318577",
+      "https://openalex.org/P4310320017"
+     ],
+     "host_organization_lineage_names": [
+      "IOS Press",
+      "SAGE Publishing"
+     ],
+     "type": "book series"
+    },
+    "license": "cc-by-nc",
+    "license_id": "https://openalex.org/licenses/cc-by-nc",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Advances in Transdisciplinary Engineering",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.3233/atde260680",
+   "doi": "https://doi.org/10.3233/atde260680",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3233/atde260680",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210187496",
+    "display_name": "Advances in transdisciplinary engineering",
+    "issn_l": "2352-751X",
+    "issn": [
+     "2352-751X",
+     "2352-7528"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310318577",
+    "host_organization_name": "IOS Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310318577",
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "IOS Press",
+     "SAGE Publishing"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Transdisciplinary Engineering",
+   "raw_type": "book-chapter"
+  },
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.8970999717712402,
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+   "https://openalex.org/W7214790556",
+   "https://openalex.org/W7214623049",
+   "https://openalex.org/W4417312983",
+   "https://openalex.org/W7214740049",
+   "https://openalex.org/W4415323088",
+   "https://openalex.org/W7160292276",
+   "https://openalex.org/W7143452842",
+   "https://openalex.org/W4415958193",
+   "https://openalex.org/W4412597736",
+   "https://openalex.org/W4206760751"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    46
+   ],
+   "paper": [
+    1
+   ],
+   "presents": [
+    2
+   ],
+   "a": [
+    3,
+    10,
+    53,
+    66,
+    105,
+    121,
+    143
+   ],
+   "structured": [
+    4
+   ],
+   "approach": [
+    5
+   ],
+   "for": [
+    6,
+    104,
+    201
+   ],
+   "internal": [
+    7,
+    206
+   ],
+   "material": [
+    8
+   ],
+   "transportation,": [
+    9
+   ],
+   "vital": [
+    11
+   ],
+   "support": [
+    12
+   ],
+   "function": [
+    13
+   ],
+   "in": [
+    14,
+    36,
+    205
+   ],
+   "manufacturing": [
+    15,
+    27
+   ],
+   "systems": [
+    16,
+    178
+   ],
+   "that": [
+    17,
+    128,
+    153,
+    184
+   ],
+   "directly": [
+    18
+   ],
+   "affects": [
+    19
+   ],
+   "production": [
+    20,
+    67,
+    123,
+    209
+   ],
+   "efficiency": [
+    21
+   ],
+   "and": [
+    22,
+    39,
+    83,
+    99,
+    115,
+    133,
+    168,
+    182,
+    208
+   ],
+   "resource": [
+    23
+   ],
+   "utilization.": [
+    24
+   ],
+   "In": [
+    25
+   ],
+   "electronics": [
+    26
+   ],
+   "environments,": [
+    28
+   ],
+   "such": [
+    29
+   ],
+   "tasks": [
+    30
+   ],
+   "are": [
+    31,
+    118
+   ],
+   "often": [
+    32
+   ],
+   "performed": [
+    33
+   ],
+   "manually,": [
+    34
+   ],
+   "resulting": [
+    35
+   ],
+   "labor": [
+    37
+   ],
+   "inefficiencies": [
+    38
+   ],
+   "service": [
+    40,
+    97,
+    169,
+    194
+   ],
+   "delays,": [
+    41
+   ],
+   "particularly": [
+    42
+   ],
+   "under": [
+    43,
+    79,
+    179
+   ],
+   "high": [
+    44
+   ],
+   "demand.": [
+    45
+   ],
+   "study": [
+    47,
+    197
+   ],
+   "investigates": [
+    48
+   ],
+   "the": [
+    49,
+    149,
+    154,
+    174
+   ],
+   "operational": [
+    50,
+    110
+   ],
+   "performance": [
+    51,
+    78
+   ],
+   "of": [
+    52,
+    176
+   ],
+   "single": [
+    54
+   ],
+   "Autonomous": [
+    55
+   ],
+   "Mobile": [
+    56
+   ],
+   "Robot": [
+    57
+   ],
+   "(AMR)": [
+    58
+   ],
+   "deployed": [
+    59
+   ],
+   "to": [
+    60,
+    75,
+    164,
+    191
+   ],
+   "replace": [
+    61
+   ],
+   "manual": [
+    62
+   ],
+   "cart": [
+    63
+   ],
+   "transport": [
+    64
+   ],
+   "within": [
+    65
+   ],
+   "line.": [
+    68
+   ],
+   "A": [
+    69
+   ],
+   "discrete-event": [
+    70
+   ],
+   "simulation": [
+    71
+   ],
+   "model": [
+    72,
+    88
+   ],
+   "is": [
+    73
+   ],
+   "developed": [
+    74
+   ],
+   "evaluate": [
+    76
+   ],
+   "system": [
+    77
+   ],
+   "varying": [
+    80
+   ],
+   "task": [
+    81
+   ],
+   "allocation": [
+    82
+   ],
+   "battery": [
+    84
+   ],
+   "charging": [
+    85,
+    116,
+    135
+   ],
+   "strategies.": [
+    86
+   ],
+   "The": [
+    87,
+    125,
+    196
+   ],
+   "incorporates": [
+    89
+   ],
+   "multiple": [
+    90
+   ],
+   "job": [
+    91,
+    131
+   ],
+   "types": [
+    92
+   ],
+   "with": [
+    93,
+    142
+   ],
+   "distinct": [
+    94
+   ],
+   "arrival": [
+    95
+   ],
+   "patterns,": [
+    96
+   ],
+   "durations,": [
+    98
+   ],
+   "energy": [
+    100
+   ],
+   "constraints,": [
+    101
+   ],
+   "introducing": [
+    102
+   ],
+   "competition": [
+    103
+   ],
+   "shared": [
+    106
+   ],
+   "robotic": [
+    107,
+    186
+   ],
+   "resource.": [
+    108
+   ],
+   "Ten": [
+    109
+   ],
+   "scenarios": [
+    111
+   ],
+   "combining": [
+    112
+   ],
+   "dispatching": [
+    113
+   ],
+   "rules": [
+    114
+   ],
+   "policies": [
+    117
+   ],
+   "assessed": [
+    119
+   ],
+   "over": [
+    120
+   ],
+   "24-hour": [
+    122
+   ],
+   "horizon.": [
+    124
+   ],
+   "results": [
+    126
+   ],
+   "show": [
+    127
+   ],
+   "strategies": [
+    129
+   ],
+   "incorporating": [
+    130
+   ],
+   "prioritization": [
+    132
+   ],
+   "proactive": [
+    134
+   ],
+   "significantly": [
+    136
+   ],
+   "reduce": [
+    137
+   ],
+   "average": [
+    138
+   ],
+   "waiting": [
+    139
+   ],
+   "times": [
+    140
+   ],
+   "compared": [
+    141
+   ],
+   "baseline": [
+    144
+   ],
+   "FIFO": [
+    145
+   ],
+   "approach.": [
+    146
+   ],
+   "However,": [
+    147
+   ],
+   "even": [
+    148
+   ],
+   "best-performing": [
+    150
+   ],
+   "scenario": [
+    151
+   ],
+   "indicates": [
+    152
+   ],
+   "AMR": [
+    155,
+    203
+   ],
+   "operates": [
+    156
+   ],
+   "near": [
+    157
+   ],
+   "full": [
+    158
+   ],
+   "capacity": [
+    159,
+    181
+   ],
+   "during": [
+    160
+   ],
+   "peak": [
+    161
+   ],
+   "periods,": [
+    162
+   ],
+   "leading": [
+    163
+   ],
+   "increased": [
+    165
+   ],
+   "queue": [
+    166
+   ],
+   "lengths": [
+    167
+   ],
+   "delays.": [
+    170
+   ],
+   "These": [
+    171
+   ],
+   "findings": [
+    172
+   ],
+   "highlight": [
+    173
+   ],
+   "limitations": [
+    175
+   ],
+   "single-robot": [
+    177
+   ],
+   "constrained": [
+    180
+   ],
+   "suggest": [
+    183
+   ],
+   "additional": [
+    185
+   ],
+   "units": [
+    187
+   ],
+   "may": [
+    188
+   ],
+   "be": [
+    189
+   ],
+   "required": [
+    190
+   ],
+   "maintain": [
+    192
+   ],
+   "acceptable": [
+    193
+   ],
+   "levels.": [
+    195
+   ],
+   "offers": [
+    198
+   ],
+   "practical": [
+    199
+   ],
+   "insights": [
+    200
+   ],
+   "optimizing": [
+    202
+   ],
+   "deployment": [
+    204
+   ],
+   "logistics": [
+    207
+   ],
+   "environments.": [
+    210
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7213304000",
+  "counts_by_year": [],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2026-09-16T00:00:00"
+ },
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ],
+   "date-time": "2026-11-16T18:13:14Z",
+   "timestamp": 1794852794347,
+   "version": "4.9.1"
+  },
+  "reference-count": 0,
+  "publisher": "IOS Press",
+  "isbn-type": [
+   {
+    "value": "9781643686745",
+    "type": "electronic"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2026,
+       9,
+       15
+      ]
+     ],
+     "date-time": "2026-09-15T00:00:00Z",
+     "timestamp": 1789430400000
+    },
+    "content-version": "unspecified",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by-nc/4.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     15
+    ]
+   ]
+  },
+  "abstract": "<jats:p>This paper presents a structured approach for internal material transportation, a vital support function in manufacturing systems that directly affects production efficiency and resource utilization. In electronics manufacturing environments, such tasks are often performed manually, resulting in labor inefficiencies and service delays, particularly under high demand. This study investigates the operational performance of a single Autonomous Mobile Robot (AMR) deployed to replace manual cart transport within a production line. A discrete-event simulation model is developed to evaluate system performance under varying task allocation and battery charging strategies. The model incorporates multiple job types with distinct arrival patterns, service durations, and energy constraints, introducing competition for a shared robotic resource. Ten operational scenarios combining dispatching rules and charging policies are assessed over a 24-hour production horizon. The results show that strategies incorporating job prioritization and proactive charging significantly reduce average waiting times compared with a baseline FIFO approach. However, even the best-performing scenario indicates that the AMR operates near full capacity during peak periods, leading to increased queue lengths and service delays. These findings highlight the limitations of single-robot systems under constrained capacity and suggest that additional robotic units may be required to maintain acceptable service levels. The study offers practical insights for optimizing AMR deployment in internal logistics and production environments.</jats:p>",
+  "DOI": "10.3233/atde260680",
+  "type": "book-chapter",
+  "created": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2026-09-15T10:04:20Z",
+   "timestamp": 1789466660000
+  },
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "A Comparative Analysis of Task Scheduling for Autonomous Mobile Robots in Smart Electronics Manufacturing"
+  ],
+  "prefix": "10.3233",
+  "author": [
+   {
+    "given": "Sarocha",
+    "family": "Wongsatidwiroj",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Parames",
+    "family": "Chutima",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Industrial Engineering, Faculty of Engineering, Chulalongkorn University, Thailand"
+     },
+     {
+      "name": "Academy of Science, The Royal Society of Thailand, Thailand"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "7437",
+  "container-title": [
+   "Advances in Transdisciplinary Engineering",
+   "Management Science and Industrial Engineering"
+  ],
+  "original-title": [],
+  "link": [
+   {
+    "URL": "https://ebooks.iospress.nl/pdf/doi/10.3233/ATDE260680",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     15
+    ]
+   ],
+   "date-time": "2026-09-15T10:04:21Z",
+   "timestamp": 1789466661000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://ebooks.iospress.nl/doi/10.3233/ATDE260680"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     15
+    ]
+   ]
+  },
+  "ISBN": [
+   "9781643686745"
+  ],
+  "references-count": 0,
+  "URL": "https://doi.org/10.3233/atde260680",
+  "relation": {},
+  "ISSN": [
+   "2352-751X",
+   "2352-7528"
+  ],
+  "issn-type": [
+   {
+    "value": "2352-751X",
+    "type": "print"
+   },
+   {
+    "value": "2352-7528",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     15
+    ]
+   ]
+  }
+ },
+ "diambil_pada": "2026-12-05T17:16:42+07:00"
+}

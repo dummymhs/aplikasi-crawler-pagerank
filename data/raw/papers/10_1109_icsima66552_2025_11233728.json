@@ -1,0 +1,1079 @@
+{
+ "doi": "10.1109/icsima66552.2025.11233728",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Toward Zero-Waste Iftar Integrating Behavioral, Supply-Chain and Technological Strategies for Sustainable Food Waste Management",
+  "abstract": "Daily measurements of communal iftar food waste during Ramadan 1446H/2025MH/2025M ranged from 25 to 50 kg, with early peaks from customary over-preparation. Per-capita waste fell from 0.06 to 0.04 kg/person/day as serving practices adapted, and attendance strongly predicted surplus. Regression-based forecasting and statistical smoothing show real-time alignment of production and attendance can cut waste by 25–30 percent. Life-cycle assessment of 879.3 kg collected waste indicates composting yields 400–500 kg mature fertilizer, closing nutrient loops and offsetting emissions. Recommendations include composting coordination, targeted waste-reduction campaigns, daily menu optimization, portion-control guidelines, smart IoT and machine-learning inventory systems, enhanced packaging, and sustainable community engagement to embed circular-economy principles.",
+  "abstract_source": "OpenAlex",
+  "authors": "Sarip S.",
+  "year": "2025",
+  "journal": "Proceeding of the IEEE International Conference on Smart Instrumentation Measurement and Applications Icsima",
+  "doi": "10.1109/icsima66552.2025.11233728",
+  "issn": "26406543",
+  "eissn": "26406535",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105026950981"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4416249687",
+  "doi": "https://doi.org/10.1109/icsima66552.2025.11233728",
+  "title": "Toward Zero-Waste Iftar Integrating Behavioral, Supply-Chain and Technological Strategies for Sustainable Food Waste Management",
+  "display_name": "Toward Zero-Waste Iftar Integrating Behavioral, Supply-Chain and Technological Strategies for Sustainable Food Waste Management",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-09-10",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4416249687",
+   "doi": "https://doi.org/10.1109/icsima66552.2025.11233728"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/icsima66552.2025.11233728",
+   "doi": "https://doi.org/10.1109/icsima66552.2025.11233728",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/icsima66552.2025.11233728",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407087035",
+    "display_name": "IEEE International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 IEEE 11th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4416213914",
+    "display_name": "2025 IEEE 11th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4416249687",
+   "https://openalex.org/W4416213914"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5075042243",
+     "display_name": "Shamsul Sarip",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6308-2857",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6308-2857"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shamsul Sarip",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065819825",
+     "display_name": "Rozaimi Che Hasan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1341-1266",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1341-1266"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rozaimi Che Hasan",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033951407",
+     "display_name": "Mohd Nabil Muhtazaruddin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3240-5550",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3240-5550"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mohd Nabil Muhtazaruddin",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102718155",
+     "display_name": "Istas Fahrurrazi Nusyirwan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1533-6810",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1533-6810"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Istas Fahrurrazi Nusyirwan",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5018817707",
+     "display_name": "Mohamed Azlan Suhot",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1962-3606",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1962-3606"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mohamed Azlan Suhot",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Sa’Ardin Abd Aziz",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4576418",
+      "display_name": "University of Technology Malaysia",
+      "ror": "https://ror.org/026w31v75",
+      "country_code": "MY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ],
+    "countries": [
+     "MY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sa’Ardin Abd Aziz",
+    "raw_affiliation_strings": [
+     "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universiti Teknologi Malaysia,Faculty of Artificial Intelligence,Kuala Lumpur,Malaysia",
+      "institution_ids": [
+       "https://openalex.org/I4576418"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4576418"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "211",
+   "last_page": "216"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T12583",
+   "display_name": "Food Waste Reduction and Sustainability",
+   "score": 1.0,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1106",
+    "display_name": "Food Science"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/11",
+    "display_name": "Agricultural and Biological Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T12583",
+    "display_name": "Food Waste Reduction and Sustainability",
+    "score": 1.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1106",
+     "display_name": "Food Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14179",
+    "display_name": "Waste Management and Recycling",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2311",
+     "display_name": "Waste Management and Disposal"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/23",
+     "display_name": "Environmental Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11259",
+    "display_name": "Agriculture Sustainability and Environmental Impact",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2916",
+     "display_name": "Nutrition and Dietetics"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/29",
+     "display_name": "Nursing"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/4",
+     "display_name": "Health Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/ramadan",
+    "display_name": "Ramadan",
+    "score": 0.7179999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/zero-waste",
+    "display_name": "zero waste",
+    "score": 0.6340000033378601
+   },
+   {
+    "id": "https://openalex.org/keywords/food-waste-reduction",
+    "display_name": "food waste reduction",
+    "score": 0.675000011920929
+   },
+   {
+    "id": "https://openalex.org/keywords/life-cycle-assessment",
+    "display_name": "life cycle assessment",
+    "score": 0.6579999923706055
+   },
+   {
+    "id": "https://openalex.org/keywords/composting",
+    "display_name": "composting",
+    "score": 0.9890000224113464
+   },
+   {
+    "id": "https://openalex.org/keywords/nutrient-cycling",
+    "display_name": "nutrient cycling",
+    "score": 0.722000002861023
+   },
+   {
+    "id": "https://openalex.org/keywords/portion-control",
+    "display_name": "portion control",
+    "score": 0.7760000228881836
+   },
+   {
+    "id": "https://openalex.org/keywords/menu-optimization",
+    "display_name": "menu optimization",
+    "score": 0.8759999871253967
+   },
+   {
+    "id": "https://openalex.org/keywords/food-packaging",
+    "display_name": "food packaging",
+    "score": 0.47699999809265137
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.656000018119812
+   },
+   {
+    "id": "https://openalex.org/keywords/circular-economy",
+    "display_name": "circular economy",
+    "score": 0.8669999837875366
+   },
+   {
+    "id": "https://openalex.org/keywords/community-engagement",
+    "display_name": "community participation",
+    "score": 0.47600001096725464
+   },
+   {
+    "id": "https://openalex.org/keywords/food-supply-chain",
+    "display_name": "food supply chain",
+    "score": 0.47099998593330383
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2777499484",
+    "wikidata": "https://www.wikidata.org/wiki/Q18919",
+    "display_name": "Food waste",
+    "level": 2,
+    "score": 0.7196999788284302
+   },
+   {
+    "id": "https://openalex.org/C2778173179",
+    "wikidata": "https://www.wikidata.org/wiki/Q25339289",
+    "display_name": "Attendance",
+    "level": 2,
+    "score": 0.6848000288009644
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.602400004863739
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.5432999730110168
+   },
+   {
+    "id": "https://openalex.org/C2778775528",
+    "wikidata": "https://www.wikidata.org/wiki/Q5135432",
+    "display_name": "Closing (real estate)",
+    "level": 2,
+    "score": 0.48260000348091125
+   },
+   {
+    "id": "https://openalex.org/C66204764",
+    "wikidata": "https://www.wikidata.org/wiki/Q219416",
+    "display_name": "Sustainability",
+    "level": 2,
+    "score": 0.39820000529289246
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.39809998869895935
+   },
+   {
+    "id": "https://openalex.org/C548081761",
+    "wikidata": "https://www.wikidata.org/wiki/Q180388",
+    "display_name": "Waste management",
+    "level": 1,
+    "score": 0.3361000120639801
+   },
+   {
+    "id": "https://openalex.org/C2993175098",
+    "wikidata": "https://www.wikidata.org/wiki/Q18538",
+    "display_name": "Urban waste",
+    "level": 3,
+    "score": 0.33489999175071716
+   },
+   {
+    "id": "https://openalex.org/C81860439",
+    "wikidata": "https://www.wikidata.org/wiki/Q251212",
+    "display_name": "Internet of Things",
+    "level": 2,
+    "score": 0.3343999981880188
+   },
+   {
+    "id": "https://openalex.org/C88199923",
+    "wikidata": "https://www.wikidata.org/wiki/Q627371",
+    "display_name": "Food processing",
+    "level": 2,
+    "score": 0.32499998807907104
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.3179999887943268
+   },
+   {
+    "id": "https://openalex.org/C175605778",
+    "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+    "display_name": "Natural resource economics",
+    "level": 1,
+    "score": 0.30979999899864197
+   },
+   {
+    "id": "https://openalex.org/C75779659",
+    "wikidata": "https://www.wikidata.org/wiki/Q18538",
+    "display_name": "Municipal solid waste",
+    "level": 2,
+    "score": 0.3005000054836273
+   },
+   {
+    "id": "https://openalex.org/C37621935",
+    "wikidata": "https://www.wikidata.org/wiki/Q3606845",
+    "display_name": "Agricultural science",
+    "level": 1,
+    "score": 0.29809999465942383
+   },
+   {
+    "id": "https://openalex.org/C91375879",
+    "wikidata": "https://www.wikidata.org/wiki/Q15473274",
+    "display_name": "Environmental planning",
+    "level": 1,
+    "score": 0.2946000099182129
+   },
+   {
+    "id": "https://openalex.org/C3770464",
+    "wikidata": "https://www.wikidata.org/wiki/Q775963",
+    "display_name": "Smoothing",
+    "level": 2,
+    "score": 0.2897999882698059
+   },
+   {
+    "id": "https://openalex.org/C774472",
+    "wikidata": "https://www.wikidata.org/wiki/Q6760393",
+    "display_name": "Margin (machine learning)",
+    "level": 2,
+    "score": 0.2888999879360199
+   },
+   {
+    "id": "https://openalex.org/C164749845",
+    "wikidata": "https://www.wikidata.org/wiki/Q320389",
+    "display_name": "Environmental impact assessment",
+    "level": 2,
+    "score": 0.28139999508857727
+   },
+   {
+    "id": "https://openalex.org/C2994087729",
+    "wikidata": "https://www.wikidata.org/wiki/Q7649686",
+    "display_name": "Sustainable production",
+    "level": 3,
+    "score": 0.2757999897003174
+   },
+   {
+    "id": "https://openalex.org/C2986587452",
+    "wikidata": "https://www.wikidata.org/wiki/Q938438",
+    "display_name": "Statistical analysis",
+    "level": 2,
+    "score": 0.2727999985218048
+   },
+   {
+    "id": "https://openalex.org/C65545243",
+    "wikidata": "https://www.wikidata.org/wiki/Q1056304",
+    "display_name": "Waste treatment",
+    "level": 2,
+    "score": 0.2524999976158142
+   },
+   {
+    "id": "https://openalex.org/C107826830",
+    "wikidata": "https://www.wikidata.org/wiki/Q929380",
+    "display_name": "Environmental resource management",
+    "level": 1,
+    "score": 0.25049999356269836
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/icsima66552.2025.11233728",
+    "doi": "https://doi.org/10.1109/icsima66552.2025.11233728",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/icsima66552.2025.11233728",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407087035",
+     "display_name": "IEEE International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2025 IEEE 11th International Conference on Smart Instrumentation, Measurement and Applications (ICSIMA)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12"
+   },
+   {
+    "score": 0.8409000039100647,
+    "display_name": "Zero hunger",
+    "id": "https://metadata.un.org/sdg/2"
+   },
+   {
+    "score": 0.5351999998092651,
+    "display_name": "Climate action",
+    "id": "https://metadata.un.org/sdg/13"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320323300",
+    "display_name": "Universiti Teknologi Malaysia",
+    "ror": "https://ror.org/026w31v75"
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 25,
+  "referenced_works": [
+   "https://openalex.org/W3132714834",
+   "https://openalex.org/W3181030150",
+   "https://openalex.org/W3204948495",
+   "https://openalex.org/W3207190297",
+   "https://openalex.org/W4214604982",
+   "https://openalex.org/W4220761811",
+   "https://openalex.org/W4292408681",
+   "https://openalex.org/W4295969992",
+   "https://openalex.org/W4321094347",
+   "https://openalex.org/W4321249734",
+   "https://openalex.org/W4322488380",
+   "https://openalex.org/W4362577207",
+   "https://openalex.org/W4380485528",
+   "https://openalex.org/W4387540131",
+   "https://openalex.org/W4389051370",
+   "https://openalex.org/W4390906515",
+   "https://openalex.org/W4392692716",
+   "https://openalex.org/W4393046049",
+   "https://openalex.org/W4399382593",
+   "https://openalex.org/W4400724506",
+   "https://openalex.org/W4406125873",
+   "https://openalex.org/W4406613471",
+   "https://openalex.org/W4406852490",
+   "https://openalex.org/W4407973845",
+   "https://openalex.org/W4409253172"
+  ],
+  "related_works": [
+   "https://openalex.org/W4313325967",
+   "https://openalex.org/W2773830862",
+   "https://openalex.org/W4413266587",
+   "https://openalex.org/W2910407617",
+   "https://openalex.org/W6987536312",
+   "https://openalex.org/W7131777377",
+   "https://openalex.org/W2934511620",
+   "https://openalex.org/W2910537595",
+   "https://openalex.org/W3169997003",
+   "https://openalex.org/W4317738521"
+  ],
+  "abstract_inverted_index": {
+   "Daily": [
+    0
+   ],
+   "measurements": [
+    1
+   ],
+   "of": [
+    2,
+    47,
+    59
+   ],
+   "communal": [
+    3
+   ],
+   "iftar": [
+    4
+   ],
+   "food": [
+    5
+   ],
+   "waste": [
+    6,
+    23,
+    53,
+    63
+   ],
+   "during": [
+    7
+   ],
+   "Ramadan": [
+    8
+   ],
+   "1446H/2025MH/2025M": [
+    9
+   ],
+   "ranged": [
+    10
+   ],
+   "from": [
+    11,
+    19,
+    25
+   ],
+   "25": [
+    12
+   ],
+   "to": [
+    13,
+    27,
+    101
+   ],
+   "50": [
+    14
+   ],
+   "kg,": [
+    15
+   ],
+   "with": [
+    16
+   ],
+   "early": [
+    17
+   ],
+   "peaks": [
+    18
+   ],
+   "customary": [
+    20
+   ],
+   "over-preparation.": [
+    21
+   ],
+   "Per-capita": [
+    22
+   ],
+   "fell": [
+    24
+   ],
+   "0.06": [
+    26
+   ],
+   "0.04": [
+    28
+   ],
+   "kg/person/day": [
+    29
+   ],
+   "as": [
+    30
+   ],
+   "serving": [
+    31
+   ],
+   "practices": [
+    32
+   ],
+   "adapted,": [
+    33
+   ],
+   "and": [
+    34,
+    41,
+    49,
+    74,
+    91,
+    97
+   ],
+   "attendance": [
+    35,
+    50
+   ],
+   "strongly": [
+    36
+   ],
+   "predicted": [
+    37
+   ],
+   "surplus.": [
+    38
+   ],
+   "Regression-based": [
+    39
+   ],
+   "forecasting": [
+    40
+   ],
+   "statistical": [
+    42
+   ],
+   "smoothing": [
+    43
+   ],
+   "show": [
+    44
+   ],
+   "real-time": [
+    45
+   ],
+   "alignment": [
+    46
+   ],
+   "production": [
+    48
+   ],
+   "can": [
+    51
+   ],
+   "cut": [
+    52
+   ],
+   "by": [
+    54
+   ],
+   "25–30": [
+    55
+   ],
+   "percent.": [
+    56
+   ],
+   "Life-cycle": [
+    57
+   ],
+   "assessment": [
+    58
+   ],
+   "879.3": [
+    60
+   ],
+   "kg": [
+    61,
+    68
+   ],
+   "collected": [
+    62
+   ],
+   "indicates": [
+    64
+   ],
+   "composting": [
+    65,
+    79
+   ],
+   "yields": [
+    66
+   ],
+   "400–500": [
+    67
+   ],
+   "mature": [
+    69
+   ],
+   "fertilizer,": [
+    70
+   ],
+   "closing": [
+    71
+   ],
+   "nutrient": [
+    72
+   ],
+   "loops": [
+    73
+   ],
+   "offsetting": [
+    75
+   ],
+   "emissions.": [
+    76
+   ],
+   "Recommendations": [
+    77
+   ],
+   "include": [
+    78
+   ],
+   "coordination,": [
+    80
+   ],
+   "targeted": [
+    81
+   ],
+   "waste-reduction": [
+    82
+   ],
+   "campaigns,": [
+    83
+   ],
+   "daily": [
+    84
+   ],
+   "menu": [
+    85
+   ],
+   "optimization,": [
+    86
+   ],
+   "portion-control": [
+    87
+   ],
+   "guidelines,": [
+    88
+   ],
+   "smart": [
+    89
+   ],
+   "IoT": [
+    90
+   ],
+   "machine-learning": [
+    92
+   ],
+   "inventory": [
+    93
+   ],
+   "systems,": [
+    94
+   ],
+   "enhanced": [
+    95
+   ],
+   "packaging,": [
+    96
+   ],
+   "sustainable": [
+    98
+   ],
+   "community": [
+    99
+   ],
+   "engagement": [
+    100
+   ],
+   "embed": [
+    102
+   ],
+   "circular-economy": [
+    103
+   ],
+   "principles.": [
+    104
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416249687",
+  "counts_by_year": [],
+  "updated_date": "2026-11-24T14:10:38.155754",
+  "created_date": "2025-11-14T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:35+07:00"
+}

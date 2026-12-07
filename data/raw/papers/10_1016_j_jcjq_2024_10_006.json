@@ -1,0 +1,814 @@
+{
+ "doi": "10.1016/j.jcjq.2024.10.006",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Optimization of a Sterile Processing Department Using Lean Six Sigma Methodology, Staffing Enhancement, and Capital Investment",
+  "abstract": "BACKGROUND\nMany hospitals and surgery centers have focused improvement efforts on operating room inefficiencies. A common inefficiency is missing and unusable surgical instrumentation, which can result in case delays and decreased effectiveness. Lean Six Sigma methodology, a set of process improvement tools focused on the reduction of waste and variation, has been used to identify and correct root causes of missing and unusable instrumentation.\n\n\nMETHODS\nAn analysis of current operations was performed within the Sterile Processing Department (SPD). The team assessed physical workflows, including decontamination, assembly, sterilization, and sterile storage, as well as digital processes. The team identified five drivers of defects: (1) staffing and training, (2) inventory management, (3) equipment and SPD physical environment, (4) standard workflows and communication, and (5) governance structure. A root cause was established for each driver, and Lean Six Sigma principles were applied. Two metrics were established to assess accuracy and efficiency in the SPD. First pass yield was defined as the proportion of trays processed that were usable after the first cycle. Tray defect rate was defined as the proportion of requested instruments that were missing or unusable.\n\n\nRESULTS\nAfter implementation, the SPD increased first pass yield from 81.0% to 97.4% (p < 0.001) and reduced the defect rate from 2.2% to < 0.10% (p < 0.001) with sustainment for more than a year.\n\n\nCONCLUSION\nApplication of Lean Six Sigma methodology improved tray accuracy in a hospital's SPD. It is feasible and beneficial to apply improvement methodology developed for manufacturing in the hospital setting to reduce missing and unusable instrumentation.",
+  "abstract_source": "Semantic Scholar",
+  "authors": "Natarus M.E.",
+  "year": "2025",
+  "journal": "Joint Commission Journal on Quality and Patient Safety",
+  "doi": "10.1016/j.jcjq.2024.10.006",
+  "issn": "15537250",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85212314588"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4403727190",
+  "doi": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+  "title": "Optimization of a Sterile Processing Department Using Lean Six Sigma Methodology, Staffing Enhancement, and Capital Investment",
+  "display_name": "Optimization of a Sterile Processing Department Using Lean Six Sigma Methodology, Staffing Enhancement, and Capital Investment",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-10-24",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4403727190",
+   "doi": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/39674788"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.jcjq.2024.10.006",
+   "doi": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210168284",
+    "display_name": "The Joint Commission Journal on Quality and Patient Safety",
+    "issn_l": "1553-7250",
+    "issn": [
+     "1553-7250",
+     "1938-131X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The Joint Commission Journal on Quality and Patient Safety",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4403727190"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "pubmed"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5043951578",
+     "display_name": "Michael E. Natarus",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-4188-6831",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-4188-6831"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Michael E. Natarus",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0006-4188-6831",
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5023021843",
+     "display_name": "Allison Shaw",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9306-9653",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9306-9653"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Allison Shaw",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0000-0001-9306-9653",
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5020692165",
+     "display_name": "Abbey Studer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5269-322X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5269-322X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Abbey Studer",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0000-0002-5269-322X",
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5010954812",
+     "display_name": "Charles Williams",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7900-4076",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7900-4076"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Charles Williams",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101250000",
+     "display_name": "Cherie Dominguez",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cherie Dominguez",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5114393132",
+     "display_name": "Holdemar Mangual",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Holdemar Mangual",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5003654551",
+     "display_name": "John Olmstead",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "John Olmstead",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5114393133",
+     "display_name": "Krystal Westmoreland",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-0603-4100",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-0603-4100"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Krystal Westmoreland",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0001-0603-4100",
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Tasha Gill",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tasha Gill",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5061161020",
+     "display_name": "W. Zeh Wellington",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "W. Zeh Wellington",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5017807208",
+     "display_name": "Derek S. Wheeler",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9902-2730",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9902-2730"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Derek S. Wheeler",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5054793775",
+     "display_name": "Jonathan B. Ida",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7130-8219",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7130-8219"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jonathan B. Ida",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5043951578"
+  ],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+   "value": 3300,
+   "currency": "USD",
+   "value_usd": 3300
+  },
+  "apc_paid": null,
+  "fwci": 3.6952,
+  "has_fulltext": false,
+  "cited_by_count": 15,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.9404026,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 92,
+   "max": 93
+  },
+  "biblio": {
+   "volume": "51",
+   "issue": "1",
+   "first_page": "33",
+   "last_page": "45"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T12871",
+   "display_name": "Healthcare Quality and Management",
+   "score": 0.5023999810218811,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2739",
+    "display_name": "Public Health, Environmental and Occupational Health"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/27",
+    "display_name": "Medicine"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/4",
+    "display_name": "Health Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T12871",
+    "display_name": "Healthcare Quality and Management",
+    "score": 0.5023999810218811,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2739",
+     "display_name": "Public Health, Environmental and Occupational Health"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/27",
+     "display_name": "Medicine"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/4",
+     "display_name": "Health Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11773",
+    "display_name": "Healthcare Operations and Scheduling Optimization",
+    "score": 0.3571999967098236,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12744",
+    "display_name": "Medical Device Sterilization and Disinfection",
+    "score": 0.11739999800920486,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2404",
+     "display_name": "Microbiology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/24",
+     "display_name": "Immunology and Microbiology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/sterile-processing-department",
+    "display_name": "sterile processing department",
+    "score": 0.984000027179718
+   },
+   {
+    "id": "https://openalex.org/keywords/lean-six-sigma",
+    "display_name": "Lean Six Sigma",
+    "score": 0.8370000123977661
+   },
+   {
+    "id": "https://openalex.org/keywords/first-pass-yield",
+    "display_name": "first pass yield",
+    "score": 0.7820000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/staffing-and-training",
+    "display_name": "staffing and training",
+    "score": 0.5799999833106995
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9779999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/sterilization",
+    "display_name": "sterilization",
+    "score": 0.4650000035762787
+   },
+   {
+    "id": "https://openalex.org/keywords/decontamination",
+    "display_name": "decontamination",
+    "score": 0.6880000233650208
+   },
+   {
+    "id": "https://openalex.org/keywords/hospital-process-improvement",
+    "display_name": "hospital process improvement",
+    "score": 0.4300000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/root-cause-analysis",
+    "display_name": "root cause analysis",
+    "score": 0.6740000247955322
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2777512617",
+    "wikidata": "https://www.wikidata.org/wiki/Q1783605",
+    "display_name": "Staffing",
+    "level": 2,
+    "score": 0.7435055375099182
+   },
+   {
+    "id": "https://openalex.org/C23119410",
+    "wikidata": "https://www.wikidata.org/wiki/Q236908",
+    "display_name": "Six Sigma",
+    "level": 3,
+    "score": 0.7177292108535767
+   },
+   {
+    "id": "https://openalex.org/C2778139897",
+    "wikidata": "https://www.wikidata.org/wiki/Q6509447",
+    "display_name": "Lean Six Sigma",
+    "level": 4,
+    "score": 0.6572097539901733
+   },
+   {
+    "id": "https://openalex.org/C137335462",
+    "wikidata": "https://www.wikidata.org/wiki/Q380772",
+    "display_name": "Lean manufacturing",
+    "level": 2,
+    "score": 0.5638620853424072
+   },
+   {
+    "id": "https://openalex.org/C2985722716",
+    "wikidata": "https://www.wikidata.org/wiki/Q4290",
+    "display_name": "Capital investment",
+    "level": 2,
+    "score": 0.5518857836723328
+   },
+   {
+    "id": "https://openalex.org/C205400985",
+    "wikidata": "https://www.wikidata.org/wiki/Q380179",
+    "display_name": "DMAIC",
+    "level": 4,
+    "score": 0.516555905342102
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.4895707070827484
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.4856640100479126
+   },
+   {
+    "id": "https://openalex.org/C27548731",
+    "wikidata": "https://www.wikidata.org/wiki/Q88272",
+    "display_name": "Investment (military)",
+    "level": 3,
+    "score": 0.43026095628738403
+   },
+   {
+    "id": "https://openalex.org/C71924100",
+    "wikidata": "https://www.wikidata.org/wiki/Q11190",
+    "display_name": "Medicine",
+    "level": 0,
+    "score": 0.335606187582016
+   },
+   {
+    "id": "https://openalex.org/C159110408",
+    "wikidata": "https://www.wikidata.org/wiki/Q121176",
+    "display_name": "Nursing",
+    "level": 1,
+    "score": 0.16974270343780518
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.14941871166229248
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0755455493927002
+   },
+   {
+    "id": "https://openalex.org/C199539241",
+    "wikidata": "https://www.wikidata.org/wiki/Q7748",
+    "display_name": "Law",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C17744445",
+    "wikidata": "https://www.wikidata.org/wiki/Q36442",
+    "display_name": "Political science",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C94625758",
+    "wikidata": "https://www.wikidata.org/wiki/Q7163",
+    "display_name": "Politics",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [
+   {
+    "descriptor_ui": "D006801",
+    "descriptor_name": "Humans",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D009873",
+    "descriptor_name": "Operating Rooms",
+    "qualifier_ui": "Q000458",
+    "qualifier_name": "organization & administration",
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D009873",
+    "descriptor_name": "Operating Rooms",
+    "qualifier_ui": "Q000592",
+    "qualifier_name": "standards",
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D010561",
+    "descriptor_name": "Personnel Staffing and Scheduling",
+    "qualifier_ui": "Q000458",
+    "qualifier_name": "organization & administration",
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D013242",
+    "descriptor_name": "Sterilization",
+    "qualifier_ui": "Q000592",
+    "qualifier_name": "standards",
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D017598",
+    "descriptor_name": "Efficiency, Organizational",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D017749",
+    "descriptor_name": "Total Quality Management",
+    "qualifier_ui": "Q000458",
+    "qualifier_name": "organization & administration",
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D057188",
+    "descriptor_name": "Workflow",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D058996",
+    "descriptor_name": "Quality Improvement",
+    "qualifier_ui": "Q000458",
+    "qualifier_name": "organization & administration",
+    "is_major_topic": true
+   }
+  ],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.jcjq.2024.10.006",
+    "doi": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.jcjq.2024.10.006",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210168284",
+     "display_name": "The Joint Commission Journal on Quality and Patient Safety",
+     "issn_l": "1553-7250",
+     "issn": [
+      "1553-7250",
+      "1938-131X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The Joint Commission Journal on Quality and Patient Safety",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmid:39674788",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/39674788",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Joint Commission journal on quality and patient safety",
+    "raw_type": "Journal Article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.8048999905586243,
+    "id": "https://metadata.un.org/sdg/3",
+    "display_name": "Good health and well-being"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 13,
+  "referenced_works": [
+   "https://openalex.org/W2009736757",
+   "https://openalex.org/W2027587439",
+   "https://openalex.org/W2046623015",
+   "https://openalex.org/W2068297992",
+   "https://openalex.org/W2106223793",
+   "https://openalex.org/W2169853971",
+   "https://openalex.org/W2343457255",
+   "https://openalex.org/W2411950321",
+   "https://openalex.org/W2596810140",
+   "https://openalex.org/W2912069494",
+   "https://openalex.org/W3108131733",
+   "https://openalex.org/W3169509426",
+   "https://openalex.org/W4285046952"
+  ],
+  "related_works": [
+   "https://openalex.org/W4386833156",
+   "https://openalex.org/W4386251701",
+   "https://openalex.org/W110735130",
+   "https://openalex.org/W3114324393",
+   "https://openalex.org/W2145613145",
+   "https://openalex.org/W2931781934",
+   "https://openalex.org/W7217420869",
+   "https://openalex.org/W608154717",
+   "https://openalex.org/W2125134040",
+   "https://openalex.org/W2027587439"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403727190",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 9
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 6
+   }
+  ],
+  "updated_date": "2026-11-27T09:11:17.138145",
+  "created_date": "2024-10-25T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:39+07:00"
+}

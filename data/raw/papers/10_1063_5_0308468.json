@@ -1,0 +1,1035 @@
+{
+ "doi": "10.1063/5.0308468",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Integrating time series, EOQ, and MRP to reduce excess inventory in the Peruvian food industry: A case study on operational efficiency improvement",
+  "abstract": "The study addressed the issue of excess inventory in a food sector company, specifically in the production of pasteurized orange juice in 1-liter packaging. These excess generated significant economic losses, estimated at 5.04% of annual sales, due to the waste of perishable products. The research was based on the application of engineering tools such as Material Requirements Planning (MRP I) and the calculation of the optimal lot size through the Economic Order Quantity (EOQ), combined with time series techniques to improve demand forecasting accuracy. The main challenges included inefficiencies in production planning, lack of accurate demand forecasting, and excessive raw material purchases. The implementation of the proposed model reduced excess inventory to 5%, lowering obsolete inventory to 1.5%. These improvements, validated through simulation, enhanced operational efficiency indicators. The research contributed to the industrial sector by proposing an integrative model applicable to other food companies, promoting economic and operational sustainability, and laying the foundation for continuous optimization of inventory systems. Additionally, future research is encouraged to explore new strategies to integrate advanced inventory management tools in other industrial sectors.",
+  "abstract_source": "OpenAlex",
+  "authors": "Flores-Gutierrez C.",
+  "year": "2026",
+  "journal": "Aip Conference Proceedings",
+  "doi": "10.1063/5.0308468",
+  "issn": "0094243X",
+  "eissn": "15517616",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105035159582"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7139926896",
+  "doi": "https://doi.org/10.1063/5.0308468",
+  "title": "Integrating time series, EOQ, and MRP to reduce excess inventory in the Peruvian food industry: A case study on operational efficiency improvement",
+  "display_name": "Integrating time series, EOQ, and MRP to reduce excess inventory in the Peruvian food industry: A case study on operational efficiency improvement",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W7139926896",
+   "doi": "https://doi.org/10.1063/5.0308468"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1063/5.0308468",
+   "doi": "https://doi.org/10.1063/5.0308468",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1063/5.0308468",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764696622",
+    "display_name": "AIP conference proceedings",
+    "issn_l": "0094-243X",
+    "issn": [
+     "0094-243X",
+     "1551-7616",
+     "1935-0465"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320257",
+    "host_organization_name": "American Institute of Physics",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320257"
+    ],
+    "host_organization_lineage_names": [
+     "American Institute of Physics"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "AIP Conference Proceedings",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7238624828",
+    "display_name": "PROCEEDINGS OF THE 5TH INTERNATIONAL CONFERENCE ON MATHEMATICS, ENGINEERING AND INDUSTRIAL APPLICATIONS: ICoMEIA2024",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7139926896",
+   "https://openalex.org/W7238624828"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5130240683",
+     "display_name": "Cesar Flores-Gutierrez",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I192703252",
+      "display_name": "Universidad de Lima",
+      "ror": "https://ror.org/01751w114",
+      "country_code": "PE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ],
+    "countries": [
+     "PE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cesar Flores-Gutierrez",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru",
+      "institution_ids": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5130245860",
+     "display_name": "Stefano Vecchio-Ostolaza",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I192703252",
+      "display_name": "Universidad de Lima",
+      "ror": "https://ror.org/01751w114",
+      "country_code": "PE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ],
+    "countries": [
+     "PE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Stefano Vecchio-Ostolaza",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru",
+      "institution_ids": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5068429967",
+     "display_name": "Juan Carlos Quiroz-Flores",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1858-4123",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1858-4123"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I192703252",
+      "display_name": "Universidad de Lima",
+      "ror": "https://ror.org/01751w114",
+      "country_code": "PE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ],
+    "countries": [
+     "PE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Juan Carlos Quiroz-Flores",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering, Industrial Engineering Career, University of Lima, Lima, Peru",
+      "institution_ids": [
+       "https://openalex.org/I192703252"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5068429967"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I192703252"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "3462",
+   "issue": null,
+   "first_page": "090002",
+   "last_page": "090002"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9789999723434448,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9789999723434448,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.018300000578165054,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14121",
+    "display_name": "Business Logistics and Inventory Control",
+    "score": 0.000699999975040555,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/food-industry",
+    "display_name": "food industry",
+    "score": 0.6570000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/economic-order-quantity",
+    "display_name": "economic order quantity",
+    "score": 0.6949999928474426
+   },
+   {
+    "id": "https://openalex.org/keywords/material-requirements-planning",
+    "display_name": "material requirements planning",
+    "score": 0.9300000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.7039999961853027
+   },
+   {
+    "id": "https://openalex.org/keywords/production-planning",
+    "display_name": "production planning",
+    "score": 0.6859999895095825
+   },
+   {
+    "id": "https://openalex.org/keywords/perishable-products",
+    "display_name": "perishable goods",
+    "score": 0.7549999952316284
+   },
+   {
+    "id": "https://openalex.org/keywords/raw-material-procurement",
+    "display_name": "raw material procurement",
+    "score": 0.6639999747276306
+   },
+   {
+    "id": "https://openalex.org/keywords/operational-efficiency",
+    "display_name": "operational efficiency",
+    "score": 0.8169999718666077
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.43320000171661377
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.3587999939918518
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.3549000024795532
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.3452000021934509
+   },
+   {
+    "id": "https://openalex.org/C2780009758",
+    "wikidata": "https://www.wikidata.org/wiki/Q6804172",
+    "display_name": "Measure (data warehouse)",
+    "level": 2,
+    "score": 0.32710000872612
+   },
+   {
+    "id": "https://openalex.org/C2778964270",
+    "wikidata": "https://www.wikidata.org/wiki/Q7097774",
+    "display_name": "Operational efficiency",
+    "level": 2,
+    "score": 0.32679998874664307
+   },
+   {
+    "id": "https://openalex.org/C548081761",
+    "wikidata": "https://www.wikidata.org/wiki/Q180388",
+    "display_name": "Waste management",
+    "level": 1,
+    "score": 0.322299987077713
+   },
+   {
+    "id": "https://openalex.org/C112930515",
+    "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+    "display_name": "Risk analysis (engineering)",
+    "level": 1,
+    "score": 0.30219998955726624
+   },
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.2980000078678131
+   },
+   {
+    "id": "https://openalex.org/C30772137",
+    "wikidata": "https://www.wikidata.org/wiki/Q5164762",
+    "display_name": "Consumption (sociology)",
+    "level": 2,
+    "score": 0.29649999737739563
+   },
+   {
+    "id": "https://openalex.org/C167523981",
+    "wikidata": "https://www.wikidata.org/wiki/Q1365335",
+    "display_name": "Material requirements planning",
+    "level": 3,
+    "score": 0.29120001196861267
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.29089999198913574
+   },
+   {
+    "id": "https://openalex.org/C2992402296",
+    "wikidata": "https://www.wikidata.org/wiki/Q1229911",
+    "display_name": "Food supply",
+    "level": 2,
+    "score": 0.287200003862381
+   },
+   {
+    "id": "https://openalex.org/C2781468064",
+    "wikidata": "https://www.wikidata.org/wiki/Q1267117",
+    "display_name": "Lead time",
+    "level": 2,
+    "score": 0.2721000015735626
+   },
+   {
+    "id": "https://openalex.org/C168167062",
+    "wikidata": "https://www.wikidata.org/wiki/Q1117970",
+    "display_name": "Component (thermodynamics)",
+    "level": 2,
+    "score": 0.27160000801086426
+   },
+   {
+    "id": "https://openalex.org/C18762648",
+    "wikidata": "https://www.wikidata.org/wiki/Q42213",
+    "display_name": "Work (physics)",
+    "level": 2,
+    "score": 0.2709999978542328
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.2538999915122986
+   },
+   {
+    "id": "https://openalex.org/C21880701",
+    "wikidata": "https://www.wikidata.org/wiki/Q2144042",
+    "display_name": "Process engineering",
+    "level": 1,
+    "score": 0.2535000145435333
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1063/5.0308468",
+    "doi": "https://doi.org/10.1063/5.0308468",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1063/5.0308468",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2764696622",
+     "display_name": "AIP conference proceedings",
+     "issn_l": "0094-243X",
+     "issn": [
+      "0094-243X",
+      "1551-7616",
+      "1935-0465"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320257",
+     "host_organization_name": "American Institute of Physics",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320257"
+     ],
+     "host_organization_lineage_names": [
+      "American Institute of Physics"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "AIP Conference Proceedings",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.8799999952316284,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   },
+   {
+    "score": 0.7207000255584717,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   },
+   {
+    "score": 0.7142999768257141,
+    "id": "https://metadata.un.org/sdg/2",
+    "display_name": "Zero hunger"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 17,
+  "referenced_works": [
+   "https://openalex.org/W2020833085",
+   "https://openalex.org/W2121132630",
+   "https://openalex.org/W2506791453",
+   "https://openalex.org/W2789962377",
+   "https://openalex.org/W2810507576",
+   "https://openalex.org/W2944144528",
+   "https://openalex.org/W2945598375",
+   "https://openalex.org/W2979998820",
+   "https://openalex.org/W3133584849",
+   "https://openalex.org/W3211393146",
+   "https://openalex.org/W4281699536",
+   "https://openalex.org/W4289316038",
+   "https://openalex.org/W4321064985",
+   "https://openalex.org/W4386754190",
+   "https://openalex.org/W4386951896",
+   "https://openalex.org/W4388562562",
+   "https://openalex.org/W4401830176"
+  ],
+  "related_works": [
+   "https://openalex.org/W7219267714",
+   "https://openalex.org/W3199520037",
+   "https://openalex.org/W7038777142",
+   "https://openalex.org/W4400672791",
+   "https://openalex.org/W7127354788",
+   "https://openalex.org/W7104364033",
+   "https://openalex.org/W3154672761",
+   "https://openalex.org/W2006144171",
+   "https://openalex.org/W7214809501",
+   "https://openalex.org/W7082573337"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    43,
+    84,
+    102,
+    127
+   ],
+   "study": [
+    1
+   ],
+   "addressed": [
+    2
+   ],
+   "the": [
+    3,
+    15,
+    38,
+    48,
+    61,
+    64,
+    69,
+    105,
+    131,
+    151
+   ],
+   "issue": [
+    4
+   ],
+   "of": [
+    5,
+    17,
+    33,
+    40,
+    50,
+    63,
+    93,
+    104,
+    156
+   ],
+   "excess": [
+    6,
+    25,
+    109
+   ],
+   "inventory": [
+    7,
+    110,
+    115,
+    157,
+    171
+   ],
+   "in": [
+    8,
+    14,
+    21,
+    89,
+    174
+   ],
+   "a": [
+    9
+   ],
+   "food": [
+    10,
+    142
+   ],
+   "sector": [
+    11,
+    133
+   ],
+   "company,": [
+    12
+   ],
+   "specifically": [
+    13
+   ],
+   "production": [
+    16,
+    90
+   ],
+   "pasteurized": [
+    18
+   ],
+   "orange": [
+    19
+   ],
+   "juice": [
+    20
+   ],
+   "1-liter": [
+    22
+   ],
+   "packaging.": [
+    23
+   ],
+   "These": [
+    24,
+    118
+   ],
+   "generated": [
+    26
+   ],
+   "significant": [
+    27
+   ],
+   "economic": [
+    28,
+    145
+   ],
+   "losses,": [
+    29
+   ],
+   "estimated": [
+    30
+   ],
+   "at": [
+    31
+   ],
+   "5.04%": [
+    32
+   ],
+   "annual": [
+    34
+   ],
+   "sales,": [
+    35
+   ],
+   "due": [
+    36
+   ],
+   "to": [
+    37,
+    79,
+    111,
+    116,
+    130,
+    140,
+    164,
+    168
+   ],
+   "waste": [
+    39
+   ],
+   "perishable": [
+    41
+   ],
+   "products.": [
+    42
+   ],
+   "research": [
+    44,
+    128,
+    161
+   ],
+   "was": [
+    45
+   ],
+   "based": [
+    46
+   ],
+   "on": [
+    47
+   ],
+   "application": [
+    49
+   ],
+   "engineering": [
+    51
+   ],
+   "tools": [
+    52,
+    173
+   ],
+   "such": [
+    53
+   ],
+   "as": [
+    54
+   ],
+   "Material": [
+    55
+   ],
+   "Requirements": [
+    56
+   ],
+   "Planning": [
+    57
+   ],
+   "(MRP": [
+    58
+   ],
+   "I)": [
+    59
+   ],
+   "and": [
+    60,
+    97,
+    146,
+    149
+   ],
+   "calculation": [
+    62
+   ],
+   "optimal": [
+    65
+   ],
+   "lot": [
+    66
+   ],
+   "size": [
+    67
+   ],
+   "through": [
+    68,
+    121
+   ],
+   "Economic": [
+    70
+   ],
+   "Order": [
+    71
+   ],
+   "Quantity": [
+    72
+   ],
+   "(EOQ),": [
+    73
+   ],
+   "combined": [
+    74
+   ],
+   "with": [
+    75
+   ],
+   "time": [
+    76
+   ],
+   "series": [
+    77
+   ],
+   "techniques": [
+    78
+   ],
+   "improve": [
+    80
+   ],
+   "demand": [
+    81,
+    95
+   ],
+   "forecasting": [
+    82
+   ],
+   "accuracy.": [
+    83
+   ],
+   "main": [
+    85
+   ],
+   "challenges": [
+    86
+   ],
+   "included": [
+    87
+   ],
+   "inefficiencies": [
+    88
+   ],
+   "planning,": [
+    91
+   ],
+   "lack": [
+    92
+   ],
+   "accurate": [
+    94
+   ],
+   "forecasting,": [
+    96
+   ],
+   "excessive": [
+    98
+   ],
+   "raw": [
+    99
+   ],
+   "material": [
+    100
+   ],
+   "purchases.": [
+    101
+   ],
+   "implementation": [
+    103
+   ],
+   "proposed": [
+    106
+   ],
+   "model": [
+    107,
+    138
+   ],
+   "reduced": [
+    108
+   ],
+   "5%,": [
+    112
+   ],
+   "lowering": [
+    113
+   ],
+   "obsolete": [
+    114
+   ],
+   "1.5%.": [
+    117
+   ],
+   "improvements,": [
+    119
+   ],
+   "validated": [
+    120
+   ],
+   "simulation,": [
+    122
+   ],
+   "enhanced": [
+    123
+   ],
+   "operational": [
+    124,
+    147
+   ],
+   "efficiency": [
+    125
+   ],
+   "indicators.": [
+    126
+   ],
+   "contributed": [
+    129
+   ],
+   "industrial": [
+    132,
+    176
+   ],
+   "by": [
+    134
+   ],
+   "proposing": [
+    135
+   ],
+   "an": [
+    136
+   ],
+   "integrative": [
+    137
+   ],
+   "applicable": [
+    139
+   ],
+   "other": [
+    141,
+    175
+   ],
+   "companies,": [
+    143
+   ],
+   "promoting": [
+    144
+   ],
+   "sustainability,": [
+    148
+   ],
+   "laying": [
+    150
+   ],
+   "foundation": [
+    152
+   ],
+   "for": [
+    153
+   ],
+   "continuous": [
+    154
+   ],
+   "optimization": [
+    155
+   ],
+   "systems.": [
+    158
+   ],
+   "Additionally,": [
+    159
+   ],
+   "future": [
+    160
+   ],
+   "is": [
+    162
+   ],
+   "encouraged": [
+    163
+   ],
+   "explore": [
+    165
+   ],
+   "new": [
+    166
+   ],
+   "strategies": [
+    167
+   ],
+   "integrate": [
+    169
+   ],
+   "advanced": [
+    170
+   ],
+   "management": [
+    172
+   ],
+   "sectors.": [
+    177
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7139926896",
+  "counts_by_year": [],
+  "updated_date": "2026-11-23T12:01:36.302904",
+  "created_date": "2026-03-21T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:46+07:00"
+}

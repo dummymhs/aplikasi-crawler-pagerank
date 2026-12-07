@@ -1,0 +1,3806 @@
+﻿sumber,tujuan,weight
+safety stock,backorders,1
+safety stock,demand forecasting,5
+safety stock,demand uncertainty,3
+safety stock,inventory management,7
+safety stock,replenishment planning,1
+safety stock,software agents,1
+safety stock,stockout prevention,1
+safety stock,supply chain,1
+safety stock,supply uncertainty,1
+safety stock,cost accounting,1
+safety stock,defective components,1
+safety stock,dependent demand,1
+safety stock,manufacturing companies,1
+safety stock,material requirements planning,4
+safety stock,random variables,1
+safety stock,supply chain reliability,1
+safety stock,supply risk,1
+safety stock,abc classification,1
+safety stock,best-worst method,1
+safety stock,inventory cost,1
+safety stock,multi-attribute group decision making,1
+safety stock,pump manufacturing,1
+safety stock,pythagorean fuzzy sets,1
+safety stock,defective products,1
+safety stock,holding cost,2
+safety stock,multi-criteria decision making,1
+safety stock,ordering cost,2
+safety stock,random yield,1
+safety stock,reserve stock,1
+safety stock,supply chain uncertainty,1
+safety stock,complex production systems,1
+safety stock,condition-based maintenance,1
+safety stock,imperfect maintenance,1
+safety stock,manufacturing defects,1
+safety stock,production cycle time,1
+safety stock,quality control,1
+safety stock,cigarette manufacturing,1
+safety stock,economic order quantity,3
+safety stock,inventory optimization,1
+safety stock,fill rate,1
+safety stock,raw material shortages,1
+safety stock,reorder point,2
+safety stock,aggregate planning,1
+safety stock,capacity planning,1
+safety stock,cardboard packaging,1
+safety stock,decomposition method,1
+safety stock,distribution control,1
+safety stock,distribution requirements planning,1
+safety stock,erp simulation,1
+safety stock,master production schedule,1
+safety stock,open source erp,1
+safety stock,period order quantity,1
+safety stock,production planning,2
+safety stock,rough cut capacity planning,1
+safety stock,snack packaging,1
+safety stock,additive decomposition,1
+safety stock,ceiling panels,1
+safety stock,production cost reduction,1
+safety stock,productivity,1
+safety stock,pvc resin,1
+safety stock,raw material procurement,2
+safety stock,system dynamics modeling,1
+safety stock,moving average forecast,1
+safety stock,plywood industry,1
+safety stock,stockout reduction,1
+safety stock,explainable optimization,1
+safety stock,fuzzy inference rules,1
+safety stock,membership function optimization,1
+safety stock,multi-objective optimization,1
+safety stock,pareto front analysis,1
+safety stock,sensitivity analysis,1
+safety stock,smart manufacturing,1
+safety stock,supplier disruption,1
+safety stock,supply chain management,2
+safety stock,buffer inventory,1
+safety stock,cement production,1
+safety stock,forecast error,1
+safety stock,inventory risk,1
+safety stock,level of service,1
+safety stock,lstm,1
+safety stock,make-to-stock,1
+safety stock,seasonal exponential smoothing,1
+safety stock,supply chain decision-making,1
+safety stock,lead time estimation,1
+safety stock,purchase decision,1
+safety stock,raw material availability,1
+safety stock,subcontractors,1
+inventory management,backorders,1
+inventory management,demand forecasting,9
+inventory management,demand uncertainty,2
+inventory management,replenishment planning,1
+inventory management,software agents,1
+inventory management,stockout prevention,1
+inventory management,supply chain,1
+inventory management,supply uncertainty,1
+inventory management,cost accounting,1
+inventory management,defective components,1
+inventory management,dependent demand,1
+inventory management,manufacturing companies,1
+inventory management,material requirements planning,5
+inventory management,random variables,1
+inventory management,supply chain reliability,1
+inventory management,supply risk,1
+inventory management,cost estimation,1
+inventory management,decision support system,1
+inventory management,procurement decisions,1
+inventory management,simulation-based optimization,1
+inventory management,textile industry,1
+inventory management,volatile demand,1
+inventory management,automotive supply chain,1
+inventory management,business simulators,1
+inventory management,digital enterprise,1
+inventory management,industry 5.0,1
+inventory management,interactive dashboard,1
+inventory management,lead time,1
+inventory management,lean manufacturing,1
+inventory management,production planning,5
+inventory management,react applications,1
+inventory management,real-time visualization,1
+inventory management,six sigma,1
+inventory management,supplier evaluation,1
+inventory management,finished goods inventory,1
+inventory management,level of service,1
+inventory management,pump manufacturing,2
+inventory management,raw material inventory,2
+inventory management,hierarchical clustering,1
+inventory management,lidar scanning,1
+inventory management,material waste reduction,1
+inventory management,multimodal ai,1
+inventory management,offsite construction,1
+inventory management,resource efficiency,1
+inventory management,sustainable construction,1
+inventory management,variational autoencoder,1
+inventory management,abc classification,1
+inventory management,best-worst method,1
+inventory management,inventory cost,1
+inventory management,multi-attribute group decision making,1
+inventory management,pythagorean fuzzy sets,1
+inventory management,deteriorating items,1
+inventory management,holding cost,1
+inventory management,inflation,1
+inventory management,optimal cycle time,1
+inventory management,partial backlogging,1
+inventory management,preservation technology investment,1
+inventory management,quadratic demand,1
+inventory management,shortages,1
+inventory management,differential evolution,1
+inventory management,self-adaptive mutation,1
+inventory management,state transition probability matrix,1
+inventory management,steel industry,1
+inventory management,big data analytics,1
+inventory management,computational complexity reduction,1
+inventory management,digital manufacturing,1
+inventory management,energy efficiency,1
+inventory management,environmental monitoring,1
+inventory management,large language models,1
+inventory management,resource allocation,1
+inventory management,supply chain management,3
+inventory management,sustainable supply chain design,1
+inventory management,additive manufacturing,1
+inventory management,circular economy,2
+inventory management,co2 emissions,1
+inventory management,cost model,1
+inventory management,economic-environmental trade-off,1
+inventory management,fuel consumption,1
+inventory management,generative design,1
+inventory management,inventory pooling,1
+inventory management,life cycle cost,1
+inventory management,part durability,1
+inventory management,raw material use,1
+inventory management,spare parts supply chain,1
+inventory management,weight loss,1
+inventory management,decontamination,1
+inventory management,first pass yield,1
+inventory management,hospital process improvement,1
+inventory management,lean six sigma,1
+inventory management,root cause analysis,1
+inventory management,staffing and training,1
+inventory management,sterile processing department,1
+inventory management,sterilization,1
+inventory management,cosine similarity,1
+inventory management,frobenius norm,1
+inventory management,heavy manufacturing,1
+inventory management,matrix factorization,1
+inventory management,product configuration,1
+inventory management,singular value decomposition,1
+inventory management,competitive manufacturing,1
+inventory management,duopoly,1
+inventory management,incomplete information,1
+inventory management,information disclosure,1
+inventory management,leader-follower competition,1
+inventory management,logistics system design,1
+inventory management,manufacturing complexity,1
+inventory management,manufacturing technology,1
+inventory management,monopoly,1
+inventory management,product variety,1
+inventory management,agent-based modeling,2
+inventory management,anylogic,1
+inventory management,causal loop diagrams,1
+inventory management,profitability,1
+inventory management,sensitivity analysis,3
+inventory management,stock and flow diagrams,1
+inventory management,supply chain optimization,1
+inventory management,system dynamics,1
+inventory management,capacity requirements planning,1
+inventory management,industry 4.0,4
+inventory management,production planning and control,1
+inventory management,rough cut capacity planning,2
+inventory management,economic order quantity,2
+inventory management,food industry,1
+inventory management,operational efficiency,1
+inventory management,perishable goods,2
+inventory management,raw material procurement,3
+inventory management,inventory cost minimization,1
+inventory management,order quantity optimization,1
+inventory management,stockouts,1
+inventory management,conveyor belt,1
+inventory management,cyber-physical systems,1
+inventory management,mining industry,1
+inventory management,mixed integer programming,1
+inventory management,smart manufacturing,2
+inventory management,digital twin,1
+inventory management,internet of things,2
+inventory management,kalman filter,1
+inventory management,model predictive control,1
+inventory management,perishable supply chain,1
+inventory management,real-time sensor data,1
+inventory management,rfid sensors,1
+inventory management,state estimation,1
+inventory management,actuation,1
+inventory management,cable-driven parallel robots,1
+inventory management,camera stabilization,1
+inventory management,computer vision,1
+inventory management,reconfigurable robots,1
+inventory management,static analysis,1
+inventory management,warehouse monitoring,1
+inventory management,aggregate planning,1
+inventory management,capacity planning,2
+inventory management,cardboard packaging,1
+inventory management,decomposition method,1
+inventory management,distribution control,1
+inventory management,distribution requirements planning,1
+inventory management,erp simulation,1
+inventory management,master production schedule,1
+inventory management,open source erp,1
+inventory management,period order quantity,1
+inventory management,snack packaging,1
+inventory management,additive decomposition,1
+inventory management,ceiling panels,1
+inventory management,production cost reduction,1
+inventory management,productivity,1
+inventory management,pvc resin,1
+inventory management,system dynamics modeling,1
+inventory management,moving average forecast,1
+inventory management,plywood industry,1
+inventory management,stockout reduction,1
+inventory management,automated quality control,1
+inventory management,convolutional neural networks,2
+inventory management,efficientnet,1
+inventory management,image classification,1
+inventory management,transfer learning,1
+inventory management,explainable optimization,1
+inventory management,fuzzy inference rules,1
+inventory management,membership function optimization,1
+inventory management,multi-objective optimization,1
+inventory management,pareto front analysis,1
+inventory management,supplier disruption,1
+inventory management,aluminum profiles,1
+inventory management,automated visual inspection,1
+inventory management,camera-based inspection,1
+inventory management,image segmentation,1
+inventory management,manufacturing cells,1
+inventory management,part classification,1
+inventory management,yolov8,1
+inventory management,community participation,1
+inventory management,composting,1
+inventory management,food packaging,1
+inventory management,food supply chain,1
+inventory management,food waste reduction,1
+inventory management,life cycle assessment,1
+inventory management,menu optimization,1
+inventory management,nutrient cycling,1
+inventory management,portion control,1
+inventory management,ramadan,1
+inventory management,zero waste,1
+inventory management,edge computing,1
+inventory management,industrial automation,1
+inventory management,jetson nano,1
+inventory management,low energy consumption,1
+inventory management,object detection,1
+inventory management,programmable logic controller,1
+inventory management,real-time detection,1
+inventory management,yolov7,1
+inventory management,yolov7-tiny,1
+inventory management,apparel industry,1
+inventory management,artificial neural networks,2
+inventory management,fabric thickness,1
+inventory management,gradient boosting,1
+inventory management,random forest,1
+inventory management,stitch length,1
+inventory management,streamlit web interface,1
+inventory management,bullwhip effect,1
+inventory management,product recovery,1
+inventory management,remanufacturing,3
+inventory management,batch size,1
+inventory management,closed-loop supply chain,2
+inventory management,cost minimization,1
+inventory management,production cycle time,1
+inventory management,production scheduling,3
+inventory management,shipment frequency,1
+inventory management,consumer electronics manufacturing,1
+inventory management,cost of defects,1
+inventory management,counterfactual analysis,1
+inventory management,efficiency wages,1
+inventory management,employee turnover,1
+inventory management,knowledge sharing,1
+inventory management,manufacturing productivity,1
+inventory management,quality control,1
+inventory management,staffing decisions,1
+inventory management,production time,1
+inventory management,production-inventory model,1
+inventory management,selling price,1
+inventory management,technological progress,1
+inventory management,heuristic optimization,1
+inventory management,inventory replenishment,1
+inventory management,order processing time,1
+inventory management,production disruption,1
+inventory management,rescheduling,1
+inventory management,data visualization,1
+inventory management,lot sizing,1
+inventory management,manufacturing operations,1
+inventory management,multi-period production planning,1
+inventory management,wagner-whitin algorithm,1
+inventory management,automated material handling systems,1
+inventory management,human-machine interaction,1
+inventory management,robot mobility,1
+inventory management,thingspeak,1
+inventory management,warehouse automation,1
+inventory management,contribution margin,2
+inventory management,customer satisfaction,2
+inventory management,delivery time,2
+inventory management,financial cycles,2
+inventory management,furniture industry,2
+inventory management,microenterprises,2
+inventory management,performance measurement,2
+inventory management,small business management,2
+inventory management,small business sustainability,2
+inventory management,strategic performance indicators,2
+inventory management,color density,1
+inventory management,deep learning,1
+inventory management,ensemble regression,1
+inventory management,feature engineering,1
+inventory management,long short-term memory networks,1
+inventory management,printing resolution,1
+software agents,backorders,1
+software agents,demand forecasting,1
+software agents,demand uncertainty,1
+software agents,replenishment planning,1
+software agents,stockout prevention,1
+software agents,supply chain,1
+software agents,supply uncertainty,1
+replenishment planning,backorders,1
+replenishment planning,demand forecasting,1
+replenishment planning,demand uncertainty,1
+replenishment planning,stockout prevention,1
+replenishment planning,supply chain,1
+replenishment planning,supply uncertainty,1
+stockout prevention,backorders,1
+stockout prevention,demand forecasting,1
+stockout prevention,demand uncertainty,1
+stockout prevention,supply chain,1
+stockout prevention,supply uncertainty,1
+demand uncertainty,backorders,1
+demand uncertainty,demand forecasting,1
+demand uncertainty,supply chain,1
+demand uncertainty,supply uncertainty,1
+demand uncertainty,capacity control,1
+demand uncertainty,make-to-stock,1
+demand uncertainty,production planning and control,1
+demand uncertainty,production sequencing,1
+demand uncertainty,safety stock reduction,1
+demand uncertainty,explainable optimization,1
+demand uncertainty,fuzzy inference rules,1
+demand uncertainty,membership function optimization,1
+demand uncertainty,multi-objective optimization,1
+demand uncertainty,pareto front analysis,1
+demand uncertainty,sensitivity analysis,1
+demand uncertainty,smart manufacturing,1
+demand uncertainty,supplier disruption,1
+demand uncertainty,supply chain management,2
+demand uncertainty,lead time estimation,1
+demand uncertainty,production planning,1
+demand uncertainty,purchase decision,1
+demand uncertainty,raw material availability,1
+demand uncertainty,subcontractors,1
+supply uncertainty,backorders,1
+supply uncertainty,demand forecasting,1
+supply uncertainty,supply chain,1
+demand forecasting,backorders,1
+demand forecasting,supply chain,1
+demand forecasting,cost estimation,1
+demand forecasting,decision support system,1
+demand forecasting,procurement decisions,1
+demand forecasting,simulation-based optimization,1
+demand forecasting,textile industry,1
+demand forecasting,volatile demand,1
+demand forecasting,big data analytics,1
+demand forecasting,computational complexity reduction,1
+demand forecasting,digital manufacturing,1
+demand forecasting,energy efficiency,1
+demand forecasting,environmental monitoring,1
+demand forecasting,large language models,1
+demand forecasting,resource allocation,1
+demand forecasting,supply chain management,2
+demand forecasting,sustainable supply chain design,1
+demand forecasting,agent-based modeling,1
+demand forecasting,anylogic,1
+demand forecasting,causal loop diagrams,1
+demand forecasting,production planning,2
+demand forecasting,profitability,1
+demand forecasting,sensitivity analysis,2
+demand forecasting,stock and flow diagrams,1
+demand forecasting,supply chain optimization,1
+demand forecasting,system dynamics,1
+demand forecasting,inventory cost minimization,1
+demand forecasting,order quantity optimization,1
+demand forecasting,raw material inventory,1
+demand forecasting,stockouts,1
+demand forecasting,aggregate planning,1
+demand forecasting,capacity planning,1
+demand forecasting,cardboard packaging,1
+demand forecasting,decomposition method,1
+demand forecasting,distribution control,1
+demand forecasting,distribution requirements planning,1
+demand forecasting,economic order quantity,1
+demand forecasting,erp simulation,1
+demand forecasting,master production schedule,1
+demand forecasting,material requirements planning,2
+demand forecasting,open source erp,1
+demand forecasting,period order quantity,1
+demand forecasting,rough cut capacity planning,1
+demand forecasting,snack packaging,1
+demand forecasting,additive decomposition,1
+demand forecasting,ceiling panels,1
+demand forecasting,production cost reduction,1
+demand forecasting,productivity,1
+demand forecasting,pvc resin,1
+demand forecasting,raw material procurement,2
+demand forecasting,system dynamics modeling,1
+demand forecasting,moving average forecast,1
+demand forecasting,plywood industry,1
+demand forecasting,stockout reduction,1
+demand forecasting,buffer inventory,1
+demand forecasting,cement production,1
+demand forecasting,forecast error,1
+demand forecasting,inventory risk,1
+demand forecasting,level of service,1
+demand forecasting,lstm,1
+demand forecasting,make-to-stock,1
+demand forecasting,reorder point,1
+demand forecasting,seasonal exponential smoothing,1
+demand forecasting,supply chain decision-making,1
+demand forecasting,discrete event simulation,1
+demand forecasting,drug inventory management,1
+demand forecasting,inventory turnover,1
+demand forecasting,overproduction,1
+demand forecasting,pharmaceutical manufacturing,1
+demand forecasting,product expiration,1
+demand forecasting,safety stock optimization,1
+demand forecasting,supply chain uncertainty,1
+demand forecasting,two-stage stochastic programming,1
+demand forecasting,xgboost,1
+demand forecasting,data visualization,1
+demand forecasting,lot sizing,1
+demand forecasting,manufacturing operations,1
+demand forecasting,multi-period production planning,1
+demand forecasting,wagner-whitin algorithm,1
+backorders,supply chain,1
+backorders,algorithm ranking,1
+backorders,cycle length optimization,1
+backorders,defective products,1
+backorders,failure severity,1
+backorders,genetic algorithm,1
+backorders,grey wolf optimizer,1
+backorders,harris hawks optimization,1
+backorders,inspection policy,1
+backorders,invasive weed optimization,1
+backorders,level of service,1
+backorders,metaheuristic algorithms,1
+backorders,quality control,1
+backorders,response surface methodology,1
+backorders,rework,1
+backorders,topsis,1
+backorders,total cost minimization,1
+backorders,chance-constrained programming,1
+backorders,delivery time,1
+backorders,fuzzy numbers,1
+backorders,maxwell-boltzmann distribution,1
+backorders,multi-item inventory,1
+backorders,multi-objective optimization,1
+backorders,transshipment costs,1
+backorders,component availability,1
+backorders,fill rate,1
+backorders,inventory shortage,1
+backorders,kitting,1
+backorders,two-echelon supply chain,1
+dependent demand,cost accounting,1
+dependent demand,defective components,1
+dependent demand,manufacturing companies,1
+dependent demand,material requirements planning,1
+dependent demand,random variables,1
+dependent demand,supply chain reliability,1
+dependent demand,supply risk,1
+material requirements planning,cost accounting,1
+material requirements planning,defective components,1
+material requirements planning,manufacturing companies,1
+material requirements planning,random variables,1
+material requirements planning,supply chain reliability,1
+material requirements planning,supply risk,1
+material requirements planning,defective products,1
+material requirements planning,holding cost,1
+material requirements planning,multi-criteria decision making,1
+material requirements planning,ordering cost,1
+material requirements planning,random yield,1
+material requirements planning,reserve stock,1
+material requirements planning,supply chain uncertainty,1
+material requirements planning,capacity requirements planning,1
+material requirements planning,industry 4.0,1
+material requirements planning,production planning and control,1
+material requirements planning,rough cut capacity planning,2
+material requirements planning,economic order quantity,2
+material requirements planning,food industry,1
+material requirements planning,operational efficiency,1
+material requirements planning,perishable goods,1
+material requirements planning,production planning,2
+material requirements planning,raw material procurement,2
+material requirements planning,aggregate planning,1
+material requirements planning,capacity planning,1
+material requirements planning,cardboard packaging,1
+material requirements planning,decomposition method,1
+material requirements planning,distribution control,1
+material requirements planning,distribution requirements planning,1
+material requirements planning,erp simulation,1
+material requirements planning,master production schedule,1
+material requirements planning,open source erp,1
+material requirements planning,period order quantity,1
+material requirements planning,snack packaging,1
+material requirements planning,additive decomposition,1
+material requirements planning,ceiling panels,1
+material requirements planning,production cost reduction,1
+material requirements planning,productivity,1
+material requirements planning,pvc resin,1
+material requirements planning,system dynamics modeling,1
+defective components,cost accounting,1
+defective components,manufacturing companies,1
+defective components,random variables,1
+defective components,supply chain reliability,1
+defective components,supply risk,1
+random variables,cost accounting,1
+random variables,manufacturing companies,1
+random variables,supply chain reliability,1
+random variables,supply risk,1
+supply chain reliability,cost accounting,1
+supply chain reliability,manufacturing companies,1
+supply chain reliability,supply risk,1
+supply risk,cost accounting,1
+supply risk,manufacturing companies,1
+manufacturing companies,cost accounting,1
+decision support system,cost estimation,1
+decision support system,procurement decisions,1
+decision support system,simulation-based optimization,1
+decision support system,textile industry,1
+decision support system,volatile demand,1
+decision support system,additive manufacturing,1
+decision support system,backorder costs,1
+decision support system,maintenance strategy,1
+decision support system,mean time to failure,1
+decision support system,spare parts inventory management,1
+procurement decisions,cost estimation,1
+procurement decisions,simulation-based optimization,1
+procurement decisions,textile industry,1
+procurement decisions,volatile demand,1
+simulation-based optimization,cost estimation,1
+simulation-based optimization,textile industry,1
+simulation-based optimization,volatile demand,1
+simulation-based optimization,product recovery,1
+simulation-based optimization,setup costs,1
+cost estimation,textile industry,1
+cost estimation,volatile demand,1
+textile industry,volatile demand,1
+n-policy,cost function,1
+n-policy,matrix-geometric method,1
+n-policy,performance indicators,1
+n-policy,system stability,1
+matrix-geometric method,cost function,1
+matrix-geometric method,performance indicators,1
+matrix-geometric method,system stability,1
+system stability,cost function,1
+system stability,performance indicators,1
+performance indicators,cost function,1
+economic order quantity,carbon emission cap,1
+economic order quantity,green purchasing,1
+economic order quantity,greenhouse gas emissions,1
+economic order quantity,inventory cost minimization,1
+economic order quantity,backlogging,1
+economic order quantity,cycle length,1
+economic order quantity,deteriorating items,1
+economic order quantity,interval numbers,1
+economic order quantity,optimal ordering policy,1
+economic order quantity,preservation technology investment,1
+economic order quantity,time-varying demand,1
+economic order quantity,two-warehouse inventory model,1
+economic order quantity,cigarette manufacturing,1
+economic order quantity,holding cost,1
+economic order quantity,inventory optimization,1
+economic order quantity,ordering cost,1
+economic order quantity,food industry,1
+economic order quantity,operational efficiency,1
+economic order quantity,perishable goods,1
+economic order quantity,production planning,2
+economic order quantity,raw material procurement,1
+economic order quantity,fill rate,1
+economic order quantity,raw material shortages,1
+economic order quantity,reorder point,1
+economic order quantity,aggregate planning,1
+economic order quantity,capacity planning,1
+economic order quantity,cardboard packaging,1
+economic order quantity,decomposition method,1
+economic order quantity,distribution control,1
+economic order quantity,distribution requirements planning,1
+economic order quantity,erp simulation,1
+economic order quantity,master production schedule,1
+economic order quantity,open source erp,1
+economic order quantity,period order quantity,1
+economic order quantity,rough cut capacity planning,1
+economic order quantity,snack packaging,1
+carbon emission cap,green purchasing,1
+carbon emission cap,greenhouse gas emissions,1
+carbon emission cap,inventory cost minimization,1
+greenhouse gas emissions,green purchasing,1
+greenhouse gas emissions,inventory cost minimization,1
+green purchasing,inventory cost minimization,1
+inventory cost minimization,order quantity optimization,1
+inventory cost minimization,raw material inventory,1
+inventory cost minimization,stockouts,1
+inventory cost minimization,facility location,1
+inventory cost minimization,goodness of fit,1
+inventory cost minimization,logistics optimization,1
+inventory cost minimization,maximum likelihood estimation,1
+inventory cost minimization,multi-objective optimization,1
+inventory cost minimization,order allocation,1
+inventory cost minimization,stochastic programming,1
+inventory cost minimization,supply chain network design,1
+inventory cost minimization,transportation cost minimization,1
+inventory cost minimization,electronic device manufacturing,1
+inventory cost minimization,joint economic lot sizing,1
+inventory cost minimization,joint replenishment,1
+inventory cost minimization,loss sharing,1
+inventory cost minimization,multi-echelon supply chain,1
+inventory cost minimization,multi-item inventory,1
+inventory cost minimization,supply chain coordination,1
+inventory cost minimization,three-echelon supply chain,1
+business simulators,automotive supply chain,1
+business simulators,digital enterprise,1
+business simulators,industry 5.0,1
+business simulators,interactive dashboard,1
+business simulators,lead time,1
+business simulators,lean manufacturing,1
+business simulators,production planning,1
+business simulators,react applications,1
+business simulators,real-time visualization,1
+business simulators,six sigma,1
+business simulators,supplier evaluation,1
+automotive supply chain,digital enterprise,1
+automotive supply chain,industry 5.0,1
+automotive supply chain,interactive dashboard,1
+automotive supply chain,lead time,1
+automotive supply chain,lean manufacturing,1
+automotive supply chain,production planning,1
+automotive supply chain,react applications,1
+automotive supply chain,real-time visualization,1
+automotive supply chain,six sigma,1
+automotive supply chain,supplier evaluation,1
+production planning,digital enterprise,1
+production planning,industry 5.0,1
+production planning,interactive dashboard,1
+production planning,lead time,1
+production planning,lean manufacturing,1
+production planning,react applications,1
+production planning,real-time visualization,1
+production planning,six sigma,1
+production planning,supplier evaluation,1
+production planning,differential evolution,1
+production planning,self-adaptive mutation,1
+production planning,state transition probability matrix,1
+production planning,steel industry,1
+production planning,agent-based modeling,1
+production planning,anylogic,1
+production planning,causal loop diagrams,1
+production planning,profitability,1
+production planning,sensitivity analysis,1
+production planning,stock and flow diagrams,1
+production planning,supply chain management,2
+production planning,supply chain optimization,1
+production planning,system dynamics,1
+production planning,food industry,1
+production planning,operational efficiency,1
+production planning,perishable goods,1
+production planning,raw material procurement,1
+production planning,aggregate planning,1
+production planning,capacity planning,1
+production planning,cardboard packaging,1
+production planning,decomposition method,1
+production planning,distribution control,1
+production planning,distribution requirements planning,1
+production planning,erp simulation,1
+production planning,master production schedule,1
+production planning,open source erp,1
+production planning,period order quantity,1
+production planning,rough cut capacity planning,1
+production planning,snack packaging,1
+production planning,big data analytics,1
+production planning,electronic manufacturing,1
+production planning,high-mix low-volume production,1
+production planning,key performance indicators,1
+production planning,root cause analysis,1
+production planning,lead time estimation,1
+production planning,purchase decision,1
+production planning,raw material availability,1
+production planning,subcontractors,1
+supplier evaluation,digital enterprise,1
+supplier evaluation,industry 5.0,1
+supplier evaluation,interactive dashboard,1
+supplier evaluation,lead time,1
+supplier evaluation,lean manufacturing,1
+supplier evaluation,react applications,1
+supplier evaluation,real-time visualization,1
+supplier evaluation,six sigma,1
+lead time,digital enterprise,1
+lead time,industry 5.0,1
+lead time,interactive dashboard,1
+lead time,lean manufacturing,1
+lead time,react applications,1
+lead time,real-time visualization,1
+lead time,six sigma,1
+lead time,additive manufacturing,1
+lead time,design for additive manufacturing,1
+lead time,dimensional accuracy,1
+lead time,generative design,1
+lead time,material availability,1
+lead time,part quality,1
+lead time,safety stock reduction,1
+lead time,spare parts manufacturing,1
+lead time,spare parts supply chain,1
+lead time,supplier reliability,1
+lead time,topology optimization,1
+real-time visualization,digital enterprise,1
+real-time visualization,industry 5.0,1
+real-time visualization,interactive dashboard,1
+real-time visualization,lean manufacturing,1
+real-time visualization,react applications,1
+real-time visualization,six sigma,1
+lean manufacturing,digital enterprise,1
+lean manufacturing,industry 5.0,1
+lean manufacturing,interactive dashboard,1
+lean manufacturing,react applications,1
+lean manufacturing,six sigma,1
+lean manufacturing,digital transformation,1
+lean manufacturing,inventory tracking,1
+lean manufacturing,machine selection,1
+lean manufacturing,multi-criteria decision making,1
+lean manufacturing,robot manipulators,1
+lean manufacturing,sensitivity analysis,1
+six sigma,digital enterprise,1
+six sigma,industry 5.0,1
+six sigma,interactive dashboard,1
+six sigma,react applications,1
+industry 5.0,digital enterprise,1
+industry 5.0,interactive dashboard,1
+industry 5.0,react applications,1
+digital enterprise,interactive dashboard,1
+digital enterprise,react applications,1
+react applications,interactive dashboard,1
+order picking efficiency,apparel industry,1
+order picking efficiency,bottleneck analysis,1
+order picking efficiency,fabric cutting,1
+order picking efficiency,spaghetti diagram,1
+order picking efficiency,value stream mapping,1
+order picking efficiency,visual management,1
+order picking efficiency,waste elimination,1
+order picking efficiency,work study,1
+apparel industry,bottleneck analysis,1
+apparel industry,fabric cutting,1
+apparel industry,spaghetti diagram,1
+apparel industry,value stream mapping,1
+apparel industry,visual management,1
+apparel industry,waste elimination,1
+apparel industry,work study,1
+apparel industry,artificial neural networks,1
+apparel industry,fabric thickness,1
+apparel industry,gradient boosting,1
+apparel industry,random forest,1
+apparel industry,stitch length,1
+apparel industry,streamlit web interface,1
+fabric cutting,bottleneck analysis,1
+fabric cutting,spaghetti diagram,1
+fabric cutting,value stream mapping,1
+fabric cutting,visual management,1
+fabric cutting,waste elimination,1
+fabric cutting,work study,1
+value stream mapping,bottleneck analysis,1
+value stream mapping,spaghetti diagram,1
+value stream mapping,visual management,1
+value stream mapping,waste elimination,1
+value stream mapping,work study,1
+spaghetti diagram,bottleneck analysis,1
+spaghetti diagram,visual management,1
+spaghetti diagram,waste elimination,1
+spaghetti diagram,work study,1
+work study,bottleneck analysis,1
+work study,visual management,1
+work study,waste elimination,1
+visual management,bottleneck analysis,1
+visual management,waste elimination,1
+waste elimination,bottleneck analysis,1
+pump manufacturing,finished goods inventory,1
+pump manufacturing,level of service,1
+pump manufacturing,raw material inventory,1
+pump manufacturing,abc classification,1
+pump manufacturing,best-worst method,1
+pump manufacturing,inventory cost,1
+pump manufacturing,multi-attribute group decision making,1
+pump manufacturing,pythagorean fuzzy sets,1
+level of service,finished goods inventory,1
+level of service,raw material inventory,1
+level of service,algorithm ranking,1
+level of service,cycle length optimization,1
+level of service,defective products,1
+level of service,failure severity,1
+level of service,genetic algorithm,1
+level of service,grey wolf optimizer,1
+level of service,harris hawks optimization,1
+level of service,inspection policy,1
+level of service,invasive weed optimization,1
+level of service,metaheuristic algorithms,1
+level of service,quality control,1
+level of service,response surface methodology,1
+level of service,rework,1
+level of service,topsis,1
+level of service,total cost minimization,1
+level of service,buffer inventory,1
+level of service,cement production,1
+level of service,forecast error,1
+level of service,inventory risk,1
+level of service,lstm,1
+level of service,make-to-stock,1
+level of service,reorder point,1
+level of service,seasonal exponential smoothing,1
+level of service,supply chain decision-making,1
+raw material inventory,finished goods inventory,2
+raw material inventory,holding cost,1
+raw material inventory,inventory management system,1
+raw material inventory,mining companies,1
+raw material inventory,organizational performance,1
+raw material inventory,spare parts,1
+raw material inventory,stockouts,2
+raw material inventory,order quantity optimization,1
+raw material inventory,backward integration,1
+raw material inventory,chinese manufacturing firms,1
+raw material inventory,coordination costs,1
+raw material inventory,forward integration,1
+raw material inventory,inventory performance,1
+raw material inventory,resource-based view,1
+raw material inventory,supply chain management,1
+raw material inventory,supply chain position,1
+raw material inventory,transaction cost economics,1
+raw material inventory,vertical integration,1
+finished goods inventory,backward integration,1
+finished goods inventory,chinese manufacturing firms,1
+finished goods inventory,coordination costs,1
+finished goods inventory,forward integration,1
+finished goods inventory,inventory performance,1
+finished goods inventory,resource-based view,1
+finished goods inventory,supply chain management,1
+finished goods inventory,supply chain position,1
+finished goods inventory,transaction cost economics,1
+finished goods inventory,vertical integration,1
+material waste reduction,hierarchical clustering,1
+material waste reduction,lidar scanning,1
+material waste reduction,multimodal ai,1
+material waste reduction,offsite construction,1
+material waste reduction,resource efficiency,1
+material waste reduction,sustainable construction,1
+material waste reduction,variational autoencoder,1
+offsite construction,hierarchical clustering,1
+offsite construction,lidar scanning,1
+offsite construction,multimodal ai,1
+offsite construction,resource efficiency,1
+offsite construction,sustainable construction,1
+offsite construction,variational autoencoder,1
+multimodal ai,hierarchical clustering,1
+multimodal ai,lidar scanning,1
+multimodal ai,resource efficiency,1
+multimodal ai,sustainable construction,1
+multimodal ai,variational autoencoder,1
+variational autoencoder,hierarchical clustering,1
+variational autoencoder,lidar scanning,1
+variational autoencoder,resource efficiency,1
+variational autoencoder,sustainable construction,1
+lidar scanning,hierarchical clustering,1
+lidar scanning,resource efficiency,1
+lidar scanning,sustainable construction,1
+hierarchical clustering,resource efficiency,1
+hierarchical clustering,sustainable construction,1
+resource efficiency,sustainable construction,1
+abc classification,best-worst method,1
+abc classification,inventory cost,1
+abc classification,multi-attribute group decision making,1
+abc classification,pythagorean fuzzy sets,1
+multi-attribute group decision making,best-worst method,1
+multi-attribute group decision making,inventory cost,1
+multi-attribute group decision making,pythagorean fuzzy sets,1
+pythagorean fuzzy sets,best-worst method,1
+pythagorean fuzzy sets,inventory cost,1
+best-worst method,inventory cost,1
+rework,algorithm ranking,1
+rework,cycle length optimization,1
+rework,defective products,1
+rework,failure severity,1
+rework,genetic algorithm,1
+rework,grey wolf optimizer,1
+rework,harris hawks optimization,1
+rework,inspection policy,1
+rework,invasive weed optimization,1
+rework,metaheuristic algorithms,1
+rework,quality control,1
+rework,response surface methodology,1
+rework,topsis,1
+rework,total cost minimization,1
+failure severity,algorithm ranking,1
+failure severity,cycle length optimization,1
+failure severity,defective products,1
+failure severity,genetic algorithm,1
+failure severity,grey wolf optimizer,1
+failure severity,harris hawks optimization,1
+failure severity,inspection policy,1
+failure severity,invasive weed optimization,1
+failure severity,metaheuristic algorithms,1
+failure severity,quality control,1
+failure severity,response surface methodology,1
+failure severity,topsis,1
+failure severity,total cost minimization,1
+defective products,algorithm ranking,1
+defective products,cycle length optimization,1
+defective products,genetic algorithm,1
+defective products,grey wolf optimizer,1
+defective products,harris hawks optimization,1
+defective products,inspection policy,1
+defective products,invasive weed optimization,1
+defective products,metaheuristic algorithms,1
+defective products,quality control,1
+defective products,response surface methodology,1
+defective products,topsis,1
+defective products,total cost minimization,1
+defective products,holding cost,1
+defective products,multi-criteria decision making,1
+defective products,ordering cost,1
+defective products,random yield,1
+defective products,reserve stock,1
+defective products,supply chain uncertainty,1
+defective products,carbon tax,1
+defective products,co2 emissions,1
+defective products,cycle length,1
+defective products,imperfect production,1
+defective products,integrated inventory model,1
+defective products,secondary market,1
+defective products,supply chain sustainability,1
+defective products,transport emissions,1
+defective products,vendor-buyer coordination,1
+defective products,waste reduction,1
+inspection policy,algorithm ranking,1
+inspection policy,cycle length optimization,1
+inspection policy,genetic algorithm,1
+inspection policy,grey wolf optimizer,1
+inspection policy,harris hawks optimization,1
+inspection policy,invasive weed optimization,1
+inspection policy,metaheuristic algorithms,1
+inspection policy,quality control,1
+inspection policy,response surface methodology,1
+inspection policy,topsis,1
+inspection policy,total cost minimization,1
+quality control,algorithm ranking,1
+quality control,cycle length optimization,1
+quality control,genetic algorithm,1
+quality control,grey wolf optimizer,1
+quality control,harris hawks optimization,1
+quality control,invasive weed optimization,1
+quality control,metaheuristic algorithms,1
+quality control,response surface methodology,1
+quality control,topsis,1
+quality control,total cost minimization,1
+quality control,complex production systems,1
+quality control,condition-based maintenance,1
+quality control,imperfect maintenance,1
+quality control,manufacturing defects,1
+quality control,production cycle time,1
+quality control,consumer electronics manufacturing,1
+quality control,cost of defects,1
+quality control,counterfactual analysis,1
+quality control,efficiency wages,1
+quality control,employee turnover,1
+quality control,knowledge sharing,1
+quality control,manufacturing productivity,1
+quality control,production scheduling,1
+quality control,staffing decisions,1
+cycle length optimization,algorithm ranking,1
+cycle length optimization,genetic algorithm,1
+cycle length optimization,grey wolf optimizer,1
+cycle length optimization,harris hawks optimization,1
+cycle length optimization,invasive weed optimization,1
+cycle length optimization,metaheuristic algorithms,1
+cycle length optimization,response surface methodology,1
+cycle length optimization,topsis,1
+cycle length optimization,total cost minimization,1
+total cost minimization,algorithm ranking,1
+total cost minimization,genetic algorithm,1
+total cost minimization,grey wolf optimizer,1
+total cost minimization,harris hawks optimization,1
+total cost minimization,invasive weed optimization,1
+total cost minimization,metaheuristic algorithms,1
+total cost minimization,response surface methodology,1
+total cost minimization,topsis,1
+total cost minimization,dynamic particle swarm optimization,1
+total cost minimization,manufacturing supply chains,1
+total cost minimization,nonlinear programming model,1
+total cost minimization,spare parts management,1
+total cost minimization,supply chain network optimization,1
+metaheuristic algorithms,algorithm ranking,1
+metaheuristic algorithms,genetic algorithm,1
+metaheuristic algorithms,grey wolf optimizer,1
+metaheuristic algorithms,harris hawks optimization,1
+metaheuristic algorithms,invasive weed optimization,1
+metaheuristic algorithms,response surface methodology,1
+metaheuristic algorithms,topsis,1
+genetic algorithm,algorithm ranking,1
+genetic algorithm,grey wolf optimizer,1
+genetic algorithm,harris hawks optimization,1
+genetic algorithm,invasive weed optimization,1
+genetic algorithm,response surface methodology,1
+genetic algorithm,topsis,1
+genetic algorithm,dispatching center,1
+genetic algorithm,fog computing,1
+genetic algorithm,image processing system,1
+genetic algorithm,mixed-integer linear programming,1
+genetic algorithm,mixed-integer nonlinear programming,1
+genetic algorithm,no-wait scheduling,1
+genetic algorithm,outsourcing,1
+genetic algorithm,production cost reduction,1
+genetic algorithm,production scheduling,1
+genetic algorithm,teaching-learning-based optimization,1
+genetic algorithm,unrelated parallel machines,1
+invasive weed optimization,algorithm ranking,1
+invasive weed optimization,grey wolf optimizer,1
+invasive weed optimization,harris hawks optimization,1
+invasive weed optimization,response surface methodology,1
+invasive weed optimization,topsis,1
+grey wolf optimizer,algorithm ranking,1
+grey wolf optimizer,harris hawks optimization,1
+grey wolf optimizer,response surface methodology,1
+grey wolf optimizer,topsis,1
+harris hawks optimization,algorithm ranking,1
+harris hawks optimization,response surface methodology,1
+harris hawks optimization,topsis,1
+response surface methodology,algorithm ranking,1
+response surface methodology,topsis,1
+topsis,algorithm ranking,1
+multi-objective optimization,chance-constrained programming,1
+multi-objective optimization,delivery time,1
+multi-objective optimization,fuzzy numbers,1
+multi-objective optimization,maxwell-boltzmann distribution,1
+multi-objective optimization,multi-item inventory,1
+multi-objective optimization,transshipment costs,1
+multi-objective optimization,facility location,1
+multi-objective optimization,goodness of fit,1
+multi-objective optimization,logistics optimization,1
+multi-objective optimization,maximum likelihood estimation,1
+multi-objective optimization,order allocation,1
+multi-objective optimization,stochastic programming,1
+multi-objective optimization,supply chain network design,1
+multi-objective optimization,transportation cost minimization,1
+multi-objective optimization,explainable optimization,1
+multi-objective optimization,fuzzy inference rules,1
+multi-objective optimization,membership function optimization,1
+multi-objective optimization,pareto front analysis,1
+multi-objective optimization,sensitivity analysis,1
+multi-objective optimization,smart manufacturing,1
+multi-objective optimization,supplier disruption,1
+multi-objective optimization,supply chain management,1
+multi-item inventory,chance-constrained programming,1
+multi-item inventory,delivery time,1
+multi-item inventory,fuzzy numbers,1
+multi-item inventory,maxwell-boltzmann distribution,1
+multi-item inventory,transshipment costs,1
+multi-item inventory,coefficient of variation,1
+multi-item inventory,deteriorating inventory,1
+multi-item inventory,discounted cost minimization,1
+multi-item inventory,hamilton-jacobi-bellman equation,1
+multi-item inventory,itô stochastic differential equations,1
+multi-item inventory,non-exponential distributions,1
+multi-item inventory,optimal control policy,1
+multi-item inventory,production control,1
+multi-item inventory,semi-markov processes,1
+multi-item inventory,sensitivity analysis,1
+multi-item inventory,stochastic demand,1
+multi-item inventory,electronic device manufacturing,1
+multi-item inventory,joint economic lot sizing,1
+multi-item inventory,joint replenishment,1
+multi-item inventory,loss sharing,1
+multi-item inventory,multi-echelon supply chain,1
+multi-item inventory,supply chain coordination,1
+multi-item inventory,three-echelon supply chain,1
+fuzzy numbers,chance-constrained programming,1
+fuzzy numbers,delivery time,1
+fuzzy numbers,maxwell-boltzmann distribution,1
+fuzzy numbers,transshipment costs,1
+chance-constrained programming,delivery time,1
+chance-constrained programming,maxwell-boltzmann distribution,1
+chance-constrained programming,transshipment costs,1
+maxwell-boltzmann distribution,delivery time,1
+maxwell-boltzmann distribution,transshipment costs,1
+delivery time,transshipment costs,1
+delivery time,contribution margin,2
+delivery time,customer satisfaction,2
+delivery time,financial cycles,2
+delivery time,furniture industry,2
+delivery time,microenterprises,2
+delivery time,performance measurement,2
+delivery time,small business management,2
+delivery time,small business sustainability,2
+delivery time,strategic performance indicators,2
+production-inventory systems,base-stock policy,1
+production-inventory systems,convex cost functions,1
+production-inventory systems,lost sales,1
+production-inventory systems,norton's theorem,1
+production-inventory systems,poisson demand,1
+production-inventory systems,state-dependent service rates,1
+production-inventory systems,work-in-process inventory,1
+lost sales,base-stock policy,1
+lost sales,convex cost functions,1
+lost sales,norton's theorem,1
+lost sales,poisson demand,1
+lost sales,state-dependent service rates,1
+lost sales,work-in-process inventory,1
+base-stock policy,convex cost functions,1
+base-stock policy,norton's theorem,1
+base-stock policy,poisson demand,1
+base-stock policy,state-dependent service rates,1
+base-stock policy,work-in-process inventory,1
+convex cost functions,norton's theorem,1
+convex cost functions,poisson demand,1
+convex cost functions,state-dependent service rates,1
+convex cost functions,work-in-process inventory,1
+state-dependent service rates,norton's theorem,1
+state-dependent service rates,poisson demand,1
+state-dependent service rates,work-in-process inventory,1
+norton's theorem,poisson demand,1
+norton's theorem,work-in-process inventory,1
+poisson demand,work-in-process inventory,1
+work-in-process inventory,closed-loop supply chain,1
+work-in-process inventory,inventory control strategies,1
+work-in-process inventory,on-hand inventory,1
+work-in-process inventory,operating costs,1
+work-in-process inventory,return rate,1
+work-in-process inventory,sustainable operations,1
+work-in-process inventory,variance amplification,1
+two-warehouse inventory model,backlogging,1
+two-warehouse inventory model,cycle length,1
+two-warehouse inventory model,deteriorating items,1
+two-warehouse inventory model,interval numbers,1
+two-warehouse inventory model,optimal ordering policy,1
+two-warehouse inventory model,preservation technology investment,1
+two-warehouse inventory model,time-varying demand,1
+deteriorating items,backlogging,1
+deteriorating items,cycle length,1
+deteriorating items,interval numbers,1
+deteriorating items,optimal ordering policy,1
+deteriorating items,preservation technology investment,2
+deteriorating items,time-varying demand,1
+deteriorating items,holding cost,1
+deteriorating items,inflation,1
+deteriorating items,optimal cycle time,1
+deteriorating items,partial backlogging,1
+deteriorating items,quadratic demand,1
+deteriorating items,shortages,1
+deteriorating items,blockchain traceability,1
+deteriorating items,carbon accounting,1
+deteriorating items,carbon cap-and-trade,1
+deteriorating items,carbon emission reduction,1
+deteriorating items,digital twin,1
+deteriorating items,industry 4.0,1
+deteriorating items,iot monitoring,1
+deteriorating items,production cycle time,1
+deteriorating items,sustainable manufacturing,1
+preservation technology investment,backlogging,1
+preservation technology investment,cycle length,1
+preservation technology investment,interval numbers,1
+preservation technology investment,optimal ordering policy,1
+preservation technology investment,time-varying demand,1
+preservation technology investment,holding cost,1
+preservation technology investment,inflation,1
+preservation technology investment,optimal cycle time,2
+preservation technology investment,partial backlogging,1
+preservation technology investment,quadratic demand,1
+preservation technology investment,shortages,1
+preservation technology investment,environmental emissions,1
+preservation technology investment,inventory model,1
+preservation technology investment,profit sharing,1
+preservation technology investment,promotional effort,1
+preservation technology investment,stock-dependent demand,1
+interval numbers,backlogging,1
+interval numbers,cycle length,1
+interval numbers,optimal ordering policy,1
+interval numbers,time-varying demand,1
+time-varying demand,backlogging,1
+time-varying demand,cycle length,1
+time-varying demand,optimal ordering policy,1
+time-varying demand,assembly line,1
+time-varying demand,automotive components,1
+time-varying demand,branch-and-price,1
+time-varying demand,inbound logistics,1
+time-varying demand,inventory routing problem,1
+time-varying demand,mass customization,1
+time-varying demand,transportation cost minimization,1
+backlogging,cycle length,1
+backlogging,optimal ordering policy,1
+optimal ordering policy,cycle length,1
+cycle length,carbon tax,1
+cycle length,co2 emissions,1
+cycle length,imperfect production,1
+cycle length,integrated inventory model,1
+cycle length,secondary market,1
+cycle length,supply chain sustainability,1
+cycle length,transport emissions,1
+cycle length,vendor-buyer coordination,1
+cycle length,waste reduction,1
+inflation,holding cost,1
+inflation,optimal cycle time,1
+inflation,partial backlogging,1
+inflation,quadratic demand,1
+inflation,shortages,1
+shortages,holding cost,1
+shortages,optimal cycle time,1
+shortages,partial backlogging,1
+shortages,quadratic demand,1
+partial backlogging,holding cost,1
+partial backlogging,optimal cycle time,1
+partial backlogging,quadratic demand,1
+quadratic demand,holding cost,1
+quadratic demand,optimal cycle time,1
+optimal cycle time,holding cost,1
+optimal cycle time,environmental emissions,1
+optimal cycle time,inventory model,1
+optimal cycle time,profit sharing,1
+optimal cycle time,promotional effort,1
+optimal cycle time,stock-dependent demand,1
+optimal cycle time,cold chain,1
+optimal cycle time,decomposition method,1
+optimal cycle time,inspection timing,1
+optimal cycle time,mixed-integer nonlinear programming,1
+optimal cycle time,perishable inventory,1
+optimal cycle time,quality defects,1
+optimal cycle time,replenishment policy,1
+holding cost,multi-criteria decision making,1
+holding cost,ordering cost,2
+holding cost,random yield,1
+holding cost,reserve stock,1
+holding cost,supply chain uncertainty,1
+holding cost,cigarette manufacturing,1
+holding cost,inventory optimization,1
+holding cost,inventory management system,1
+holding cost,mining companies,1
+holding cost,organizational performance,1
+holding cost,spare parts,1
+holding cost,stockouts,1
+inventory model,environmental emissions,1
+inventory model,profit sharing,1
+inventory model,promotional effort,1
+inventory model,stock-dependent demand,1
+stock-dependent demand,environmental emissions,1
+stock-dependent demand,profit sharing,1
+stock-dependent demand,promotional effort,1
+promotional effort,environmental emissions,1
+promotional effort,profit sharing,1
+environmental emissions,profit sharing,1
+artificial intelligence integration,ai adoption drivers,1
+artificial intelligence integration,fuzzy analytic hierarchy process,1
+artificial intelligence integration,industrial process optimization,1
+artificial intelligence integration,multi-criteria decision making,1
+artificial intelligence integration,sensitivity analysis,1
+artificial intelligence integration,technology adoption,1
+ai adoption drivers,fuzzy analytic hierarchy process,1
+ai adoption drivers,industrial process optimization,1
+ai adoption drivers,multi-criteria decision making,1
+ai adoption drivers,sensitivity analysis,1
+ai adoption drivers,technology adoption,1
+multi-criteria decision making,fuzzy analytic hierarchy process,1
+multi-criteria decision making,industrial process optimization,1
+multi-criteria decision making,sensitivity analysis,2
+multi-criteria decision making,technology adoption,1
+multi-criteria decision making,ordering cost,1
+multi-criteria decision making,random yield,1
+multi-criteria decision making,reserve stock,1
+multi-criteria decision making,supply chain uncertainty,1
+multi-criteria decision making,digital transformation,1
+multi-criteria decision making,inventory tracking,1
+multi-criteria decision making,machine selection,1
+multi-criteria decision making,robot manipulators,1
+fuzzy analytic hierarchy process,industrial process optimization,1
+fuzzy analytic hierarchy process,sensitivity analysis,1
+fuzzy analytic hierarchy process,technology adoption,1
+sensitivity analysis,industrial process optimization,1
+sensitivity analysis,technology adoption,1
+sensitivity analysis,coefficient of variation,1
+sensitivity analysis,deteriorating inventory,1
+sensitivity analysis,discounted cost minimization,1
+sensitivity analysis,hamilton-jacobi-bellman equation,1
+sensitivity analysis,itô stochastic differential equations,1
+sensitivity analysis,non-exponential distributions,1
+sensitivity analysis,optimal control policy,1
+sensitivity analysis,production control,1
+sensitivity analysis,semi-markov processes,1
+sensitivity analysis,stochastic demand,1
+sensitivity analysis,inventory synchronization,1
+sensitivity analysis,lean logistics,1
+sensitivity analysis,lighting industry,1
+sensitivity analysis,supplier performance evaluation,1
+sensitivity analysis,supplier selection,1
+sensitivity analysis,vehicle routing,1
+sensitivity analysis,agent-based modeling,1
+sensitivity analysis,anylogic,1
+sensitivity analysis,causal loop diagrams,1
+sensitivity analysis,profitability,1
+sensitivity analysis,stock and flow diagrams,1
+sensitivity analysis,supply chain management,2
+sensitivity analysis,supply chain optimization,1
+sensitivity analysis,system dynamics,1
+sensitivity analysis,explainable optimization,1
+sensitivity analysis,fuzzy inference rules,1
+sensitivity analysis,membership function optimization,1
+sensitivity analysis,pareto front analysis,1
+sensitivity analysis,smart manufacturing,1
+sensitivity analysis,supplier disruption,1
+sensitivity analysis,data visualization,1
+sensitivity analysis,lot sizing,1
+sensitivity analysis,manufacturing operations,1
+sensitivity analysis,multi-period production planning,1
+sensitivity analysis,wagner-whitin algorithm,1
+sensitivity analysis,digital transformation,1
+sensitivity analysis,inventory tracking,1
+sensitivity analysis,machine selection,1
+sensitivity analysis,robot manipulators,1
+industrial process optimization,technology adoption,1
+digital twin,blockchain traceability,1
+digital twin,carbon accounting,1
+digital twin,carbon cap-and-trade,1
+digital twin,carbon emission reduction,1
+digital twin,industry 4.0,1
+digital twin,iot monitoring,1
+digital twin,production cycle time,1
+digital twin,sustainable manufacturing,1
+digital twin,internet of things,1
+digital twin,kalman filter,1
+digital twin,model predictive control,1
+digital twin,perishable goods,1
+digital twin,perishable supply chain,1
+digital twin,real-time sensor data,1
+digital twin,rfid sensors,1
+digital twin,state estimation,1
+blockchain traceability,carbon accounting,1
+blockchain traceability,carbon cap-and-trade,1
+blockchain traceability,carbon emission reduction,1
+blockchain traceability,industry 4.0,1
+blockchain traceability,iot monitoring,1
+blockchain traceability,production cycle time,1
+blockchain traceability,sustainable manufacturing,1
+carbon cap-and-trade,carbon accounting,1
+carbon cap-and-trade,carbon emission reduction,1
+carbon cap-and-trade,industry 4.0,1
+carbon cap-and-trade,iot monitoring,1
+carbon cap-and-trade,production cycle time,1
+carbon cap-and-trade,sustainable manufacturing,1
+carbon accounting,carbon emission reduction,1
+carbon accounting,industry 4.0,1
+carbon accounting,iot monitoring,1
+carbon accounting,production cycle time,1
+carbon accounting,sustainable manufacturing,1
+iot monitoring,carbon emission reduction,1
+iot monitoring,industry 4.0,1
+iot monitoring,production cycle time,1
+iot monitoring,sustainable manufacturing,1
+production cycle time,carbon emission reduction,1
+production cycle time,industry 4.0,1
+production cycle time,sustainable manufacturing,1
+production cycle time,complex production systems,1
+production cycle time,condition-based maintenance,1
+production cycle time,imperfect maintenance,1
+production cycle time,manufacturing defects,1
+production cycle time,batch size,1
+production cycle time,closed-loop supply chain,1
+production cycle time,cost minimization,1
+production cycle time,production scheduling,1
+production cycle time,remanufacturing,1
+production cycle time,shipment frequency,1
+carbon emission reduction,industry 4.0,1
+carbon emission reduction,sustainable manufacturing,1
+sustainable manufacturing,industry 4.0,1
+industry 4.0,additive ratio assessment,1
+industry 4.0,automated guided vehicles,1
+industry 4.0,collaborative robotics,1
+industry 4.0,material handling technology,1
+industry 4.0,technology prioritization,1
+industry 4.0,unmanned aerial vehicles,1
+industry 4.0,warehouse management systems,1
+industry 4.0,capacity requirements planning,1
+industry 4.0,production planning and control,1
+industry 4.0,rough cut capacity planning,1
+industry 4.0,conveyor belt,1
+industry 4.0,cyber-physical systems,1
+industry 4.0,mining industry,1
+industry 4.0,mixed integer programming,1
+industry 4.0,smart manufacturing,1
+industry 4.0,closed-loop supply chain,1
+industry 4.0,production time,1
+industry 4.0,production-inventory model,1
+industry 4.0,remanufacturing,1
+industry 4.0,selling price,1
+industry 4.0,technological progress,1
+industry 4.0,automated material handling systems,1
+industry 4.0,human-machine interaction,1
+industry 4.0,internet of things,1
+industry 4.0,robot mobility,1
+industry 4.0,thingspeak,1
+industry 4.0,warehouse automation,1
+production control,coefficient of variation,1
+production control,deteriorating inventory,1
+production control,discounted cost minimization,1
+production control,hamilton-jacobi-bellman equation,1
+production control,itô stochastic differential equations,1
+production control,non-exponential distributions,1
+production control,optimal control policy,1
+production control,semi-markov processes,1
+production control,stochastic demand,1
+deteriorating inventory,coefficient of variation,1
+deteriorating inventory,discounted cost minimization,1
+deteriorating inventory,hamilton-jacobi-bellman equation,1
+deteriorating inventory,itô stochastic differential equations,1
+deteriorating inventory,non-exponential distributions,1
+deteriorating inventory,optimal control policy,1
+deteriorating inventory,semi-markov processes,1
+deteriorating inventory,stochastic demand,1
+stochastic demand,coefficient of variation,1
+stochastic demand,discounted cost minimization,1
+stochastic demand,hamilton-jacobi-bellman equation,1
+stochastic demand,itô stochastic differential equations,1
+stochastic demand,non-exponential distributions,1
+stochastic demand,optimal control policy,1
+stochastic demand,semi-markov processes,1
+stochastic demand,cost minimization,1
+stochastic demand,lot sizing,1
+stochastic demand,random yield,1
+stochastic demand,semiconductor manufacturing,1
+stochastic demand,stochastic optimization,1
+semi-markov processes,coefficient of variation,1
+semi-markov processes,discounted cost minimization,1
+semi-markov processes,hamilton-jacobi-bellman equation,1
+semi-markov processes,itô stochastic differential equations,1
+semi-markov processes,non-exponential distributions,1
+semi-markov processes,optimal control policy,1
+itô stochastic differential equations,coefficient of variation,1
+itô stochastic differential equations,discounted cost minimization,1
+itô stochastic differential equations,hamilton-jacobi-bellman equation,1
+itô stochastic differential equations,non-exponential distributions,1
+itô stochastic differential equations,optimal control policy,1
+discounted cost minimization,coefficient of variation,1
+discounted cost minimization,hamilton-jacobi-bellman equation,1
+discounted cost minimization,non-exponential distributions,1
+discounted cost minimization,optimal control policy,1
+hamilton-jacobi-bellman equation,coefficient of variation,1
+hamilton-jacobi-bellman equation,non-exponential distributions,1
+hamilton-jacobi-bellman equation,optimal control policy,1
+optimal control policy,coefficient of variation,1
+optimal control policy,non-exponential distributions,1
+non-exponential distributions,coefficient of variation,1
+reserve stock,ordering cost,1
+reserve stock,random yield,1
+reserve stock,supply chain uncertainty,1
+random yield,ordering cost,1
+random yield,supply chain uncertainty,1
+random yield,cost minimization,1
+random yield,lot sizing,1
+random yield,semiconductor manufacturing,1
+random yield,stochastic optimization,1
+ordering cost,supply chain uncertainty,1
+ordering cost,cigarette manufacturing,1
+ordering cost,inventory optimization,1
+supply chain uncertainty,discrete event simulation,1
+supply chain uncertainty,drug inventory management,1
+supply chain uncertainty,inventory turnover,1
+supply chain uncertainty,overproduction,1
+supply chain uncertainty,pharmaceutical manufacturing,1
+supply chain uncertainty,product expiration,1
+supply chain uncertainty,safety stock optimization,1
+supply chain uncertainty,two-stage stochastic programming,1
+supply chain uncertainty,xgboost,1
+additive ratio assessment,automated guided vehicles,1
+additive ratio assessment,collaborative robotics,1
+additive ratio assessment,material handling technology,1
+additive ratio assessment,technology prioritization,1
+additive ratio assessment,unmanned aerial vehicles,1
+additive ratio assessment,warehouse management systems,1
+warehouse management systems,automated guided vehicles,1
+warehouse management systems,collaborative robotics,1
+warehouse management systems,material handling technology,1
+warehouse management systems,technology prioritization,1
+warehouse management systems,unmanned aerial vehicles,1
+warehouse management systems,cloud computing,1
+warehouse management systems,distributed computing,1
+warehouse management systems,high-performance computing,1
+warehouse management systems,horizontal scaling,1
+warehouse management systems,microservices,1
+warehouse management systems,operational data,1
+warehouse management systems,predictive analytics,1
+warehouse management systems,real-time data processing,1
+warehouse management systems,smart manufacturing,1
+warehouse management systems,system resilience,1
+warehouse management systems,warehouse logistics,1
+material handling technology,automated guided vehicles,1
+material handling technology,collaborative robotics,1
+material handling technology,technology prioritization,1
+material handling technology,unmanned aerial vehicles,1
+automated guided vehicles,collaborative robotics,1
+automated guided vehicles,technology prioritization,1
+automated guided vehicles,unmanned aerial vehicles,1
+automated guided vehicles,automated manufacturing,1
+automated guided vehicles,disjunctive graph,1
+automated guided vehicles,job shop scheduling,1
+automated guided vehicles,mixed-integer linear programming,1
+automated guided vehicles,multi-objective scheduling,1
+automated guided vehicles,neighborhood search,1
+collaborative robotics,technology prioritization,1
+collaborative robotics,unmanned aerial vehicles,1
+unmanned aerial vehicles,technology prioritization,1
+unmanned aerial vehicles,drone development,1
+unmanned aerial vehicles,tail-sitter aircraft,1
+unmanned aerial vehicles,vertical takeoff and landing,1
+unmanned aerial vehicles,vtol drones,1
+long-term scheduling,biopharmaceutical manufacturing,1
+long-term scheduling,continuous-time models,1
+long-term scheduling,deterministic mathematical model,1
+long-term scheduling,discrete-time models,1
+long-term scheduling,product sequencing,1
+long-term scheduling,profit maximization,1
+long-term scheduling,storage constraints,1
+biopharmaceutical manufacturing,continuous-time models,1
+biopharmaceutical manufacturing,deterministic mathematical model,1
+biopharmaceutical manufacturing,discrete-time models,1
+biopharmaceutical manufacturing,product sequencing,1
+biopharmaceutical manufacturing,profit maximization,1
+biopharmaceutical manufacturing,storage constraints,1
+storage constraints,continuous-time models,1
+storage constraints,deterministic mathematical model,1
+storage constraints,discrete-time models,1
+storage constraints,product sequencing,1
+storage constraints,profit maximization,1
+product sequencing,continuous-time models,1
+product sequencing,deterministic mathematical model,1
+product sequencing,discrete-time models,1
+product sequencing,profit maximization,1
+discrete-time models,continuous-time models,1
+discrete-time models,deterministic mathematical model,1
+discrete-time models,profit maximization,1
+continuous-time models,deterministic mathematical model,1
+continuous-time models,profit maximization,1
+deterministic mathematical model,profit maximization,1
+steel industry,differential evolution,1
+steel industry,self-adaptive mutation,1
+steel industry,state transition probability matrix,1
+state transition probability matrix,differential evolution,1
+state transition probability matrix,self-adaptive mutation,1
+differential evolution,self-adaptive mutation,1
+perishable inventory,cold chain,1
+perishable inventory,decomposition method,1
+perishable inventory,inspection timing,1
+perishable inventory,mixed-integer nonlinear programming,1
+perishable inventory,quality defects,1
+perishable inventory,replenishment policy,1
+quality defects,cold chain,1
+quality defects,decomposition method,1
+quality defects,inspection timing,1
+quality defects,mixed-integer nonlinear programming,1
+quality defects,replenishment policy,1
+inspection timing,cold chain,1
+inspection timing,decomposition method,1
+inspection timing,mixed-integer nonlinear programming,1
+inspection timing,replenishment policy,1
+replenishment policy,cold chain,1
+replenishment policy,decomposition method,1
+replenishment policy,mixed-integer nonlinear programming,1
+mixed-integer nonlinear programming,cold chain,1
+mixed-integer nonlinear programming,decomposition method,1
+mixed-integer nonlinear programming,dispatching center,1
+mixed-integer nonlinear programming,fog computing,1
+mixed-integer nonlinear programming,image processing system,1
+mixed-integer nonlinear programming,mixed-integer linear programming,1
+mixed-integer nonlinear programming,no-wait scheduling,1
+mixed-integer nonlinear programming,outsourcing,1
+mixed-integer nonlinear programming,production cost reduction,1
+mixed-integer nonlinear programming,production scheduling,1
+mixed-integer nonlinear programming,teaching-learning-based optimization,1
+mixed-integer nonlinear programming,unrelated parallel machines,1
+decomposition method,cold chain,1
+decomposition method,aggregate planning,1
+decomposition method,capacity planning,1
+decomposition method,cardboard packaging,1
+decomposition method,distribution control,1
+decomposition method,distribution requirements planning,1
+decomposition method,erp simulation,1
+decomposition method,master production schedule,1
+decomposition method,open source erp,1
+decomposition method,period order quantity,1
+decomposition method,rough cut capacity planning,1
+decomposition method,snack packaging,1
+production scheduling,dispatching center,1
+production scheduling,fog computing,1
+production scheduling,image processing system,1
+production scheduling,mixed-integer linear programming,1
+production scheduling,no-wait scheduling,1
+production scheduling,outsourcing,1
+production scheduling,production cost reduction,1
+production scheduling,teaching-learning-based optimization,1
+production scheduling,unrelated parallel machines,1
+production scheduling,batch size,1
+production scheduling,closed-loop supply chain,1
+production scheduling,cost minimization,1
+production scheduling,remanufacturing,1
+production scheduling,shipment frequency,1
+production scheduling,consumer electronics manufacturing,1
+production scheduling,cost of defects,1
+production scheduling,counterfactual analysis,1
+production scheduling,efficiency wages,1
+production scheduling,employee turnover,1
+production scheduling,knowledge sharing,1
+production scheduling,manufacturing productivity,1
+production scheduling,staffing decisions,1
+production scheduling,agent-based modeling,1
+production scheduling,heuristic optimization,1
+production scheduling,inventory replenishment,1
+production scheduling,order processing time,1
+production scheduling,production disruption,1
+production scheduling,rescheduling,1
+production scheduling,data-driven manufacturing,1
+production scheduling,industrial internet of things,1
+production scheduling,learning factory,1
+production scheduling,process optimization,1
+production scheduling,smart factory,1
+production scheduling,stockouts,1
+unrelated parallel machines,dispatching center,1
+unrelated parallel machines,fog computing,1
+unrelated parallel machines,image processing system,1
+unrelated parallel machines,mixed-integer linear programming,1
+unrelated parallel machines,no-wait scheduling,1
+unrelated parallel machines,outsourcing,1
+unrelated parallel machines,production cost reduction,1
+unrelated parallel machines,teaching-learning-based optimization,1
+no-wait scheduling,dispatching center,1
+no-wait scheduling,fog computing,1
+no-wait scheduling,image processing system,1
+no-wait scheduling,mixed-integer linear programming,1
+no-wait scheduling,outsourcing,1
+no-wait scheduling,production cost reduction,1
+no-wait scheduling,teaching-learning-based optimization,1
+outsourcing,dispatching center,1
+outsourcing,fog computing,1
+outsourcing,image processing system,1
+outsourcing,mixed-integer linear programming,1
+outsourcing,production cost reduction,1
+outsourcing,teaching-learning-based optimization,1
+dispatching center,fog computing,1
+dispatching center,image processing system,1
+dispatching center,mixed-integer linear programming,1
+dispatching center,production cost reduction,1
+dispatching center,teaching-learning-based optimization,1
+fog computing,image processing system,1
+fog computing,mixed-integer linear programming,1
+fog computing,production cost reduction,1
+fog computing,teaching-learning-based optimization,1
+mixed-integer linear programming,image processing system,1
+mixed-integer linear programming,production cost reduction,1
+mixed-integer linear programming,teaching-learning-based optimization,1
+mixed-integer linear programming,automated manufacturing,1
+mixed-integer linear programming,disjunctive graph,1
+mixed-integer linear programming,job shop scheduling,1
+mixed-integer linear programming,multi-objective scheduling,1
+mixed-integer linear programming,neighborhood search,1
+teaching-learning-based optimization,image processing system,1
+teaching-learning-based optimization,production cost reduction,1
+image processing system,production cost reduction,1
+production cost reduction,additive decomposition,1
+production cost reduction,ceiling panels,1
+production cost reduction,productivity,1
+production cost reduction,pvc resin,1
+production cost reduction,raw material procurement,1
+production cost reduction,system dynamics modeling,1
+lean logistics,inventory synchronization,1
+lean logistics,lighting industry,1
+lean logistics,supplier performance evaluation,1
+lean logistics,supplier selection,1
+lean logistics,vehicle routing,1
+supplier performance evaluation,inventory synchronization,1
+supplier performance evaluation,lighting industry,1
+supplier performance evaluation,supplier selection,1
+supplier performance evaluation,vehicle routing,1
+supplier selection,inventory synchronization,1
+supplier selection,lighting industry,1
+supplier selection,vehicle routing,1
+vehicle routing,inventory synchronization,1
+vehicle routing,lighting industry,1
+vehicle routing,cooperative coevolutionary algorithm,1
+vehicle routing,distributed manufacturing,1
+vehicle routing,electronics supply chain,1
+vehicle routing,energy optimization,1
+vehicle routing,job batching,1
+vehicle routing,job sequencing,1
+vehicle routing,multi-agent reinforcement learning,1
+vehicle routing,multi-objective scheduling,1
+vehicle routing,pareto front,1
+vehicle routing,q-learning,1
+vehicle routing,search operators,1
+vehicle routing,third-party logistics,1
+inventory synchronization,lighting industry,1
+additive manufacturing,3d printing market,1
+additive manufacturing,aerospace industry,1
+additive manufacturing,automotive industry,1
+additive manufacturing,economic growth,1
+additive manufacturing,electric vehicles,1
+additive manufacturing,european union,1
+additive manufacturing,macroeconomic indicators,1
+additive manufacturing,mobility,1
+additive manufacturing,supply chain transformation,1
+additive manufacturing,transport sector,1
+additive manufacturing,weight loss,2
+additive manufacturing,backorder costs,1
+additive manufacturing,maintenance strategy,1
+additive manufacturing,mean time to failure,1
+additive manufacturing,spare parts inventory management,1
+additive manufacturing,circular economy,1
+additive manufacturing,co2 emissions,1
+additive manufacturing,cost model,1
+additive manufacturing,economic-environmental trade-off,1
+additive manufacturing,fuel consumption,1
+additive manufacturing,generative design,2
+additive manufacturing,inventory pooling,1
+additive manufacturing,life cycle cost,1
+additive manufacturing,part durability,1
+additive manufacturing,raw material use,1
+additive manufacturing,spare parts supply chain,2
+additive manufacturing,design for additive manufacturing,1
+additive manufacturing,dimensional accuracy,1
+additive manufacturing,material availability,1
+additive manufacturing,part quality,1
+additive manufacturing,safety stock reduction,1
+additive manufacturing,spare parts manufacturing,1
+additive manufacturing,supplier reliability,1
+additive manufacturing,topology optimization,1
+3d printing market,aerospace industry,1
+3d printing market,automotive industry,1
+3d printing market,economic growth,1
+3d printing market,electric vehicles,1
+3d printing market,european union,1
+3d printing market,macroeconomic indicators,1
+3d printing market,mobility,1
+3d printing market,supply chain transformation,1
+3d printing market,transport sector,1
+3d printing market,weight loss,1
+economic growth,aerospace industry,1
+economic growth,automotive industry,1
+economic growth,electric vehicles,1
+economic growth,european union,1
+economic growth,macroeconomic indicators,1
+economic growth,mobility,1
+economic growth,supply chain transformation,1
+economic growth,transport sector,1
+economic growth,weight loss,1
+mobility,aerospace industry,1
+mobility,automotive industry,1
+mobility,electric vehicles,1
+mobility,european union,1
+mobility,macroeconomic indicators,1
+mobility,supply chain transformation,1
+mobility,transport sector,1
+mobility,weight loss,1
+electric vehicles,aerospace industry,1
+electric vehicles,automotive industry,1
+electric vehicles,european union,1
+electric vehicles,macroeconomic indicators,1
+electric vehicles,supply chain transformation,1
+electric vehicles,transport sector,1
+electric vehicles,weight loss,1
+automotive industry,aerospace industry,1
+automotive industry,european union,1
+automotive industry,macroeconomic indicators,1
+automotive industry,supply chain transformation,1
+automotive industry,transport sector,1
+automotive industry,weight loss,1
+aerospace industry,european union,1
+aerospace industry,macroeconomic indicators,1
+aerospace industry,supply chain transformation,1
+aerospace industry,transport sector,1
+aerospace industry,weight loss,1
+weight loss,european union,1
+weight loss,macroeconomic indicators,1
+weight loss,supply chain transformation,1
+weight loss,transport sector,1
+weight loss,circular economy,1
+weight loss,co2 emissions,1
+weight loss,cost model,1
+weight loss,economic-environmental trade-off,1
+weight loss,fuel consumption,1
+weight loss,generative design,1
+weight loss,inventory pooling,1
+weight loss,life cycle cost,1
+weight loss,part durability,1
+weight loss,raw material use,1
+weight loss,spare parts supply chain,1
+transport sector,european union,1
+transport sector,macroeconomic indicators,1
+transport sector,supply chain transformation,1
+supply chain transformation,european union,1
+supply chain transformation,macroeconomic indicators,1
+european union,macroeconomic indicators,1
+driver assignment,assignment problem,1
+driver assignment,branch and bound,1
+driver assignment,order execution,1
+driver assignment,penalty parameter,1
+driver assignment,seaports,1
+order execution,assignment problem,1
+order execution,branch and bound,1
+order execution,penalty parameter,1
+order execution,seaports,1
+assignment problem,branch and bound,1
+assignment problem,penalty parameter,1
+assignment problem,seaports,1
+branch and bound,penalty parameter,1
+branch and bound,seaports,1
+penalty parameter,seaports,1
+spare parts inventory management,backorder costs,1
+spare parts inventory management,maintenance strategy,1
+spare parts inventory management,mean time to failure,1
+backorder costs,maintenance strategy,1
+backorder costs,mean time to failure,1
+mean time to failure,maintenance strategy,1
+lot sizing,cost minimization,1
+lot sizing,semiconductor manufacturing,1
+lot sizing,stochastic optimization,1
+lot sizing,data visualization,1
+lot sizing,manufacturing operations,1
+lot sizing,multi-period production planning,1
+lot sizing,wagner-whitin algorithm,1
+semiconductor manufacturing,cost minimization,1
+semiconductor manufacturing,stochastic optimization,1
+stochastic optimization,cost minimization,1
+cost minimization,batch size,1
+cost minimization,closed-loop supply chain,1
+cost minimization,remanufacturing,1
+cost minimization,shipment frequency,1
+big data analytics,computational complexity reduction,1
+big data analytics,digital manufacturing,1
+big data analytics,energy efficiency,1
+big data analytics,environmental monitoring,1
+big data analytics,large language models,1
+big data analytics,resource allocation,1
+big data analytics,supply chain management,1
+big data analytics,sustainable supply chain design,1
+big data analytics,electronic manufacturing,1
+big data analytics,high-mix low-volume production,1
+big data analytics,key performance indicators,1
+big data analytics,root cause analysis,1
+digital manufacturing,computational complexity reduction,1
+digital manufacturing,energy efficiency,1
+digital manufacturing,environmental monitoring,1
+digital manufacturing,large language models,1
+digital manufacturing,resource allocation,1
+digital manufacturing,supply chain management,1
+digital manufacturing,sustainable supply chain design,1
+large language models,computational complexity reduction,1
+large language models,energy efficiency,1
+large language models,environmental monitoring,1
+large language models,resource allocation,1
+large language models,supply chain management,1
+large language models,sustainable supply chain design,1
+large language models,expert annotation,1
+large language models,life cycle impact assessment,1
+large language models,metal additive manufacturing,1
+large language models,openlca,1
+large language models,react framework,1
+large language models,supervised fine-tuning,1
+computational complexity reduction,energy efficiency,1
+computational complexity reduction,environmental monitoring,1
+computational complexity reduction,resource allocation,1
+computational complexity reduction,supply chain management,1
+computational complexity reduction,sustainable supply chain design,1
+supply chain management,energy efficiency,1
+supply chain management,environmental monitoring,1
+supply chain management,resource allocation,1
+supply chain management,sustainable supply chain design,1
+supply chain management,agent-based modeling,1
+supply chain management,anylogic,1
+supply chain management,causal loop diagrams,1
+supply chain management,profitability,1
+supply chain management,stock and flow diagrams,1
+supply chain management,supply chain optimization,1
+supply chain management,system dynamics,1
+supply chain management,explainable optimization,1
+supply chain management,fuzzy inference rules,1
+supply chain management,membership function optimization,1
+supply chain management,pareto front analysis,1
+supply chain management,smart manufacturing,1
+supply chain management,supplier disruption,1
+supply chain management,backward integration,1
+supply chain management,chinese manufacturing firms,1
+supply chain management,coordination costs,1
+supply chain management,forward integration,1
+supply chain management,inventory performance,1
+supply chain management,resource-based view,1
+supply chain management,supply chain position,1
+supply chain management,transaction cost economics,1
+supply chain management,vertical integration,1
+supply chain management,lead time estimation,1
+supply chain management,purchase decision,1
+supply chain management,raw material availability,1
+supply chain management,subcontractors,1
+energy efficiency,environmental monitoring,1
+energy efficiency,resource allocation,1
+energy efficiency,sustainable supply chain design,1
+environmental monitoring,resource allocation,1
+environmental monitoring,sustainable supply chain design,1
+sustainable supply chain design,resource allocation,1
+generative design,circular economy,1
+generative design,co2 emissions,1
+generative design,cost model,1
+generative design,economic-environmental trade-off,1
+generative design,fuel consumption,1
+generative design,inventory pooling,1
+generative design,life cycle cost,1
+generative design,part durability,1
+generative design,raw material use,1
+generative design,spare parts supply chain,2
+generative design,design for additive manufacturing,1
+generative design,dimensional accuracy,1
+generative design,material availability,1
+generative design,part quality,1
+generative design,safety stock reduction,1
+generative design,spare parts manufacturing,1
+generative design,supplier reliability,1
+generative design,topology optimization,1
+inventory pooling,circular economy,1
+inventory pooling,co2 emissions,1
+inventory pooling,cost model,1
+inventory pooling,economic-environmental trade-off,1
+inventory pooling,fuel consumption,1
+inventory pooling,life cycle cost,1
+inventory pooling,part durability,1
+inventory pooling,raw material use,1
+inventory pooling,spare parts supply chain,1
+spare parts supply chain,circular economy,1
+spare parts supply chain,co2 emissions,1
+spare parts supply chain,cost model,1
+spare parts supply chain,economic-environmental trade-off,1
+spare parts supply chain,fuel consumption,1
+spare parts supply chain,life cycle cost,1
+spare parts supply chain,part durability,1
+spare parts supply chain,raw material use,1
+spare parts supply chain,design for additive manufacturing,1
+spare parts supply chain,dimensional accuracy,1
+spare parts supply chain,material availability,1
+spare parts supply chain,part quality,1
+spare parts supply chain,safety stock reduction,1
+spare parts supply chain,spare parts manufacturing,1
+spare parts supply chain,supplier reliability,1
+spare parts supply chain,topology optimization,1
+cost model,circular economy,1
+cost model,co2 emissions,1
+cost model,economic-environmental trade-off,1
+cost model,fuel consumption,1
+cost model,life cycle cost,1
+cost model,part durability,1
+cost model,raw material use,1
+life cycle cost,circular economy,1
+life cycle cost,co2 emissions,1
+life cycle cost,economic-environmental trade-off,1
+life cycle cost,fuel consumption,1
+life cycle cost,part durability,1
+life cycle cost,raw material use,1
+part durability,circular economy,1
+part durability,co2 emissions,1
+part durability,economic-environmental trade-off,1
+part durability,fuel consumption,1
+part durability,raw material use,1
+fuel consumption,circular economy,1
+fuel consumption,co2 emissions,1
+fuel consumption,economic-environmental trade-off,1
+fuel consumption,raw material use,1
+co2 emissions,circular economy,1
+co2 emissions,economic-environmental trade-off,1
+co2 emissions,raw material use,1
+co2 emissions,carbon tax,1
+co2 emissions,imperfect production,1
+co2 emissions,integrated inventory model,1
+co2 emissions,secondary market,1
+co2 emissions,supply chain sustainability,1
+co2 emissions,transport emissions,1
+co2 emissions,vendor-buyer coordination,1
+co2 emissions,waste reduction,1
+raw material use,circular economy,1
+raw material use,economic-environmental trade-off,1
+circular economy,economic-environmental trade-off,1
+circular economy,community participation,1
+circular economy,composting,1
+circular economy,food packaging,1
+circular economy,food supply chain,1
+circular economy,food waste reduction,1
+circular economy,life cycle assessment,1
+circular economy,menu optimization,1
+circular economy,nutrient cycling,1
+circular economy,portion control,1
+circular economy,ramadan,1
+circular economy,zero waste,1
+sterile processing department,decontamination,1
+sterile processing department,first pass yield,1
+sterile processing department,hospital process improvement,1
+sterile processing department,lean six sigma,1
+sterile processing department,root cause analysis,1
+sterile processing department,staffing and training,1
+sterile processing department,sterilization,1
+lean six sigma,decontamination,1
+lean six sigma,first pass yield,1
+lean six sigma,hospital process improvement,1
+lean six sigma,root cause analysis,1
+lean six sigma,staffing and training,1
+lean six sigma,sterilization,1
+first pass yield,decontamination,1
+first pass yield,hospital process improvement,1
+first pass yield,root cause analysis,1
+first pass yield,staffing and training,1
+first pass yield,sterilization,1
+staffing and training,decontamination,1
+staffing and training,hospital process improvement,1
+staffing and training,root cause analysis,1
+staffing and training,sterilization,1
+sterilization,decontamination,1
+sterilization,hospital process improvement,1
+sterilization,root cause analysis,1
+decontamination,hospital process improvement,1
+decontamination,root cause analysis,1
+hospital process improvement,root cause analysis,1
+root cause analysis,electronic manufacturing,1
+root cause analysis,high-mix low-volume production,1
+root cause analysis,key performance indicators,1
+life cycle impact assessment,expert annotation,1
+life cycle impact assessment,metal additive manufacturing,1
+life cycle impact assessment,openlca,1
+life cycle impact assessment,react framework,1
+life cycle impact assessment,supervised fine-tuning,1
+metal additive manufacturing,expert annotation,1
+metal additive manufacturing,openlca,1
+metal additive manufacturing,react framework,1
+metal additive manufacturing,supervised fine-tuning,1
+react framework,expert annotation,1
+react framework,openlca,1
+react framework,supervised fine-tuning,1
+supervised fine-tuning,expert annotation,1
+supervised fine-tuning,openlca,1
+openlca,expert annotation,1
+bevacizumab biosimilar,cost efficiency,1
+bevacizumab biosimilar,drug dilution,1
+bevacizumab biosimilar,hospital inventory management,1
+bevacizumab biosimilar,light protection,1
+bevacizumab biosimilar,physicochemical stability,1
+bevacizumab biosimilar,protein aggregation,1
+bevacizumab biosimilar,storage temperature,1
+bevacizumab biosimilar,thermal denaturation,1
+physicochemical stability,cost efficiency,1
+physicochemical stability,drug dilution,1
+physicochemical stability,hospital inventory management,1
+physicochemical stability,light protection,1
+physicochemical stability,protein aggregation,1
+physicochemical stability,storage temperature,1
+physicochemical stability,thermal denaturation,1
+drug dilution,cost efficiency,1
+drug dilution,hospital inventory management,1
+drug dilution,light protection,1
+drug dilution,protein aggregation,1
+drug dilution,storage temperature,1
+drug dilution,thermal denaturation,1
+storage temperature,cost efficiency,1
+storage temperature,hospital inventory management,1
+storage temperature,light protection,1
+storage temperature,protein aggregation,1
+storage temperature,thermal denaturation,1
+light protection,cost efficiency,1
+light protection,hospital inventory management,1
+light protection,protein aggregation,1
+light protection,thermal denaturation,1
+thermal denaturation,cost efficiency,1
+thermal denaturation,hospital inventory management,1
+thermal denaturation,protein aggregation,1
+protein aggregation,cost efficiency,1
+protein aggregation,hospital inventory management,1
+hospital inventory management,cost efficiency,1
+singular value decomposition,cosine similarity,1
+singular value decomposition,frobenius norm,1
+singular value decomposition,heavy manufacturing,1
+singular value decomposition,matrix factorization,1
+singular value decomposition,product configuration,1
+matrix factorization,cosine similarity,1
+matrix factorization,frobenius norm,1
+matrix factorization,heavy manufacturing,1
+matrix factorization,product configuration,1
+frobenius norm,cosine similarity,1
+frobenius norm,heavy manufacturing,1
+frobenius norm,product configuration,1
+cosine similarity,heavy manufacturing,1
+cosine similarity,product configuration,1
+heavy manufacturing,product configuration,1
+spare parts manufacturing,design for additive manufacturing,1
+spare parts manufacturing,dimensional accuracy,1
+spare parts manufacturing,material availability,1
+spare parts manufacturing,part quality,1
+spare parts manufacturing,safety stock reduction,1
+spare parts manufacturing,supplier reliability,1
+spare parts manufacturing,topology optimization,1
+design for additive manufacturing,dimensional accuracy,1
+design for additive manufacturing,material availability,1
+design for additive manufacturing,part quality,1
+design for additive manufacturing,safety stock reduction,1
+design for additive manufacturing,supplier reliability,1
+design for additive manufacturing,topology optimization,1
+topology optimization,dimensional accuracy,1
+topology optimization,material availability,1
+topology optimization,part quality,1
+topology optimization,safety stock reduction,1
+topology optimization,supplier reliability,1
+dimensional accuracy,material availability,1
+dimensional accuracy,part quality,1
+dimensional accuracy,safety stock reduction,1
+dimensional accuracy,supplier reliability,1
+part quality,material availability,1
+part quality,safety stock reduction,1
+part quality,supplier reliability,1
+material availability,safety stock reduction,1
+material availability,supplier reliability,1
+safety stock reduction,supplier reliability,1
+safety stock reduction,capacity control,1
+safety stock reduction,make-to-stock,1
+safety stock reduction,production planning and control,1
+safety stock reduction,production sequencing,1
+blockchain,audit trail,1
+blockchain,carbon credits,1
+blockchain,emissions trading,1
+blockchain,enterprise resource planning,1
+blockchain,iot sensors,1
+blockchain,manufacturing execution system,1
+blockchain,smart contracts,1
+blockchain,supply chain transparency,1
+blockchain,sustainability indicators,1
+blockchain,traceability,1
+smart contracts,audit trail,1
+smart contracts,carbon credits,1
+smart contracts,emissions trading,1
+smart contracts,enterprise resource planning,1
+smart contracts,iot sensors,1
+smart contracts,manufacturing execution system,1
+smart contracts,supply chain transparency,1
+smart contracts,sustainability indicators,1
+smart contracts,traceability,1
+carbon credits,audit trail,1
+carbon credits,emissions trading,1
+carbon credits,enterprise resource planning,1
+carbon credits,iot sensors,1
+carbon credits,manufacturing execution system,1
+carbon credits,supply chain transparency,1
+carbon credits,sustainability indicators,1
+carbon credits,traceability,1
+iot sensors,audit trail,1
+iot sensors,emissions trading,1
+iot sensors,enterprise resource planning,1
+iot sensors,manufacturing execution system,1
+iot sensors,supply chain transparency,1
+iot sensors,sustainability indicators,1
+iot sensors,traceability,1
+enterprise resource planning,audit trail,1
+enterprise resource planning,emissions trading,1
+enterprise resource planning,manufacturing execution system,1
+enterprise resource planning,supply chain transparency,1
+enterprise resource planning,sustainability indicators,1
+enterprise resource planning,traceability,1
+manufacturing execution system,audit trail,1
+manufacturing execution system,emissions trading,1
+manufacturing execution system,supply chain transparency,1
+manufacturing execution system,sustainability indicators,1
+manufacturing execution system,traceability,1
+supply chain transparency,audit trail,1
+supply chain transparency,emissions trading,1
+supply chain transparency,sustainability indicators,1
+supply chain transparency,traceability,1
+traceability,audit trail,1
+traceability,emissions trading,1
+traceability,sustainability indicators,1
+emissions trading,audit trail,1
+emissions trading,sustainability indicators,1
+sustainability indicators,audit trail,1
+complex production systems,condition-based maintenance,1
+complex production systems,imperfect maintenance,1
+complex production systems,manufacturing defects,1
+imperfect maintenance,condition-based maintenance,1
+imperfect maintenance,manufacturing defects,1
+condition-based maintenance,manufacturing defects,1
+condition-based maintenance,deep reinforcement learning,1
+condition-based maintenance,markov decision process,1
+condition-based maintenance,spare parts inventory,1
+condition-based maintenance,threshold policy,1
+inventory routing problem,assembly line,1
+inventory routing problem,automotive components,1
+inventory routing problem,branch-and-price,1
+inventory routing problem,inbound logistics,1
+inventory routing problem,mass customization,1
+inventory routing problem,transportation cost minimization,1
+automotive components,assembly line,1
+automotive components,branch-and-price,1
+automotive components,inbound logistics,1
+automotive components,mass customization,1
+automotive components,transportation cost minimization,1
+branch-and-price,assembly line,1
+branch-and-price,inbound logistics,1
+branch-and-price,mass customization,1
+branch-and-price,transportation cost minimization,1
+inbound logistics,assembly line,1
+inbound logistics,mass customization,1
+inbound logistics,transportation cost minimization,1
+assembly line,mass customization,1
+assembly line,transportation cost minimization,1
+transportation cost minimization,mass customization,1
+transportation cost minimization,facility location,1
+transportation cost minimization,goodness of fit,1
+transportation cost minimization,logistics optimization,1
+transportation cost minimization,maximum likelihood estimation,1
+transportation cost minimization,order allocation,1
+transportation cost minimization,stochastic programming,1
+transportation cost minimization,supply chain network design,1
+product variety,competitive manufacturing,1
+product variety,duopoly,1
+product variety,incomplete information,1
+product variety,information disclosure,1
+product variety,leader-follower competition,1
+product variety,logistics system design,1
+product variety,manufacturing complexity,1
+product variety,manufacturing technology,1
+product variety,monopoly,1
+competitive manufacturing,duopoly,1
+competitive manufacturing,incomplete information,1
+competitive manufacturing,information disclosure,1
+competitive manufacturing,leader-follower competition,1
+competitive manufacturing,logistics system design,1
+competitive manufacturing,manufacturing complexity,1
+competitive manufacturing,manufacturing technology,1
+competitive manufacturing,monopoly,1
+manufacturing complexity,duopoly,1
+manufacturing complexity,incomplete information,1
+manufacturing complexity,information disclosure,1
+manufacturing complexity,leader-follower competition,1
+manufacturing complexity,logistics system design,1
+manufacturing complexity,manufacturing technology,1
+manufacturing complexity,monopoly,1
+duopoly,incomplete information,1
+duopoly,information disclosure,1
+duopoly,leader-follower competition,1
+duopoly,logistics system design,1
+duopoly,manufacturing technology,1
+duopoly,monopoly,1
+monopoly,incomplete information,1
+monopoly,information disclosure,1
+monopoly,leader-follower competition,1
+monopoly,logistics system design,1
+monopoly,manufacturing technology,1
+logistics system design,incomplete information,1
+logistics system design,information disclosure,1
+logistics system design,leader-follower competition,1
+logistics system design,manufacturing technology,1
+incomplete information,information disclosure,1
+incomplete information,leader-follower competition,1
+incomplete information,manufacturing technology,1
+information disclosure,leader-follower competition,1
+information disclosure,manufacturing technology,1
+manufacturing technology,leader-follower competition,1
+multicore fiber,3d nanoprinting,1
+multicore fiber,c+l band,1
+multicore fiber,fan-in/fan-out devices,1
+multicore fiber,high refractive index contrast,1
+multicore fiber,insertion loss,1
+multicore fiber,inter-core crosstalk,1
+multicore fiber,total internal reflection,1
+fan-in/fan-out devices,3d nanoprinting,1
+fan-in/fan-out devices,c+l band,1
+fan-in/fan-out devices,high refractive index contrast,1
+fan-in/fan-out devices,insertion loss,1
+fan-in/fan-out devices,inter-core crosstalk,1
+fan-in/fan-out devices,total internal reflection,1
+3d nanoprinting,c+l band,1
+3d nanoprinting,high refractive index contrast,1
+3d nanoprinting,insertion loss,1
+3d nanoprinting,inter-core crosstalk,1
+3d nanoprinting,total internal reflection,1
+inter-core crosstalk,c+l band,1
+inter-core crosstalk,high refractive index contrast,1
+inter-core crosstalk,insertion loss,1
+inter-core crosstalk,total internal reflection,1
+insertion loss,c+l band,1
+insertion loss,high refractive index contrast,1
+insertion loss,total internal reflection,1
+total internal reflection,c+l band,1
+total internal reflection,high refractive index contrast,1
+high refractive index contrast,c+l band,1
+system dynamics,agent-based modeling,1
+system dynamics,anylogic,1
+system dynamics,causal loop diagrams,1
+system dynamics,profitability,1
+system dynamics,stock and flow diagrams,1
+system dynamics,supply chain optimization,1
+anylogic,agent-based modeling,1
+anylogic,causal loop diagrams,1
+anylogic,profitability,1
+anylogic,stock and flow diagrams,1
+anylogic,supply chain optimization,1
+agent-based modeling,causal loop diagrams,1
+agent-based modeling,profitability,1
+agent-based modeling,stock and flow diagrams,1
+agent-based modeling,supply chain optimization,1
+agent-based modeling,heuristic optimization,1
+agent-based modeling,inventory replenishment,1
+agent-based modeling,order processing time,1
+agent-based modeling,production disruption,1
+agent-based modeling,rescheduling,1
+causal loop diagrams,profitability,1
+causal loop diagrams,stock and flow diagrams,1
+causal loop diagrams,supply chain optimization,1
+stock and flow diagrams,profitability,1
+stock and flow diagrams,supply chain optimization,1
+profitability,supply chain optimization,1
+production planning and control,capacity requirements planning,1
+production planning and control,rough cut capacity planning,1
+production planning and control,capacity control,1
+production planning and control,make-to-stock,1
+production planning and control,production sequencing,1
+rough cut capacity planning,capacity requirements planning,1
+rough cut capacity planning,aggregate planning,1
+rough cut capacity planning,capacity planning,1
+rough cut capacity planning,cardboard packaging,1
+rough cut capacity planning,distribution control,1
+rough cut capacity planning,distribution requirements planning,1
+rough cut capacity planning,erp simulation,1
+rough cut capacity planning,master production schedule,1
+rough cut capacity planning,open source erp,1
+rough cut capacity planning,period order quantity,1
+rough cut capacity planning,snack packaging,1
+inventory optimization,cigarette manufacturing,1
+inventory optimization,cement,1
+inventory optimization,foaming agents,1
+inventory optimization,linear programming,1
+inventory optimization,production demand,1
+inventory optimization,raw material inventory control,1
+inventory optimization,raw material procurement,1
+inventory optimization,sand,1
+inventory optimization,warehouse stock,1
+raw material inventory control,cement,1
+raw material inventory control,foaming agents,1
+raw material inventory control,linear programming,1
+raw material inventory control,production demand,1
+raw material inventory control,raw material procurement,1
+raw material inventory control,sand,1
+raw material inventory control,warehouse stock,1
+linear programming,cement,1
+linear programming,foaming agents,1
+linear programming,production demand,1
+linear programming,raw material procurement,1
+linear programming,sand,1
+linear programming,warehouse stock,1
+linear programming,circular manufacturing,1
+linear programming,deterministic inventory model,1
+linear programming,energy decarbonization,1
+linear programming,low-carbon supply chain,1
+linear programming,remanufacturing,1
+linear programming,renewable energy allocation,1
+linear programming,reverse logistics,1
+linear programming,rolling horizon planning,1
+linear programming,sensor noise robustness,1
+linear programming,waste disposal costs,1
+cement,foaming agents,1
+cement,production demand,1
+cement,raw material procurement,1
+cement,sand,1
+cement,warehouse stock,1
+foaming agents,production demand,1
+foaming agents,raw material procurement,1
+foaming agents,sand,1
+foaming agents,warehouse stock,1
+sand,production demand,1
+sand,raw material procurement,1
+sand,warehouse stock,1
+production demand,raw material procurement,1
+production demand,warehouse stock,1
+warehouse stock,raw material procurement,1
+raw material procurement,food industry,1
+raw material procurement,operational efficiency,1
+raw material procurement,perishable goods,1
+raw material procurement,additive decomposition,1
+raw material procurement,ceiling panels,1
+raw material procurement,productivity,1
+raw material procurement,pvc resin,1
+raw material procurement,system dynamics modeling,1
+raw material procurement,moving average forecast,1
+raw material procurement,plywood industry,1
+raw material procurement,stockout reduction,1
+food industry,operational efficiency,1
+food industry,perishable goods,1
+perishable goods,operational efficiency,1
+perishable goods,internet of things,1
+perishable goods,kalman filter,1
+perishable goods,model predictive control,1
+perishable goods,perishable supply chain,1
+perishable goods,real-time sensor data,1
+perishable goods,rfid sensors,1
+perishable goods,state estimation,1
+closed-loop supply chain,inventory control strategies,1
+closed-loop supply chain,on-hand inventory,1
+closed-loop supply chain,operating costs,1
+closed-loop supply chain,return rate,1
+closed-loop supply chain,sustainable operations,1
+closed-loop supply chain,variance amplification,1
+closed-loop supply chain,batch size,1
+closed-loop supply chain,remanufacturing,2
+closed-loop supply chain,shipment frequency,1
+closed-loop supply chain,production time,1
+closed-loop supply chain,production-inventory model,1
+closed-loop supply chain,selling price,1
+closed-loop supply chain,technological progress,1
+variance amplification,inventory control strategies,1
+variance amplification,on-hand inventory,1
+variance amplification,operating costs,1
+variance amplification,return rate,1
+variance amplification,sustainable operations,1
+on-hand inventory,inventory control strategies,1
+on-hand inventory,operating costs,1
+on-hand inventory,return rate,1
+on-hand inventory,sustainable operations,1
+inventory control strategies,operating costs,1
+inventory control strategies,return rate,1
+inventory control strategies,sustainable operations,1
+return rate,operating costs,1
+return rate,sustainable operations,1
+sustainable operations,operating costs,1
+two-echelon supply chain,component availability,1
+two-echelon supply chain,fill rate,1
+two-echelon supply chain,inventory shortage,1
+two-echelon supply chain,kitting,1
+kitting,component availability,1
+kitting,fill rate,1
+kitting,inventory shortage,1
+fill rate,component availability,1
+fill rate,inventory shortage,1
+fill rate,raw material shortages,1
+fill rate,reorder point,1
+component availability,inventory shortage,1
+job shop scheduling,automated manufacturing,1
+job shop scheduling,disjunctive graph,1
+job shop scheduling,multi-objective scheduling,1
+job shop scheduling,neighborhood search,1
+neighborhood search,automated manufacturing,1
+neighborhood search,disjunctive graph,1
+neighborhood search,multi-objective scheduling,1
+disjunctive graph,automated manufacturing,1
+disjunctive graph,multi-objective scheduling,1
+multi-objective scheduling,automated manufacturing,1
+multi-objective scheduling,cooperative coevolutionary algorithm,1
+multi-objective scheduling,distributed manufacturing,1
+multi-objective scheduling,electronics supply chain,1
+multi-objective scheduling,energy optimization,1
+multi-objective scheduling,job batching,1
+multi-objective scheduling,job sequencing,1
+multi-objective scheduling,multi-agent reinforcement learning,1
+multi-objective scheduling,pareto front,1
+multi-objective scheduling,q-learning,1
+multi-objective scheduling,search operators,1
+multi-objective scheduling,third-party logistics,1
+deterministic inventory model,circular manufacturing,1
+deterministic inventory model,energy decarbonization,1
+deterministic inventory model,low-carbon supply chain,1
+deterministic inventory model,remanufacturing,1
+deterministic inventory model,renewable energy allocation,1
+deterministic inventory model,reverse logistics,1
+deterministic inventory model,rolling horizon planning,1
+deterministic inventory model,sensor noise robustness,1
+deterministic inventory model,waste disposal costs,1
+reverse logistics,circular manufacturing,1
+reverse logistics,energy decarbonization,1
+reverse logistics,low-carbon supply chain,1
+reverse logistics,remanufacturing,1
+reverse logistics,renewable energy allocation,1
+reverse logistics,rolling horizon planning,1
+reverse logistics,sensor noise robustness,1
+reverse logistics,waste disposal costs,1
+remanufacturing,circular manufacturing,1
+remanufacturing,energy decarbonization,1
+remanufacturing,low-carbon supply chain,1
+remanufacturing,renewable energy allocation,1
+remanufacturing,rolling horizon planning,1
+remanufacturing,sensor noise robustness,1
+remanufacturing,waste disposal costs,1
+remanufacturing,bullwhip effect,1
+remanufacturing,capacity planning,1
+remanufacturing,product recovery,1
+remanufacturing,batch size,1
+remanufacturing,shipment frequency,1
+remanufacturing,production time,1
+remanufacturing,production-inventory model,1
+remanufacturing,selling price,1
+remanufacturing,technological progress,1
+renewable energy allocation,circular manufacturing,1
+renewable energy allocation,energy decarbonization,1
+renewable energy allocation,low-carbon supply chain,1
+renewable energy allocation,rolling horizon planning,1
+renewable energy allocation,sensor noise robustness,1
+renewable energy allocation,waste disposal costs,1
+sensor noise robustness,circular manufacturing,1
+sensor noise robustness,energy decarbonization,1
+sensor noise robustness,low-carbon supply chain,1
+sensor noise robustness,rolling horizon planning,1
+sensor noise robustness,waste disposal costs,1
+rolling horizon planning,circular manufacturing,1
+rolling horizon planning,energy decarbonization,1
+rolling horizon planning,low-carbon supply chain,1
+rolling horizon planning,waste disposal costs,1
+circular manufacturing,energy decarbonization,1
+circular manufacturing,low-carbon supply chain,1
+circular manufacturing,waste disposal costs,1
+low-carbon supply chain,energy decarbonization,1
+low-carbon supply chain,waste disposal costs,1
+energy decarbonization,waste disposal costs,1
+make-to-stock,capacity control,1
+make-to-stock,production sequencing,1
+make-to-stock,buffer inventory,1
+make-to-stock,cement production,1
+make-to-stock,forecast error,1
+make-to-stock,inventory risk,1
+make-to-stock,lstm,1
+make-to-stock,reorder point,1
+make-to-stock,seasonal exponential smoothing,1
+make-to-stock,supply chain decision-making,1
+production sequencing,capacity control,1
+inventory management system,mining companies,1
+inventory management system,organizational performance,1
+inventory management system,spare parts,1
+inventory management system,stockouts,1
+organizational performance,mining companies,1
+organizational performance,spare parts,1
+organizational performance,stockouts,1
+mining companies,spare parts,1
+mining companies,stockouts,1
+spare parts,stockouts,1
+stockouts,order quantity optimization,1
+stockouts,data-driven manufacturing,1
+stockouts,industrial internet of things,1
+stockouts,learning factory,1
+stockouts,process optimization,1
+stockouts,smart factory,1
+product recovery,setup costs,1
+product recovery,bullwhip effect,1
+product recovery,capacity planning,1
+chipless rfid,backscattered signal,1
+chipless rfid,confusion matrix,1
+chipless rfid,deep learning,1
+chipless rfid,detection error rate,1
+chipless rfid,fine-tuning,1
+chipless rfid,millimeter-wave imaging,1
+chipless rfid,rfid tag detection,1
+rfid tag detection,backscattered signal,1
+rfid tag detection,confusion matrix,1
+rfid tag detection,deep learning,1
+rfid tag detection,detection error rate,1
+rfid tag detection,fine-tuning,1
+rfid tag detection,millimeter-wave imaging,1
+millimeter-wave imaging,backscattered signal,1
+millimeter-wave imaging,confusion matrix,1
+millimeter-wave imaging,deep learning,1
+millimeter-wave imaging,detection error rate,1
+millimeter-wave imaging,fine-tuning,1
+backscattered signal,confusion matrix,1
+backscattered signal,deep learning,1
+backscattered signal,detection error rate,1
+backscattered signal,fine-tuning,1
+deep learning,confusion matrix,1
+deep learning,detection error rate,1
+deep learning,fine-tuning,1
+deep learning,artificial neural networks,1
+deep learning,color density,1
+deep learning,ensemble regression,1
+deep learning,feature engineering,1
+deep learning,long short-term memory networks,1
+deep learning,printing resolution,1
+deep learning,conducting polymers,1
+deep learning,flexible substrates,1
+deep learning,interdigitated electrodes,1
+deep learning,piezoresistive sensors,1
+deep learning,real-time inventory management,1
+deep learning,screen-printed sensors,1
+fine-tuning,confusion matrix,1
+fine-tuning,detection error rate,1
+detection error rate,confusion matrix,1
+reorder point,raw material shortages,1
+reorder point,buffer inventory,1
+reorder point,cement production,1
+reorder point,forecast error,1
+reorder point,inventory risk,1
+reorder point,lstm,1
+reorder point,seasonal exponential smoothing,1
+reorder point,supply chain decision-making,1
+radio frequency identification,anesthesia machines,1
+radio frequency identification,drug inventory management,1
+radio frequency identification,patient safety,1
+radio frequency identification,workflow efficiency,1
+drug inventory management,anesthesia machines,1
+drug inventory management,patient safety,1
+drug inventory management,workflow efficiency,1
+drug inventory management,discrete event simulation,1
+drug inventory management,inventory turnover,1
+drug inventory management,overproduction,1
+drug inventory management,pharmaceutical manufacturing,1
+drug inventory management,product expiration,1
+drug inventory management,safety stock optimization,1
+drug inventory management,two-stage stochastic programming,1
+drug inventory management,xgboost,1
+anesthesia machines,patient safety,1
+anesthesia machines,workflow efficiency,1
+patient safety,workflow efficiency,1
+bacteriophage lambda,at base pairs,1
+bacteriophage lambda,dna ejection,1
+bacteriophage lambda,dna packaging,1
+bacteriophage lambda,dna stiffness,1
+bacteriophage lambda,dna visualization,1
+bacteriophage lambda,fifo,1
+bacteriophage lambda,lifo,1
+bacteriophage lambda,phage capsid,1
+dna ejection,at base pairs,1
+dna ejection,dna packaging,1
+dna ejection,dna stiffness,1
+dna ejection,dna visualization,1
+dna ejection,fifo,1
+dna ejection,lifo,1
+dna ejection,phage capsid,1
+phage capsid,at base pairs,1
+phage capsid,dna packaging,1
+phage capsid,dna stiffness,1
+phage capsid,dna visualization,1
+phage capsid,fifo,1
+phage capsid,lifo,1
+at base pairs,dna packaging,1
+at base pairs,dna stiffness,1
+at base pairs,dna visualization,1
+at base pairs,fifo,1
+at base pairs,lifo,1
+lifo,dna packaging,1
+lifo,dna stiffness,1
+lifo,dna visualization,1
+lifo,fifo,1
+fifo,dna packaging,1
+fifo,dna stiffness,1
+fifo,dna visualization,1
+fifo,10 gigabit ethernet,1
+fifo,45 nm cmos,1
+fifo,block synchronization,1
+fifo,dc balance,1
+fifo,gearbox,1
+fifo,low power design,1
+fifo,optical transceivers,1
+fifo,physical layer,1
+fifo,receiver,1
+fifo,scrambling,1
+fifo,test pattern generator,1
+fifo,transmitter,1
+dna packaging,dna stiffness,1
+dna packaging,dna visualization,1
+dna stiffness,dna visualization,1
+supply chain network design,facility location,1
+supply chain network design,goodness of fit,1
+supply chain network design,logistics optimization,1
+supply chain network design,maximum likelihood estimation,1
+supply chain network design,order allocation,1
+supply chain network design,stochastic programming,1
+order allocation,facility location,1
+order allocation,goodness of fit,1
+order allocation,logistics optimization,1
+order allocation,maximum likelihood estimation,1
+order allocation,stochastic programming,1
+stochastic programming,facility location,1
+stochastic programming,goodness of fit,1
+stochastic programming,logistics optimization,1
+stochastic programming,maximum likelihood estimation,1
+goodness of fit,facility location,1
+goodness of fit,logistics optimization,1
+goodness of fit,maximum likelihood estimation,1
+maximum likelihood estimation,facility location,1
+maximum likelihood estimation,logistics optimization,1
+facility location,logistics optimization,1
+cyber-physical systems,conveyor belt,1
+cyber-physical systems,mining industry,1
+cyber-physical systems,mixed integer programming,1
+cyber-physical systems,smart manufacturing,1
+conveyor belt,mining industry,1
+conveyor belt,mixed integer programming,1
+conveyor belt,smart manufacturing,1
+mining industry,mixed integer programming,1
+mining industry,smart manufacturing,1
+mixed integer programming,smart manufacturing,1
+mixed integer programming,batch production,1
+mixed integer programming,changeover costs,1
+mixed integer programming,column generation,1
+mixed integer programming,equipment manufacturing,1
+mixed integer programming,matheuristic,1
+mixed integer programming,minimum order quantity,1
+mixed integer programming,order delivery,1
+mixed integer programming,sequence-dependent setup times,1
+smart manufacturing,explainable optimization,1
+smart manufacturing,fuzzy inference rules,1
+smart manufacturing,membership function optimization,1
+smart manufacturing,pareto front analysis,1
+smart manufacturing,supplier disruption,1
+smart manufacturing,cloud computing,1
+smart manufacturing,distributed computing,1
+smart manufacturing,high-performance computing,1
+smart manufacturing,horizontal scaling,1
+smart manufacturing,microservices,1
+smart manufacturing,operational data,1
+smart manufacturing,predictive analytics,1
+smart manufacturing,real-time data processing,1
+smart manufacturing,system resilience,1
+smart manufacturing,warehouse logistics,1
+model predictive control,internet of things,1
+model predictive control,kalman filter,1
+model predictive control,perishable supply chain,1
+model predictive control,real-time sensor data,1
+model predictive control,rfid sensors,1
+model predictive control,state estimation,1
+internet of things,kalman filter,1
+internet of things,perishable supply chain,1
+internet of things,real-time sensor data,1
+internet of things,rfid sensors,1
+internet of things,state estimation,1
+internet of things,inventory tracking,1
+internet of things,real-time data transmission,1
+internet of things,sensor networks,1
+internet of things,smart containers,1
+internet of things,stm32 microcontroller,1
+internet of things,weight sensing,1
+internet of things,automated material handling systems,1
+internet of things,human-machine interaction,1
+internet of things,robot mobility,1
+internet of things,thingspeak,1
+internet of things,warehouse automation,1
+real-time sensor data,kalman filter,1
+real-time sensor data,perishable supply chain,1
+real-time sensor data,rfid sensors,1
+real-time sensor data,state estimation,1
+kalman filter,perishable supply chain,1
+kalman filter,rfid sensors,1
+kalman filter,state estimation,1
+state estimation,perishable supply chain,1
+state estimation,rfid sensors,1
+rfid sensors,perishable supply chain,1
+optical network resource allocation,deep reinforcement learning,1
+deep reinforcement learning,markov decision process,1
+deep reinforcement learning,spare parts inventory,1
+deep reinforcement learning,threshold policy,1
+equipment manufacturing,batch production,1
+equipment manufacturing,changeover costs,1
+equipment manufacturing,column generation,1
+equipment manufacturing,matheuristic,1
+equipment manufacturing,minimum order quantity,1
+equipment manufacturing,order delivery,1
+equipment manufacturing,sequence-dependent setup times,1
+sequence-dependent setup times,batch production,1
+sequence-dependent setup times,changeover costs,1
+sequence-dependent setup times,column generation,1
+sequence-dependent setup times,matheuristic,1
+sequence-dependent setup times,minimum order quantity,1
+sequence-dependent setup times,order delivery,1
+changeover costs,batch production,1
+changeover costs,column generation,1
+changeover costs,matheuristic,1
+changeover costs,minimum order quantity,1
+changeover costs,order delivery,1
+batch production,column generation,1
+batch production,matheuristic,1
+batch production,minimum order quantity,1
+batch production,order delivery,1
+minimum order quantity,column generation,1
+minimum order quantity,matheuristic,1
+minimum order quantity,order delivery,1
+order delivery,column generation,1
+order delivery,matheuristic,1
+column generation,matheuristic,1
+cable-driven parallel robots,actuation,1
+cable-driven parallel robots,camera stabilization,1
+cable-driven parallel robots,computer vision,1
+cable-driven parallel robots,reconfigurable robots,1
+cable-driven parallel robots,static analysis,1
+cable-driven parallel robots,warehouse monitoring,1
+warehouse monitoring,actuation,1
+warehouse monitoring,camera stabilization,1
+warehouse monitoring,computer vision,1
+warehouse monitoring,reconfigurable robots,1
+warehouse monitoring,static analysis,1
+static analysis,actuation,1
+static analysis,camera stabilization,1
+static analysis,computer vision,1
+static analysis,reconfigurable robots,1
+actuation,camera stabilization,1
+actuation,computer vision,1
+actuation,reconfigurable robots,1
+camera stabilization,computer vision,1
+camera stabilization,reconfigurable robots,1
+computer vision,reconfigurable robots,1
+object size measurement,camera calibration,1
+object size measurement,contour detection,1
+object size measurement,dual-view imaging,1
+object size measurement,precision and accuracy,1
+dual-view imaging,camera calibration,1
+dual-view imaging,contour detection,1
+dual-view imaging,precision and accuracy,1
+camera calibration,contour detection,1
+camera calibration,precision and accuracy,1
+contour detection,precision and accuracy,1
+snack packaging,aggregate planning,1
+snack packaging,capacity planning,1
+snack packaging,cardboard packaging,1
+snack packaging,distribution control,1
+snack packaging,distribution requirements planning,1
+snack packaging,erp simulation,1
+snack packaging,master production schedule,1
+snack packaging,open source erp,1
+snack packaging,period order quantity,1
+cardboard packaging,aggregate planning,1
+cardboard packaging,capacity planning,1
+cardboard packaging,distribution control,1
+cardboard packaging,distribution requirements planning,1
+cardboard packaging,erp simulation,1
+cardboard packaging,master production schedule,1
+cardboard packaging,open source erp,1
+cardboard packaging,period order quantity,1
+capacity planning,aggregate planning,1
+capacity planning,distribution control,1
+capacity planning,distribution requirements planning,1
+capacity planning,erp simulation,1
+capacity planning,master production schedule,1
+capacity planning,open source erp,1
+capacity planning,period order quantity,1
+capacity planning,bullwhip effect,1
+distribution control,aggregate planning,1
+distribution control,distribution requirements planning,1
+distribution control,erp simulation,1
+distribution control,master production schedule,1
+distribution control,open source erp,1
+distribution control,period order quantity,1
+aggregate planning,distribution requirements planning,1
+aggregate planning,erp simulation,1
+aggregate planning,master production schedule,1
+aggregate planning,open source erp,1
+aggregate planning,period order quantity,1
+distribution requirements planning,erp simulation,1
+distribution requirements planning,master production schedule,1
+distribution requirements planning,open source erp,1
+distribution requirements planning,period order quantity,1
+period order quantity,erp simulation,1
+period order quantity,master production schedule,1
+period order quantity,open source erp,1
+erp simulation,master production schedule,1
+erp simulation,open source erp,1
+open source erp,master production schedule,1
+additive decomposition,ceiling panels,1
+additive decomposition,productivity,1
+additive decomposition,pvc resin,1
+additive decomposition,system dynamics modeling,1
+pvc resin,ceiling panels,1
+pvc resin,productivity,1
+pvc resin,system dynamics modeling,1
+ceiling panels,productivity,1
+ceiling panels,system dynamics modeling,1
+system dynamics modeling,productivity,1
+plywood industry,moving average forecast,1
+plywood industry,stockout reduction,1
+moving average forecast,stockout reduction,1
+sparse observations,high-throughput inspection,1
+sparse observations,model compression,1
+sparse observations,object tracking,1
+sparse observations,temporal subsampling,1
+temporal subsampling,high-throughput inspection,1
+temporal subsampling,model compression,1
+temporal subsampling,object tracking,1
+object tracking,high-throughput inspection,1
+object tracking,model compression,1
+high-throughput inspection,model compression,1
+sensor networks,inventory tracking,1
+sensor networks,real-time data transmission,1
+sensor networks,smart containers,1
+sensor networks,stm32 microcontroller,1
+sensor networks,weight sensing,1
+stm32 microcontroller,inventory tracking,1
+stm32 microcontroller,real-time data transmission,1
+stm32 microcontroller,smart containers,1
+stm32 microcontroller,weight sensing,1
+weight sensing,inventory tracking,1
+weight sensing,real-time data transmission,1
+weight sensing,smart containers,1
+inventory tracking,real-time data transmission,1
+inventory tracking,smart containers,1
+inventory tracking,channel measurement,1
+inventory tracking,packaging quality control,1
+inventory tracking,proximity estimation,1
+inventory tracking,self-checkout,1
+inventory tracking,spatio-temporal graph,1
+inventory tracking,digital transformation,1
+inventory tracking,machine selection,1
+inventory tracking,robot manipulators,1
+smart containers,real-time data transmission,1
+high-mix low-volume production,electronic manufacturing,1
+high-mix low-volume production,key performance indicators,1
+electronic manufacturing,key performance indicators,1
+image classification,automated quality control,1
+image classification,convolutional neural networks,1
+image classification,efficientnet,1
+image classification,transfer learning,1
+convolutional neural networks,automated quality control,1
+convolutional neural networks,efficientnet,1
+convolutional neural networks,transfer learning,1
+convolutional neural networks,aluminum profiles,1
+convolutional neural networks,automated visual inspection,1
+convolutional neural networks,camera-based inspection,1
+convolutional neural networks,image segmentation,1
+convolutional neural networks,manufacturing cells,1
+convolutional neural networks,part classification,1
+convolutional neural networks,yolov8,1
+efficientnet,automated quality control,1
+efficientnet,transfer learning,1
+transfer learning,automated quality control,1
+fuzzy inference rules,explainable optimization,1
+fuzzy inference rules,membership function optimization,1
+fuzzy inference rules,pareto front analysis,1
+fuzzy inference rules,supplier disruption,1
+membership function optimization,explainable optimization,1
+membership function optimization,pareto front analysis,1
+membership function optimization,supplier disruption,1
+supplier disruption,explainable optimization,1
+supplier disruption,pareto front analysis,1
+explainable optimization,pareto front analysis,1
+inventory risk,buffer inventory,1
+inventory risk,cement production,1
+inventory risk,forecast error,1
+inventory risk,lstm,1
+inventory risk,seasonal exponential smoothing,1
+inventory risk,supply chain decision-making,1
+cement production,buffer inventory,1
+cement production,forecast error,1
+cement production,lstm,1
+cement production,seasonal exponential smoothing,1
+cement production,supply chain decision-making,1
+forecast error,buffer inventory,1
+forecast error,lstm,1
+forecast error,seasonal exponential smoothing,1
+forecast error,supply chain decision-making,1
+lstm,buffer inventory,1
+lstm,seasonal exponential smoothing,1
+lstm,supply chain decision-making,1
+seasonal exponential smoothing,buffer inventory,1
+seasonal exponential smoothing,supply chain decision-making,1
+buffer inventory,supply chain decision-making,1
+aluminum profiles,automated visual inspection,1
+aluminum profiles,camera-based inspection,1
+aluminum profiles,image segmentation,1
+aluminum profiles,manufacturing cells,1
+aluminum profiles,part classification,1
+aluminum profiles,yolov8,1
+automated visual inspection,camera-based inspection,1
+automated visual inspection,image segmentation,1
+automated visual inspection,manufacturing cells,1
+automated visual inspection,part classification,1
+automated visual inspection,yolov8,1
+part classification,camera-based inspection,1
+part classification,image segmentation,1
+part classification,manufacturing cells,1
+part classification,yolov8,1
+yolov8,camera-based inspection,1
+yolov8,image segmentation,1
+yolov8,manufacturing cells,1
+manufacturing cells,camera-based inspection,1
+manufacturing cells,image segmentation,1
+image segmentation,camera-based inspection,1
+object detection,retinanet,1
+object detection,specular reflection,1
+object detection,ssd,1
+object detection,yolov5,1
+object detection,edge computing,1
+object detection,industrial automation,1
+object detection,jetson nano,1
+object detection,low energy consumption,1
+object detection,programmable logic controller,1
+object detection,real-time detection,1
+object detection,yolov7,1
+object detection,yolov7-tiny,1
+yolov5,retinanet,1
+yolov5,specular reflection,1
+yolov5,ssd,1
+ssd,retinanet,1
+ssd,specular reflection,1
+retinanet,specular reflection,1
+ramadan,community participation,1
+ramadan,composting,1
+ramadan,food packaging,1
+ramadan,food supply chain,1
+ramadan,food waste reduction,1
+ramadan,life cycle assessment,1
+ramadan,menu optimization,1
+ramadan,nutrient cycling,1
+ramadan,portion control,1
+ramadan,zero waste,1
+zero waste,community participation,1
+zero waste,composting,1
+zero waste,food packaging,1
+zero waste,food supply chain,1
+zero waste,food waste reduction,1
+zero waste,life cycle assessment,1
+zero waste,menu optimization,1
+zero waste,nutrient cycling,1
+zero waste,portion control,1
+food waste reduction,community participation,1
+food waste reduction,composting,1
+food waste reduction,food packaging,1
+food waste reduction,food supply chain,1
+food waste reduction,life cycle assessment,1
+food waste reduction,menu optimization,1
+food waste reduction,nutrient cycling,1
+food waste reduction,portion control,1
+life cycle assessment,community participation,1
+life cycle assessment,composting,1
+life cycle assessment,food packaging,1
+life cycle assessment,food supply chain,1
+life cycle assessment,menu optimization,1
+life cycle assessment,nutrient cycling,1
+life cycle assessment,portion control,1
+composting,community participation,1
+composting,food packaging,1
+composting,food supply chain,1
+composting,menu optimization,1
+composting,nutrient cycling,1
+composting,portion control,1
+nutrient cycling,community participation,1
+nutrient cycling,food packaging,1
+nutrient cycling,food supply chain,1
+nutrient cycling,menu optimization,1
+nutrient cycling,portion control,1
+portion control,community participation,1
+portion control,food packaging,1
+portion control,food supply chain,1
+portion control,menu optimization,1
+menu optimization,community participation,1
+menu optimization,food packaging,1
+menu optimization,food supply chain,1
+food packaging,community participation,1
+food packaging,food supply chain,1
+community participation,food supply chain,1
+yolov7,edge computing,1
+yolov7,industrial automation,1
+yolov7,jetson nano,1
+yolov7,low energy consumption,1
+yolov7,programmable logic controller,1
+yolov7,real-time detection,1
+yolov7,yolov7-tiny,1
+yolov7-tiny,edge computing,1
+yolov7-tiny,industrial automation,1
+yolov7-tiny,jetson nano,1
+yolov7-tiny,low energy consumption,1
+yolov7-tiny,programmable logic controller,1
+yolov7-tiny,real-time detection,1
+edge computing,industrial automation,1
+edge computing,jetson nano,1
+edge computing,low energy consumption,1
+edge computing,programmable logic controller,1
+edge computing,real-time detection,1
+jetson nano,industrial automation,1
+jetson nano,low energy consumption,1
+jetson nano,programmable logic controller,1
+jetson nano,real-time detection,1
+programmable logic controller,industrial automation,1
+programmable logic controller,low energy consumption,1
+programmable logic controller,real-time detection,1
+industrial automation,low energy consumption,1
+industrial automation,real-time detection,1
+real-time detection,low energy consumption,1
+10 gigabit ethernet,45 nm cmos,1
+10 gigabit ethernet,block synchronization,1
+10 gigabit ethernet,dc balance,1
+10 gigabit ethernet,gearbox,1
+10 gigabit ethernet,low power design,1
+10 gigabit ethernet,optical transceivers,1
+10 gigabit ethernet,physical layer,1
+10 gigabit ethernet,receiver,1
+10 gigabit ethernet,scrambling,1
+10 gigabit ethernet,test pattern generator,1
+10 gigabit ethernet,transmitter,1
+optical transceivers,45 nm cmos,1
+optical transceivers,block synchronization,1
+optical transceivers,dc balance,1
+optical transceivers,gearbox,1
+optical transceivers,low power design,1
+optical transceivers,physical layer,1
+optical transceivers,receiver,1
+optical transceivers,scrambling,1
+optical transceivers,test pattern generator,1
+optical transceivers,transmitter,1
+physical layer,45 nm cmos,1
+physical layer,block synchronization,1
+physical layer,dc balance,1
+physical layer,gearbox,1
+physical layer,low power design,1
+physical layer,receiver,1
+physical layer,scrambling,1
+physical layer,test pattern generator,1
+physical layer,transmitter,1
+transmitter,45 nm cmos,1
+transmitter,block synchronization,1
+transmitter,dc balance,1
+transmitter,gearbox,1
+transmitter,low power design,1
+transmitter,receiver,1
+transmitter,scrambling,1
+transmitter,test pattern generator,1
+receiver,45 nm cmos,1
+receiver,block synchronization,1
+receiver,dc balance,1
+receiver,gearbox,1
+receiver,low power design,1
+receiver,scrambling,1
+receiver,test pattern generator,1
+gearbox,45 nm cmos,1
+gearbox,block synchronization,1
+gearbox,dc balance,1
+gearbox,low power design,1
+gearbox,scrambling,1
+gearbox,test pattern generator,1
+scrambling,45 nm cmos,1
+scrambling,block synchronization,1
+scrambling,dc balance,1
+scrambling,low power design,1
+scrambling,test pattern generator,1
+dc balance,45 nm cmos,1
+dc balance,block synchronization,1
+dc balance,low power design,1
+dc balance,test pattern generator,1
+block synchronization,45 nm cmos,1
+block synchronization,low power design,1
+block synchronization,test pattern generator,1
+test pattern generator,45 nm cmos,1
+test pattern generator,low power design,1
+45 nm cmos,low power design,1
+fmcw radar,autonomous driving,1
+fmcw radar,co-simulation,1
+fmcw radar,constant false alarm rate,1
+fmcw radar,environmental perception,1
+fmcw radar,functional mock-up interface,1
+fmcw radar,intermodulation products,1
+fmcw radar,noise figure,1
+fmcw radar,phase imbalance,1
+fmcw radar,phase noise,1
+fmcw radar,range-doppler map,1
+fmcw radar,ray tracing,1
+fmcw radar,simulation-based testing,1
+fmcw radar,virtual antenna array,1
+environmental perception,autonomous driving,1
+environmental perception,co-simulation,1
+environmental perception,constant false alarm rate,1
+environmental perception,functional mock-up interface,1
+environmental perception,intermodulation products,1
+environmental perception,noise figure,1
+environmental perception,phase imbalance,1
+environmental perception,phase noise,1
+environmental perception,range-doppler map,1
+environmental perception,ray tracing,1
+environmental perception,simulation-based testing,1
+environmental perception,virtual antenna array,1
+autonomous driving,co-simulation,1
+autonomous driving,constant false alarm rate,1
+autonomous driving,functional mock-up interface,1
+autonomous driving,intermodulation products,1
+autonomous driving,noise figure,1
+autonomous driving,phase imbalance,1
+autonomous driving,phase noise,1
+autonomous driving,range-doppler map,1
+autonomous driving,ray tracing,1
+autonomous driving,simulation-based testing,1
+autonomous driving,virtual antenna array,1
+functional mock-up interface,co-simulation,1
+functional mock-up interface,constant false alarm rate,1
+functional mock-up interface,intermodulation products,1
+functional mock-up interface,noise figure,1
+functional mock-up interface,phase imbalance,1
+functional mock-up interface,phase noise,1
+functional mock-up interface,range-doppler map,1
+functional mock-up interface,ray tracing,1
+functional mock-up interface,simulation-based testing,1
+functional mock-up interface,virtual antenna array,1
+co-simulation,constant false alarm rate,1
+co-simulation,intermodulation products,1
+co-simulation,noise figure,1
+co-simulation,phase imbalance,1
+co-simulation,phase noise,1
+co-simulation,range-doppler map,1
+co-simulation,ray tracing,1
+co-simulation,simulation-based testing,1
+co-simulation,virtual antenna array,1
+ray tracing,constant false alarm rate,1
+ray tracing,intermodulation products,1
+ray tracing,noise figure,1
+ray tracing,phase imbalance,1
+ray tracing,phase noise,1
+ray tracing,range-doppler map,1
+ray tracing,simulation-based testing,1
+ray tracing,virtual antenna array,1
+virtual antenna array,constant false alarm rate,1
+virtual antenna array,intermodulation products,1
+virtual antenna array,noise figure,1
+virtual antenna array,phase imbalance,1
+virtual antenna array,phase noise,1
+virtual antenna array,range-doppler map,1
+virtual antenna array,simulation-based testing,1
+range-doppler map,constant false alarm rate,1
+range-doppler map,intermodulation products,1
+range-doppler map,noise figure,1
+range-doppler map,phase imbalance,1
+range-doppler map,phase noise,1
+range-doppler map,simulation-based testing,1
+constant false alarm rate,intermodulation products,1
+constant false alarm rate,noise figure,1
+constant false alarm rate,phase imbalance,1
+constant false alarm rate,phase noise,1
+constant false alarm rate,simulation-based testing,1
+phase noise,intermodulation products,1
+phase noise,noise figure,1
+phase noise,phase imbalance,1
+phase noise,simulation-based testing,1
+phase imbalance,intermodulation products,1
+phase imbalance,noise figure,1
+phase imbalance,simulation-based testing,1
+intermodulation products,noise figure,1
+intermodulation products,simulation-based testing,1
+noise figure,simulation-based testing,1
+artificial neural networks,fabric thickness,1
+artificial neural networks,gradient boosting,1
+artificial neural networks,random forest,1
+artificial neural networks,stitch length,1
+artificial neural networks,streamlit web interface,1
+artificial neural networks,color density,1
+artificial neural networks,ensemble regression,1
+artificial neural networks,feature engineering,1
+artificial neural networks,long short-term memory networks,1
+artificial neural networks,printing resolution,1
+random forest,fabric thickness,1
+random forest,gradient boosting,1
+random forest,stitch length,1
+random forest,streamlit web interface,1
+gradient boosting,fabric thickness,1
+gradient boosting,stitch length,1
+gradient boosting,streamlit web interface,1
+streamlit web interface,fabric thickness,1
+streamlit web interface,stitch length,1
+fabric thickness,stitch length,1
+cloud computing,distributed computing,1
+cloud computing,high-performance computing,1
+cloud computing,horizontal scaling,1
+cloud computing,microservices,1
+cloud computing,operational data,1
+cloud computing,predictive analytics,1
+cloud computing,real-time data processing,1
+cloud computing,system resilience,1
+cloud computing,warehouse logistics,1
+cloud computing,bicriteria approximation,1
+cloud computing,dynamic pricing,1
+cloud computing,food delivery,1
+cloud computing,m/m/1 queue,1
+cloud computing,m/m/m queue,1
+cloud computing,make-to-order production,1
+cloud computing,price-sensitive customers,1
+cloud computing,queue length minimization,1
+cloud computing,queueing systems,1
+cloud computing,revenue maximization,1
+cloud computing,sojourn time,1
+high-performance computing,distributed computing,1
+high-performance computing,horizontal scaling,1
+high-performance computing,microservices,1
+high-performance computing,operational data,1
+high-performance computing,predictive analytics,1
+high-performance computing,real-time data processing,1
+high-performance computing,system resilience,1
+high-performance computing,warehouse logistics,1
+microservices,distributed computing,1
+microservices,horizontal scaling,1
+microservices,operational data,1
+microservices,predictive analytics,1
+microservices,real-time data processing,1
+microservices,system resilience,1
+microservices,warehouse logistics,1
+distributed computing,horizontal scaling,1
+distributed computing,operational data,1
+distributed computing,predictive analytics,1
+distributed computing,real-time data processing,1
+distributed computing,system resilience,1
+distributed computing,warehouse logistics,1
+horizontal scaling,operational data,1
+horizontal scaling,predictive analytics,1
+horizontal scaling,real-time data processing,1
+horizontal scaling,system resilience,1
+horizontal scaling,warehouse logistics,1
+predictive analytics,operational data,1
+predictive analytics,real-time data processing,1
+predictive analytics,system resilience,1
+predictive analytics,warehouse logistics,1
+system resilience,operational data,1
+system resilience,real-time data processing,1
+system resilience,warehouse logistics,1
+warehouse logistics,operational data,1
+warehouse logistics,real-time data processing,1
+real-time data processing,operational data,1
+distributed manufacturing,cooperative coevolutionary algorithm,1
+distributed manufacturing,electronics supply chain,1
+distributed manufacturing,energy optimization,1
+distributed manufacturing,job batching,1
+distributed manufacturing,job sequencing,1
+distributed manufacturing,multi-agent reinforcement learning,1
+distributed manufacturing,pareto front,1
+distributed manufacturing,q-learning,1
+distributed manufacturing,search operators,1
+distributed manufacturing,third-party logistics,1
+cooperative coevolutionary algorithm,electronics supply chain,1
+cooperative coevolutionary algorithm,energy optimization,1
+cooperative coevolutionary algorithm,job batching,1
+cooperative coevolutionary algorithm,job sequencing,1
+cooperative coevolutionary algorithm,multi-agent reinforcement learning,1
+cooperative coevolutionary algorithm,pareto front,1
+cooperative coevolutionary algorithm,q-learning,1
+cooperative coevolutionary algorithm,search operators,1
+cooperative coevolutionary algorithm,third-party logistics,1
+third-party logistics,electronics supply chain,1
+third-party logistics,energy optimization,1
+third-party logistics,job batching,1
+third-party logistics,job sequencing,1
+third-party logistics,multi-agent reinforcement learning,1
+third-party logistics,pareto front,1
+third-party logistics,q-learning,1
+third-party logistics,search operators,1
+job batching,electronics supply chain,1
+job batching,energy optimization,1
+job batching,job sequencing,1
+job batching,multi-agent reinforcement learning,1
+job batching,pareto front,1
+job batching,q-learning,1
+job batching,search operators,1
+energy optimization,electronics supply chain,1
+energy optimization,job sequencing,1
+energy optimization,multi-agent reinforcement learning,1
+energy optimization,pareto front,1
+energy optimization,q-learning,1
+energy optimization,search operators,1
+q-learning,electronics supply chain,1
+q-learning,job sequencing,1
+q-learning,multi-agent reinforcement learning,1
+q-learning,pareto front,1
+q-learning,search operators,1
+pareto front,electronics supply chain,1
+pareto front,job sequencing,1
+pareto front,multi-agent reinforcement learning,1
+pareto front,search operators,1
+electronics supply chain,job sequencing,1
+electronics supply chain,multi-agent reinforcement learning,1
+electronics supply chain,search operators,1
+job sequencing,multi-agent reinforcement learning,1
+job sequencing,search operators,1
+search operators,multi-agent reinforcement learning,1
+vertical integration,backward integration,1
+vertical integration,chinese manufacturing firms,1
+vertical integration,coordination costs,1
+vertical integration,forward integration,1
+vertical integration,inventory performance,1
+vertical integration,resource-based view,1
+vertical integration,supply chain position,1
+vertical integration,transaction cost economics,1
+forward integration,backward integration,1
+forward integration,chinese manufacturing firms,1
+forward integration,coordination costs,1
+forward integration,inventory performance,1
+forward integration,resource-based view,1
+forward integration,supply chain position,1
+forward integration,transaction cost economics,1
+backward integration,chinese manufacturing firms,1
+backward integration,coordination costs,1
+backward integration,inventory performance,1
+backward integration,resource-based view,1
+backward integration,supply chain position,1
+backward integration,transaction cost economics,1
+inventory performance,chinese manufacturing firms,1
+inventory performance,coordination costs,1
+inventory performance,resource-based view,1
+inventory performance,supply chain position,1
+inventory performance,transaction cost economics,1
+supply chain position,chinese manufacturing firms,1
+supply chain position,coordination costs,1
+supply chain position,resource-based view,1
+supply chain position,transaction cost economics,1
+chinese manufacturing firms,coordination costs,1
+chinese manufacturing firms,resource-based view,1
+chinese manufacturing firms,transaction cost economics,1
+transaction cost economics,coordination costs,1
+transaction cost economics,resource-based view,1
+resource-based view,coordination costs,1
+resnet,feature fusion,1
+resnet,logistics warehouse,1
+resnet,measurement noise robustness,1
+feature fusion,logistics warehouse,1
+feature fusion,measurement noise robustness,1
+logistics warehouse,measurement noise robustness,1
+spatio-temporal graph,channel measurement,1
+spatio-temporal graph,packaging quality control,1
+spatio-temporal graph,proximity estimation,1
+spatio-temporal graph,self-checkout,1
+proximity estimation,channel measurement,1
+proximity estimation,packaging quality control,1
+proximity estimation,self-checkout,1
+channel measurement,packaging quality control,1
+channel measurement,self-checkout,1
+self-checkout,packaging quality control,1
+spare parts inventory,markov decision process,1
+spare parts inventory,threshold policy,1
+threshold policy,markov decision process,1
+inventory turnover,discrete event simulation,1
+inventory turnover,overproduction,1
+inventory turnover,pharmaceutical manufacturing,1
+inventory turnover,product expiration,1
+inventory turnover,safety stock optimization,1
+inventory turnover,two-stage stochastic programming,1
+inventory turnover,xgboost,1
+xgboost,discrete event simulation,1
+xgboost,overproduction,1
+xgboost,pharmaceutical manufacturing,1
+xgboost,product expiration,1
+xgboost,safety stock optimization,1
+xgboost,two-stage stochastic programming,1
+two-stage stochastic programming,discrete event simulation,1
+two-stage stochastic programming,overproduction,1
+two-stage stochastic programming,pharmaceutical manufacturing,1
+two-stage stochastic programming,product expiration,1
+two-stage stochastic programming,safety stock optimization,1
+safety stock optimization,discrete event simulation,1
+safety stock optimization,overproduction,1
+safety stock optimization,pharmaceutical manufacturing,1
+safety stock optimization,product expiration,1
+overproduction,discrete event simulation,1
+overproduction,pharmaceutical manufacturing,1
+overproduction,product expiration,1
+product expiration,discrete event simulation,1
+product expiration,pharmaceutical manufacturing,1
+discrete event simulation,pharmaceutical manufacturing,1
+discrete event simulation,autonomous mobile robots,1
+discrete event simulation,battery charging strategy,1
+discrete event simulation,dispatching rules,1
+discrete event simulation,electronics manufacturing,1
+discrete event simulation,queueing,1
+discrete event simulation,task prioritization,1
+discrete event simulation,task scheduling,1
+batch size,shipment frequency,1
+employee turnover,consumer electronics manufacturing,1
+employee turnover,cost of defects,1
+employee turnover,counterfactual analysis,1
+employee turnover,efficiency wages,1
+employee turnover,knowledge sharing,1
+employee turnover,manufacturing productivity,1
+employee turnover,staffing decisions,1
+manufacturing productivity,consumer electronics manufacturing,1
+manufacturing productivity,cost of defects,1
+manufacturing productivity,counterfactual analysis,1
+manufacturing productivity,efficiency wages,1
+manufacturing productivity,knowledge sharing,1
+manufacturing productivity,staffing decisions,1
+knowledge sharing,consumer electronics manufacturing,1
+knowledge sharing,cost of defects,1
+knowledge sharing,counterfactual analysis,1
+knowledge sharing,efficiency wages,1
+knowledge sharing,staffing decisions,1
+staffing decisions,consumer electronics manufacturing,1
+staffing decisions,cost of defects,1
+staffing decisions,counterfactual analysis,1
+staffing decisions,efficiency wages,1
+efficiency wages,consumer electronics manufacturing,1
+efficiency wages,cost of defects,1
+efficiency wages,counterfactual analysis,1
+consumer electronics manufacturing,cost of defects,1
+consumer electronics manufacturing,counterfactual analysis,1
+cost of defects,counterfactual analysis,1
+queueing systems,bicriteria approximation,1
+queueing systems,dynamic pricing,1
+queueing systems,food delivery,1
+queueing systems,m/m/1 queue,1
+queueing systems,m/m/m queue,1
+queueing systems,make-to-order production,1
+queueing systems,price-sensitive customers,1
+queueing systems,queue length minimization,1
+queueing systems,revenue maximization,1
+queueing systems,sojourn time,1
+dynamic pricing,bicriteria approximation,1
+dynamic pricing,food delivery,1
+dynamic pricing,m/m/1 queue,1
+dynamic pricing,m/m/m queue,1
+dynamic pricing,make-to-order production,1
+dynamic pricing,price-sensitive customers,1
+dynamic pricing,queue length minimization,1
+dynamic pricing,revenue maximization,1
+dynamic pricing,sojourn time,1
+price-sensitive customers,bicriteria approximation,1
+price-sensitive customers,food delivery,1
+price-sensitive customers,m/m/1 queue,1
+price-sensitive customers,m/m/m queue,1
+price-sensitive customers,make-to-order production,1
+price-sensitive customers,queue length minimization,1
+price-sensitive customers,revenue maximization,1
+price-sensitive customers,sojourn time,1
+revenue maximization,bicriteria approximation,1
+revenue maximization,food delivery,1
+revenue maximization,m/m/1 queue,1
+revenue maximization,m/m/m queue,1
+revenue maximization,make-to-order production,1
+revenue maximization,queue length minimization,1
+revenue maximization,sojourn time,1
+queue length minimization,bicriteria approximation,1
+queue length minimization,food delivery,1
+queue length minimization,m/m/1 queue,1
+queue length minimization,m/m/m queue,1
+queue length minimization,make-to-order production,1
+queue length minimization,sojourn time,1
+bicriteria approximation,food delivery,1
+bicriteria approximation,m/m/1 queue,1
+bicriteria approximation,m/m/m queue,1
+bicriteria approximation,make-to-order production,1
+bicriteria approximation,sojourn time,1
+m/m/1 queue,food delivery,1
+m/m/1 queue,m/m/m queue,1
+m/m/1 queue,make-to-order production,1
+m/m/1 queue,sojourn time,1
+m/m/m queue,food delivery,1
+m/m/m queue,make-to-order production,1
+m/m/m queue,sojourn time,1
+sojourn time,food delivery,1
+sojourn time,make-to-order production,1
+make-to-order production,food delivery,1
+technological progress,production time,1
+technological progress,production-inventory model,1
+technological progress,selling price,1
+production-inventory model,production time,1
+production-inventory model,selling price,1
+selling price,production time,1
+production disruption,heuristic optimization,1
+production disruption,inventory replenishment,1
+production disruption,order processing time,1
+production disruption,rescheduling,1
+inventory replenishment,heuristic optimization,1
+inventory replenishment,order processing time,1
+inventory replenishment,rescheduling,1
+heuristic optimization,order processing time,1
+heuristic optimization,rescheduling,1
+rescheduling,order processing time,1
+multi-echelon supply chain,electronic device manufacturing,1
+multi-echelon supply chain,joint economic lot sizing,1
+multi-echelon supply chain,joint replenishment,1
+multi-echelon supply chain,loss sharing,1
+multi-echelon supply chain,supply chain coordination,1
+multi-echelon supply chain,three-echelon supply chain,1
+joint replenishment,electronic device manufacturing,1
+joint replenishment,joint economic lot sizing,1
+joint replenishment,loss sharing,1
+joint replenishment,supply chain coordination,1
+joint replenishment,three-echelon supply chain,1
+loss sharing,electronic device manufacturing,1
+loss sharing,joint economic lot sizing,1
+loss sharing,supply chain coordination,1
+loss sharing,three-echelon supply chain,1
+joint economic lot sizing,electronic device manufacturing,1
+joint economic lot sizing,supply chain coordination,1
+joint economic lot sizing,three-echelon supply chain,1
+supply chain coordination,electronic device manufacturing,1
+supply chain coordination,three-echelon supply chain,1
+three-echelon supply chain,electronic device manufacturing,1
+smart factory,data-driven manufacturing,1
+smart factory,industrial internet of things,1
+smart factory,learning factory,1
+smart factory,process optimization,1
+process optimization,data-driven manufacturing,1
+process optimization,industrial internet of things,1
+process optimization,learning factory,1
+industrial internet of things,data-driven manufacturing,1
+industrial internet of things,learning factory,1
+learning factory,data-driven manufacturing,1
+subcontractors,lead time estimation,1
+subcontractors,purchase decision,1
+subcontractors,raw material availability,1
+lead time estimation,purchase decision,1
+lead time estimation,raw material availability,1
+raw material availability,purchase decision,1
+wagner-whitin algorithm,data visualization,1
+wagner-whitin algorithm,manufacturing operations,1
+wagner-whitin algorithm,multi-period production planning,1
+multi-period production planning,data visualization,1
+multi-period production planning,manufacturing operations,1
+data visualization,manufacturing operations,1
+automated material handling systems,human-machine interaction,1
+automated material handling systems,robot mobility,1
+automated material handling systems,thingspeak,1
+automated material handling systems,warehouse automation,1
+warehouse automation,human-machine interaction,1
+warehouse automation,robot mobility,1
+warehouse automation,thingspeak,1
+robot mobility,human-machine interaction,1
+robot mobility,thingspeak,1
+thingspeak,human-machine interaction,1
+performance measurement,contribution margin,2
+performance measurement,customer satisfaction,2
+performance measurement,financial cycles,2
+performance measurement,furniture industry,2
+performance measurement,microenterprises,2
+performance measurement,small business management,2
+performance measurement,small business sustainability,2
+performance measurement,strategic performance indicators,2
+microenterprises,contribution margin,2
+microenterprises,customer satisfaction,2
+microenterprises,financial cycles,2
+microenterprises,furniture industry,2
+microenterprises,small business management,2
+microenterprises,small business sustainability,2
+microenterprises,strategic performance indicators,2
+furniture industry,contribution margin,2
+furniture industry,customer satisfaction,2
+furniture industry,financial cycles,2
+furniture industry,small business management,2
+furniture industry,small business sustainability,2
+furniture industry,strategic performance indicators,2
+strategic performance indicators,contribution margin,2
+strategic performance indicators,customer satisfaction,2
+strategic performance indicators,financial cycles,2
+strategic performance indicators,small business management,2
+strategic performance indicators,small business sustainability,2
+small business management,contribution margin,2
+small business management,customer satisfaction,2
+small business management,financial cycles,2
+small business management,small business sustainability,2
+customer satisfaction,contribution margin,2
+customer satisfaction,financial cycles,2
+customer satisfaction,small business sustainability,2
+financial cycles,contribution margin,2
+financial cycles,small business sustainability,2
+contribution margin,small business sustainability,2
+color density,ensemble regression,1
+color density,feature engineering,1
+color density,long short-term memory networks,1
+color density,printing resolution,1
+printing resolution,ensemble regression,1
+printing resolution,feature engineering,1
+printing resolution,long short-term memory networks,1
+feature engineering,ensemble regression,1
+feature engineering,long short-term memory networks,1
+ensemble regression,long short-term memory networks,1
+autonomous mobile robots,battery charging strategy,1
+autonomous mobile robots,dispatching rules,1
+autonomous mobile robots,electronics manufacturing,1
+autonomous mobile robots,queueing,1
+autonomous mobile robots,task prioritization,1
+autonomous mobile robots,task scheduling,1
+task scheduling,battery charging strategy,1
+task scheduling,dispatching rules,1
+task scheduling,electronics manufacturing,1
+task scheduling,queueing,1
+task scheduling,task prioritization,1
+electronics manufacturing,battery charging strategy,1
+electronics manufacturing,dispatching rules,1
+electronics manufacturing,queueing,1
+electronics manufacturing,task prioritization,1
+dispatching rules,battery charging strategy,1
+dispatching rules,queueing,1
+dispatching rules,task prioritization,1
+battery charging strategy,queueing,1
+battery charging strategy,task prioritization,1
+task prioritization,queueing,1
+integrated inventory model,carbon tax,1
+integrated inventory model,imperfect production,1
+integrated inventory model,secondary market,1
+integrated inventory model,supply chain sustainability,1
+integrated inventory model,transport emissions,1
+integrated inventory model,vendor-buyer coordination,1
+integrated inventory model,waste reduction,1
+imperfect production,carbon tax,1
+imperfect production,secondary market,1
+imperfect production,supply chain sustainability,1
+imperfect production,transport emissions,1
+imperfect production,vendor-buyer coordination,1
+imperfect production,waste reduction,1
+carbon tax,secondary market,1
+carbon tax,supply chain sustainability,1
+carbon tax,transport emissions,1
+carbon tax,vendor-buyer coordination,1
+carbon tax,waste reduction,1
+secondary market,supply chain sustainability,1
+secondary market,transport emissions,1
+secondary market,vendor-buyer coordination,1
+secondary market,waste reduction,1
+vendor-buyer coordination,supply chain sustainability,1
+vendor-buyer coordination,transport emissions,1
+vendor-buyer coordination,waste reduction,1
+transport emissions,supply chain sustainability,1
+transport emissions,waste reduction,1
+waste reduction,supply chain sustainability,1
+machine selection,digital transformation,1
+machine selection,robot manipulators,1
+digital transformation,robot manipulators,1
+spare parts management,dynamic particle swarm optimization,1
+spare parts management,manufacturing supply chains,1
+spare parts management,nonlinear programming model,1
+spare parts management,supply chain network optimization,1
+spare parts management,intelligent operation,1
+spare parts management,space logistics,1
+spare parts management,supply chain inventory management,1
+supply chain network optimization,dynamic particle swarm optimization,1
+supply chain network optimization,manufacturing supply chains,1
+supply chain network optimization,nonlinear programming model,1
+dynamic particle swarm optimization,manufacturing supply chains,1
+dynamic particle swarm optimization,nonlinear programming model,1
+nonlinear programming model,manufacturing supply chains,1
+uhf rfid,antenna polarization,1
+uhf rfid,component traceability,1
+uhf rfid,hysteresis,1
+uhf rfid,inventory validation,1
+uhf rfid,tag orientation,1
+uhf rfid,warehouse management,1
+warehouse management,antenna polarization,1
+warehouse management,component traceability,1
+warehouse management,hysteresis,1
+warehouse management,inventory validation,1
+warehouse management,tag orientation,1
+component traceability,antenna polarization,1
+component traceability,hysteresis,1
+component traceability,inventory validation,1
+component traceability,tag orientation,1
+antenna polarization,hysteresis,1
+antenna polarization,inventory validation,1
+antenna polarization,tag orientation,1
+tag orientation,hysteresis,1
+tag orientation,inventory validation,1
+hysteresis,inventory validation,1
+beam search,decision time,1
+beam search,deterministic optimization,1
+decision time,deterministic optimization,1
+conducting polymers,flexible substrates,1
+conducting polymers,interdigitated electrodes,1
+conducting polymers,piezoresistive sensors,1
+conducting polymers,real-time inventory management,1
+conducting polymers,screen-printed sensors,1
+piezoresistive sensors,flexible substrates,1
+piezoresistive sensors,interdigitated electrodes,1
+piezoresistive sensors,real-time inventory management,1
+piezoresistive sensors,screen-printed sensors,1
+real-time inventory management,flexible substrates,1
+real-time inventory management,interdigitated electrodes,1
+real-time inventory management,screen-printed sensors,1
+screen-printed sensors,flexible substrates,1
+screen-printed sensors,interdigitated electrodes,1
+interdigitated electrodes,flexible substrates,1
+intelligent operation,space logistics,1
+intelligent operation,supply chain inventory management,1
+supply chain inventory management,space logistics,1
+tail-sitter aircraft,drone development,1
+tail-sitter aircraft,vertical takeoff and landing,1
+tail-sitter aircraft,vtol drones,1
+vertical takeoff and landing,drone development,1
+vertical takeoff and landing,vtol drones,1
+vtol drones,drone development,1

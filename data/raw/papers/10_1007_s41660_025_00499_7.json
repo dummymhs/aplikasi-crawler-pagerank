@@ -1,0 +1,628 @@
+{
+ "doi": "10.1007/s41660-025-00499-7",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "A Green Inventory Model for a Greenhouse Firm System with Controllable Deterioration Under Stock-Dependent Demand",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Mishra U.",
+  "year": "2025",
+  "journal": "Process Integration and Optimization for Sustainability",
+  "doi": "10.1007/s41660-025-00499-7",
+  "issn": "25094238",
+  "eissn": "25094246",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-86000738540"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4408308207",
+  "doi": "https://doi.org/10.1007/s41660-025-00499-7",
+  "title": "A Green Inventory Model for a Greenhouse Firm System with Controllable Deterioration Under Stock-Dependent Demand",
+  "display_name": "A Green Inventory Model for a Greenhouse Firm System with Controllable Deterioration Under Stock-Dependent Demand",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-03-11",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4408308207",
+   "doi": "https://doi.org/10.1007/s41660-025-00499-7"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/s41660-025-00499-7",
+   "doi": "https://doi.org/10.1007/s41660-025-00499-7",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s41660-025-00499-7",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210203412",
+    "display_name": "Process Integration and Optimization for Sustainability",
+    "issn_l": "2509-4246",
+    "issn": [
+     "2509-4246",
+     "2509-4238"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Process Integration and Optimization for Sustainability",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4408308207"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5056702605",
+     "display_name": "Umakanta Mishra",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3889-2417",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3889-2417"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I876193797",
+      "display_name": "Vellore Institute of Technology University",
+      "ror": "https://ror.org/00qzypv28",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I876193797"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Umakanta Mishra",
+    "raw_affiliation_strings": [
+     "Department of Mathematics, School of Advanced Sciences, Vellore Institute of Technology, Vellore, 632014, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mathematics, School of Advanced Sciences, Vellore Institute of Technology, Vellore, 632014, India",
+      "institution_ids": [
+       "https://openalex.org/I876193797"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5060335393",
+     "display_name": "Susanta Kumar Indrajitsingha",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2550-8076",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2550-8076"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210098947",
+      "display_name": "National Institute of Science and Technology",
+      "ror": "https://ror.org/01150px97",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210098947"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Susanta Kumar Indrajitsingha",
+    "raw_affiliation_strings": [
+     "Department of Mathematics, Institute Park, NIST University, Berhampur, 761 008, Odisha, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mathematics, Institute Park, NIST University, Berhampur, 761 008, Odisha, India",
+      "institution_ids": [
+       "https://openalex.org/I4210098947"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5024024185",
+     "display_name": "Wakhid Ahmad Jauhari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8677-5402",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8677-5402"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I119896790",
+      "display_name": "Universitas Sebelas Maret",
+      "ror": "https://ror.org/021hq5q33",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I119896790"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Wakhid Ahmad Jauhari",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Universitas Sebelas Maret, Surakarta, Indonesia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8677-5402",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Universitas Sebelas Maret, Surakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I119896790"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5024024185"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I119896790"
+  ],
+  "apc_list": {
+   "value": 3190,
+   "currency": "USD",
+   "value_usd": 3190
+  },
+  "apc_paid": null,
+  "fwci": 7.6607,
+  "has_fulltext": false,
+  "cited_by_count": 21,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.97865892,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 98,
+   "max": 99
+  },
+  "biblio": {
+   "volume": "9",
+   "issue": "3",
+   "first_page": "915",
+   "last_page": "937"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9980000257492065,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.0017000000225380063,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13886",
+    "display_name": "Operations Management Techniques",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/inventory-model",
+    "display_name": "inventory model",
+    "score": 0.7250000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/preservation-technology-investment",
+    "display_name": "preservation technology investment",
+    "score": 0.8309999704360962
+   },
+   {
+    "id": "https://openalex.org/keywords/stock-dependent-demand",
+    "display_name": "stock-dependent demand",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/promotional-effort",
+    "display_name": "promotional effort",
+    "score": 0.5590000152587891
+   },
+   {
+    "id": "https://openalex.org/keywords/environmental-emissions",
+    "display_name": "environmental emissions",
+    "score": 0.5320000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/profit-sharing",
+    "display_name": "profit sharing",
+    "score": 0.5740000009536743
+   },
+   {
+    "id": "https://openalex.org/keywords/optimal-cycle-length",
+    "display_name": "optimal cycle time",
+    "score": 0.8379999995231628
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C204036174",
+    "wikidata": "https://www.wikidata.org/wiki/Q909380",
+    "display_name": "Stock (firearms)",
+    "level": 2,
+    "score": 0.6641428470611572
+   },
+   {
+    "id": "https://openalex.org/C32198211",
+    "wikidata": "https://www.wikidata.org/wiki/Q165044",
+    "display_name": "Greenhouse",
+    "level": 2,
+    "score": 0.6160517334938049
+   },
+   {
+    "id": "https://openalex.org/C47737302",
+    "wikidata": "https://www.wikidata.org/wiki/Q167336",
+    "display_name": "Greenhouse gas",
+    "level": 2,
+    "score": 0.4800366163253784
+   },
+   {
+    "id": "https://openalex.org/C175605778",
+    "wikidata": "https://www.wikidata.org/wiki/Q3299701",
+    "display_name": "Natural resource economics",
+    "level": 1,
+    "score": 0.40595507621765137
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.4036802649497986
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.3927559554576874
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.3534814119338989
+   },
+   {
+    "id": "https://openalex.org/C88463610",
+    "wikidata": "https://www.wikidata.org/wiki/Q194118",
+    "display_name": "Agricultural engineering",
+    "level": 1,
+    "score": 0.33920082449913025
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.11951455473899841
+   },
+   {
+    "id": "https://openalex.org/C18903297",
+    "wikidata": "https://www.wikidata.org/wiki/Q7150",
+    "display_name": "Ecology",
+    "level": 1,
+    "score": 0.09547573328018188
+   },
+   {
+    "id": "https://openalex.org/C6557445",
+    "wikidata": "https://www.wikidata.org/wiki/Q173113",
+    "display_name": "Agronomy",
+    "level": 1,
+    "score": 0.09539347887039185
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C78519656",
+    "wikidata": "https://www.wikidata.org/wiki/Q101333",
+    "display_name": "Mechanical engineering",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/s41660-025-00499-7",
+    "doi": "https://doi.org/10.1007/s41660-025-00499-7",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s41660-025-00499-7",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210203412",
+     "display_name": "Process Integration and Optimization for Sustainability",
+     "issn_l": "2509-4246",
+     "issn": [
+      "2509-4246",
+      "2509-4238"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Process Integration and Optimization for Sustainability",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Responsible consumption and production",
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/12"
+   },
+   {
+    "display_name": "Climate action",
+    "score": 0.821399986743927,
+    "id": "https://metadata.un.org/sdg/13"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 60,
+  "referenced_works": [
+   "https://openalex.org/W585026835",
+   "https://openalex.org/W967324155",
+   "https://openalex.org/W1965175066",
+   "https://openalex.org/W1969073446",
+   "https://openalex.org/W1980020278",
+   "https://openalex.org/W1980143082",
+   "https://openalex.org/W2012014261",
+   "https://openalex.org/W2021141567",
+   "https://openalex.org/W2039187844",
+   "https://openalex.org/W2043003629",
+   "https://openalex.org/W2082241823",
+   "https://openalex.org/W2090710049",
+   "https://openalex.org/W2127152037",
+   "https://openalex.org/W2340844826",
+   "https://openalex.org/W2394507011",
+   "https://openalex.org/W2527967470",
+   "https://openalex.org/W2529680353",
+   "https://openalex.org/W2560748445",
+   "https://openalex.org/W2586894913",
+   "https://openalex.org/W2589565892",
+   "https://openalex.org/W2596462130",
+   "https://openalex.org/W2604000326",
+   "https://openalex.org/W2793839178",
+   "https://openalex.org/W2794931851",
+   "https://openalex.org/W2800421264",
+   "https://openalex.org/W2800680416",
+   "https://openalex.org/W2804749688",
+   "https://openalex.org/W2805450649",
+   "https://openalex.org/W2805609903",
+   "https://openalex.org/W2884597652",
+   "https://openalex.org/W2900243387",
+   "https://openalex.org/W2903836271",
+   "https://openalex.org/W2904693546",
+   "https://openalex.org/W2905400358",
+   "https://openalex.org/W2917666079",
+   "https://openalex.org/W2951338823",
+   "https://openalex.org/W2951372458",
+   "https://openalex.org/W2969819511",
+   "https://openalex.org/W2973755732",
+   "https://openalex.org/W2980811423",
+   "https://openalex.org/W3004054534",
+   "https://openalex.org/W3011055878",
+   "https://openalex.org/W3012339183",
+   "https://openalex.org/W3021277292",
+   "https://openalex.org/W3048118759",
+   "https://openalex.org/W3080178381",
+   "https://openalex.org/W3085821063",
+   "https://openalex.org/W3091829637",
+   "https://openalex.org/W3134359514",
+   "https://openalex.org/W4205410512",
+   "https://openalex.org/W4360922077",
+   "https://openalex.org/W4379107730",
+   "https://openalex.org/W4381951247",
+   "https://openalex.org/W4384469788",
+   "https://openalex.org/W4388599810",
+   "https://openalex.org/W4390611636",
+   "https://openalex.org/W4390920782",
+   "https://openalex.org/W4393899049",
+   "https://openalex.org/W4394063855",
+   "https://openalex.org/W4394769847"
+  ],
+  "related_works": [
+   "https://openalex.org/W3134359514",
+   "https://openalex.org/W3106289446",
+   "https://openalex.org/W3135680630",
+   "https://openalex.org/W3080178381",
+   "https://openalex.org/W2980811423",
+   "https://openalex.org/W7134965321",
+   "https://openalex.org/W7164851340",
+   "https://openalex.org/W4403248410",
+   "https://openalex.org/W4324349646",
+   "https://openalex.org/W4402668618"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408308207",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 14
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 7
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2025-03-11T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:28+07:00"
+}

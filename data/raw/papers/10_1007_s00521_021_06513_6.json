@@ -1,0 +1,695 @@
+{
+ "doi": "10.1007/s00521-021-06513-6",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An optimization model for a manufacturing-inventory system with rework process based on failure severity under multiple constraints",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Taleizadeh A.A.",
+  "year": "2022",
+  "journal": "Neural Computing and Applications",
+  "doi": "10.1007/s00521-021-06513-6",
+  "issn": "09410643",
+  "eissn": "14333058",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85117620016"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W3210102771",
+  "doi": "https://doi.org/10.1007/s00521-021-06513-6",
+  "title": "An optimization model for a manufacturing-inventory system with rework process based on failure severity under multiple constraints",
+  "display_name": "An optimization model for a manufacturing-inventory system with rework process based on failure severity under multiple constraints",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-10-22",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W3210102771",
+   "doi": "https://doi.org/10.1007/s00521-021-06513-6",
+   "mag": "3210102771"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/s00521-021-06513-6",
+   "doi": "https://doi.org/10.1007/s00521-021-06513-6",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s00521-021-06513-6",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S147897268",
+    "display_name": "Neural Computing and Applications",
+    "issn_l": "0941-0643",
+    "issn": [
+     "0941-0643",
+     "1433-3058"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "ccf-c",
+     "cwts-core",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Neural Computing and Applications",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W3210102771"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5054797685",
+     "display_name": "Ata Allah Taleizadeh",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1222-1877",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1222-1877"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I23946033",
+      "display_name": "University of Tehran",
+      "ror": "https://ror.org/05vf56z40",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I23946033"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ata Allah Taleizadeh",
+    "raw_affiliation_strings": [
+     "School of Industrial Engineering, College of Engineering, University of Tehran, Tehran, Iran"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Industrial Engineering, College of Engineering, University of Tehran, Tehran, Iran",
+      "institution_ids": [
+       "https://openalex.org/I23946033"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Reza Askari",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181744264",
+      "display_name": "Kharazmi University",
+      "ror": "https://ror.org/05hsgex59",
+      "country_code": "IR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181744264"
+      ]
+     }
+    ],
+    "countries": [
+     "IR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Reza Askari",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Engineering, Kharazmi University, Tehran, Iran"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Kharazmi University, Tehran, Iran",
+      "institution_ids": [
+       "https://openalex.org/I181744264"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5031650652",
+     "display_name": "Ioannis Konstantaras",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8773-1142",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8773-1142"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I192756129",
+      "display_name": "University of Macedonia",
+      "ror": "https://ror.org/05fg6gr82",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I192756129"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ioannis Konstantaras",
+    "raw_affiliation_strings": [
+     "Quantitative Methods & Decisions Analytics Lab, Department of Business Administration, University of Macedonia, 156 Egnatia Street, 54636, Thessaloniki, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8773-1142",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Quantitative Methods & Decisions Analytics Lab, Department of Business Administration, University of Macedonia, 156 Egnatia Street, 54636, Thessaloniki, Greece",
+      "institution_ids": [
+       "https://openalex.org/I192756129"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5031650652"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I192756129"
+  ],
+  "apc_list": {
+   "value": 2780,
+   "currency": "USD",
+   "value_usd": 2780
+  },
+  "apc_paid": null,
+  "fwci": 1.1816,
+  "has_fulltext": false,
+  "cited_by_count": 19,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.76596059,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 87,
+   "max": 88
+  },
+  "biblio": {
+   "volume": "34",
+   "issue": "6",
+   "first_page": "4221",
+   "last_page": "4264"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9804999828338623,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9804999828338623,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.004399999976158142,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 0.0038999998942017555,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/rework",
+    "display_name": "rework",
+    "score": 0.9459999799728394
+   },
+   {
+    "id": "https://openalex.org/keywords/failure-severity",
+    "display_name": "failure severity",
+    "score": 0.8379999995231628
+   },
+   {
+    "id": "https://openalex.org/keywords/defective-items",
+    "display_name": "defective products",
+    "score": 0.847000002861023
+   },
+   {
+    "id": "https://openalex.org/keywords/backordering",
+    "display_name": "backorders",
+    "score": 0.6190000176429749
+   },
+   {
+    "id": "https://openalex.org/keywords/inspection-policy",
+    "display_name": "inspection policy",
+    "score": 0.550000011920929
+   },
+   {
+    "id": "https://openalex.org/keywords/quality-control",
+    "display_name": "quality control",
+    "score": 0.6380000114440918
+   },
+   {
+    "id": "https://openalex.org/keywords/cycle-length-optimization",
+    "display_name": "cycle length optimization",
+    "score": 0.671999990940094
+   },
+   {
+    "id": "https://openalex.org/keywords/total-cost-minimization",
+    "display_name": "total cost minimization",
+    "score": 0.7570000290870667
+   },
+   {
+    "id": "https://openalex.org/keywords/service-level",
+    "display_name": "level of service",
+    "score": 0.6600000262260437
+   },
+   {
+    "id": "https://openalex.org/keywords/metaheuristic-algorithms",
+    "display_name": "metaheuristic algorithms",
+    "score": 0.7250000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/genetic-algorithm",
+    "display_name": "genetic algorithm",
+    "score": 0.7509999871253967
+   },
+   {
+    "id": "https://openalex.org/keywords/invasive-weed-optimization",
+    "display_name": "invasive weed optimization",
+    "score": 0.9959999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/grey-wolf-optimizer",
+    "display_name": "grey wolf optimizer",
+    "score": 0.9959999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/harris-hawks-optimization",
+    "display_name": "Harris Hawks Optimization",
+    "score": 0.8889999985694885
+   },
+   {
+    "id": "https://openalex.org/keywords/response-surface-methodology",
+    "display_name": "response surface methodology",
+    "score": 0.9110000133514404
+   },
+   {
+    "id": "https://openalex.org/keywords/topsis",
+    "display_name": "TOPSIS",
+    "score": 0.8109999895095825
+   },
+   {
+    "id": "https://openalex.org/keywords/algorithm-ranking",
+    "display_name": "algorithm ranking",
+    "score": 0.5659999847412109
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6782214045524597
+   },
+   {
+    "id": "https://openalex.org/C51566761",
+    "wikidata": "https://www.wikidata.org/wiki/Q1235853",
+    "display_name": "TOPSIS",
+    "level": 2,
+    "score": 0.6706607341766357
+   },
+   {
+    "id": "https://openalex.org/C2776543023",
+    "wikidata": "https://www.wikidata.org/wiki/Q2147046",
+    "display_name": "Rework",
+    "level": 2,
+    "score": 0.5768222808837891
+   },
+   {
+    "id": "https://openalex.org/C189430467",
+    "wikidata": "https://www.wikidata.org/wiki/Q7293293",
+    "display_name": "Ranking (information retrieval)",
+    "level": 2,
+    "score": 0.5363913774490356
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.5261825323104858
+   },
+   {
+    "id": "https://openalex.org/C98045186",
+    "wikidata": "https://www.wikidata.org/wiki/Q205663",
+    "display_name": "Process (computing)",
+    "level": 2,
+    "score": 0.45988261699676514
+   },
+   {
+    "id": "https://openalex.org/C87345402",
+    "wikidata": "https://www.wikidata.org/wiki/Q485202",
+    "display_name": "Analytic hierarchy process",
+    "level": 2,
+    "score": 0.4393994212150574
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.33342882990837097
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3034934997558594
+   },
+   {
+    "id": "https://openalex.org/C119857082",
+    "wikidata": "https://www.wikidata.org/wiki/Q2539",
+    "display_name": "Machine learning",
+    "level": 1,
+    "score": 0.2618299722671509
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.17669394612312317
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C149635348",
+    "wikidata": "https://www.wikidata.org/wiki/Q193040",
+    "display_name": "Embedded system",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/s00521-021-06513-6",
+    "doi": "https://doi.org/10.1007/s00521-021-06513-6",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s00521-021-06513-6",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S147897268",
+     "display_name": "Neural Computing and Applications",
+     "issn_l": "0941-0643",
+     "issn": [
+      "0941-0643",
+      "1433-3058"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-class-a",
+      "anvur-scientific",
+      "ccf-c",
+      "cwts-core",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Neural Computing and Applications",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/12",
+    "score": 0.5171999931335449,
+    "display_name": "Responsible consumption and production"
+   },
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.4943999946117401,
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 58,
+  "referenced_works": [
+   "https://openalex.org/W1080531652",
+   "https://openalex.org/W1433935689",
+   "https://openalex.org/W1965266366",
+   "https://openalex.org/W1966472999",
+   "https://openalex.org/W1967567805",
+   "https://openalex.org/W1971659926",
+   "https://openalex.org/W1976179242",
+   "https://openalex.org/W1980866888",
+   "https://openalex.org/W1987999292",
+   "https://openalex.org/W1989520495",
+   "https://openalex.org/W1994758297",
+   "https://openalex.org/W2008475100",
+   "https://openalex.org/W2014601121",
+   "https://openalex.org/W2025148441",
+   "https://openalex.org/W2026127043",
+   "https://openalex.org/W2036113538",
+   "https://openalex.org/W2037373059",
+   "https://openalex.org/W2039160352",
+   "https://openalex.org/W2045325438",
+   "https://openalex.org/W2052436659",
+   "https://openalex.org/W2058045426",
+   "https://openalex.org/W2061438946",
+   "https://openalex.org/W2063545147",
+   "https://openalex.org/W2073454440",
+   "https://openalex.org/W2078987803",
+   "https://openalex.org/W2086017849",
+   "https://openalex.org/W2092328998",
+   "https://openalex.org/W2092804596",
+   "https://openalex.org/W2097125565",
+   "https://openalex.org/W2100202150",
+   "https://openalex.org/W2126269902",
+   "https://openalex.org/W2158182297",
+   "https://openalex.org/W2293341179",
+   "https://openalex.org/W2297703314",
+   "https://openalex.org/W2466927866",
+   "https://openalex.org/W2506768821",
+   "https://openalex.org/W2512089978",
+   "https://openalex.org/W2516190119",
+   "https://openalex.org/W2528807766",
+   "https://openalex.org/W2624829953",
+   "https://openalex.org/W2701734855",
+   "https://openalex.org/W2760912887",
+   "https://openalex.org/W2762064794",
+   "https://openalex.org/W2762155090",
+   "https://openalex.org/W2769103646",
+   "https://openalex.org/W2770073247",
+   "https://openalex.org/W2903451973",
+   "https://openalex.org/W2911927146",
+   "https://openalex.org/W2912100343",
+   "https://openalex.org/W2915442359",
+   "https://openalex.org/W2919979744",
+   "https://openalex.org/W2922387272",
+   "https://openalex.org/W2962818688",
+   "https://openalex.org/W2963335963",
+   "https://openalex.org/W3016613386",
+   "https://openalex.org/W3038102268",
+   "https://openalex.org/W3038620866",
+   "https://openalex.org/W4239084467"
+  ],
+  "related_works": [
+   "https://openalex.org/W2033769472",
+   "https://openalex.org/W2296439479",
+   "https://openalex.org/W2903426106",
+   "https://openalex.org/W4254598983",
+   "https://openalex.org/W2889135836",
+   "https://openalex.org/W2921293969",
+   "https://openalex.org/W7111703094",
+   "https://openalex.org/W2778712553",
+   "https://openalex.org/W2127032505",
+   "https://openalex.org/W7111537803"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3210102771",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 7
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2022,
+    "cited_by_count": 5
+   }
+  ],
+  "updated_date": "2026-12-03T09:09:56.398399",
+  "created_date": "2021-11-08T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:48+07:00"
+}

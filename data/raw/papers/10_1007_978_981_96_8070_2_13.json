@@ -1,0 +1,536 @@
+{
+ "doi": "10.1007/978-981-96-8070-2_13",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Multi-attributes Inventory Management Policy for a Pump Manufacturing Industry Using Modified Pythagorean Fuzzy TODIM Approach",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Das A.",
+  "year": "2026",
+  "journal": "Lecture Notes in Electrical Engineering",
+  "doi": "10.1007/978-981-96-8070-2_13",
+  "issn": "18761100",
+  "eissn": "18761119",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105020890980"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4415555079",
+  "doi": "https://doi.org/10.1007/978-981-96-8070-2_13",
+  "title": "Multi-attributes Inventory Management Policy for a Pump Manufacturing Industry Using Modified Pythagorean Fuzzy TODIM Approach",
+  "display_name": "Multi-attributes Inventory Management Policy for a Pump Manufacturing Industry Using Modified Pythagorean Fuzzy TODIM Approach",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-10-27",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4415555079",
+   "doi": "https://doi.org/10.1007/978-981-96-8070-2_13"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/978-981-96-8070-2_13",
+   "doi": "https://doi.org/10.1007/978-981-96-8070-2_13",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/978-981-96-8070-2_13",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210179954",
+    "display_name": "Lecture notes in electrical engineering",
+    "issn_l": "1876-1100",
+    "issn": [
+     "1876-1100",
+     "1876-1119"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Electrical Engineering",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4415555065",
+    "display_name": "Advanced Engineering Optimization Through Intelligent Techniques: Select Proceedings of the 5th International Conference—AEOTIT 2024",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4415555079",
+   "https://openalex.org/W4415555065"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5044715942",
+     "display_name": "Ankur Das",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9834-4164",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9834-4164"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ankur Das",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Global Institute of Management and Technology, Krishnanagar, Nadia, West Bengal, India"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9834-4164",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Global Institute of Management and Technology, Krishnanagar, Nadia, West Bengal, India",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101889086",
+     "display_name": "Santanu Das",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9085-3450",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9085-3450"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Santanu Das",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, Kalyani Government Engineering College, Kalyani, Nadia, West Bengal, India"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9085-3450",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, Kalyani Government Engineering College, Kalyani, Nadia, West Bengal, India",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5101889086"
+  ],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "161",
+   "last_page": "171"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10050",
+   "display_name": "Multi-Criteria Decision Making",
+   "score": 0.9937000274658203,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10050",
+    "display_name": "Multi-Criteria Decision Making",
+    "score": 0.9937000274658203,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.003800000064074993,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 0.0006000000284984708,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.859000027179718
+   },
+   {
+    "id": "https://openalex.org/keywords/abc-analysis",
+    "display_name": "ABC classification",
+    "score": 0.7760000228881836
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-attribute-group-decision-making",
+    "display_name": "multi-attribute group decision making",
+    "score": 0.8370000123977661
+   },
+   {
+    "id": "https://openalex.org/keywords/pythagorean-fuzzy-sets",
+    "display_name": "Pythagorean fuzzy sets",
+    "score": 0.8169999718666077
+   },
+   {
+    "id": "https://openalex.org/keywords/best-worst-method",
+    "display_name": "best-worst method",
+    "score": 0.7979999780654907
+   },
+   {
+    "id": "https://openalex.org/keywords/safety-stock",
+    "display_name": "safety stock",
+    "score": 0.6909999847412109
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-cost",
+    "display_name": "inventory cost",
+    "score": 0.8190000057220459
+   },
+   {
+    "id": "https://openalex.org/keywords/pump-manufacturing",
+    "display_name": "pump manufacturing",
+    "score": 0.7139999866485596
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C58166",
+    "wikidata": "https://www.wikidata.org/wiki/Q224821",
+    "display_name": "Fuzzy logic",
+    "level": 2,
+    "score": 0.5996000170707703
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.522599995136261
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.5149999856948853
+   },
+   {
+    "id": "https://openalex.org/C100461760",
+    "wikidata": "https://www.wikidata.org/wiki/Q11518",
+    "display_name": "Pythagorean theorem",
+    "level": 2,
+    "score": 0.5013999938964844
+   },
+   {
+    "id": "https://openalex.org/C175700187",
+    "wikidata": "https://www.wikidata.org/wiki/Q187939",
+    "display_name": "Manufacturing",
+    "level": 2,
+    "score": 0.4171000123023987
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.40389999747276306
+   },
+   {
+    "id": "https://openalex.org/C2781437837",
+    "wikidata": "https://www.wikidata.org/wiki/Q2736296",
+    "display_name": "Safety stock",
+    "level": 3,
+    "score": 0.3919000029563904
+   },
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.37610000371932983
+   },
+   {
+    "id": "https://openalex.org/C42011625",
+    "wikidata": "https://www.wikidata.org/wiki/Q1055058",
+    "display_name": "Fuzzy set",
+    "level": 3,
+    "score": 0.3472999930381775
+   },
+   {
+    "id": "https://openalex.org/C151913843",
+    "wikidata": "https://www.wikidata.org/wiki/Q3454555",
+    "display_name": "Dominance (genetics)",
+    "level": 3,
+    "score": 0.3402999937534332
+   },
+   {
+    "id": "https://openalex.org/C88548561",
+    "wikidata": "https://www.wikidata.org/wiki/Q347599",
+    "display_name": "sort",
+    "level": 2,
+    "score": 0.3172999918460846
+   },
+   {
+    "id": "https://openalex.org/C9490382",
+    "wikidata": "https://www.wikidata.org/wiki/Q729113",
+    "display_name": "Weighted arithmetic mean",
+    "level": 2,
+    "score": 0.30959999561309814
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.30239999294281006
+   },
+   {
+    "id": "https://openalex.org/C21200559",
+    "wikidata": "https://www.wikidata.org/wiki/Q7451068",
+    "display_name": "Sensitivity (control systems)",
+    "level": 2,
+    "score": 0.2989000082015991
+   },
+   {
+    "id": "https://openalex.org/C94124525",
+    "wikidata": "https://www.wikidata.org/wiki/Q912550",
+    "display_name": "Categorization",
+    "level": 2,
+    "score": 0.288100004196167
+   },
+   {
+    "id": "https://openalex.org/C1883856",
+    "wikidata": "https://www.wikidata.org/wiki/Q3407463",
+    "display_name": "Fuzzy number",
+    "level": 4,
+    "score": 0.2840999960899353
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.27549999952316284
+   },
+   {
+    "id": "https://openalex.org/C204036174",
+    "wikidata": "https://www.wikidata.org/wiki/Q909380",
+    "display_name": "Stock (firearms)",
+    "level": 2,
+    "score": 0.2558000087738037
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/978-981-96-8070-2_13",
+    "doi": "https://doi.org/10.1007/978-981-96-8070-2_13",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-981-96-8070-2_13",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210179954",
+     "display_name": "Lecture notes in electrical engineering",
+     "issn_l": "1876-1100",
+     "issn": [
+      "1876-1100",
+      "1876-1119"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Lecture Notes in Electrical Engineering",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5378999710083008,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 22,
+  "referenced_works": [
+   "https://openalex.org/W1525516703",
+   "https://openalex.org/W1969242179",
+   "https://openalex.org/W2008886915",
+   "https://openalex.org/W2017157407",
+   "https://openalex.org/W2017862096",
+   "https://openalex.org/W2056736038",
+   "https://openalex.org/W2060765502",
+   "https://openalex.org/W2064328476",
+   "https://openalex.org/W2066901868",
+   "https://openalex.org/W2092624473",
+   "https://openalex.org/W2093228212",
+   "https://openalex.org/W2292359941",
+   "https://openalex.org/W2470684347",
+   "https://openalex.org/W2528634450",
+   "https://openalex.org/W2553684134",
+   "https://openalex.org/W2618970841",
+   "https://openalex.org/W3179295772",
+   "https://openalex.org/W4210900862",
+   "https://openalex.org/W4362711264",
+   "https://openalex.org/W4380668237",
+   "https://openalex.org/W4388552764",
+   "https://openalex.org/W4401644898"
+  ],
+  "related_works": [
+   "https://openalex.org/W4221069197",
+   "https://openalex.org/W4210900862",
+   "https://openalex.org/W4380668237",
+   "https://openalex.org/W4400246408",
+   "https://openalex.org/W4362711264",
+   "https://openalex.org/W2285984299",
+   "https://openalex.org/W3014004813",
+   "https://openalex.org/W1988053681",
+   "https://openalex.org/W2196775543",
+   "https://openalex.org/W2140441806"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4415555079",
+  "counts_by_year": [],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2025-10-26T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:53+07:00"
+}

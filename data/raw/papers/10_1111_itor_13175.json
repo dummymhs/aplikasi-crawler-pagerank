@@ -1,0 +1,1121 @@
+{
+ "doi": "10.1111/itor.13175",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Managing production and inventory in a remanufacturing supply chain with two classes of cores under consignment stock agreement",
+  "abstract": "This paper addresses the production scheduling and inventory management in a closed‐loop supply chain that recycles both high‐quality and low‐quality cores and makes products using cores and new raw materials. The manufacturing/remanufacturing supply chain consists of a vendor and a buyer, and they collaborate under a consignment stock (CS) agreement. We investigate and compare three operation policies under the CS agreement, covering continuous and intermittent production manners and shipments of equal and unequal batch sizes. For each operation policy, we develop a mixed integer nonlinear programming model to jointly optimize the production sequence of two classes of cores, production cycle length, shipment frequency, and shipment batch sizes, with the objective of minimizing the cost rate. By analyzing the respective decisions and conducting an extensive numerical study with various scenarios, we explore the advantages and applications of each operation policy. Based on our research findings, we provide general guidelines and criteria for operation policy selection.",
+  "abstract_source": "OpenAlex",
+  "authors": "Zhu X.",
+  "year": "2024",
+  "journal": "International Transactions in Operational Research",
+  "doi": "10.1111/itor.13175",
+  "issn": "09696016",
+  "eissn": "14753995",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85134191508"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4285794294",
+  "doi": "https://doi.org/10.1111/itor.13175",
+  "title": "Managing production and inventory in a remanufacturing supply chain with two classes of cores under consignment stock agreement",
+  "display_name": "Managing production and inventory in a remanufacturing supply chain with two classes of cores under consignment stock agreement",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-07-19",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4285794294",
+   "doi": "https://doi.org/10.1111/itor.13175"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1111/itor.13175",
+   "doi": "https://doi.org/10.1111/itor.13175",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1111/itor.13175",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S267729",
+    "display_name": "International Transactions in Operational Research",
+    "issn_l": "0969-6016",
+    "issn": [
+     "0969-6016",
+     "1475-3995"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-b",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-4",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Transactions in Operational Research",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4285794294"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101828081",
+     "display_name": "Xiaoyan Zhu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6852-4818",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6852-4818"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xiaoyan Zhu",
+    "raw_affiliation_strings": [
+     "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5086406769",
+     "display_name": "Ting Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5092-1081",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5092-1081"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ting Zhang",
+    "raw_affiliation_strings": [
+     "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5092-1081",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5068266104",
+     "display_name": "Yunzhi Cao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0120-5791",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0120-5791"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168719708",
+      "display_name": "City University of Hong Kong",
+      "ror": "https://ror.org/03q8dnn23",
+      "country_code": "HK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "HK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yunzhi Cao",
+    "raw_affiliation_strings": [
+     "Department of Management Sciences, College of Business, City University of Hong Kong, Hong Kong, China",
+     "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0120-5791",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Management Sciences, College of Business, City University of Hong Kong, Hong Kong, China",
+      "institution_ids": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, 100190 China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5086406769"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4210165038"
+  ],
+  "apc_list": {
+   "value": 3550,
+   "currency": "USD",
+   "value_usd": 3550
+  },
+  "apc_paid": null,
+  "fwci": 1.2328,
+  "has_fulltext": false,
+  "cited_by_count": 15,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.77342282,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 86,
+   "max": 87
+  },
+  "biblio": {
+   "volume": "31",
+   "issue": "2",
+   "first_page": "1232",
+   "last_page": "1269"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.5234000086784363,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.5234000086784363,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.4713999927043915,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.00139999995008111,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/remanufacturing",
+    "display_name": "remanufacturing",
+    "score": 0.8769999742507935
+   },
+   {
+    "id": "https://openalex.org/keywords/closed-loop-supply-chain",
+    "display_name": "closed-loop supply chain",
+    "score": 0.9679999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/production-scheduling",
+    "display_name": "production scheduling",
+    "score": 0.8180000185966492
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9919999837875366
+   },
+   {
+    "id": "https://openalex.org/keywords/batch-size",
+    "display_name": "batch size",
+    "score": 0.328000009059906
+   },
+   {
+    "id": "https://openalex.org/keywords/shipment-frequency",
+    "display_name": "shipment frequency",
+    "score": 0.9570000171661377
+   },
+   {
+    "id": "https://openalex.org/keywords/production-cycle-time",
+    "display_name": "production cycle time",
+    "score": 0.8450000286102295
+   },
+   {
+    "id": "https://openalex.org/keywords/cost-minimization",
+    "display_name": "cost minimization",
+    "score": 0.7129999995231628
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2778738845",
+    "wikidata": "https://www.wikidata.org/wiki/Q1521829",
+    "display_name": "Remanufacturing",
+    "level": 2,
+    "score": 0.7852592468261719
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.7353761196136475
+   },
+   {
+    "id": "https://openalex.org/C101516089",
+    "wikidata": "https://www.wikidata.org/wiki/Q1368743",
+    "display_name": "Consignment",
+    "level": 2,
+    "score": 0.6551655530929565
+   },
+   {
+    "id": "https://openalex.org/C2777338717",
+    "wikidata": "https://www.wikidata.org/wiki/Q1762621",
+    "display_name": "Vendor",
+    "level": 2,
+    "score": 0.6318328380584717
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.561856746673584
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.5225816965103149
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.5174965858459473
+   },
+   {
+    "id": "https://openalex.org/C192365026",
+    "wikidata": "https://www.wikidata.org/wiki/Q5046829",
+    "display_name": "Holding cost",
+    "level": 2,
+    "score": 0.49878811836242676
+   },
+   {
+    "id": "https://openalex.org/C56086750",
+    "wikidata": "https://www.wikidata.org/wiki/Q6042592",
+    "display_name": "Integer programming",
+    "level": 2,
+    "score": 0.4757273495197296
+   },
+   {
+    "id": "https://openalex.org/C2778028134",
+    "wikidata": "https://www.wikidata.org/wiki/Q609498",
+    "display_name": "Vendor-managed inventory",
+    "level": 4,
+    "score": 0.46692606806755066
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.4647139310836792
+   },
+   {
+    "id": "https://openalex.org/C204036174",
+    "wikidata": "https://www.wikidata.org/wiki/Q909380",
+    "display_name": "Stock (firearms)",
+    "level": 2,
+    "score": 0.4226458966732025
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.3424207866191864
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.3131456673145294
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.2149726152420044
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.13119813799858093
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.11703306436538696
+   },
+   {
+    "id": "https://openalex.org/C175444787",
+    "wikidata": "https://www.wikidata.org/wiki/Q39072",
+    "display_name": "Microeconomics",
+    "level": 1,
+    "score": 0.10735124349594116
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0953320860862732
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.09446674585342407
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.08298590779304504
+   },
+   {
+    "id": "https://openalex.org/C78519656",
+    "wikidata": "https://www.wikidata.org/wiki/Q101333",
+    "display_name": "Mechanical engineering",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1111/itor.13175",
+    "doi": "https://doi.org/10.1111/itor.13175",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1111/itor.13175",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S267729",
+     "display_name": "International Transactions in Operational Research",
+     "issn_l": "0969-6016",
+     "issn": [
+      "0969-6016",
+      "1475-3995"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-b",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Transactions in Operational Research",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.8799999952316284,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   },
+   {
+    "score": 0.5378999710083008,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G4476521269",
+    "display_name": "大数据驱动的高速铁路高可用性研究",
+    "funder_award_id": "71731008",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G538420062",
+    "display_name": null,
+    "funder_award_id": "71971206",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 52,
+  "referenced_works": [
+   "https://openalex.org/W1974701471",
+   "https://openalex.org/W1978946110",
+   "https://openalex.org/W1979265473",
+   "https://openalex.org/W1984230489",
+   "https://openalex.org/W2030500472",
+   "https://openalex.org/W2031794182",
+   "https://openalex.org/W2041893680",
+   "https://openalex.org/W2043069048",
+   "https://openalex.org/W2045899018",
+   "https://openalex.org/W2059069610",
+   "https://openalex.org/W2076439426",
+   "https://openalex.org/W2097048721",
+   "https://openalex.org/W2100717163",
+   "https://openalex.org/W2107110977",
+   "https://openalex.org/W2132327276",
+   "https://openalex.org/W2136993619",
+   "https://openalex.org/W2148897576",
+   "https://openalex.org/W2312140815",
+   "https://openalex.org/W2493894125",
+   "https://openalex.org/W2501769234",
+   "https://openalex.org/W2522477068",
+   "https://openalex.org/W2543622248",
+   "https://openalex.org/W2586241217",
+   "https://openalex.org/W2610305113",
+   "https://openalex.org/W2766279076",
+   "https://openalex.org/W2772234931",
+   "https://openalex.org/W2780178506",
+   "https://openalex.org/W2791768623",
+   "https://openalex.org/W2801395381",
+   "https://openalex.org/W2809017451",
+   "https://openalex.org/W2809318853",
+   "https://openalex.org/W2817869752",
+   "https://openalex.org/W2869171509",
+   "https://openalex.org/W2889441298",
+   "https://openalex.org/W2896750372",
+   "https://openalex.org/W2908608795",
+   "https://openalex.org/W2912867790",
+   "https://openalex.org/W2942416038",
+   "https://openalex.org/W2947180739",
+   "https://openalex.org/W2971258060",
+   "https://openalex.org/W2992309592",
+   "https://openalex.org/W3006192395",
+   "https://openalex.org/W3012116377",
+   "https://openalex.org/W3019248000",
+   "https://openalex.org/W3022261864",
+   "https://openalex.org/W3042374699",
+   "https://openalex.org/W3045660608",
+   "https://openalex.org/W3125130266",
+   "https://openalex.org/W3177083813",
+   "https://openalex.org/W3213678171",
+   "https://openalex.org/W3215075345",
+   "https://openalex.org/W4205794061"
+  ],
+  "related_works": [
+   "https://openalex.org/W2501769234",
+   "https://openalex.org/W2555255736",
+   "https://openalex.org/W2889441298",
+   "https://openalex.org/W2590736246",
+   "https://openalex.org/W2947180739",
+   "https://openalex.org/W2003444176",
+   "https://openalex.org/W2795410991",
+   "https://openalex.org/W2543622248",
+   "https://openalex.org/W3034740306",
+   "https://openalex.org/W2213559496"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "paper": [
+    1
+   ],
+   "addresses": [
+    2
+   ],
+   "the": [
+    3,
+    58,
+    90,
+    108,
+    112,
+    117,
+    131
+   ],
+   "production": [
+    4,
+    65,
+    91,
+    98
+   ],
+   "scheduling": [
+    5
+   ],
+   "and": [
+    6,
+    18,
+    21,
+    26,
+    38,
+    41,
+    52,
+    63,
+    67,
+    71,
+    103,
+    120,
+    133,
+    148
+   ],
+   "inventory": [
+    7
+   ],
+   "management": [
+    8
+   ],
+   "in": [
+    9
+   ],
+   "a": [
+    10,
+    36,
+    39,
+    45,
+    81
+   ],
+   "closed‐loop": [
+    11
+   ],
+   "supply": [
+    12,
+    32
+   ],
+   "chain": [
+    13,
+    33
+   ],
+   "that": [
+    14
+   ],
+   "recycles": [
+    15
+   ],
+   "both": [
+    16
+   ],
+   "high‐quality": [
+    17
+   ],
+   "low‐quality": [
+    19
+   ],
+   "cores": [
+    20,
+    25
+   ],
+   "makes": [
+    22
+   ],
+   "products": [
+    23
+   ],
+   "using": [
+    24
+   ],
+   "new": [
+    27
+   ],
+   "raw": [
+    28
+   ],
+   "materials.": [
+    29
+   ],
+   "The": [
+    30
+   ],
+   "manufacturing/remanufacturing": [
+    31
+   ],
+   "consists": [
+    34
+   ],
+   "of": [
+    35,
+    69,
+    93,
+    96,
+    110,
+    135
+   ],
+   "vendor": [
+    37
+   ],
+   "buyer,": [
+    40
+   ],
+   "they": [
+    42
+   ],
+   "collaborate": [
+    43
+   ],
+   "under": [
+    44,
+    57
+   ],
+   "consignment": [
+    46
+   ],
+   "stock": [
+    47
+   ],
+   "(CS)": [
+    48
+   ],
+   "agreement.": [
+    49
+   ],
+   "We": [
+    50
+   ],
+   "investigate": [
+    51
+   ],
+   "compare": [
+    53
+   ],
+   "three": [
+    54
+   ],
+   "operation": [
+    55,
+    77,
+    137,
+    151
+   ],
+   "policies": [
+    56
+   ],
+   "CS": [
+    59
+   ],
+   "agreement,": [
+    60
+   ],
+   "covering": [
+    61
+   ],
+   "continuous": [
+    62
+   ],
+   "intermittent": [
+    64
+   ],
+   "manners": [
+    66
+   ],
+   "shipments": [
+    68
+   ],
+   "equal": [
+    70
+   ],
+   "unequal": [
+    72
+   ],
+   "batch": [
+    73,
+    105
+   ],
+   "sizes.": [
+    74
+   ],
+   "For": [
+    75
+   ],
+   "each": [
+    76,
+    136
+   ],
+   "policy,": [
+    78
+   ],
+   "we": [
+    79,
+    129,
+    144
+   ],
+   "develop": [
+    80
+   ],
+   "mixed": [
+    82
+   ],
+   "integer": [
+    83
+   ],
+   "nonlinear": [
+    84
+   ],
+   "programming": [
+    85
+   ],
+   "model": [
+    86
+   ],
+   "to": [
+    87
+   ],
+   "jointly": [
+    88
+   ],
+   "optimize": [
+    89
+   ],
+   "sequence": [
+    92
+   ],
+   "two": [
+    94
+   ],
+   "classes": [
+    95
+   ],
+   "cores,": [
+    97
+   ],
+   "cycle": [
+    99
+   ],
+   "length,": [
+    100
+   ],
+   "shipment": [
+    101,
+    104
+   ],
+   "frequency,": [
+    102
+   ],
+   "sizes,": [
+    106
+   ],
+   "with": [
+    107,
+    126
+   ],
+   "objective": [
+    109
+   ],
+   "minimizing": [
+    111
+   ],
+   "cost": [
+    113
+   ],
+   "rate.": [
+    114
+   ],
+   "By": [
+    115
+   ],
+   "analyzing": [
+    116
+   ],
+   "respective": [
+    118
+   ],
+   "decisions": [
+    119
+   ],
+   "conducting": [
+    121
+   ],
+   "an": [
+    122
+   ],
+   "extensive": [
+    123
+   ],
+   "numerical": [
+    124
+   ],
+   "study": [
+    125
+   ],
+   "various": [
+    127
+   ],
+   "scenarios,": [
+    128
+   ],
+   "explore": [
+    130
+   ],
+   "advantages": [
+    132
+   ],
+   "applications": [
+    134
+   ],
+   "policy.": [
+    138
+   ],
+   "Based": [
+    139
+   ],
+   "on": [
+    140
+   ],
+   "our": [
+    141
+   ],
+   "research": [
+    142
+   ],
+   "findings,": [
+    143
+   ],
+   "provide": [
+    145
+   ],
+   "general": [
+    146
+   ],
+   "guidelines": [
+    147
+   ],
+   "criteria": [
+    149
+   ],
+   "for": [
+    150
+   ],
+   "policy": [
+    152
+   ],
+   "selection.": [
+    153
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4285794294",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2022,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2022-07-19T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:07+07:00"
+}

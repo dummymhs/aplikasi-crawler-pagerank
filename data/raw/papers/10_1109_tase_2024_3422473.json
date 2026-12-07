@@ -1,0 +1,1611 @@
+{
+ "doi": "10.1109/tase.2024.3422473",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "A Knowledge-Driven Cooperative Coevolutionary Algorithm for Integrated Distributed Production and Transportation Scheduling Problem",
+  "abstract": "With increasing market competition, integration between production and transportation in supply chain has been valued to improve the operational performance. Meanwhile, the distributed manufacturing has emerged as a modern paradigm, fostering flexible and intelligent development. In this paper, we address an integrated distributed production and transportation scheduling problem (IDPTSP), taking into account the production plan in distributed heterogeneous hybrid flow-shops, as well as the transportation decisions made by third-party logistics provider. First, the objective calculation is presented to minimize total costs and energy consumption during production and transportation process, and problem property is analyzed to obtain an optimal pickup time strategy. Second, a knowledge-driven cooperative coevolutionary algorithm (KCCA) is proposed, incorporating multiple problem-specific heuristics and operators based on the characteristics of the subproblems in IDPTSP. Third, Q learning assisted cooperative coevolutionary search is proposed via analyzing the interconnections among different subproblems to effectively and efficiently explore their search space. Fourth, local intensification search with multiple operators fusing prior knowledge is incorporated for low-density regions in objective space to enhance exploitation ability. Extensive experiments are carried out to test performances of the KCCA and the numerical comparisons demonstrate effectiveness of the specific designs and superiority of the KCCA over state-of-the-art algorithms in solving the IDPTSP. Note to Practitioners—Drawing inspiration from a real-life case in electronics supply, the focus on distributed manufacturing and the integration of manufacturing and logistics has garnered significant attention from managers due to the enterprises’ need to reduce intermediate stocks and enhance operational performance. The primary focus of enterprises is on reducing costs during production and transportation. Additionally, energy consumption has become a crucial consideration due to rising energy costs and limited energy supplies. However, the complexity of this practical scenario has significantly increased due to the presence of multiple subproblems and objectives. Traditional scheduling methods are unable to effectively and efficiently obtain a Pareto front with convergence and diversity. Based on the characterises of the scheduling problem, we provided a knowledge-driven cooperative coevolutionary algorithm to minimize total costs and energy consumption during production and transportation process. At production stage, factory assignment and job sequence are determined in distributed heterogeneous hybrid flow-shops, while job batching and vehicle routing are determined at transportation stage. Through the analysis of problem properties, an optimal pickup time strategy is introduced and multiple rules and search operators are provided to enhance optimization efficiency. Meanwhile, the framework of cooperative coevolutionary search offers an effective approach to addressing such complex integrated scheduling problems. From experimental comparisons, the effectiveness of the proposed algorithm is verified surpassing state-of-the-art algorithms. Therefore, practitioners can benefit from non-dominated schedules characterized by reduced costs and enhanced energy efficiency.",
+  "abstract_source": "OpenAlex",
+  "authors": "Wang J.",
+  "year": "2025",
+  "journal": "IEEE Transactions on Automation Science and Engineering",
+  "doi": "10.1109/tase.2024.3422473",
+  "issn": "15455955",
+  "eissn": "15583783",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105001184375"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4400433337",
+  "doi": "https://doi.org/10.1109/tase.2024.3422473",
+  "title": "A Knowledge-Driven Cooperative Coevolutionary Algorithm for Integrated Distributed Production and Transportation Scheduling Problem",
+  "display_name": "A Knowledge-Driven Cooperative Coevolutionary Algorithm for Integrated Distributed Production and Transportation Scheduling Problem",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-07-08",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4400433337",
+   "doi": "https://doi.org/10.1109/tase.2024.3422473"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/tase.2024.3422473",
+   "doi": "https://doi.org/10.1109/tase.2024.3422473",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tase.2024.3422473",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S34881539",
+    "display_name": "IEEE Transactions on Automation Science and Engineering",
+    "issn_l": "1545-5955",
+    "issn": [
+     "1545-5955",
+     "1558-3783"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "ccf-b",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Automation Science and Engineering",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4400433337"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5061804463",
+     "display_name": "Jingjing Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3385-7572",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3385-7572"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I37796252",
+      "display_name": "Beijing University of Technology",
+      "ror": "https://ror.org/037b1pp87",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I37796252"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jingjing Wang",
+    "raw_affiliation_strings": [
+     "School of Information Science and Technology, Engineering Research Center of Digital Community, Ministry of Education, Beijing University of Technology, Beijing, China",
+     "Engineering Research Center of Digital Community, Ministry of Education, School of Information Science and Technology, Beijing University of Technology, Beijing, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3385-7572",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Information Science and Technology, Engineering Research Center of Digital Community, Ministry of Education, Beijing University of Technology, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I37796252"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Engineering Research Center of Digital Community, Ministry of Education, School of Information Science and Technology, Beijing University of Technology, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I37796252"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5067621763",
+     "display_name": "Ling Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1226-2801",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1226-2801"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99065089",
+      "display_name": "Tsinghua University",
+      "ror": "https://ror.org/03cve4549",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ling Wang",
+    "raw_affiliation_strings": [
+     "Department of Automation, Tsinghua University, Beijing, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1226-2801",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Automation, Tsinghua University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072240057",
+     "display_name": "Honggui Han",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5617-4075",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5617-4075"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I37796252",
+      "display_name": "Beijing University of Technology",
+      "ror": "https://ror.org/037b1pp87",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I37796252"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Honggui Han",
+    "raw_affiliation_strings": [
+     "School of Information Science and Technology, Engineering Research Center of Digital Community, Ministry of Education, Beijing University of Technology, Beijing, China",
+     "Engineering Research Center of Digital Community, Ministry of Education, School of Information Science and Technology, Beijing University of Technology, Beijing, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5617-4075",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Information Science and Technology, Engineering Research Center of Digital Community, Ministry of Education, Beijing University of Technology, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I37796252"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Engineering Research Center of Digital Community, Ministry of Education, School of Information Science and Technology, Beijing University of Technology, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I37796252"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+   "value": 2495,
+   "currency": "USD",
+   "value_usd": 2495
+  },
+  "apc_paid": null,
+  "fwci": 6.1188,
+  "has_fulltext": false,
+  "cited_by_count": 45,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.97279727,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 98,
+   "max": 99
+  },
+  "biblio": {
+   "volume": "22",
+   "issue": null,
+   "first_page": "7435",
+   "last_page": "7448"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10551",
+   "display_name": "Scheduling and Optimization Algorithms",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 0.00019999999494757503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/distributed-manufacturing",
+    "display_name": "distributed manufacturing",
+    "score": 0.7860000133514404
+   },
+   {
+    "id": "https://openalex.org/keywords/cooperative-coevolutionary-algorithm",
+    "display_name": "cooperative coevolutionary algorithm",
+    "score": 0.8859999775886536
+   },
+   {
+    "id": "https://openalex.org/keywords/third-party-logistics",
+    "display_name": "third-party logistics",
+    "score": 0.8220000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/vehicle-routing-problem",
+    "display_name": "vehicle routing",
+    "score": 0.8410000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/job-batching",
+    "display_name": "job batching",
+    "score": 0.9779999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/energy-optimization",
+    "display_name": "energy optimization",
+    "score": 0.9399999976158142
+   },
+   {
+    "id": "https://openalex.org/keywords/q-learning",
+    "display_name": "Q-learning",
+    "score": 0.5149999856948853
+   },
+   {
+    "id": "https://openalex.org/keywords/pareto-front",
+    "display_name": "Pareto front",
+    "score": 0.8510000109672546
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-objective-scheduling",
+    "display_name": "multi-objective scheduling",
+    "score": 0.7870000004768372
+   },
+   {
+    "id": "https://openalex.org/keywords/electronics-supply-chain",
+    "display_name": "electronics supply chain",
+    "score": 0.8040000200271606
+   },
+   {
+    "id": "https://openalex.org/keywords/job-sequencing",
+    "display_name": "job sequencing",
+    "score": 0.781000018119812
+   },
+   {
+    "id": "https://openalex.org/keywords/search-operators",
+    "display_name": "search operators",
+    "score": 0.5640000104904175
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-agent-reinforcement-learning",
+    "display_name": "multi-agent reinforcement learning",
+    "score": 0.3880000114440918
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.6572815179824829
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5966929793357849
+   },
+   {
+    "id": "https://openalex.org/C55416958",
+    "wikidata": "https://www.wikidata.org/wiki/Q6206757",
+    "display_name": "Job shop scheduling",
+    "level": 3,
+    "score": 0.5227539539337158
+   },
+   {
+    "id": "https://openalex.org/C2984822820",
+    "wikidata": "https://www.wikidata.org/wiki/Q1123036",
+    "display_name": "Processor scheduling",
+    "level": 3,
+    "score": 0.49805450439453125
+   },
+   {
+    "id": "https://openalex.org/C120314980",
+    "wikidata": "https://www.wikidata.org/wiki/Q180634",
+    "display_name": "Distributed computing",
+    "level": 1,
+    "score": 0.4606369435787201
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.4277050495147705
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.41374731063842773
+   },
+   {
+    "id": "https://openalex.org/C74172769",
+    "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+    "display_name": "Routing (electronic design automation)",
+    "level": 2,
+    "score": 0.2159450352191925
+   },
+   {
+    "id": "https://openalex.org/C31258907",
+    "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+    "display_name": "Computer network",
+    "level": 1,
+    "score": 0.17778605222702026
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.13071420788764954
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.11036679148674011
+   },
+   {
+    "id": "https://openalex.org/C175444787",
+    "wikidata": "https://www.wikidata.org/wiki/Q39072",
+    "display_name": "Microeconomics",
+    "level": 1,
+    "score": 0.10323354601860046
+   },
+   {
+    "id": "https://openalex.org/C206345919",
+    "wikidata": "https://www.wikidata.org/wiki/Q20380951",
+    "display_name": "Resource (disambiguation)",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/tase.2024.3422473",
+    "doi": "https://doi.org/10.1109/tase.2024.3422473",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/tase.2024.3422473",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S34881539",
+     "display_name": "IEEE Transactions on Automation Science and Engineering",
+     "issn_l": "1545-5955",
+     "issn": [
+      "1545-5955",
+      "1558-3783"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "ccf-b",
+      "cwts-core",
+      "dongbi-c",
+      "jufo-2",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Transactions on Automation Science and Engineering",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 1.0,
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G3338680186",
+    "display_name": null,
+    "funder_award_id": "62125301",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G4263302439",
+    "display_name": null,
+    "funder_award_id": "2023M740169",
+    "funder_id": "https://openalex.org/F4320321543",
+    "funder_display_name": "China Postdoctoral Science Foundation"
+   },
+   {
+    "id": "https://openalex.org/G5984065330",
+    "display_name": null,
+    "funder_award_id": "2023YFB3308002",
+    "funder_id": "https://openalex.org/F4320335777",
+    "funder_display_name": "National Key Research and Development Program of China"
+   },
+   {
+    "id": "https://openalex.org/G716902736",
+    "display_name": null,
+    "funder_award_id": "62273193",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G8049814810",
+    "display_name": null,
+    "funder_award_id": "62303028",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   },
+   {
+    "id": "https://openalex.org/F4320321543",
+    "display_name": "China Postdoctoral Science Foundation",
+    "ror": "https://ror.org/0426zh255"
+   },
+   {
+    "id": "https://openalex.org/F4320335777",
+    "display_name": "National Key Research and Development Program of China",
+    "ror": null
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 38,
+  "referenced_works": [
+   "https://openalex.org/W1966916662",
+   "https://openalex.org/W1987701417",
+   "https://openalex.org/W2036950623",
+   "https://openalex.org/W2050953018",
+   "https://openalex.org/W2073601282",
+   "https://openalex.org/W2143381319",
+   "https://openalex.org/W2146898501",
+   "https://openalex.org/W2153654820",
+   "https://openalex.org/W2346077861",
+   "https://openalex.org/W2519112510",
+   "https://openalex.org/W2735051146",
+   "https://openalex.org/W2884149892",
+   "https://openalex.org/W2884414339",
+   "https://openalex.org/W2892336140",
+   "https://openalex.org/W2911787785",
+   "https://openalex.org/W2943474422",
+   "https://openalex.org/W2944496203",
+   "https://openalex.org/W2947207892",
+   "https://openalex.org/W2972396893",
+   "https://openalex.org/W3004710602",
+   "https://openalex.org/W3049452745",
+   "https://openalex.org/W3083413907",
+   "https://openalex.org/W3107910423",
+   "https://openalex.org/W3113439513",
+   "https://openalex.org/W3157144942",
+   "https://openalex.org/W3195920364",
+   "https://openalex.org/W3202390792",
+   "https://openalex.org/W3211006775",
+   "https://openalex.org/W3212586328",
+   "https://openalex.org/W3213093646",
+   "https://openalex.org/W4281255500",
+   "https://openalex.org/W4281756112",
+   "https://openalex.org/W4294495783",
+   "https://openalex.org/W4313491352",
+   "https://openalex.org/W4319264684",
+   "https://openalex.org/W4320351800",
+   "https://openalex.org/W4364359945",
+   "https://openalex.org/W4386783443"
+  ],
+  "related_works": [
+   "https://openalex.org/W4412587307",
+   "https://openalex.org/W7081921068",
+   "https://openalex.org/W4390483298",
+   "https://openalex.org/W4410835730",
+   "https://openalex.org/W4410065813",
+   "https://openalex.org/W2901361450",
+   "https://openalex.org/W4385377102",
+   "https://openalex.org/W2884414339",
+   "https://openalex.org/W7155489365",
+   "https://openalex.org/W4211216073"
+  ],
+  "abstract_inverted_index": {
+   "With": [
+    0
+   ],
+   "increasing": [
+    1
+   ],
+   "market": [
+    2
+   ],
+   "competition,": [
+    3
+   ],
+   "integration": [
+    4,
+    222
+   ],
+   "between": [
+    5
+   ],
+   "production": [
+    6,
+    43,
+    53,
+    85,
+    256,
+    335,
+    340
+   ],
+   "and": [
+    7,
+    32,
+    44,
+    81,
+    86,
+    89,
+    114,
+    143,
+    182,
+    192,
+    220,
+    225,
+    242,
+    257,
+    272,
+    293,
+    302,
+    310,
+    331,
+    336,
+    344,
+    357,
+    378,
+    381,
+    433
+   ],
+   "transportation": [
+    8,
+    45,
+    64,
+    87,
+    337,
+    363
+   ],
+   "in": [
+    9,
+    55,
+    123,
+    164,
+    200,
+    212,
+    349
+   ],
+   "supply": [
+    10
+   ],
+   "chain": [
+    11
+   ],
+   "has": [
+    12,
+    24,
+    227,
+    262,
+    283
+   ],
+   "been": [
+    13
+   ],
+   "valued": [
+    14
+   ],
+   "to": [
+    15,
+    77,
+    94,
+    141,
+    167,
+    176,
+    205,
+    234,
+    238,
+    268,
+    287,
+    300,
+    327,
+    386,
+    401
+   ],
+   "improve": [
+    16
+   ],
+   "the": [
+    17,
+    21,
+    52,
+    63,
+    72,
+    118,
+    121,
+    136,
+    180,
+    183,
+    189,
+    195,
+    202,
+    215,
+    221,
+    235,
+    277,
+    288,
+    314,
+    317,
+    366,
+    391,
+    411,
+    414
+   ],
+   "operational": [
+    18,
+    244
+   ],
+   "performance.": [
+    19,
+    245
+   ],
+   "Meanwhile,": [
+    20,
+    390
+   ],
+   "distributed": [
+    22,
+    42,
+    56,
+    218,
+    350
+   ],
+   "manufacturing": [
+    23,
+    219,
+    224
+   ],
+   "emerged": [
+    25
+   ],
+   "as": [
+    26,
+    60,
+    62
+   ],
+   "a": [
+    27,
+    102,
+    209,
+    264,
+    305,
+    322
+   ],
+   "modern": [
+    28
+   ],
+   "paradigm,": [
+    29
+   ],
+   "fostering": [
+    30
+   ],
+   "flexible": [
+    31
+   ],
+   "intelligent": [
+    33
+   ],
+   "development.": [
+    34
+   ],
+   "In": [
+    35
+   ],
+   "this": [
+    36,
+    280
+   ],
+   "paper,": [
+    37
+   ],
+   "we": [
+    38,
+    320
+   ],
+   "address": [
+    39
+   ],
+   "an": [
+    40,
+    96,
+    371,
+    398
+   ],
+   "integrated": [
+    41,
+    405
+   ],
+   "scheduling": [
+    46,
+    296,
+    318,
+    406
+   ],
+   "problem": [
+    47,
+    90,
+    369
+   ],
+   "(IDPTSP),": [
+    48
+   ],
+   "taking": [
+    49
+   ],
+   "into": [
+    50
+   ],
+   "account": [
+    51
+   ],
+   "plan": [
+    54
+   ],
+   "heterogeneous": [
+    57,
+    351
+   ],
+   "hybrid": [
+    58,
+    352
+   ],
+   "flow-shops,": [
+    59,
+    353
+   ],
+   "well": [
+    61
+   ],
+   "decisions": [
+    65
+   ],
+   "made": [
+    66
+   ],
+   "by": [
+    67,
+    430
+   ],
+   "third-party": [
+    68
+   ],
+   "logistics": [
+    69,
+    226
+   ],
+   "provider.": [
+    70
+   ],
+   "First,": [
+    71
+   ],
+   "objective": [
+    73,
+    165
+   ],
+   "calculation": [
+    74
+   ],
+   "is": [
+    75,
+    92,
+    108,
+    132,
+    159,
+    251,
+    376,
+    417
+   ],
+   "presented": [
+    76
+   ],
+   "minimize": [
+    78,
+    328
+   ],
+   "total": [
+    79,
+    329
+   ],
+   "costs": [
+    80,
+    254,
+    271,
+    330,
+    432
+   ],
+   "energy": [
+    82,
+    260,
+    270,
+    274,
+    332,
+    435
+   ],
+   "consumption": [
+    83,
+    261,
+    333
+   ],
+   "during": [
+    84,
+    255,
+    334
+   ],
+   "process,": [
+    88
+   ],
+   "property": [
+    91
+   ],
+   "analyzed": [
+    93
+   ],
+   "obtain": [
+    95,
+    304
+   ],
+   "optimal": [
+    97,
+    372
+   ],
+   "pickup": [
+    98,
+    373
+   ],
+   "time": [
+    99,
+    374
+   ],
+   "strategy.": [
+    100
+   ],
+   "Second,": [
+    101
+   ],
+   "knowledge-driven": [
+    103,
+    323
+   ],
+   "cooperative": [
+    104,
+    129,
+    324,
+    394
+   ],
+   "coevolutionary": [
+    105,
+    130,
+    325,
+    395
+   ],
+   "algorithm": [
+    106,
+    326,
+    416
+   ],
+   "(KCCA)": [
+    107
+   ],
+   "proposed,": [
+    109
+   ],
+   "incorporating": [
+    110
+   ],
+   "multiple": [
+    111,
+    154,
+    291,
+    379
+   ],
+   "problem-specific": [
+    112
+   ],
+   "heuristics": [
+    113
+   ],
+   "operators": [
+    115,
+    155,
+    383
+   ],
+   "based": [
+    116
+   ],
+   "on": [
+    117,
+    217,
+    252,
+    313
+   ],
+   "characteristics": [
+    119
+   ],
+   "of": [
+    120,
+    179,
+    188,
+    194,
+    223,
+    249,
+    279,
+    290,
+    316,
+    368,
+    393,
+    413
+   ],
+   "subproblems": [
+    122,
+    140,
+    292
+   ],
+   "IDPTSP.": [
+    124,
+    203
+   ],
+   "Third,": [
+    125
+   ],
+   "Q": [
+    126
+   ],
+   "learning": [
+    127
+   ],
+   "assisted": [
+    128
+   ],
+   "search": [
+    131,
+    147,
+    152,
+    382,
+    396
+   ],
+   "proposed": [
+    133,
+    415
+   ],
+   "via": [
+    134
+   ],
+   "analyzing": [
+    135
+   ],
+   "interconnections": [
+    137
+   ],
+   "among": [
+    138
+   ],
+   "different": [
+    139
+   ],
+   "effectively": [
+    142,
+    301
+   ],
+   "efficiently": [
+    144,
+    303
+   ],
+   "explore": [
+    145
+   ],
+   "their": [
+    146
+   ],
+   "space.": [
+    148
+   ],
+   "Fourth,": [
+    149
+   ],
+   "local": [
+    150
+   ],
+   "intensification": [
+    151
+   ],
+   "with": [
+    153,
+    308
+   ],
+   "fusing": [
+    156
+   ],
+   "prior": [
+    157
+   ],
+   "knowledge": [
+    158
+   ],
+   "incorporated": [
+    160
+   ],
+   "for": [
+    161
+   ],
+   "low-density": [
+    162
+   ],
+   "regions": [
+    163
+   ],
+   "space": [
+    166
+   ],
+   "enhance": [
+    168,
+    243,
+    387
+   ],
+   "exploitation": [
+    169
+   ],
+   "ability.": [
+    170
+   ],
+   "Extensive": [
+    171
+   ],
+   "experiments": [
+    172
+   ],
+   "are": [
+    173,
+    298,
+    347,
+    360,
+    384
+   ],
+   "carried": [
+    174
+   ],
+   "out": [
+    175
+   ],
+   "test": [
+    177
+   ],
+   "performances": [
+    178
+   ],
+   "KCCA": [
+    181,
+    196
+   ],
+   "numerical": [
+    184
+   ],
+   "comparisons": [
+    185
+   ],
+   "demonstrate": [
+    186
+   ],
+   "effectiveness": [
+    187,
+    412
+   ],
+   "specific": [
+    190
+   ],
+   "designs": [
+    191
+   ],
+   "superiority": [
+    193
+   ],
+   "over": [
+    197
+   ],
+   "state-of-the-art": [
+    198,
+    420
+   ],
+   "algorithms": [
+    199
+   ],
+   "solving": [
+    201
+   ],
+   "Note": [
+    204
+   ],
+   "Practitioners—Drawing": [
+    206
+   ],
+   "inspiration": [
+    207
+   ],
+   "from": [
+    208,
+    231,
+    426
+   ],
+   "real-life": [
+    210
+   ],
+   "case": [
+    211
+   ],
+   "electronics": [
+    213
+   ],
+   "supply,": [
+    214
+   ],
+   "focus": [
+    216,
+    248
+   ],
+   "garnered": [
+    228
+   ],
+   "significant": [
+    229
+   ],
+   "attention": [
+    230
+   ],
+   "managers": [
+    232
+   ],
+   "due": [
+    233,
+    267,
+    286
+   ],
+   "enterprises’": [
+    236
+   ],
+   "need": [
+    237
+   ],
+   "reduce": [
+    239
+   ],
+   "intermediate": [
+    240
+   ],
+   "stocks": [
+    241
+   ],
+   "The": [
+    246
+   ],
+   "primary": [
+    247
+   ],
+   "enterprises": [
+    250
+   ],
+   "reducing": [
+    253
+   ],
+   "transportation.": [
+    258
+   ],
+   "Additionally,": [
+    259
+   ],
+   "become": [
+    263
+   ],
+   "crucial": [
+    265
+   ],
+   "consideration": [
+    266
+   ],
+   "rising": [
+    269
+   ],
+   "limited": [
+    273
+   ],
+   "supplies.": [
+    275
+   ],
+   "However,": [
+    276
+   ],
+   "complexity": [
+    278
+   ],
+   "practical": [
+    281
+   ],
+   "scenario": [
+    282
+   ],
+   "significantly": [
+    284
+   ],
+   "increased": [
+    285
+   ],
+   "presence": [
+    289
+   ],
+   "objectives.": [
+    294
+   ],
+   "Traditional": [
+    295
+   ],
+   "methods": [
+    297
+   ],
+   "unable": [
+    299
+   ],
+   "Pareto": [
+    306
+   ],
+   "front": [
+    307
+   ],
+   "convergence": [
+    309
+   ],
+   "diversity.": [
+    311
+   ],
+   "Based": [
+    312
+   ],
+   "characterises": [
+    315
+   ],
+   "problem,": [
+    319
+   ],
+   "provided": [
+    321,
+    385
+   ],
+   "process.": [
+    338
+   ],
+   "At": [
+    339
+   ],
+   "stage,": [
+    341
+   ],
+   "factory": [
+    342
+   ],
+   "assignment": [
+    343
+   ],
+   "job": [
+    345,
+    355
+   ],
+   "sequence": [
+    346
+   ],
+   "determined": [
+    348,
+    361
+   ],
+   "while": [
+    354
+   ],
+   "batching": [
+    356
+   ],
+   "vehicle": [
+    358
+   ],
+   "routing": [
+    359
+   ],
+   "at": [
+    362
+   ],
+   "stage.": [
+    364
+   ],
+   "Through": [
+    365
+   ],
+   "analysis": [
+    367
+   ],
+   "properties,": [
+    370
+   ],
+   "strategy": [
+    375
+   ],
+   "introduced": [
+    377
+   ],
+   "rules": [
+    380
+   ],
+   "optimization": [
+    388
+   ],
+   "efficiency.": [
+    389,
+    436
+   ],
+   "framework": [
+    392
+   ],
+   "offers": [
+    397
+   ],
+   "effective": [
+    399
+   ],
+   "approach": [
+    400
+   ],
+   "addressing": [
+    402
+   ],
+   "such": [
+    403
+   ],
+   "complex": [
+    404
+   ],
+   "problems.": [
+    407
+   ],
+   "From": [
+    408
+   ],
+   "experimental": [
+    409
+   ],
+   "comparisons,": [
+    410
+   ],
+   "verified": [
+    418
+   ],
+   "surpassing": [
+    419
+   ],
+   "algorithms.": [
+    421
+   ],
+   "Therefore,": [
+    422
+   ],
+   "practitioners": [
+    423
+   ],
+   "can": [
+    424
+   ],
+   "benefit": [
+    425
+   ],
+   "non-dominated": [
+    427
+   ],
+   "schedules": [
+    428
+   ],
+   "characterized": [
+    429
+   ],
+   "reduced": [
+    431
+   ],
+   "enhanced": [
+    434
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4400433337",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 28
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 15
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-11-28T09:27:14.034486",
+  "created_date": "2024-07-09T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:38+07:00"
+}

@@ -1,0 +1,1342 @@
+{
+ "doi": "10.1021/acsphotonics.5c00617",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "Ultracompact and Low Crosstalk Multicore Fiber Fan-in/out Device Fabricated via 3D Nanoprinting",
+  "abstract": "As an optical transmission medium for high-density channels, a multicore fiber (MCF) is being increasingly utilized to enhance the communication capacity of modern systems. The MCF connecting module, also known as the fan-in/fan-out (FIFO) device, is a critical component in these applications. However, the current generation of FIFO devices, typically millimeter-sized, poses challenges for integrating multicore fiber systems seamlessly. In this work, we design and fabricate a 7-channel FIFO device using 3D nanoprinting, exhibiting an insertion loss of 1.72 dB and intercore crosstalk of less than −61.21 dB, with an average insertion loss of 2.23 dB in the C+L band. Remarkably, by utilizing the properties of a 3D printing photonic structure with a high refractive index contrast and the principle of total internal reflection, we achieve efficient and flexible control of the photon propagation direction, significantly reducing the overall size of the device. The total FIFO device has a compact length of just 140 μm. Additionally, the transmission of higher-order modes has also been successfully achieved based on the designed waveguide. The proposed compact FIFO device features low loss, low crosstalk, and broadband capabilities, offering a high-density integration solution for 3D optical interconnection schemes.",
+  "abstract_source": "OpenAlex",
+  "authors": "Li, JP; Gao, SC; Tu, JJ; Chen, ZJ; Liang, XF; Sui, Q; Li, ZH",
+  "year": "2025",
+  "journal": "ACS Photonics",
+  "doi": "10.1021/acsphotonics.5c00617",
+  "issn": "2330-4022",
+  "eissn": "23304022",
+  "doc_type": "Article",
+  "keywords": "multicore fiber; fiber array; multicore fibercoupler; 3D nanoprinting; total internal reflection; integrated photonics; modal scalability",
+  "source_id": "2-s2.0-105008306980"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4411360262",
+  "doi": "https://doi.org/10.1021/acsphotonics.5c00617",
+  "title": "Ultracompact and Low Crosstalk Multicore Fiber Fan-in/out Device Fabricated via 3D Nanoprinting",
+  "display_name": "Ultracompact and Low Crosstalk Multicore Fiber Fan-in/out Device Fabricated via 3D Nanoprinting",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-06-17",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4411360262",
+   "doi": "https://doi.org/10.1021/acsphotonics.5c00617"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1021/acsphotonics.5c00617",
+   "doi": "https://doi.org/10.1021/acsphotonics.5c00617",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1021/acsphotonics.5c00617",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S135184319",
+    "display_name": "ACS Photonics",
+    "issn_l": "2330-4022",
+    "issn": [
+     "2330-4022"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320006",
+    "host_organization_name": "American Chemical Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320006"
+    ],
+    "host_organization_lineage_names": [
+     "American Chemical Society"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ACS Photonics",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4411360262"
+  ],
+  "child_works_count": 1,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102929031",
+     "display_name": "LI Jin-pei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9825-4882",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9825-4882"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157773358",
+      "display_name": "Sun Yat-sen University",
+      "ror": "https://ror.org/0064kty71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157773358"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391012567",
+      "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+      "ror": "https://ror.org/03swgqh13",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jinpei Li",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Technology, Guangdong Provincial Key Laboratory of Optoelectronic Information Processing Chips and Systems, and Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Guangzhou, China",
+     "Sun Yat-sen University, Guangzhou, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9825-4882",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Technology, Guangdong Provincial Key Laboratory of Optoelectronic Information Processing Chips and Systems, and Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Sun Yat-sen University, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I157773358"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5061527925",
+     "display_name": "Shecheng Gao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7006-5702",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7006-5702"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I159948400",
+      "display_name": "Jinan University",
+      "ror": "https://ror.org/02xe5ns62",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I159948400"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Shecheng Gao",
+    "raw_affiliation_strings": [
+     "Department of Electronic Engineering College of Information Science and Technology, Guangzhou, China",
+     "Jinan University, Guangzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electronic Engineering College of Information Science and Technology, Guangzhou, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Jinan University, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I159948400"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5069964168",
+     "display_name": "Jiajing Tu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1702-3615",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1702-3615"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I159948400",
+      "display_name": "Jinan University",
+      "ror": "https://ror.org/02xe5ns62",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I159948400"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jiajing Tu",
+    "raw_affiliation_strings": [
+     "Department of Electronic Engineering College of Information Science and Technology, Guangzhou, China",
+     "Jinan University, Guangzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electronic Engineering College of Information Science and Technology, Guangzhou, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Jinan University, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I159948400"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5053061118",
+     "display_name": "Z. H. Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4391012567",
+      "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+      "ror": "https://ror.org/03swgqh13",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhaojian Chen",
+    "raw_affiliation_strings": [
+     "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "XiFa Liang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157773358",
+      "display_name": "Sun Yat-sen University",
+      "ror": "https://ror.org/0064kty71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157773358"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "XiFa Liang",
+    "raw_affiliation_strings": [
+     "School of Microelectronics Science and Technology, Zhuhai, China",
+     "Sun Yat-Sen University, Zhuhai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Microelectronics Science and Technology, Zhuhai, China",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Sun Yat-Sen University, Zhuhai, China",
+      "institution_ids": [
+       "https://openalex.org/I157773358"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5118380433",
+     "display_name": "QiSui",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4391012567",
+      "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+      "ror": "https://ror.org/03swgqh13",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "QiSui",
+    "raw_affiliation_strings": [
+     "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100376710",
+     "display_name": "Zhaohui Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6151-8642",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6151-8642"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157773358",
+      "display_name": "Sun Yat-sen University",
+      "ror": "https://ror.org/0064kty71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157773358"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391012567",
+      "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+      "ror": "https://ror.org/03swgqh13",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Zhaohui Li",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Technology, Guangdong Provincial Key Laboratory of Optoelectronic Information Processing Chips and Systems, and Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Guangzhou, China",
+     "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China",
+     "Sun Yat-sen University, Guangzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Technology, Guangdong Provincial Key Laboratory of Optoelectronic Information Processing Chips and Systems, and Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory, Zhuhai, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Sun Yat-sen University, Guangzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I157773358"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5061527925",
+   "https://openalex.org/A5100376710"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I157773358",
+   "https://openalex.org/I159948400",
+   "https://openalex.org/I4391012567"
+  ],
+  "apc_list": {
+   "value": 4500,
+   "currency": "USD",
+   "value_usd": 4500
+  },
+  "apc_paid": null,
+  "fwci": 1.0045,
+  "has_fulltext": false,
+  "cited_by_count": 6,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.70758861,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 91,
+   "max": 93
+  },
+  "biblio": {
+   "volume": "12",
+   "issue": "8",
+   "first_page": "4331",
+   "last_page": "4341"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10299",
+   "display_name": "Photonic and Optical Devices",
+   "score": 0.8291000127792358,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10299",
+    "display_name": "Photonic and Optical Devices",
+    "score": 0.8291000127792358,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11429",
+    "display_name": "Semiconductor Lasers and Optical Devices",
+    "score": 0.06390000134706497,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10846",
+    "display_name": "Photonic Crystal and Fiber Optics",
+    "score": 0.009399999864399433,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/multicore-fiber",
+    "display_name": "multicore fiber",
+    "score": 0.9900000095367432
+   },
+   {
+    "id": "https://openalex.org/keywords/fan-in-fan-out-devices",
+    "display_name": "fan-in/fan-out devices",
+    "score": 0.9660000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/3d-nanoprinting",
+    "display_name": "3D nanoprinting",
+    "score": 0.968999981880188
+   },
+   {
+    "id": "https://openalex.org/keywords/inter-core-crosstalk",
+    "display_name": "inter-core crosstalk",
+    "score": 0.8690000176429749
+   },
+   {
+    "id": "https://openalex.org/keywords/insertion-loss",
+    "display_name": "insertion loss",
+    "score": 0.8379999995231628
+   },
+   {
+    "id": "https://openalex.org/keywords/total-internal-reflection",
+    "display_name": "total internal reflection",
+    "score": 0.7369999885559082
+   },
+   {
+    "id": "https://openalex.org/keywords/high-refractive-index-contrast",
+    "display_name": "high refractive index contrast",
+    "score": 0.7390000224113464
+   },
+   {
+    "id": "https://openalex.org/keywords/c-l-band",
+    "display_name": "C+L band",
+    "score": 0.703000009059906
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C169822122",
+    "wikidata": "https://www.wikidata.org/wiki/Q230187",
+    "display_name": "Crosstalk",
+    "level": 2,
+    "score": 0.7900038957595825
+   },
+   {
+    "id": "https://openalex.org/C192562407",
+    "wikidata": "https://www.wikidata.org/wiki/Q228736",
+    "display_name": "Materials science",
+    "level": 0,
+    "score": 0.6987898945808411
+   },
+   {
+    "id": "https://openalex.org/C78766204",
+    "wikidata": "https://www.wikidata.org/wiki/Q555032",
+    "display_name": "Multi-core processor",
+    "level": 2,
+    "score": 0.5500015616416931
+   },
+   {
+    "id": "https://openalex.org/C49040817",
+    "wikidata": "https://www.wikidata.org/wiki/Q193091",
+    "display_name": "Optoelectronics",
+    "level": 1,
+    "score": 0.511947751045227
+   },
+   {
+    "id": "https://openalex.org/C68812741",
+    "wikidata": "https://www.wikidata.org/wiki/Q636609",
+    "display_name": "Fan-out",
+    "level": 3,
+    "score": 0.47690796852111816
+   },
+   {
+    "id": "https://openalex.org/C3019308078",
+    "wikidata": "https://www.wikidata.org/wiki/Q229367",
+    "display_name": "3d printed",
+    "level": 2,
+    "score": 0.4281327724456787
+   },
+   {
+    "id": "https://openalex.org/C120665830",
+    "wikidata": "https://www.wikidata.org/wiki/Q14620",
+    "display_name": "Optics",
+    "level": 1,
+    "score": 0.2588092088699341
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.17440026998519897
+   },
+   {
+    "id": "https://openalex.org/C121332964",
+    "wikidata": "https://www.wikidata.org/wiki/Q413",
+    "display_name": "Physics",
+    "level": 0,
+    "score": 0.125839501619339
+   },
+   {
+    "id": "https://openalex.org/C173608175",
+    "wikidata": "https://www.wikidata.org/wiki/Q232661",
+    "display_name": "Parallel computing",
+    "level": 1,
+    "score": 0.11208188533782959
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.08291912078857422
+   },
+   {
+    "id": "https://openalex.org/C136229726",
+    "wikidata": "https://www.wikidata.org/wiki/Q327092",
+    "display_name": "Biomedical engineering",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C160671074",
+    "wikidata": "https://www.wikidata.org/wiki/Q267131",
+    "display_name": "Wafer",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1021/acsphotonics.5c00617",
+    "doi": "https://doi.org/10.1021/acsphotonics.5c00617",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1021/acsphotonics.5c00617",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S135184319",
+     "display_name": "ACS Photonics",
+     "issn_l": "2330-4022",
+     "issn": [
+      "2330-4022"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320006",
+     "host_organization_name": "American Chemical Society",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320006"
+     ],
+     "host_organization_lineage_names": [
+      "American Chemical Society"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACS Photonics",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.428600013256073,
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G2132841034",
+    "display_name": null,
+    "funder_award_id": "U2001601",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G2984974303",
+    "display_name": null,
+    "funder_award_id": "U22A2087",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G3826950283",
+    "display_name": null,
+    "funder_award_id": "62035018",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   },
+   {
+    "id": "https://openalex.org/G4396181327",
+    "display_name": null,
+    "funder_award_id": "2023YFB2805100",
+    "funder_id": "https://openalex.org/F4320335777",
+    "funder_display_name": "National Key Research and Development Program of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   },
+   {
+    "id": "https://openalex.org/F4320335777",
+    "display_name": "National Key Research and Development Program of China",
+    "ror": null
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 54,
+  "referenced_works": [
+   "https://openalex.org/W1931791093",
+   "https://openalex.org/W1963561884",
+   "https://openalex.org/W1967101705",
+   "https://openalex.org/W1984276487",
+   "https://openalex.org/W2013438099",
+   "https://openalex.org/W2039124721",
+   "https://openalex.org/W2075466683",
+   "https://openalex.org/W2078067764",
+   "https://openalex.org/W2111474577",
+   "https://openalex.org/W2123725990",
+   "https://openalex.org/W2736464583",
+   "https://openalex.org/W2736506934",
+   "https://openalex.org/W2790815819",
+   "https://openalex.org/W2912057849",
+   "https://openalex.org/W2917382480",
+   "https://openalex.org/W2986213142",
+   "https://openalex.org/W3044080363",
+   "https://openalex.org/W3082138793",
+   "https://openalex.org/W3172559402",
+   "https://openalex.org/W3177696547",
+   "https://openalex.org/W3182421448",
+   "https://openalex.org/W3193274511",
+   "https://openalex.org/W4200111987",
+   "https://openalex.org/W4229070727",
+   "https://openalex.org/W4289443639",
+   "https://openalex.org/W4297796405",
+   "https://openalex.org/W4298126384",
+   "https://openalex.org/W4312446201",
+   "https://openalex.org/W4315648131",
+   "https://openalex.org/W4319782076",
+   "https://openalex.org/W4319789895",
+   "https://openalex.org/W4360619193",
+   "https://openalex.org/W4365142898",
+   "https://openalex.org/W4366507119",
+   "https://openalex.org/W4386122890",
+   "https://openalex.org/W4386883133",
+   "https://openalex.org/W4388537769",
+   "https://openalex.org/W4390021891",
+   "https://openalex.org/W4390571266",
+   "https://openalex.org/W4390588377",
+   "https://openalex.org/W4391087494",
+   "https://openalex.org/W4391965997",
+   "https://openalex.org/W4392017503",
+   "https://openalex.org/W4392818636",
+   "https://openalex.org/W4392956654",
+   "https://openalex.org/W4393211145",
+   "https://openalex.org/W4393226076",
+   "https://openalex.org/W4394564420",
+   "https://openalex.org/W4399296765",
+   "https://openalex.org/W4399922691",
+   "https://openalex.org/W4400927233",
+   "https://openalex.org/W4400981646",
+   "https://openalex.org/W4401711338",
+   "https://openalex.org/W4408056731"
+  ],
+  "related_works": [
+   "https://openalex.org/W7136994694",
+   "https://openalex.org/W7169862381",
+   "https://openalex.org/W4285111158",
+   "https://openalex.org/W4385801274",
+   "https://openalex.org/W4290993912",
+   "https://openalex.org/W4390204268",
+   "https://openalex.org/W2916238099",
+   "https://openalex.org/W4413885156",
+   "https://openalex.org/W7161785964",
+   "https://openalex.org/W2892944805"
+  ],
+  "abstract_inverted_index": {
+   "As": [
+    0
+   ],
+   "an": [
+    1,
+    74,
+    89
+   ],
+   "optical": [
+    2,
+    191
+   ],
+   "transmission": [
+    3,
+    157
+   ],
+   "medium": [
+    4
+   ],
+   "for": [
+    5,
+    53,
+    189
+   ],
+   "high-density": [
+    6,
+    186
+   ],
+   "channels,": [
+    7
+   ],
+   "a": [
+    8,
+    36,
+    66,
+    106,
+    112,
+    148,
+    185
+   ],
+   "multicore": [
+    9,
+    55
+   ],
+   "fiber": [
+    10,
+    56
+   ],
+   "(MCF)": [
+    11
+   ],
+   "is": [
+    12,
+    35
+   ],
+   "being": [
+    13
+   ],
+   "increasingly": [
+    14
+   ],
+   "utilized": [
+    15
+   ],
+   "to": [
+    16
+   ],
+   "enhance": [
+    17
+   ],
+   "the": [
+    18,
+    31,
+    43,
+    97,
+    103,
+    118,
+    131,
+    137,
+    141,
+    156,
+    168
+   ],
+   "communication": [
+    19
+   ],
+   "capacity": [
+    20
+   ],
+   "of": [
+    21,
+    46,
+    77,
+    83,
+    93,
+    105,
+    120,
+    130,
+    140,
+    151,
+    158
+   ],
+   "modern": [
+    22
+   ],
+   "systems.": [
+    23
+   ],
+   "The": [
+    24,
+    143,
+    171
+   ],
+   "MCF": [
+    25
+   ],
+   "connecting": [
+    26
+   ],
+   "module,": [
+    27
+   ],
+   "also": [
+    28,
+    162
+   ],
+   "known": [
+    29
+   ],
+   "as": [
+    30
+   ],
+   "fan-in/fan-out": [
+    32
+   ],
+   "(FIFO)": [
+    33
+   ],
+   "device,": [
+    34
+   ],
+   "critical": [
+    37
+   ],
+   "component": [
+    38
+   ],
+   "in": [
+    39,
+    96
+   ],
+   "these": [
+    40
+   ],
+   "applications.": [
+    41
+   ],
+   "However,": [
+    42
+   ],
+   "current": [
+    44
+   ],
+   "generation": [
+    45
+   ],
+   "FIFO": [
+    47,
+    68,
+    145,
+    174
+   ],
+   "devices,": [
+    48
+   ],
+   "typically": [
+    49
+   ],
+   "millimeter-sized,": [
+    50
+   ],
+   "poses": [
+    51
+   ],
+   "challenges": [
+    52
+   ],
+   "integrating": [
+    54
+   ],
+   "systems": [
+    57
+   ],
+   "seamlessly.": [
+    58
+   ],
+   "In": [
+    59
+   ],
+   "this": [
+    60
+   ],
+   "work,": [
+    61
+   ],
+   "we": [
+    62,
+    124
+   ],
+   "design": [
+    63
+   ],
+   "and": [
+    64,
+    80,
+    117,
+    127,
+    181
+   ],
+   "fabricate": [
+    65
+   ],
+   "7-channel": [
+    67
+   ],
+   "device": [
+    69,
+    146,
+    175
+   ],
+   "using": [
+    70
+   ],
+   "3D": [
+    71,
+    107,
+    190
+   ],
+   "nanoprinting,": [
+    72
+   ],
+   "exhibiting": [
+    73
+   ],
+   "insertion": [
+    75,
+    91
+   ],
+   "loss": [
+    76,
+    92
+   ],
+   "1.72": [
+    78
+   ],
+   "dB": [
+    79,
+    95
+   ],
+   "intercore": [
+    81
+   ],
+   "crosstalk": [
+    82
+   ],
+   "less": [
+    84
+   ],
+   "than": [
+    85
+   ],
+   "−61.21": [
+    86
+   ],
+   "dB,": [
+    87
+   ],
+   "with": [
+    88,
+    111
+   ],
+   "average": [
+    90
+   ],
+   "2.23": [
+    94
+   ],
+   "C+L": [
+    98
+   ],
+   "band.": [
+    99
+   ],
+   "Remarkably,": [
+    100
+   ],
+   "by": [
+    101
+   ],
+   "utilizing": [
+    102
+   ],
+   "properties": [
+    104
+   ],
+   "printing": [
+    108
+   ],
+   "photonic": [
+    109
+   ],
+   "structure": [
+    110
+   ],
+   "high": [
+    113
+   ],
+   "refractive": [
+    114
+   ],
+   "index": [
+    115
+   ],
+   "contrast": [
+    116
+   ],
+   "principle": [
+    119
+   ],
+   "total": [
+    121,
+    144
+   ],
+   "internal": [
+    122
+   ],
+   "reflection,": [
+    123
+   ],
+   "achieve": [
+    125
+   ],
+   "efficient": [
+    126
+   ],
+   "flexible": [
+    128
+   ],
+   "control": [
+    129
+   ],
+   "photon": [
+    132
+   ],
+   "propagation": [
+    133
+   ],
+   "direction,": [
+    134
+   ],
+   "significantly": [
+    135
+   ],
+   "reducing": [
+    136
+   ],
+   "overall": [
+    138
+   ],
+   "size": [
+    139
+   ],
+   "device.": [
+    142
+   ],
+   "has": [
+    147,
+    161
+   ],
+   "compact": [
+    149,
+    173
+   ],
+   "length": [
+    150
+   ],
+   "just": [
+    152
+   ],
+   "140": [
+    153
+   ],
+   "μm.": [
+    154
+   ],
+   "Additionally,": [
+    155
+   ],
+   "higher-order": [
+    159
+   ],
+   "modes": [
+    160
+   ],
+   "been": [
+    163
+   ],
+   "successfully": [
+    164
+   ],
+   "achieved": [
+    165
+   ],
+   "based": [
+    166
+   ],
+   "on": [
+    167
+   ],
+   "designed": [
+    169
+   ],
+   "waveguide.": [
+    170
+   ],
+   "proposed": [
+    172
+   ],
+   "features": [
+    176
+   ],
+   "low": [
+    177,
+    179
+   ],
+   "loss,": [
+    178
+   ],
+   "crosstalk,": [
+    180
+   ],
+   "broadband": [
+    182
+   ],
+   "capabilities,": [
+    183
+   ],
+   "offering": [
+    184
+   ],
+   "integration": [
+    187
+   ],
+   "solution": [
+    188
+   ],
+   "interconnection": [
+    192
+   ],
+   "schemes.": [
+    193
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4411360262",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 6
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2025-10-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:27+07:00"
+}

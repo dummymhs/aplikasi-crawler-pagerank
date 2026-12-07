@@ -1,0 +1,721 @@
+﻿id,jenis,kata_kunci,sumber,jumlah_paper,derajat,bobot_total,pagerank
+inventory management,kata_kunci,inventory management,OpenAlex,40,268,327,0.0328441306
+safety stock,kata_kunci,safety stock,OpenAlex,13,87,110,0.0102693176
+demand forecasting,kata_kunci,demand forecasting,OpenAlex,11,86,103,0.0097565895
+sensitivity analysis,kata_kunci,sensitivity analysis,OpenAlex,7,53,58,0.0060895012
+production planning,kata_kunci,production planning,OpenAlex,7,55,64,0.0060587025
+material requirements planning,kata_kunci,material requirements planning,OpenAlex,6,44,56,0.0050930882
+supply chain management,kata_kunci,supply chain management,OpenAlex,5,43,50,0.0047846589
+industry 4.0,kata_kunci,Industry 4.0,OpenAlex,6,38,41,0.0045901791
+economic order quantity,kata_kunci,economic order quantity,OpenAlex,6,40,45,0.0044070672
+production scheduling,kata_kunci,production scheduling,OpenAlex,5,39,41,0.0043797982
+additive manufacturing,kata_kunci,additive manufacturing,OpenAlex,4,37,40,0.0039622106
+backorders,kata_kunci,backorders,OpenAlex,4,37,37,0.0036714377
+defective products,kata_kunci,defective products,OpenAlex,3,34,34,0.0031933186
+quality control,kata_kunci,quality control,OpenAlex,3,32,32,0.0031617033
+remanufacturing,kata_kunci,remanufacturing,OpenAlex,4,25,28,0.0031255098
+demand uncertainty,kata_kunci,demand uncertainty,OpenAlex,4,28,32,0.0031245719
+raw material procurement,kata_kunci,raw material procurement,OpenAlex,4,26,31,0.0031179968
+deep learning,kata_kunci,deep learning,OpenAlex,3,20,20,0.0031041207
+inventory cost minimization,kata_kunci,inventory cost minimization,OpenAlex,4,26,26,0.0030999033
+smart manufacturing,kata_kunci,smart manufacturing,OpenAlex,3,27,28,0.0029020706
+multi-item inventory,kata_kunci,multi-item inventory,OpenAlex,3,26,26,0.0028809612
+holding cost,kata_kunci,holding cost,OpenAlex,4,25,27,0.0028688317
+level of service,kata_kunci,level of service,OpenAlex,3,31,31,0.0028475909
+multi-objective optimization,kata_kunci,multi-objective optimization,OpenAlex,3,27,27,0.002822617
+raw material inventory,kata_kunci,raw material inventory,OpenAlex,4,23,26,0.0027545326
+deteriorating items,kata_kunci,deteriorating items,OpenAlex,3,24,25,0.0027405758
+internet of things,kata_kunci,Internet of Things,OpenAlex,3,21,22,0.0027302035
+closed-loop supply chain,kata_kunci,closed-loop supply chain,OpenAlex,3,19,21,0.0025832756
+inventory tracking,kata_kunci,inventory tracking,OpenAlex,3,17,17,0.0025797991
+preservation technology investment,kata_kunci,preservation technology investment,OpenAlex,3,20,22,0.0025791721
+genetic algorithm,kata_kunci,genetic algorithm,OpenAlex,2,27,27,0.0025427963
+optimal cycle time,kata_kunci,optimal cycle time,OpenAlex,3,20,21,0.0025199049
+production cycle time,kata_kunci,production cycle time,OpenAlex,3,22,22,0.0024937655
+fifo,kata_kunci,FIFO,OpenAlex,2,20,20,0.0024463337
+cloud computing,kata_kunci,cloud computing,OpenAlex,2,22,22,0.0024217615
+circular economy,kata_kunci,circular economy,OpenAlex,2,24,25,0.0023799952
+total cost minimization,kata_kunci,total cost minimization,OpenAlex,2,21,21,0.0023697382
+weight loss,kata_kunci,weight loss,OpenAlex,2,23,24,0.0023279344
+multi-criteria decision making,kata_kunci,multi-criteria decision making,OpenAlex,3,19,20,0.0023256984
+decomposition method,kata_kunci,decomposition method,OpenAlex,2,24,24,0.0023247385
+delivery time,kata_kunci,delivery time,OpenAlex,3,17,27,0.0023214552
+discrete event simulation,kata_kunci,discrete event simulation,OpenAlex,2,17,17,0.0022634319
+generative design,kata_kunci,generative design,OpenAlex,2,22,24,0.0022587661
+spare parts supply chain,kata_kunci,spare parts supply chain,OpenAlex,2,22,24,0.0022587661
+co2 emissions,kata_kunci,CO2 emissions,OpenAlex,2,23,23,0.002242767
+lead time,kata_kunci,lead time,OpenAlex,2,23,23,0.0022347941
+work-in-process inventory,kata_kunci,work-in-process inventory,OpenAlex,2,14,14,0.0022166229
+vehicle routing,kata_kunci,vehicle routing,OpenAlex,2,18,18,0.0021470762
+warehouse management systems,kata_kunci,warehouse management systems,OpenAlex,2,18,18,0.0021455559
+multi-objective scheduling,kata_kunci,multi-objective scheduling,OpenAlex,2,18,18,0.00213379
+linear programming,kata_kunci,linear programming,OpenAlex,2,18,18,0.0021237653
+apparel industry,kata_kunci,apparel industry,OpenAlex,2,15,15,0.0021234741
+stockouts,kata_kunci,stockouts,OpenAlex,3,16,17,0.0020976065
+production cost reduction,kata_kunci,production cost reduction,OpenAlex,2,21,21,0.0020897185
+transportation cost minimization,kata_kunci,transportation cost minimization,OpenAlex,2,16,16,0.0020734687
+large language models,kata_kunci,large language models,OpenAlex,2,16,16,0.0020695218
+object detection,kata_kunci,object detection,OpenAlex,2,13,13,0.0020502502
+digital twin,kata_kunci,digital twin,OpenAlex,2,18,18,0.0020398692
+rough cut capacity planning,kata_kunci,rough cut capacity planning,OpenAlex,2,20,22,0.0020237241
+drug inventory management,kata_kunci,drug inventory management,OpenAlex,2,14,14,0.0020235107
+capacity planning,kata_kunci,capacity planning,OpenAlex,2,20,21,0.0019935706
+supply chain uncertainty,kata_kunci,supply chain uncertainty,OpenAlex,2,18,18,0.0019849945
+mixed-integer nonlinear programming,kata_kunci,mixed-integer nonlinear programming,OpenAlex,2,18,18,0.0019796542
+cycle length,kata_kunci,cycle length,OpenAlex,2,18,18,0.0019608921
+mixed-integer linear programming,kata_kunci,mixed-integer linear programming,OpenAlex,2,17,17,0.0019483
+lean manufacturing,kata_kunci,lean manufacturing,OpenAlex,2,18,18,0.0019471941
+time-varying demand,kata_kunci,time-varying demand,OpenAlex,2,15,15,0.0019053663
+mixed integer programming,kata_kunci,mixed integer programming,OpenAlex,2,14,14,0.0019025414
+agent-based modeling,kata_kunci,agent-based modeling,OpenAlex,2,17,18,0.0019016752
+artificial neural networks,kata_kunci,artificial neural networks,OpenAlex,2,13,14,0.0018941497
+unmanned aerial vehicles,kata_kunci,unmanned aerial vehicles,OpenAlex,2,11,11,0.0018511849
+stochastic demand,kata_kunci,stochastic demand,OpenAlex,2,16,16,0.0018298005
+convolutional neural networks,kata_kunci,convolutional neural networks,OpenAlex,2,12,13,0.0017923692
+automated guided vehicles,kata_kunci,automated guided vehicles,OpenAlex,2,13,13,0.0017674284
+spare parts management,kata_kunci,spare parts management,OpenAlex,2,8,8,0.0017622506
+perishable goods,kata_kunci,perishable goods,OpenAlex,2,15,16,0.0017353477
+big data analytics,kata_kunci,big data analytics,OpenAlex,2,15,15,0.0017285589
+condition-based maintenance,kata_kunci,condition-based maintenance,OpenAlex,2,10,10,0.001723019
+root cause analysis,kata_kunci,root cause analysis,OpenAlex,2,13,13,0.0016847141
+safety stock reduction,kata_kunci,safety stock reduction,OpenAlex,2,16,16,0.0016642754
+make-to-stock,kata_kunci,make-to-stock,OpenAlex,2,16,16,0.0016639645
+performance measurement,kata_kunci,performance measurement,OpenAlex,2,10,20,0.0016414006
+microenterprises,kata_kunci,microenterprises,OpenAlex,2,10,20,0.0016414006
+furniture industry,kata_kunci,furniture industry,OpenAlex,2,10,20,0.0016414006
+strategic performance indicators,kata_kunci,strategic performance indicators,OpenAlex,2,10,20,0.0016414006
+small business management,kata_kunci,small business management,OpenAlex,2,10,20,0.0016414006
+customer satisfaction,kata_kunci,customer satisfaction,OpenAlex,2,10,20,0.0016414006
+financial cycles,kata_kunci,financial cycles,OpenAlex,2,10,20,0.0016414006
+contribution margin,kata_kunci,contribution margin,OpenAlex,2,10,20,0.0016414006
+small business sustainability,kata_kunci,small business sustainability,OpenAlex,2,10,20,0.0016414006
+decision support system,kata_kunci,decision support system,OpenAlex,2,12,12,0.0016081982
+finished goods inventory,kata_kunci,finished goods inventory,OpenAlex,2,14,15,0.0015870499
+reorder point,kata_kunci,reorder point,OpenAlex,2,14,15,0.001564937
+snack packaging,kata_kunci,snack packaging,OpenAlex,1,17,17,0.0015596847
+cardboard packaging,kata_kunci,cardboard packaging,OpenAlex,1,17,17,0.0015596847
+distribution control,kata_kunci,distribution control,OpenAlex,1,17,17,0.0015596847
+aggregate planning,kata_kunci,aggregate planning,OpenAlex,1,17,17,0.0015596847
+distribution requirements planning,kata_kunci,distribution requirements planning,OpenAlex,1,17,17,0.0015596847
+period order quantity,kata_kunci,period order quantity,OpenAlex,1,17,17,0.0015596847
+erp simulation,kata_kunci,ERP simulation,OpenAlex,1,17,17,0.0015596847
+open source erp,kata_kunci,open source ERP,OpenAlex,1,17,17,0.0015596847
+master production schedule,kata_kunci,master production schedule,OpenAlex,1,17,17,0.0015596847
+inventory optimization,kata_kunci,inventory optimization,OpenAlex,2,13,13,0.0015192593
+rework,kata_kunci,rework,OpenAlex,1,16,16,0.0015158206
+failure severity,kata_kunci,failure severity,OpenAlex,1,16,16,0.0015158206
+inspection policy,kata_kunci,inspection policy,OpenAlex,1,16,16,0.0015158206
+cycle length optimization,kata_kunci,cycle length optimization,OpenAlex,1,16,16,0.0015158206
+metaheuristic algorithms,kata_kunci,metaheuristic algorithms,OpenAlex,1,16,16,0.0015158206
+invasive weed optimization,kata_kunci,invasive weed optimization,OpenAlex,1,16,16,0.0015158206
+grey wolf optimizer,kata_kunci,grey wolf optimizer,OpenAlex,1,16,16,0.0015158206
+harris hawks optimization,kata_kunci,Harris Hawks Optimization,OpenAlex,1,16,16,0.0015158206
+response surface methodology,kata_kunci,response surface methodology,OpenAlex,1,16,16,0.0015158206
+topsis,kata_kunci,TOPSIS,OpenAlex,1,16,16,0.0015158206
+algorithm ranking,kata_kunci,algorithm ranking,OpenAlex,1,16,16,0.0015158206
+random yield,kata_kunci,random yield,OpenAlex,2,13,13,0.001464171
+cost minimization,kata_kunci,cost minimization,OpenAlex,2,12,12,0.0014392123
+lot sizing,kata_kunci,lot sizing,OpenAlex,2,12,12,0.0014381631
+10 gigabit ethernet,kata_kunci,10 Gigabit Ethernet,OpenAlex,1,12,12,0.0014142
+optical transceivers,kata_kunci,optical transceivers,OpenAlex,1,12,12,0.0014142
+physical layer,kata_kunci,physical layer,OpenAlex,1,12,12,0.0014142
+transmitter,kata_kunci,transmitter,OpenAlex,1,12,12,0.0014142
+receiver,kata_kunci,receiver,OpenAlex,1,12,12,0.0014142
+gearbox,kata_kunci,gearbox,OpenAlex,1,12,12,0.0014142
+scrambling,kata_kunci,scrambling,OpenAlex,1,12,12,0.0014142
+dc balance,kata_kunci,DC balance,OpenAlex,1,12,12,0.0014142
+block synchronization,kata_kunci,block synchronization,OpenAlex,1,12,12,0.0014142
+test pattern generator,kata_kunci,test pattern generator,OpenAlex,1,12,12,0.0014142
+45 nm cmos,kata_kunci,45 nm CMOS,OpenAlex,1,12,12,0.0014142
+low power design,kata_kunci,low power design,OpenAlex,1,12,12,0.0014142
+distributed manufacturing,kata_kunci,distributed manufacturing,OpenAlex,1,12,12,0.0014073784
+cooperative coevolutionary algorithm,kata_kunci,cooperative coevolutionary algorithm,OpenAlex,1,12,12,0.0014073784
+third-party logistics,kata_kunci,third-party logistics,OpenAlex,1,12,12,0.0014073784
+job batching,kata_kunci,job batching,OpenAlex,1,12,12,0.0014073784
+energy optimization,kata_kunci,energy optimization,OpenAlex,1,12,12,0.0014073784
+q-learning,kata_kunci,Q-learning,OpenAlex,1,12,12,0.0014073784
+pareto front,kata_kunci,Pareto front,OpenAlex,1,12,12,0.0014073784
+electronics supply chain,kata_kunci,electronics supply chain,OpenAlex,1,12,12,0.0014073784
+job sequencing,kata_kunci,job sequencing,OpenAlex,1,12,12,0.0014073784
+search operators,kata_kunci,search operators,OpenAlex,1,12,12,0.0014073784
+multi-agent reinforcement learning,kata_kunci,multi-agent reinforcement learning,OpenAlex,1,12,12,0.0014073784
+n-policy,kata_kunci,N-policy,OpenAlex,1,4,4,0.0013888889
+matrix-geometric method,kata_kunci,matrix-geometric method,OpenAlex,1,4,4,0.0013888889
+system stability,kata_kunci,system stability,OpenAlex,1,4,4,0.0013888889
+performance indicators,kata_kunci,performance indicators,OpenAlex,1,4,4,0.0013888889
+cost function,kata_kunci,cost function,OpenAlex,1,4,4,0.0013888889
+long-term scheduling,kata_kunci,long-term scheduling,OpenAlex,1,7,7,0.0013888889
+biopharmaceutical manufacturing,kata_kunci,biopharmaceutical manufacturing,OpenAlex,1,7,7,0.0013888889
+storage constraints,kata_kunci,storage constraints,OpenAlex,1,7,7,0.0013888889
+product sequencing,kata_kunci,product sequencing,OpenAlex,1,7,7,0.0013888889
+discrete-time models,kata_kunci,discrete-time models,OpenAlex,1,7,7,0.0013888889
+continuous-time models,kata_kunci,continuous-time models,OpenAlex,1,7,7,0.0013888889
+deterministic mathematical model,kata_kunci,deterministic mathematical model,OpenAlex,1,7,7,0.0013888889
+profit maximization,kata_kunci,profit maximization,OpenAlex,1,7,7,0.0013888889
+driver assignment,kata_kunci,driver assignment,OpenAlex,1,5,5,0.0013888889
+order execution,kata_kunci,order execution,OpenAlex,1,5,5,0.0013888889
+assignment problem,kata_kunci,assignment problem,OpenAlex,1,5,5,0.0013888889
+branch and bound,kata_kunci,branch and bound,OpenAlex,1,5,5,0.0013888889
+penalty parameter,kata_kunci,penalty parameter,OpenAlex,1,5,5,0.0013888889
+seaports,kata_kunci,seaports,OpenAlex,1,5,5,0.0013888889
+bevacizumab biosimilar,kata_kunci,bevacizumab biosimilar,OpenAlex,1,8,8,0.0013888889
+physicochemical stability,kata_kunci,physicochemical stability,OpenAlex,1,8,8,0.0013888889
+drug dilution,kata_kunci,drug dilution,OpenAlex,1,8,8,0.0013888889
+storage temperature,kata_kunci,storage temperature,OpenAlex,1,8,8,0.0013888889
+light protection,kata_kunci,light protection,OpenAlex,1,8,8,0.0013888889
+thermal denaturation,kata_kunci,thermal denaturation,OpenAlex,1,8,8,0.0013888889
+protein aggregation,kata_kunci,protein aggregation,OpenAlex,1,8,8,0.0013888889
+hospital inventory management,kata_kunci,hospital inventory management,OpenAlex,1,8,8,0.0013888889
+cost efficiency,kata_kunci,cost efficiency,OpenAlex,1,8,8,0.0013888889
+blockchain,kata_kunci,blockchain,OpenAlex,1,10,10,0.0013888889
+smart contracts,kata_kunci,smart contracts,OpenAlex,1,10,10,0.0013888889
+carbon credits,kata_kunci,carbon credits,OpenAlex,1,10,10,0.0013888889
+iot sensors,kata_kunci,IoT sensors,OpenAlex,1,10,10,0.0013888889
+enterprise resource planning,kata_kunci,enterprise resource planning,OpenAlex,1,10,10,0.0013888889
+manufacturing execution system,kata_kunci,manufacturing execution system,OpenAlex,1,10,10,0.0013888889
+supply chain transparency,kata_kunci,supply chain transparency,OpenAlex,1,10,10,0.0013888889
+traceability,kata_kunci,traceability,OpenAlex,1,10,10,0.0013888889
+emissions trading,kata_kunci,emissions trading,OpenAlex,1,10,10,0.0013888889
+sustainability indicators,kata_kunci,sustainability indicators,OpenAlex,1,10,10,0.0013888889
+audit trail,kata_kunci,audit trail,OpenAlex,1,10,10,0.0013888889
+multicore fiber,kata_kunci,multicore fiber,OpenAlex,1,7,7,0.0013888889
+fan-in/fan-out devices,kata_kunci,fan-in/fan-out devices,OpenAlex,1,7,7,0.0013888889
+3d nanoprinting,kata_kunci,3D nanoprinting,OpenAlex,1,7,7,0.0013888889
+inter-core crosstalk,kata_kunci,inter-core crosstalk,OpenAlex,1,7,7,0.0013888889
+insertion loss,kata_kunci,insertion loss,OpenAlex,1,7,7,0.0013888889
+total internal reflection,kata_kunci,total internal reflection,OpenAlex,1,7,7,0.0013888889
+high refractive index contrast,kata_kunci,high refractive index contrast,OpenAlex,1,7,7,0.0013888889
+c+l band,kata_kunci,C+L band,OpenAlex,1,7,7,0.0013888889
+object size measurement,kata_kunci,object size measurement,OpenAlex,1,4,4,0.0013888889
+dual-view imaging,kata_kunci,dual-view imaging,OpenAlex,1,4,4,0.0013888889
+camera calibration,kata_kunci,camera calibration,OpenAlex,1,4,4,0.0013888889
+contour detection,kata_kunci,contour detection,OpenAlex,1,4,4,0.0013888889
+precision and accuracy,kata_kunci,precision and accuracy,OpenAlex,1,4,4,0.0013888889
+sparse observations,kata_kunci,sparse observations,OpenAlex,1,4,4,0.0013888889
+temporal subsampling,kata_kunci,temporal subsampling,OpenAlex,1,4,4,0.0013888889
+object tracking,kata_kunci,object tracking,OpenAlex,1,4,4,0.0013888889
+high-throughput inspection,kata_kunci,high-throughput inspection,OpenAlex,1,4,4,0.0013888889
+model compression,kata_kunci,model compression,OpenAlex,1,4,4,0.0013888889
+fmcw radar,kata_kunci,FMCW radar,OpenAlex,1,13,13,0.0013888889
+environmental perception,kata_kunci,environmental perception,OpenAlex,1,13,13,0.0013888889
+autonomous driving,kata_kunci,autonomous driving,OpenAlex,1,13,13,0.0013888889
+functional mock-up interface,kata_kunci,Functional Mock-up Interface,OpenAlex,1,13,13,0.0013888889
+co-simulation,kata_kunci,co-simulation,OpenAlex,1,13,13,0.0013888889
+ray tracing,kata_kunci,ray tracing,OpenAlex,1,13,13,0.0013888889
+virtual antenna array,kata_kunci,virtual antenna array,OpenAlex,1,13,13,0.0013888889
+range-doppler map,kata_kunci,range-Doppler map,OpenAlex,1,13,13,0.0013888889
+constant false alarm rate,kata_kunci,constant false alarm rate,OpenAlex,1,13,13,0.0013888889
+phase noise,kata_kunci,phase noise,OpenAlex,1,13,13,0.0013888889
+phase imbalance,kata_kunci,phase imbalance,OpenAlex,1,13,13,0.0013888889
+intermodulation products,kata_kunci,intermodulation products,OpenAlex,1,13,13,0.0013888889
+noise figure,kata_kunci,noise figure,OpenAlex,1,13,13,0.0013888889
+simulation-based testing,kata_kunci,simulation-based testing,OpenAlex,1,13,13,0.0013888889
+resnet,kata_kunci,ResNet,OpenAlex,1,3,3,0.0013888889
+feature fusion,kata_kunci,feature fusion,OpenAlex,1,3,3,0.0013888889
+logistics warehouse,kata_kunci,logistics warehouse,OpenAlex,1,3,3,0.0013888889
+measurement noise robustness,kata_kunci,measurement noise robustness,OpenAlex,1,3,3,0.0013888889
+uhf rfid,kata_kunci,UHF RFID,OpenAlex,1,6,6,0.0013888889
+warehouse management,kata_kunci,warehouse management,OpenAlex,1,6,6,0.0013888889
+component traceability,kata_kunci,component traceability,OpenAlex,1,6,6,0.0013888889
+antenna polarization,kata_kunci,antenna polarization,OpenAlex,1,6,6,0.0013888889
+tag orientation,kata_kunci,tag orientation,OpenAlex,1,6,6,0.0013888889
+hysteresis,kata_kunci,hysteresis,OpenAlex,1,6,6,0.0013888889
+inventory validation,kata_kunci,inventory validation,OpenAlex,1,6,6,0.0013888889
+beam search,kata_kunci,beam search,OpenAlex,1,2,2,0.0013888889
+decision time,kata_kunci,decision time,OpenAlex,1,2,2,0.0013888889
+deterministic optimization,kata_kunci,deterministic optimization,OpenAlex,1,2,2,0.0013888889
+deep reinforcement learning,kata_kunci,deep reinforcement learning,OpenAlex,2,5,5,0.0013871024
+ordering cost,kata_kunci,ordering cost,OpenAlex,2,11,13,0.0013834831
+queueing systems,kata_kunci,queueing systems,OpenAlex,1,11,11,0.0013283661
+dynamic pricing,kata_kunci,dynamic pricing,OpenAlex,1,11,11,0.0013283661
+price-sensitive customers,kata_kunci,price-sensitive customers,OpenAlex,1,11,11,0.0013283661
+revenue maximization,kata_kunci,revenue maximization,OpenAlex,1,11,11,0.0013283661
+queue length minimization,kata_kunci,queue length minimization,OpenAlex,1,11,11,0.0013283661
+bicriteria approximation,kata_kunci,bicriteria approximation,OpenAlex,1,11,11,0.0013283661
+m/m/1 queue,kata_kunci,M/M/1 queue,OpenAlex,1,11,11,0.0013283661
+m/m/m queue,kata_kunci,M/M/m queue,OpenAlex,1,11,11,0.0013283661
+sojourn time,kata_kunci,sojourn time,OpenAlex,1,11,11,0.0013283661
+make-to-order production,kata_kunci,make-to-order production,OpenAlex,1,11,11,0.0013283661
+food delivery,kata_kunci,food delivery,OpenAlex,1,11,11,0.0013283661
+inventory pooling,kata_kunci,inventory pooling,OpenAlex,1,13,13,0.0012903785
+cost model,kata_kunci,cost model,OpenAlex,1,13,13,0.0012903785
+life cycle cost,kata_kunci,life cycle cost,OpenAlex,1,13,13,0.0012903785
+part durability,kata_kunci,part durability,OpenAlex,1,13,13,0.0012903785
+fuel consumption,kata_kunci,fuel consumption,OpenAlex,1,13,13,0.0012903785
+raw material use,kata_kunci,raw material use,OpenAlex,1,13,13,0.0012903785
+economic-environmental trade-off,kata_kunci,economic-environmental trade-off,OpenAlex,1,13,13,0.0012903785
+high-performance computing,kata_kunci,high-performance computing,OpenAlex,1,11,11,0.001286785
+microservices,kata_kunci,microservices,OpenAlex,1,11,11,0.001286785
+distributed computing,kata_kunci,distributed computing,OpenAlex,1,11,11,0.001286785
+horizontal scaling,kata_kunci,horizontal scaling,OpenAlex,1,11,11,0.001286785
+predictive analytics,kata_kunci,predictive analytics,OpenAlex,1,11,11,0.001286785
+system resilience,kata_kunci,system resilience,OpenAlex,1,11,11,0.001286785
+warehouse logistics,kata_kunci,warehouse logistics,OpenAlex,1,11,11,0.001286785
+real-time data processing,kata_kunci,real-time data processing,OpenAlex,1,11,11,0.001286785
+operational data,kata_kunci,operational data,OpenAlex,1,11,11,0.001286785
+ramadan,kata_kunci,Ramadan,OpenAlex,1,12,12,0.0012844378
+zero waste,kata_kunci,zero waste,OpenAlex,1,12,12,0.0012844378
+food waste reduction,kata_kunci,food waste reduction,OpenAlex,1,12,12,0.0012844378
+life cycle assessment,kata_kunci,life cycle assessment,OpenAlex,1,12,12,0.0012844378
+composting,kata_kunci,composting,OpenAlex,1,12,12,0.0012844378
+nutrient cycling,kata_kunci,nutrient cycling,OpenAlex,1,12,12,0.0012844378
+portion control,kata_kunci,portion control,OpenAlex,1,12,12,0.0012844378
+menu optimization,kata_kunci,menu optimization,OpenAlex,1,12,12,0.0012844378
+food packaging,kata_kunci,food packaging,OpenAlex,1,12,12,0.0012844378
+community participation,kata_kunci,community participation,OpenAlex,1,12,12,0.0012844378
+food supply chain,kata_kunci,food supply chain,OpenAlex,1,12,12,0.0012844378
+order picking efficiency,kata_kunci,order picking efficiency,OpenAlex,1,8,8,0.0012825908
+fabric cutting,kata_kunci,fabric cutting,OpenAlex,1,8,8,0.0012825908
+value stream mapping,kata_kunci,value stream mapping,OpenAlex,1,8,8,0.0012825908
+spaghetti diagram,kata_kunci,spaghetti diagram,OpenAlex,1,8,8,0.0012825908
+work study,kata_kunci,work study,OpenAlex,1,8,8,0.0012825908
+visual management,kata_kunci,visual management,OpenAlex,1,8,8,0.0012825908
+waste elimination,kata_kunci,waste elimination,OpenAlex,1,8,8,0.0012825908
+bottleneck analysis,kata_kunci,bottleneck analysis,OpenAlex,1,8,8,0.0012825908
+production control,kata_kunci,production control,OpenAlex,1,11,11,0.0012806341
+deteriorating inventory,kata_kunci,deteriorating inventory,OpenAlex,1,11,11,0.0012806341
+semi-markov processes,kata_kunci,semi-Markov processes,OpenAlex,1,11,11,0.0012806341
+itô stochastic differential equations,kata_kunci,Itô stochastic differential equations,OpenAlex,1,11,11,0.0012806341
+discounted cost minimization,kata_kunci,discounted cost minimization,OpenAlex,1,11,11,0.0012806341
+hamilton-jacobi-bellman equation,kata_kunci,Hamilton-Jacobi-Bellman equation,OpenAlex,1,11,11,0.0012806341
+optimal control policy,kata_kunci,optimal control policy,OpenAlex,1,11,11,0.0012806341
+non-exponential distributions,kata_kunci,non-exponential distributions,OpenAlex,1,11,11,0.0012806341
+coefficient of variation,kata_kunci,coefficient of variation,OpenAlex,1,11,11,0.0012806341
+simulation-based optimization,kata_kunci,simulation-based optimization,OpenAlex,2,9,9,0.0012771205
+pump manufacturing,kata_kunci,pump manufacturing,OpenAlex,2,10,11,0.0012730546
+business simulators,kata_kunci,business simulators,OpenAlex,1,12,12,0.0012662679
+automotive supply chain,kata_kunci,automotive supply chain,OpenAlex,1,12,12,0.0012662679
+supplier evaluation,kata_kunci,supplier evaluation,OpenAlex,1,12,12,0.0012662679
+real-time visualization,kata_kunci,real-time visualization,OpenAlex,1,12,12,0.0012662679
+six sigma,kata_kunci,Six Sigma,OpenAlex,1,12,12,0.0012662679
+industry 5.0,kata_kunci,Industry 5.0,OpenAlex,1,12,12,0.0012662679
+digital enterprise,kata_kunci,digital enterprise,OpenAlex,1,12,12,0.0012662679
+react applications,kata_kunci,React applications,OpenAlex,1,12,12,0.0012662679
+interactive dashboard,kata_kunci,interactive dashboard,OpenAlex,1,12,12,0.0012662679
+equipment manufacturing,kata_kunci,equipment manufacturing,OpenAlex,1,8,8,0.0012637855
+sequence-dependent setup times,kata_kunci,sequence-dependent setup times,OpenAlex,1,8,8,0.0012637855
+changeover costs,kata_kunci,changeover costs,OpenAlex,1,8,8,0.0012637855
+batch production,kata_kunci,batch production,OpenAlex,1,8,8,0.0012637855
+minimum order quantity,kata_kunci,minimum order quantity,OpenAlex,1,8,8,0.0012637855
+order delivery,kata_kunci,order delivery,OpenAlex,1,8,8,0.0012637855
+column generation,kata_kunci,column generation,OpenAlex,1,8,8,0.0012637855
+matheuristic,kata_kunci,matheuristic,OpenAlex,1,8,8,0.0012637855
+production-inventory systems,kata_kunci,production-inventory systems,OpenAlex,1,7,7,0.0012633694
+lost sales,kata_kunci,lost sales,OpenAlex,1,7,7,0.0012633694
+base-stock policy,kata_kunci,base-stock policy,OpenAlex,1,7,7,0.0012633694
+convex cost functions,kata_kunci,convex cost functions,OpenAlex,1,7,7,0.0012633694
+state-dependent service rates,kata_kunci,state-dependent service rates,OpenAlex,1,7,7,0.0012633694
+norton's theorem,kata_kunci,Norton's theorem,OpenAlex,1,7,7,0.0012633694
+poisson demand,kata_kunci,Poisson demand,OpenAlex,1,7,7,0.0012633694
+inventory turnover,kata_kunci,inventory turnover,OpenAlex,1,10,10,0.0012624743
+xgboost,kata_kunci,XGBoost,OpenAlex,1,10,10,0.0012624743
+two-stage stochastic programming,kata_kunci,two-stage stochastic programming,OpenAlex,1,10,10,0.0012624743
+safety stock optimization,kata_kunci,safety stock optimization,OpenAlex,1,10,10,0.0012624743
+overproduction,kata_kunci,overproduction,OpenAlex,1,10,10,0.0012624743
+product expiration,kata_kunci,product expiration,OpenAlex,1,10,10,0.0012624743
+pharmaceutical manufacturing,kata_kunci,pharmaceutical manufacturing,OpenAlex,1,10,10,0.0012624743
+yolov7,kata_kunci,YOLOv7,OpenAlex,1,9,9,0.0012622511
+yolov7-tiny,kata_kunci,YOLOv7-tiny,OpenAlex,1,9,9,0.0012622511
+edge computing,kata_kunci,edge computing,OpenAlex,1,9,9,0.0012622511
+jetson nano,kata_kunci,Jetson Nano,OpenAlex,1,9,9,0.0012622511
+programmable logic controller,kata_kunci,programmable logic controller,OpenAlex,1,9,9,0.0012622511
+industrial automation,kata_kunci,industrial automation,OpenAlex,1,9,9,0.0012622511
+real-time detection,kata_kunci,real-time detection,OpenAlex,1,9,9,0.0012622511
+low energy consumption,kata_kunci,low energy consumption,OpenAlex,1,9,9,0.0012622511
+deterministic inventory model,kata_kunci,deterministic inventory model,OpenAlex,1,10,10,0.0012609493
+reverse logistics,kata_kunci,reverse logistics,OpenAlex,1,10,10,0.0012609493
+renewable energy allocation,kata_kunci,renewable energy allocation,OpenAlex,1,10,10,0.0012609493
+sensor noise robustness,kata_kunci,sensor noise robustness,OpenAlex,1,10,10,0.0012609493
+rolling horizon planning,kata_kunci,rolling horizon planning,OpenAlex,1,10,10,0.0012609493
+circular manufacturing,kata_kunci,circular manufacturing,OpenAlex,1,10,10,0.0012609493
+low-carbon supply chain,kata_kunci,low-carbon supply chain,OpenAlex,1,10,10,0.0012609493
+energy decarbonization,kata_kunci,energy decarbonization,OpenAlex,1,10,10,0.0012609493
+waste disposal costs,kata_kunci,waste disposal costs,OpenAlex,1,10,10,0.0012609493
+chipless rfid,kata_kunci,chipless RFID,OpenAlex,1,7,7,0.0012535858
+rfid tag detection,kata_kunci,RFID tag detection,OpenAlex,1,7,7,0.0012535858
+millimeter-wave imaging,kata_kunci,millimeter-wave imaging,OpenAlex,1,7,7,0.0012535858
+backscattered signal,kata_kunci,backscattered signal,OpenAlex,1,7,7,0.0012535858
+fine-tuning,kata_kunci,fine-tuning,OpenAlex,1,7,7,0.0012535858
+detection error rate,kata_kunci,detection error rate,OpenAlex,1,7,7,0.0012535858
+confusion matrix,kata_kunci,confusion matrix,OpenAlex,1,7,7,0.0012535858
+product variety,kata_kunci,product variety,OpenAlex,1,10,10,0.001249821
+competitive manufacturing,kata_kunci,competitive manufacturing,OpenAlex,1,10,10,0.001249821
+manufacturing complexity,kata_kunci,manufacturing complexity,OpenAlex,1,10,10,0.001249821
+duopoly,kata_kunci,duopoly,OpenAlex,1,10,10,0.001249821
+monopoly,kata_kunci,monopoly,OpenAlex,1,10,10,0.001249821
+logistics system design,kata_kunci,logistics system design,OpenAlex,1,10,10,0.001249821
+incomplete information,kata_kunci,incomplete information,OpenAlex,1,10,10,0.001249821
+information disclosure,kata_kunci,information disclosure,OpenAlex,1,10,10,0.001249821
+manufacturing technology,kata_kunci,manufacturing technology,OpenAlex,1,10,10,0.001249821
+leader-follower competition,kata_kunci,leader-follower competition,OpenAlex,1,10,10,0.001249821
+fill rate,kata_kunci,fill rate,OpenAlex,2,9,9,0.001234339
+3d printing market,kata_kunci,3D printing market,OpenAlex,1,11,11,0.0012312701
+economic growth,kata_kunci,economic growth,OpenAlex,1,11,11,0.0012312701
+mobility,kata_kunci,mobility,OpenAlex,1,11,11,0.0012312701
+electric vehicles,kata_kunci,electric vehicles,OpenAlex,1,11,11,0.0012312701
+automotive industry,kata_kunci,automotive industry,OpenAlex,1,11,11,0.0012312701
+aerospace industry,kata_kunci,aerospace industry,OpenAlex,1,11,11,0.0012312701
+transport sector,kata_kunci,transport sector,OpenAlex,1,11,11,0.0012312701
+supply chain transformation,kata_kunci,supply chain transformation,OpenAlex,1,11,11,0.0012312701
+european union,kata_kunci,European Union,OpenAlex,1,11,11,0.0012312701
+macroeconomic indicators,kata_kunci,macroeconomic indicators,OpenAlex,1,11,11,0.0012312701
+vertical integration,kata_kunci,vertical integration,OpenAlex,1,11,11,0.0012300549
+forward integration,kata_kunci,forward integration,OpenAlex,1,11,11,0.0012300549
+backward integration,kata_kunci,backward integration,OpenAlex,1,11,11,0.0012300549
+inventory performance,kata_kunci,inventory performance,OpenAlex,1,11,11,0.0012300549
+supply chain position,kata_kunci,supply chain position,OpenAlex,1,11,11,0.0012300549
+chinese manufacturing firms,kata_kunci,Chinese manufacturing firms,OpenAlex,1,11,11,0.0012300549
+transaction cost economics,kata_kunci,transaction cost economics,OpenAlex,1,11,11,0.0012300549
+resource-based view,kata_kunci,resource-based view,OpenAlex,1,11,11,0.0012300549
+coordination costs,kata_kunci,coordination costs,OpenAlex,1,11,11,0.0012300549
+unrelated parallel machines,kata_kunci,unrelated parallel machines,OpenAlex,1,11,11,0.0012205665
+no-wait scheduling,kata_kunci,no-wait scheduling,OpenAlex,1,11,11,0.0012205665
+outsourcing,kata_kunci,outsourcing,OpenAlex,1,11,11,0.0012205665
+dispatching center,kata_kunci,dispatching center,OpenAlex,1,11,11,0.0012205665
+fog computing,kata_kunci,fog computing,OpenAlex,1,11,11,0.0012205665
+teaching-learning-based optimization,kata_kunci,teaching-learning-based optimization,OpenAlex,1,11,11,0.0012205665
+image processing system,kata_kunci,image processing system,OpenAlex,1,11,11,0.0012205665
+bacteriophage lambda,kata_kunci,bacteriophage lambda,OpenAlex,1,8,8,0.0012187416
+dna ejection,kata_kunci,DNA ejection,OpenAlex,1,8,8,0.0012187416
+phage capsid,kata_kunci,phage capsid,OpenAlex,1,8,8,0.0012187416
+at base pairs,kata_kunci,AT base pairs,OpenAlex,1,8,8,0.0012187416
+lifo,kata_kunci,LIFO,OpenAlex,1,8,8,0.0012187416
+dna packaging,kata_kunci,DNA packaging,OpenAlex,1,8,8,0.0012187416
+dna stiffness,kata_kunci,DNA stiffness,OpenAlex,1,8,8,0.0012187416
+dna visualization,kata_kunci,DNA visualization,OpenAlex,1,8,8,0.0012187416
+autonomous mobile robots,kata_kunci,autonomous mobile robots,OpenAlex,1,7,7,0.0011844926
+task scheduling,kata_kunci,task scheduling,OpenAlex,1,7,7,0.0011844926
+electronics manufacturing,kata_kunci,electronics manufacturing,OpenAlex,1,7,7,0.0011844926
+dispatching rules,kata_kunci,dispatching rules,OpenAlex,1,7,7,0.0011844926
+battery charging strategy,kata_kunci,battery charging strategy,OpenAlex,1,7,7,0.0011844926
+task prioritization,kata_kunci,task prioritization,OpenAlex,1,7,7,0.0011844926
+queueing,kata_kunci,queueing,OpenAlex,1,7,7,0.0011844926
+supply chain network design,kata_kunci,supply chain network design,OpenAlex,1,9,9,0.0011738988
+order allocation,kata_kunci,order allocation,OpenAlex,1,9,9,0.0011738988
+stochastic programming,kata_kunci,stochastic programming,OpenAlex,1,9,9,0.0011738988
+goodness of fit,kata_kunci,goodness of fit,OpenAlex,1,9,9,0.0011738988
+maximum likelihood estimation,kata_kunci,maximum likelihood estimation,OpenAlex,1,9,9,0.0011738988
+facility location,kata_kunci,facility location,OpenAlex,1,9,9,0.0011738988
+logistics optimization,kata_kunci,logistics optimization,OpenAlex,1,9,9,0.0011738988
+conducting polymers,kata_kunci,conducting polymers,OpenAlex,1,6,6,0.001166602
+piezoresistive sensors,kata_kunci,piezoresistive sensors,OpenAlex,1,6,6,0.001166602
+real-time inventory management,kata_kunci,real-time inventory management,OpenAlex,1,6,6,0.001166602
+screen-printed sensors,kata_kunci,screen-printed sensors,OpenAlex,1,6,6,0.001166602
+interdigitated electrodes,kata_kunci,interdigitated electrodes,OpenAlex,1,6,6,0.001166602
+flexible substrates,kata_kunci,flexible substrates,OpenAlex,1,6,6,0.001166602
+system dynamics,kata_kunci,system dynamics,OpenAlex,1,11,11,0.0011653055
+anylogic,kata_kunci,AnyLogic,OpenAlex,1,11,11,0.0011653055
+causal loop diagrams,kata_kunci,causal loop diagrams,OpenAlex,1,11,11,0.0011653055
+stock and flow diagrams,kata_kunci,stock and flow diagrams,OpenAlex,1,11,11,0.0011653055
+profitability,kata_kunci,profitability,OpenAlex,1,11,11,0.0011653055
+supply chain optimization,kata_kunci,supply chain optimization,OpenAlex,1,11,11,0.0011653055
+fuzzy inference rules,kata_kunci,fuzzy inference rules,OpenAlex,1,11,11,0.0011631036
+membership function optimization,kata_kunci,membership function optimization,OpenAlex,1,11,11,0.0011631036
+supplier disruption,kata_kunci,supplier disruption,OpenAlex,1,11,11,0.0011631036
+explainable optimization,kata_kunci,explainable optimization,OpenAlex,1,11,11,0.0011631036
+pareto front analysis,kata_kunci,Pareto front analysis,OpenAlex,1,11,11,0.0011631036
+spare parts manufacturing,kata_kunci,spare parts manufacturing,OpenAlex,1,11,11,0.0011625153
+design for additive manufacturing,kata_kunci,design for additive manufacturing,OpenAlex,1,11,11,0.0011625153
+topology optimization,kata_kunci,topology optimization,OpenAlex,1,11,11,0.0011625153
+dimensional accuracy,kata_kunci,dimensional accuracy,OpenAlex,1,11,11,0.0011625153
+part quality,kata_kunci,part quality,OpenAlex,1,11,11,0.0011625153
+material availability,kata_kunci,material availability,OpenAlex,1,11,11,0.0011625153
+supplier reliability,kata_kunci,supplier reliability,OpenAlex,1,11,11,0.0011625153
+inventory risk,kata_kunci,inventory risk,OpenAlex,1,11,11,0.0011621959
+cement production,kata_kunci,cement production,OpenAlex,1,11,11,0.0011621959
+forecast error,kata_kunci,forecast error,OpenAlex,1,11,11,0.0011621959
+lstm,kata_kunci,LSTM,OpenAlex,1,11,11,0.0011621959
+seasonal exponential smoothing,kata_kunci,seasonal exponential smoothing,OpenAlex,1,11,11,0.0011621959
+buffer inventory,kata_kunci,buffer inventory,OpenAlex,1,11,11,0.0011621959
+supply chain decision-making,kata_kunci,supply chain decision-making,OpenAlex,1,11,11,0.0011621959
+employee turnover,kata_kunci,employee turnover,OpenAlex,1,10,10,0.0011567689
+manufacturing productivity,kata_kunci,manufacturing productivity,OpenAlex,1,10,10,0.0011567689
+knowledge sharing,kata_kunci,knowledge sharing,OpenAlex,1,10,10,0.0011567689
+staffing decisions,kata_kunci,staffing decisions,OpenAlex,1,10,10,0.0011567689
+efficiency wages,kata_kunci,efficiency wages,OpenAlex,1,10,10,0.0011567689
+consumer electronics manufacturing,kata_kunci,consumer electronics manufacturing,OpenAlex,1,10,10,0.0011567689
+cost of defects,kata_kunci,cost of defects,OpenAlex,1,10,10,0.0011567689
+counterfactual analysis,kata_kunci,counterfactual analysis,OpenAlex,1,10,10,0.0011567689
+digital manufacturing,kata_kunci,digital manufacturing,OpenAlex,1,10,10,0.0011538395
+computational complexity reduction,kata_kunci,computational complexity reduction,OpenAlex,1,10,10,0.0011538395
+energy efficiency,kata_kunci,energy efficiency,OpenAlex,1,10,10,0.0011538395
+environmental monitoring,kata_kunci,environmental monitoring,OpenAlex,1,10,10,0.0011538395
+sustainable supply chain design,kata_kunci,sustainable supply chain design,OpenAlex,1,10,10,0.0011538395
+resource allocation,kata_kunci,resource allocation,OpenAlex,1,10,10,0.0011538395
+material waste reduction,kata_kunci,material waste reduction,OpenAlex,1,8,8,0.0011461774
+offsite construction,kata_kunci,offsite construction,OpenAlex,1,8,8,0.0011461774
+multimodal ai,kata_kunci,multimodal AI,OpenAlex,1,8,8,0.0011461774
+variational autoencoder,kata_kunci,variational autoencoder,OpenAlex,1,8,8,0.0011461774
+lidar scanning,kata_kunci,LiDAR scanning,OpenAlex,1,8,8,0.0011461774
+hierarchical clustering,kata_kunci,hierarchical clustering,OpenAlex,1,8,8,0.0011461774
+resource efficiency,kata_kunci,resource efficiency,OpenAlex,1,8,8,0.0011461774
+sustainable construction,kata_kunci,sustainable construction,OpenAlex,1,8,8,0.0011461774
+production planning and control,kata_kunci,production planning and control,OpenAlex,2,10,10,0.0011448939
+integrated inventory model,kata_kunci,integrated inventory model,OpenAlex,1,10,10,0.0011448117
+imperfect production,kata_kunci,imperfect production,OpenAlex,1,10,10,0.0011448117
+carbon tax,kata_kunci,carbon tax,OpenAlex,1,10,10,0.0011448117
+secondary market,kata_kunci,secondary market,OpenAlex,1,10,10,0.0011448117
+vendor-buyer coordination,kata_kunci,vendor-buyer coordination,OpenAlex,1,10,10,0.0011448117
+transport emissions,kata_kunci,transport emissions,OpenAlex,1,10,10,0.0011448117
+waste reduction,kata_kunci,waste reduction,OpenAlex,1,10,10,0.0011448117
+supply chain sustainability,kata_kunci,supply chain sustainability,OpenAlex,1,10,10,0.0011448117
+variance amplification,kata_kunci,variance amplification,OpenAlex,1,7,7,0.0011390284
+on-hand inventory,kata_kunci,on-hand inventory,OpenAlex,1,7,7,0.0011390284
+inventory control strategies,kata_kunci,inventory control strategies,OpenAlex,1,7,7,0.0011390284
+return rate,kata_kunci,return rate,OpenAlex,1,7,7,0.0011390284
+sustainable operations,kata_kunci,sustainable operations,OpenAlex,1,7,7,0.0011390284
+operating costs,kata_kunci,operating costs,OpenAlex,1,7,7,0.0011390284
+aluminum profiles,kata_kunci,aluminum profiles,OpenAlex,1,8,8,0.0011335209
+automated visual inspection,kata_kunci,automated visual inspection,OpenAlex,1,8,8,0.0011335209
+part classification,kata_kunci,part classification,OpenAlex,1,8,8,0.0011335209
+yolov8,kata_kunci,YOLOv8,OpenAlex,1,8,8,0.0011335209
+manufacturing cells,kata_kunci,manufacturing cells,OpenAlex,1,8,8,0.0011335209
+image segmentation,kata_kunci,image segmentation,OpenAlex,1,8,8,0.0011335209
+camera-based inspection,kata_kunci,camera-based inspection,OpenAlex,1,8,8,0.0011335209
+blockchain traceability,kata_kunci,blockchain traceability,OpenAlex,1,9,9,0.0011166676
+carbon cap-and-trade,kata_kunci,carbon cap-and-trade,OpenAlex,1,9,9,0.0011166676
+carbon accounting,kata_kunci,carbon accounting,OpenAlex,1,9,9,0.0011166676
+iot monitoring,kata_kunci,IoT monitoring,OpenAlex,1,9,9,0.0011166676
+carbon emission reduction,kata_kunci,carbon emission reduction,OpenAlex,1,9,9,0.0011166676
+sustainable manufacturing,kata_kunci,sustainable manufacturing,OpenAlex,1,9,9,0.0011166676
+sterile processing department,kata_kunci,sterile processing department,OpenAlex,1,8,8,0.001114103
+lean six sigma,kata_kunci,Lean Six Sigma,OpenAlex,1,8,8,0.001114103
+first pass yield,kata_kunci,first pass yield,OpenAlex,1,8,8,0.001114103
+staffing and training,kata_kunci,staffing and training,OpenAlex,1,8,8,0.001114103
+sterilization,kata_kunci,sterilization,OpenAlex,1,8,8,0.001114103
+decontamination,kata_kunci,decontamination,OpenAlex,1,8,8,0.001114103
+hospital process improvement,kata_kunci,hospital process improvement,OpenAlex,1,8,8,0.001114103
+multi-echelon supply chain,kata_kunci,multi-echelon supply chain,OpenAlex,1,8,8,0.0011141008
+joint replenishment,kata_kunci,joint replenishment,OpenAlex,1,8,8,0.0011141008
+loss sharing,kata_kunci,loss sharing,OpenAlex,1,8,8,0.0011141008
+joint economic lot sizing,kata_kunci,joint economic lot sizing,OpenAlex,1,8,8,0.0011141008
+supply chain coordination,kata_kunci,supply chain coordination,OpenAlex,1,8,8,0.0011141008
+three-echelon supply chain,kata_kunci,three-echelon supply chain,OpenAlex,1,8,8,0.0011141008
+electronic device manufacturing,kata_kunci,electronic device manufacturing,OpenAlex,1,8,8,0.0011141008
+model predictive control,kata_kunci,model predictive control,OpenAlex,1,9,9,0.001113557
+real-time sensor data,kata_kunci,real-time sensor data,OpenAlex,1,9,9,0.001113557
+kalman filter,kata_kunci,Kalman filter,OpenAlex,1,9,9,0.001113557
+state estimation,kata_kunci,state estimation,OpenAlex,1,9,9,0.001113557
+rfid sensors,kata_kunci,RFID sensors,OpenAlex,1,9,9,0.001113557
+perishable supply chain,kata_kunci,perishable supply chain,OpenAlex,1,9,9,0.001113557
+life cycle impact assessment,kata_kunci,life cycle impact assessment,OpenAlex,1,6,6,0.0010912344
+metal additive manufacturing,kata_kunci,metal additive manufacturing,OpenAlex,1,6,6,0.0010912344
+react framework,kata_kunci,ReAct framework,OpenAlex,1,6,6,0.0010912344
+supervised fine-tuning,kata_kunci,supervised fine-tuning,OpenAlex,1,6,6,0.0010912344
+openlca,kata_kunci,openLCA,OpenAlex,1,6,6,0.0010912344
+expert annotation,kata_kunci,expert annotation,OpenAlex,1,6,6,0.0010912344
+inventory routing problem,kata_kunci,inventory routing problem,OpenAlex,1,7,7,0.0010855271
+automotive components,kata_kunci,automotive components,OpenAlex,1,7,7,0.0010855271
+branch-and-price,kata_kunci,branch-and-price,OpenAlex,1,7,7,0.0010855271
+inbound logistics,kata_kunci,inbound logistics,OpenAlex,1,7,7,0.0010855271
+assembly line,kata_kunci,assembly line,OpenAlex,1,7,7,0.0010855271
+mass customization,kata_kunci,mass customization,OpenAlex,1,7,7,0.0010855271
+cable-driven parallel robots,kata_kunci,cable-driven parallel robots,OpenAlex,1,7,7,0.001082082
+warehouse monitoring,kata_kunci,warehouse monitoring,OpenAlex,1,7,7,0.001082082
+static analysis,kata_kunci,static analysis,OpenAlex,1,7,7,0.001082082
+actuation,kata_kunci,actuation,OpenAlex,1,7,7,0.001082082
+camera stabilization,kata_kunci,camera stabilization,OpenAlex,1,7,7,0.001082082
+computer vision,kata_kunci,computer vision,OpenAlex,1,7,7,0.001082082
+reconfigurable robots,kata_kunci,reconfigurable robots,OpenAlex,1,7,7,0.001082082
+additive decomposition,kata_kunci,additive decomposition,OpenAlex,1,10,10,0.0010620612
+pvc resin,kata_kunci,PVC resin,OpenAlex,1,10,10,0.0010620612
+ceiling panels,kata_kunci,ceiling panels,OpenAlex,1,10,10,0.0010620612
+system dynamics modeling,kata_kunci,system dynamics modeling,OpenAlex,1,10,10,0.0010620612
+productivity,kata_kunci,productivity,OpenAlex,1,10,10,0.0010620612
+spatio-temporal graph,kata_kunci,spatio-temporal graph,OpenAlex,1,5,5,0.0010541354
+proximity estimation,kata_kunci,proximity estimation,OpenAlex,1,5,5,0.0010541354
+channel measurement,kata_kunci,channel measurement,OpenAlex,1,5,5,0.0010541354
+self-checkout,kata_kunci,self-checkout,OpenAlex,1,5,5,0.0010541354
+packaging quality control,kata_kunci,packaging quality control,OpenAlex,1,5,5,0.0010541354
+raw material inventory control,kata_kunci,raw material inventory control,OpenAlex,1,8,8,0.0010526973
+cement,kata_kunci,cement,OpenAlex,1,8,8,0.0010526973
+foaming agents,kata_kunci,foaming agents,OpenAlex,1,8,8,0.0010526973
+sand,kata_kunci,sand,OpenAlex,1,8,8,0.0010526973
+production demand,kata_kunci,production demand,OpenAlex,1,8,8,0.0010526973
+warehouse stock,kata_kunci,warehouse stock,OpenAlex,1,8,8,0.0010526973
+color density,kata_kunci,color density,OpenAlex,1,7,7,0.0010512352
+printing resolution,kata_kunci,printing resolution,OpenAlex,1,7,7,0.0010512352
+feature engineering,kata_kunci,feature engineering,OpenAlex,1,7,7,0.0010512352
+ensemble regression,kata_kunci,ensemble regression,OpenAlex,1,7,7,0.0010512352
+long short-term memory networks,kata_kunci,long short-term memory networks,OpenAlex,1,7,7,0.0010512352
+additive ratio assessment,kata_kunci,additive ratio assessment,OpenAlex,1,7,7,0.0010435856
+material handling technology,kata_kunci,material handling technology,OpenAlex,1,7,7,0.0010435856
+collaborative robotics,kata_kunci,collaborative robotics,OpenAlex,1,7,7,0.0010435856
+technology prioritization,kata_kunci,technology prioritization,OpenAlex,1,7,7,0.0010435856
+dependent demand,kata_kunci,dependent demand,OpenAlex,1,9,9,0.0010393098
+defective components,kata_kunci,defective components,OpenAlex,1,9,9,0.0010393098
+random variables,kata_kunci,random variables,OpenAlex,1,9,9,0.0010393098
+supply chain reliability,kata_kunci,supply chain reliability,OpenAlex,1,9,9,0.0010393098
+supply risk,kata_kunci,supply risk,OpenAlex,1,9,9,0.0010393098
+manufacturing companies,kata_kunci,manufacturing companies,OpenAlex,1,9,9,0.0010393098
+cost accounting,kata_kunci,cost accounting,OpenAlex,1,9,9,0.0010393098
+random forest,kata_kunci,random forest,OpenAlex,1,7,7,0.0010286894
+gradient boosting,kata_kunci,gradient boosting,OpenAlex,1,7,7,0.0010286894
+streamlit web interface,kata_kunci,Streamlit web interface,OpenAlex,1,7,7,0.0010286894
+fabric thickness,kata_kunci,fabric thickness,OpenAlex,1,7,7,0.0010286894
+stitch length,kata_kunci,stitch length,OpenAlex,1,7,7,0.0010286894
+spare parts inventory,kata_kunci,spare parts inventory,OpenAlex,1,4,4,0.0010271259
+threshold policy,kata_kunci,threshold policy,OpenAlex,1,4,4,0.0010271259
+markov decision process,kata_kunci,Markov decision process,OpenAlex,1,4,4,0.0010271259
+sensor networks,kata_kunci,sensor networks,OpenAlex,1,6,6,0.0010218656
+stm32 microcontroller,kata_kunci,STM32 microcontroller,OpenAlex,1,6,6,0.0010218656
+weight sensing,kata_kunci,weight sensing,OpenAlex,1,6,6,0.0010218656
+smart containers,kata_kunci,smart containers,OpenAlex,1,6,6,0.0010218656
+real-time data transmission,kata_kunci,real-time data transmission,OpenAlex,1,6,6,0.0010218656
+singular value decomposition,kata_kunci,singular value decomposition,OpenAlex,1,6,6,0.0010069987
+matrix factorization,kata_kunci,matrix factorization,OpenAlex,1,6,6,0.0010069987
+frobenius norm,kata_kunci,Frobenius norm,OpenAlex,1,6,6,0.0010069987
+cosine similarity,kata_kunci,cosine similarity,OpenAlex,1,6,6,0.0010069987
+heavy manufacturing,kata_kunci,heavy manufacturing,OpenAlex,1,6,6,0.0010069987
+product configuration,kata_kunci,product configuration,OpenAlex,1,6,6,0.0010069987
+two-warehouse inventory model,kata_kunci,two-warehouse inventory model,OpenAlex,1,8,8,0.001005469
+interval numbers,kata_kunci,interval numbers,OpenAlex,1,8,8,0.001005469
+backlogging,kata_kunci,backlogging,OpenAlex,1,8,8,0.001005469
+optimal ordering policy,kata_kunci,optimal ordering policy,OpenAlex,1,8,8,0.001005469
+supply chain network optimization,kata_kunci,supply chain network optimization,OpenAlex,1,5,5,0.0010030418
+dynamic particle swarm optimization,kata_kunci,dynamic particle swarm optimization,OpenAlex,1,5,5,0.0010030418
+nonlinear programming model,kata_kunci,nonlinear programming model,OpenAlex,1,5,5,0.0010030418
+manufacturing supply chains,kata_kunci,manufacturing supply chains,OpenAlex,1,5,5,0.0010030418
+software agents,kata_kunci,software agents,OpenAlex,1,9,9,0.0009979033
+replenishment planning,kata_kunci,replenishment planning,OpenAlex,1,9,9,0.0009979033
+stockout prevention,kata_kunci,stockout prevention,OpenAlex,1,9,9,0.0009979033
+supply uncertainty,kata_kunci,supply uncertainty,OpenAlex,1,9,9,0.0009979033
+supply chain,kata_kunci,supply chain,OpenAlex,1,9,9,0.0009979033
+inflation,kata_kunci,inflation,OpenAlex,1,8,8,0.000996475
+shortages,kata_kunci,shortages,OpenAlex,1,8,8,0.000996475
+partial backlogging,kata_kunci,partial backlogging,OpenAlex,1,8,8,0.000996475
+quadratic demand,kata_kunci,quadratic demand,OpenAlex,1,8,8,0.000996475
+tail-sitter aircraft,kata_kunci,tail-sitter aircraft,OpenAlex,1,4,4,0.0009693227
+vertical takeoff and landing,kata_kunci,vertical takeoff and landing,OpenAlex,1,4,4,0.0009693227
+vtol drones,kata_kunci,VTOL drones,OpenAlex,1,4,4,0.0009693227
+drone development,kata_kunci,drone development,OpenAlex,1,4,4,0.0009693227
+automated material handling systems,kata_kunci,automated material handling systems,OpenAlex,1,7,7,0.0009612466
+warehouse automation,kata_kunci,warehouse automation,OpenAlex,1,7,7,0.0009612466
+robot mobility,kata_kunci,robot mobility,OpenAlex,1,7,7,0.0009612466
+thingspeak,kata_kunci,ThingSpeak,OpenAlex,1,7,7,0.0009612466
+human-machine interaction,kata_kunci,human-machine interaction,OpenAlex,1,7,7,0.0009612466
+procurement decisions,kata_kunci,procurement decisions,OpenAlex,1,7,7,0.0009575913
+cost estimation,kata_kunci,cost estimation,OpenAlex,1,7,7,0.0009575913
+textile industry,kata_kunci,textile industry,OpenAlex,1,7,7,0.0009575913
+volatile demand,kata_kunci,volatile demand,OpenAlex,1,7,7,0.0009575913
+inventory model,kata_kunci,inventory model,OpenAlex,1,6,6,0.000946106
+stock-dependent demand,kata_kunci,stock-dependent demand,OpenAlex,1,6,6,0.000946106
+promotional effort,kata_kunci,promotional effort,OpenAlex,1,6,6,0.000946106
+environmental emissions,kata_kunci,environmental emissions,OpenAlex,1,6,6,0.000946106
+profit sharing,kata_kunci,profit sharing,OpenAlex,1,6,6,0.000946106
+perishable inventory,kata_kunci,perishable inventory,OpenAlex,1,7,7,0.000945287
+quality defects,kata_kunci,quality defects,OpenAlex,1,7,7,0.000945287
+inspection timing,kata_kunci,inspection timing,OpenAlex,1,7,7,0.000945287
+replenishment policy,kata_kunci,replenishment policy,OpenAlex,1,7,7,0.000945287
+cold chain,kata_kunci,cold chain,OpenAlex,1,7,7,0.000945287
+yolov5,kata_kunci,YOLOv5,OpenAlex,1,4,4,0.0009445192
+ssd,kata_kunci,SSD,OpenAlex,1,4,4,0.0009445192
+retinanet,kata_kunci,RetinaNet,OpenAlex,1,4,4,0.0009445192
+specular reflection,kata_kunci,specular reflection,OpenAlex,1,4,4,0.0009445192
+smart factory,kata_kunci,smart factory,OpenAlex,1,6,6,0.0009323408
+process optimization,kata_kunci,process optimization,OpenAlex,1,6,6,0.0009323408
+industrial internet of things,kata_kunci,Industrial Internet of Things,OpenAlex,1,6,6,0.0009323408
+learning factory,kata_kunci,learning factory,OpenAlex,1,6,6,0.0009323408
+data-driven manufacturing,kata_kunci,data-driven manufacturing,OpenAlex,1,6,6,0.0009323408
+technological progress,kata_kunci,technological progress,OpenAlex,1,7,7,0.0009254361
+production-inventory model,kata_kunci,production-inventory model,OpenAlex,1,7,7,0.0009254361
+selling price,kata_kunci,selling price,OpenAlex,1,7,7,0.0009254361
+production time,kata_kunci,production time,OpenAlex,1,7,7,0.0009254361
+production disruption,kata_kunci,production disruption,OpenAlex,1,7,7,0.0009222694
+inventory replenishment,kata_kunci,inventory replenishment,OpenAlex,1,7,7,0.0009222694
+heuristic optimization,kata_kunci,heuristic optimization,OpenAlex,1,7,7,0.0009222694
+rescheduling,kata_kunci,rescheduling,OpenAlex,1,7,7,0.0009222694
+order processing time,kata_kunci,order processing time,OpenAlex,1,7,7,0.0009222694
+lean logistics,kata_kunci,lean logistics,OpenAlex,1,6,6,0.0009206901
+supplier performance evaluation,kata_kunci,supplier performance evaluation,OpenAlex,1,6,6,0.0009206901
+supplier selection,kata_kunci,supplier selection,OpenAlex,1,6,6,0.0009206901
+inventory synchronization,kata_kunci,inventory synchronization,OpenAlex,1,6,6,0.0009206901
+lighting industry,kata_kunci,lighting industry,OpenAlex,1,6,6,0.0009206901
+abc classification,kata_kunci,ABC classification,OpenAlex,1,7,7,0.0009166776
+multi-attribute group decision making,kata_kunci,multi-attribute group decision making,OpenAlex,1,7,7,0.0009166776
+pythagorean fuzzy sets,kata_kunci,Pythagorean fuzzy sets,OpenAlex,1,7,7,0.0009166776
+best-worst method,kata_kunci,best-worst method,OpenAlex,1,7,7,0.0009166776
+inventory cost,kata_kunci,inventory cost,OpenAlex,1,7,7,0.0009166776
+artificial intelligence integration,kata_kunci,artificial intelligence integration,OpenAlex,1,6,6,0.0009148112
+ai adoption drivers,kata_kunci,AI adoption drivers,OpenAlex,1,6,6,0.0009148112
+fuzzy analytic hierarchy process,kata_kunci,fuzzy analytic hierarchy process,OpenAlex,1,6,6,0.0009148112
+industrial process optimization,kata_kunci,industrial process optimization,OpenAlex,1,6,6,0.0009148112
+technology adoption,kata_kunci,technology adoption,OpenAlex,1,6,6,0.0009148112
+reserve stock,kata_kunci,reserve stock,OpenAlex,1,8,8,0.0009139118
+radio frequency identification,kata_kunci,radio frequency identification,OpenAlex,1,4,4,0.0009136259
+anesthesia machines,kata_kunci,anesthesia machines,OpenAlex,1,4,4,0.0009136259
+patient safety,kata_kunci,patient safety,OpenAlex,1,4,4,0.0009136259
+workflow efficiency,kata_kunci,workflow efficiency,OpenAlex,1,4,4,0.0009136259
+intelligent operation,kata_kunci,intelligent operation,OpenAlex,1,3,3,0.0009128597
+supply chain inventory management,kata_kunci,supply chain inventory management,OpenAlex,1,3,3,0.0009128597
+space logistics,kata_kunci,space logistics,OpenAlex,1,3,3,0.0009128597
+product recovery,kata_kunci,product recovery,OpenAlex,2,6,6,0.0009117689
+job shop scheduling,kata_kunci,job shop scheduling,OpenAlex,1,6,6,0.0009079535
+neighborhood search,kata_kunci,neighborhood search,OpenAlex,1,6,6,0.0009079535
+disjunctive graph,kata_kunci,disjunctive graph,OpenAlex,1,6,6,0.0009079535
+automated manufacturing,kata_kunci,automated manufacturing,OpenAlex,1,6,6,0.0009079535
+batch size,kata_kunci,batch size,OpenAlex,1,7,7,0.0008903609
+shipment frequency,kata_kunci,shipment frequency,OpenAlex,1,7,7,0.0008903609
+wagner-whitin algorithm,kata_kunci,Wagner-Whitin algorithm,OpenAlex,1,7,7,0.0008892927
+multi-period production planning,kata_kunci,multi-period production planning,OpenAlex,1,7,7,0.0008892927
+data visualization,kata_kunci,data visualization,OpenAlex,1,7,7,0.0008892927
+manufacturing operations,kata_kunci,manufacturing operations,OpenAlex,1,7,7,0.0008892927
+fuzzy numbers,kata_kunci,fuzzy numbers,OpenAlex,1,7,7,0.0008632894
+chance-constrained programming,kata_kunci,chance-constrained programming,OpenAlex,1,7,7,0.0008632894
+maxwell-boltzmann distribution,kata_kunci,Maxwell-Boltzmann distribution,OpenAlex,1,7,7,0.0008632894
+transshipment costs,kata_kunci,transshipment costs,OpenAlex,1,7,7,0.0008632894
+machine selection,kata_kunci,machine selection,OpenAlex,1,6,6,0.0008614311
+digital transformation,kata_kunci,digital transformation,OpenAlex,1,6,6,0.0008614311
+robot manipulators,kata_kunci,robot manipulators,OpenAlex,1,6,6,0.0008614311
+inventory management system,kata_kunci,inventory management system,OpenAlex,1,6,6,0.0008584013
+organizational performance,kata_kunci,organizational performance,OpenAlex,1,6,6,0.0008584013
+mining companies,kata_kunci,mining companies,OpenAlex,1,6,6,0.0008584013
+spare parts,kata_kunci,spare parts,OpenAlex,1,6,6,0.0008584013
+complex production systems,kata_kunci,complex production systems,OpenAlex,1,6,6,0.0008574091
+imperfect maintenance,kata_kunci,imperfect maintenance,OpenAlex,1,6,6,0.0008574091
+manufacturing defects,kata_kunci,manufacturing defects,OpenAlex,1,6,6,0.0008574091
+image classification,kata_kunci,image classification,OpenAlex,1,5,5,0.0008385742
+efficientnet,kata_kunci,EfficientNet,OpenAlex,1,5,5,0.0008385742
+transfer learning,kata_kunci,transfer learning,OpenAlex,1,5,5,0.0008385742
+automated quality control,kata_kunci,automated quality control,OpenAlex,1,5,5,0.0008385742
+subcontractors,kata_kunci,subcontractors,OpenAlex,1,7,7,0.0008376246
+lead time estimation,kata_kunci,lead time estimation,OpenAlex,1,7,7,0.0008376246
+raw material availability,kata_kunci,raw material availability,OpenAlex,1,7,7,0.0008376246
+purchase decision,kata_kunci,purchase decision,OpenAlex,1,7,7,0.0008376246
+two-echelon supply chain,kata_kunci,two-echelon supply chain,OpenAlex,1,5,5,0.0008352115
+kitting,kata_kunci,kitting,OpenAlex,1,5,5,0.0008352115
+component availability,kata_kunci,component availability,OpenAlex,1,5,5,0.0008352115
+inventory shortage,kata_kunci,inventory shortage,OpenAlex,1,5,5,0.0008352115
+spare parts inventory management,kata_kunci,spare parts inventory management,OpenAlex,1,5,5,0.0008294781
+backorder costs,kata_kunci,backorder costs,OpenAlex,1,5,5,0.0008294781
+mean time to failure,kata_kunci,mean time to failure,OpenAlex,1,5,5,0.0008294781
+maintenance strategy,kata_kunci,maintenance strategy,OpenAlex,1,5,5,0.0008294781
+cyber-physical systems,kata_kunci,cyber-physical systems,OpenAlex,1,6,6,0.0008267167
+conveyor belt,kata_kunci,conveyor belt,OpenAlex,1,6,6,0.0008267167
+mining industry,kata_kunci,mining industry,OpenAlex,1,6,6,0.0008267167
+food industry,kata_kunci,food industry,OpenAlex,1,7,7,0.0008108724
+operational efficiency,kata_kunci,operational efficiency,OpenAlex,1,7,7,0.0008108724
+steel industry,kata_kunci,steel industry,OpenAlex,1,5,5,0.0007636227
+state transition probability matrix,kata_kunci,state transition probability matrix,OpenAlex,1,5,5,0.0007636227
+differential evolution,kata_kunci,differential evolution,OpenAlex,1,5,5,0.0007636227
+self-adaptive mutation,kata_kunci,self-adaptive mutation,OpenAlex,1,5,5,0.0007636227
+high-mix low-volume production,kata_kunci,high-mix low-volume production,OpenAlex,1,5,5,0.0007528886
+electronic manufacturing,kata_kunci,electronic manufacturing,OpenAlex,1,5,5,0.0007528886
+key performance indicators,kata_kunci,key performance indicators,OpenAlex,1,5,5,0.0007528886
+plywood industry,kata_kunci,plywood industry,OpenAlex,1,6,6,0.0007521918
+moving average forecast,kata_kunci,moving average forecast,OpenAlex,1,6,6,0.0007521918
+stockout reduction,kata_kunci,stockout reduction,OpenAlex,1,6,6,0.0007521918
+semiconductor manufacturing,kata_kunci,semiconductor manufacturing,OpenAlex,1,5,5,0.0007290239
+stochastic optimization,kata_kunci,stochastic optimization,OpenAlex,1,5,5,0.0007290239
+carbon emission cap,kata_kunci,carbon emission cap,OpenAlex,1,4,4,0.0006833407
+greenhouse gas emissions,kata_kunci,greenhouse gas emissions,OpenAlex,1,4,4,0.0006833407
+green purchasing,kata_kunci,green purchasing,OpenAlex,1,4,4,0.0006833407
+production sequencing,kata_kunci,production sequencing,OpenAlex,1,5,5,0.0006812753
+capacity control,kata_kunci,capacity control,OpenAlex,1,5,5,0.0006812753
+order quantity optimization,kata_kunci,order quantity optimization,OpenAlex,1,5,5,0.0006704989
+cigarette manufacturing,kata_kunci,cigarette manufacturing,OpenAlex,1,5,5,0.0006510415
+capacity requirements planning,kata_kunci,capacity requirements planning,OpenAlex,1,5,5,0.0006416813
+bullwhip effect,kata_kunci,bullwhip effect,OpenAlex,1,4,4,0.0005984489
+raw material shortages,kata_kunci,raw material shortages,OpenAlex,1,4,4,0.000576188
+setup costs,kata_kunci,setup costs,OpenAlex,1,2,2,0.0004581175
+optical network resource allocation,kata_kunci,optical network resource allocation,OpenAlex,1,1,1,0.0004441407

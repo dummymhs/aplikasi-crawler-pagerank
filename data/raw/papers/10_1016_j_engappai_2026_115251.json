@@ -1,0 +1,689 @@
+{
+ "doi": "10.1016/j.engappai.2026.115251",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An integrated decision-making framework to assess the lean logistics performance of suppliers under complex uncertain environment",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Görener A.",
+  "year": "2026",
+  "journal": "Engineering Applications of Artificial Intelligence",
+  "doi": "10.1016/j.engappai.2026.115251",
+  "issn": "09521976",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105041011815"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7163425837",
+  "doi": "https://doi.org/10.1016/j.engappai.2026.115251",
+  "title": "An integrated decision-making framework to assess the lean logistics performance of suppliers under complex uncertain environment",
+  "display_name": "An integrated decision-making framework to assess the lean logistics performance of suppliers under complex uncertain environment",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-06-04",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7163425837",
+   "doi": "https://doi.org/10.1016/j.engappai.2026.115251"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.engappai.2026.115251",
+   "doi": "https://doi.org/10.1016/j.engappai.2026.115251",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.engappai.2026.115251",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S900972176",
+    "display_name": "Engineering Applications of Artificial Intelligence",
+    "issn_l": "0952-1976",
+    "issn": [
+     "0952-1976",
+     "1873-6769"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "ccf-c",
+     "cwts-core",
+     "dongbi-d",
+     "jufo-2",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Engineering Applications of Artificial Intelligence",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7163425837"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5070059677",
+     "display_name": "Ali Görener",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6000-5143",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6000-5143"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I53210213",
+      "display_name": "Istanbul Commerce University",
+      "ror": "https://ror.org/02v3kkq53",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I53210213"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ali Görener",
+    "raw_affiliation_strings": [
+     "Department of Business Administration, Istanbul Ticaret University, Istanbul, 34445, Turkey"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6000-5143",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Business Administration, Istanbul Ticaret University, Istanbul, 34445, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I53210213"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5003847848",
+     "display_name": "Erfan Babaee Tırkolaee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1664-9210",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1664-9210"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I170238339",
+      "display_name": "Duy Tan University",
+      "ror": "https://ror.org/05ezss144",
+      "country_code": "VN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I170238339"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210121333",
+      "display_name": "Istinye University",
+      "ror": "https://ror.org/03081nz23",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210121333"
+      ]
+     }
+    ],
+    "countries": [
+     "TR",
+     "VN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Erfan Babaee Tirkolaee",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Istinye University, Istanbul, Turkey",
+     "Institute of Research and Development, Duy Tan University, Da Nang, Vietnam",
+     "School of Engineering & Technology, Duy Tan University, Da Nang, Vietnam"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1664-9210",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Istinye University, Istanbul, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I4210121333"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute of Research and Development, Duy Tan University, Da Nang, Vietnam",
+      "institution_ids": [
+       "https://openalex.org/I170238339"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Engineering & Technology, Duy Tan University, Da Nang, Vietnam",
+      "institution_ids": [
+       "https://openalex.org/I170238339"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5003847848"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I170238339",
+   "https://openalex.org/I4210121333"
+  ],
+  "apc_list": {
+   "value": 3200,
+   "currency": "USD",
+   "value_usd": 3200
+  },
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "180",
+   "issue": null,
+   "first_page": "115251",
+   "last_page": "115251"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10050",
+   "display_name": "Multi-Criteria Decision Making",
+   "score": 0.9990000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10050",
+    "display_name": "Multi-Criteria Decision Making",
+    "score": 0.9990000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10164",
+    "display_name": "Quality and Supply Management",
+    "score": 0.00039999998989515007,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/lean-logistics",
+    "display_name": "lean logistics",
+    "score": 0.9909999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/supplier-performance-evaluation",
+    "display_name": "supplier performance evaluation",
+    "score": 0.9350000023841858
+   },
+   {
+    "id": "https://openalex.org/keywords/supplier-selection",
+    "display_name": "supplier selection",
+    "score": 0.7379999756813049
+   },
+   {
+    "id": "https://openalex.org/keywords/vehicle-routing-problem",
+    "display_name": "vehicle routing",
+    "score": 0.6740000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-synchronization",
+    "display_name": "inventory synchronization",
+    "score": 0.9980000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/lighting-industry",
+    "display_name": "lighting industry",
+    "score": 0.4090000092983246
+   },
+   {
+    "id": "https://openalex.org/keywords/sensitivity-analysis",
+    "display_name": "sensitivity analysis",
+    "score": 0.6019999980926514
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.8295000195503235
+   },
+   {
+    "id": "https://openalex.org/C195094911",
+    "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+    "display_name": "Process management",
+    "level": 1,
+    "score": 0.46860000491142273
+   },
+   {
+    "id": "https://openalex.org/C137335462",
+    "wikidata": "https://www.wikidata.org/wiki/Q380772",
+    "display_name": "Lean manufacturing",
+    "level": 2,
+    "score": 0.4302000105381012
+   },
+   {
+    "id": "https://openalex.org/C45296417",
+    "wikidata": "https://www.wikidata.org/wiki/Q1063793",
+    "display_name": "Integrated logistics support",
+    "level": 2,
+    "score": 0.3698999881744385
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.34139999747276306
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.3384000062942505
+   },
+   {
+    "id": "https://openalex.org/C26517878",
+    "wikidata": "https://www.wikidata.org/wiki/Q228039",
+    "display_name": "Key (lock)",
+    "level": 2,
+    "score": 0.32089999318122864
+   },
+   {
+    "id": "https://openalex.org/C112930515",
+    "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+    "display_name": "Risk analysis (engineering)",
+    "level": 1,
+    "score": 0.3125999867916107
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.28519999980926514
+   },
+   {
+    "id": "https://openalex.org/C13736549",
+    "wikidata": "https://www.wikidata.org/wiki/Q4489420",
+    "display_name": "Industrial engineering",
+    "level": 1,
+    "score": 0.24969999492168427
+   }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.engappai.2026.115251",
+    "doi": "https://doi.org/10.1016/j.engappai.2026.115251",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.engappai.2026.115251",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S900972176",
+     "display_name": "Engineering Applications of Artificial Intelligence",
+     "issn_l": "0952-1976",
+     "issn": [
+      "0952-1976",
+      "1873-6769"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "ccf-c",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-2",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Engineering Applications of Artificial Intelligence",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:32088835-33ae-42c1-b5ff-6e0dd9c180f0",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://avesis.ticaret.edu.tr/publication/details/32088835-33ae-42c1-b5ff-6e0dd9c180f0/oai",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407153841",
+     "display_name": "Istanbul Commerce University - AVESIS",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I53210213",
+     "host_organization_name": "Istanbul Commerce University",
+     "host_organization_lineage": [
+      "https://openalex.org/I53210213"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "info:eu-repo/semantics/article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.4943999946117401
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 140,
+  "referenced_works": [
+   "https://openalex.org/W182476373",
+   "https://openalex.org/W224797809",
+   "https://openalex.org/W595134480",
+   "https://openalex.org/W630177196",
+   "https://openalex.org/W1514605104",
+   "https://openalex.org/W1603086428",
+   "https://openalex.org/W1837088519",
+   "https://openalex.org/W1969140813",
+   "https://openalex.org/W1985865637",
+   "https://openalex.org/W2002871695",
+   "https://openalex.org/W2003668993",
+   "https://openalex.org/W2013377700",
+   "https://openalex.org/W2015914105",
+   "https://openalex.org/W2018667478",
+   "https://openalex.org/W2020210659",
+   "https://openalex.org/W2022952927",
+   "https://openalex.org/W2036950529",
+   "https://openalex.org/W2038509675",
+   "https://openalex.org/W2046151166",
+   "https://openalex.org/W2050670274",
+   "https://openalex.org/W2051493344",
+   "https://openalex.org/W2052667773",
+   "https://openalex.org/W2056247466",
+   "https://openalex.org/W2059536960",
+   "https://openalex.org/W2061842093",
+   "https://openalex.org/W2062593576",
+   "https://openalex.org/W2066751348",
+   "https://openalex.org/W2069029209",
+   "https://openalex.org/W2075801623",
+   "https://openalex.org/W2088538495",
+   "https://openalex.org/W2186674955",
+   "https://openalex.org/W2189222862",
+   "https://openalex.org/W2215398315",
+   "https://openalex.org/W2219918211",
+   "https://openalex.org/W2237184126",
+   "https://openalex.org/W2259660946",
+   "https://openalex.org/W2297295654",
+   "https://openalex.org/W2319056066",
+   "https://openalex.org/W2321438783",
+   "https://openalex.org/W2336986069",
+   "https://openalex.org/W2469877357",
+   "https://openalex.org/W2550563029",
+   "https://openalex.org/W2575655601",
+   "https://openalex.org/W2607535931",
+   "https://openalex.org/W2609705730",
+   "https://openalex.org/W2616864023",
+   "https://openalex.org/W2725752620",
+   "https://openalex.org/W2742153121",
+   "https://openalex.org/W2744861944",
+   "https://openalex.org/W2769253656",
+   "https://openalex.org/W2784565577",
+   "https://openalex.org/W2789927586",
+   "https://openalex.org/W2804105936",
+   "https://openalex.org/W2886635276",
+   "https://openalex.org/W2890780912",
+   "https://openalex.org/W2894246029",
+   "https://openalex.org/W2903466805",
+   "https://openalex.org/W2920112656",
+   "https://openalex.org/W2926679264",
+   "https://openalex.org/W2954289684",
+   "https://openalex.org/W2954624842",
+   "https://openalex.org/W2963817324",
+   "https://openalex.org/W2995967544",
+   "https://openalex.org/W2998706482",
+   "https://openalex.org/W2999157859",
+   "https://openalex.org/W2999220853",
+   "https://openalex.org/W3007350190",
+   "https://openalex.org/W3010824219",
+   "https://openalex.org/W3013453658",
+   "https://openalex.org/W3021162171",
+   "https://openalex.org/W3037606331",
+   "https://openalex.org/W3041354098",
+   "https://openalex.org/W3043471662",
+   "https://openalex.org/W3044242234",
+   "https://openalex.org/W3045848245",
+   "https://openalex.org/W3085644258",
+   "https://openalex.org/W3092781914",
+   "https://openalex.org/W3094644684",
+   "https://openalex.org/W3096146116",
+   "https://openalex.org/W3097261685",
+   "https://openalex.org/W3114057572",
+   "https://openalex.org/W3115019484",
+   "https://openalex.org/W3119917027",
+   "https://openalex.org/W3122500788",
+   "https://openalex.org/W3124862397",
+   "https://openalex.org/W3124919504",
+   "https://openalex.org/W3129395395",
+   "https://openalex.org/W3133174505",
+   "https://openalex.org/W3134257596",
+   "https://openalex.org/W3135389155",
+   "https://openalex.org/W3138747940",
+   "https://openalex.org/W3153821058",
+   "https://openalex.org/W3158067355",
+   "https://openalex.org/W3159611428",
+   "https://openalex.org/W3163275793",
+   "https://openalex.org/W3174230784",
+   "https://openalex.org/W3175741918",
+   "https://openalex.org/W3181486812",
+   "https://openalex.org/W3186687267",
+   "https://openalex.org/W3191291929",
+   "https://openalex.org/W3193568563",
+   "https://openalex.org/W3199248409",
+   "https://openalex.org/W3201229255",
+   "https://openalex.org/W3203908634",
+   "https://openalex.org/W4205477373",
+   "https://openalex.org/W4220987325",
+   "https://openalex.org/W4229335856",
+   "https://openalex.org/W4235069850",
+   "https://openalex.org/W4247534538",
+   "https://openalex.org/W4281699536",
+   "https://openalex.org/W4281767146",
+   "https://openalex.org/W4283259396",
+   "https://openalex.org/W4286560085",
+   "https://openalex.org/W4291818114",
+   "https://openalex.org/W4295313126",
+   "https://openalex.org/W4315880927",
+   "https://openalex.org/W4320064720",
+   "https://openalex.org/W4322624425",
+   "https://openalex.org/W4360978753",
+   "https://openalex.org/W4362510602",
+   "https://openalex.org/W4365509859",
+   "https://openalex.org/W4366406119",
+   "https://openalex.org/W4379982411",
+   "https://openalex.org/W4384285151",
+   "https://openalex.org/W4388004022",
+   "https://openalex.org/W4388573915",
+   "https://openalex.org/W4393039829",
+   "https://openalex.org/W4395085161",
+   "https://openalex.org/W4396945965",
+   "https://openalex.org/W4400268838",
+   "https://openalex.org/W4400429176",
+   "https://openalex.org/W4401316425",
+   "https://openalex.org/W4404246901",
+   "https://openalex.org/W4407590813",
+   "https://openalex.org/W4411459567",
+   "https://openalex.org/W4412992064",
+   "https://openalex.org/W4414633215",
+   "https://openalex.org/W7099534644",
+   "https://openalex.org/W7115003175",
+   "https://openalex.org/W7124151053"
+  ],
+  "related_works": [
+   "https://openalex.org/W2362189014",
+   "https://openalex.org/W7160667315",
+   "https://openalex.org/W1993417834",
+   "https://openalex.org/W4414092733",
+   "https://openalex.org/W2763890098",
+   "https://openalex.org/W2359742244",
+   "https://openalex.org/W2047357425",
+   "https://openalex.org/W2381157364",
+   "https://openalex.org/W2616863921",
+   "https://openalex.org/W2361774203"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7163425837",
+  "counts_by_year": [],
+  "updated_date": "2026-12-01T09:48:08.866793",
+  "created_date": "2026-06-04T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:43+07:00"
+}

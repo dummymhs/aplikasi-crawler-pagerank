@@ -1,0 +1,1327 @@
+{
+ "doi": "10.1080/03081079.2025.2548921",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "Roles reversal evolutionary algorithm with neighborhood search for job shop scheduling problem considering insufficient machine buffer and AGVs",
+  "abstract": "Automated guided vehicles (AGVs) have become essential for job transportation amid the rise of automated manufacturing. However, space constraints in many workshops limit the storage capacity of machines. This study explores a scheduling problem for job shops considering insufficient machine buffers and AGVs (JSPIMBA). To formulate this problem, we designed a tailored disjunctive graph (TDG) that captures the features of JSPIMBA, explicitly modeling interactions and dependencies among processing, transportation, and buffer tasks. We then developed a mixed-integer linear programming (MILP) model based on the TDG, which includes four decision subproblems and reflects relationships among three types of task nodes. To address this challenge, we proposed a role reversal-based evolutionary algorithm with neighborhood search (RREANS). The core idea is to assign individuals three distinct roles: leader, follower, and explorer. During evolution, individuals are dynamically transitioned among these roles. For leaders, we designed a heuristic with priority weights, incorporating a just-in-time dispatching rule for AGVs, a first-in-first-out (FIFO) rule, and a high-priority weight-based rule for operations. Furthermore, we provided three theorems based on the characteristics of the problem to identify non-critical tasks and introduced three carefully designed neighborhood search operators to improve solution quality. Followers utilized the objective space by clustering around leaders, selected via a score-based operator that evaluates both fitness and distance to the best individual. Explorers, generated randomly to prevent local optima entrapment, independently explore the objective space and provide essential feedback to leaders. Furthermore, we implemented a role reversal mechanism among individuals to enhance the optimization capacity of the RREANS algorithm. Finally, we conducted an extensive computational study on 40 modified benchmark instances to rigorously evaluate the algorithm's performance.",
+  "abstract_source": "OpenAlex",
+  "authors": "Wang, ZH; Zhang, BH; Zhao, JH; Xue, JW",
+  "year": "2026",
+  "journal": "International Journal of General Systems",
+  "doi": "10.1080/03081079.2025.2548921",
+  "issn": "03081079",
+  "eissn": "15635104",
+  "doc_type": "Article",
+  "keywords": "Job shop scheduling; automated guided vehicle; buffer capacity constraints; neighborhood search; evolutionary operator; role reversal mechanism",
+  "source_id": "2-s2.0-105013752722"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4413318545",
+  "doi": "https://doi.org/10.1080/03081079.2025.2548921",
+  "title": "Roles reversal evolutionary algorithm with neighborhood search for job shop scheduling problem considering insufficient machine buffer and AGVs",
+  "display_name": "Roles reversal evolutionary algorithm with neighborhood search for job shop scheduling problem considering insufficient machine buffer and AGVs",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-08-19",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4413318545",
+   "doi": "https://doi.org/10.1080/03081079.2025.2548921"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1080/03081079.2025.2548921",
+   "doi": "https://doi.org/10.1080/03081079.2025.2548921",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1080/03081079.2025.2548921",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S145553572",
+    "display_name": "International Journal of General Systems",
+    "issn_l": "0308-1079",
+    "issn": [
+     "0308-1079",
+     "1026-7492",
+     "1563-5104"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of General Systems",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4413318545"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5108979214",
+     "display_name": "Zhaohe Wang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I17145004",
+      "display_name": "Northwestern Polytechnical University",
+      "ror": "https://ror.org/01y0j0j86",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I17145004"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhaohe Wang",
+    "raw_affiliation_strings": [
+     "Northwestern Polytechnical University, Xi'an, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northwestern Polytechnical University, Xi'an, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I17145004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5103079960",
+     "display_name": "Bohan Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4406-1609",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4406-1609"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I159389169",
+      "display_name": "Ningbo University of Technology",
+      "ror": "https://ror.org/037dym702",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I159389169"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Bohan Zhang",
+    "raw_affiliation_strings": [
+     "Ningbo University of Technology, Ningbo, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ningbo University of Technology, Ningbo, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I159389169"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100853003",
+     "display_name": "Jianghai Zhao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20231570",
+      "display_name": "Peking University",
+      "ror": "https://ror.org/02v51f717",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20231570"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jianghai Zhao",
+    "raw_affiliation_strings": [
+     "Peking University, Beijing, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Peking University, Beijing, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I20231570"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5059549741",
+     "display_name": "Jianwu Xue",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6615-3948",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6615-3948"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I17145004",
+      "display_name": "Northwestern Polytechnical University",
+      "ror": "https://ror.org/01y0j0j86",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I17145004"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jianwu Xue",
+    "raw_affiliation_strings": [
+     "Northwestern Polytechnical University, Xi'an, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northwestern Polytechnical University, Xi'an, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I17145004"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5103079960"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I159389169"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 1.0857,
+  "has_fulltext": false,
+  "cited_by_count": 4,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.73039631,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 87,
+   "max": 89
+  },
+  "biblio": {
+   "volume": "55",
+   "issue": "5",
+   "first_page": "695",
+   "last_page": "736"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10551",
+   "display_name": "Scheduling and Optimization Algorithms",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10551",
+    "display_name": "Scheduling and Optimization Algorithms",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10100",
+    "display_name": "Metaheuristic Optimization Algorithms Research",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/job-shop-scheduling",
+    "display_name": "job shop scheduling",
+    "score": 0.9959999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/automated-guided-vehicles",
+    "display_name": "automated guided vehicles",
+    "score": 0.9169999957084656
+   },
+   {
+    "id": "https://openalex.org/keywords/neighborhood-search",
+    "display_name": "neighborhood search",
+    "score": 0.9660000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/disjunctive-graph",
+    "display_name": "disjunctive graph",
+    "score": 0.8840000033378601
+   },
+   {
+    "id": "https://openalex.org/keywords/mixed-integer-linear-programming",
+    "display_name": "mixed-integer linear programming",
+    "score": 0.8529999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-objective-scheduling",
+    "display_name": "multi-objective scheduling",
+    "score": 0.6179999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/automated-manufacturing",
+    "display_name": "automated manufacturing",
+    "score": 0.6159999966621399
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6135047674179077
+   },
+   {
+    "id": "https://openalex.org/C158336966",
+    "wikidata": "https://www.wikidata.org/wiki/Q3074426",
+    "display_name": "Flow shop scheduling",
+    "level": 4,
+    "score": 0.610303521156311
+   },
+   {
+    "id": "https://openalex.org/C55416958",
+    "wikidata": "https://www.wikidata.org/wiki/Q6206757",
+    "display_name": "Job shop scheduling",
+    "level": 3,
+    "score": 0.5969717502593994
+   },
+   {
+    "id": "https://openalex.org/C145018004",
+    "wikidata": "https://www.wikidata.org/wiki/Q4985944",
+    "display_name": "Buffer (optical fiber)",
+    "level": 2,
+    "score": 0.5538992881774902
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.522823691368103
+   },
+   {
+    "id": "https://openalex.org/C2777243215",
+    "wikidata": "https://www.wikidata.org/wiki/Q1493226",
+    "display_name": "Job shop",
+    "level": 5,
+    "score": 0.5212953090667725
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.47412538528442383
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.23381313681602478
+   },
+   {
+    "id": "https://openalex.org/C31258907",
+    "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+    "display_name": "Computer network",
+    "level": 1,
+    "score": 0.07243314385414124
+   },
+   {
+    "id": "https://openalex.org/C76155785",
+    "wikidata": "https://www.wikidata.org/wiki/Q418",
+    "display_name": "Telecommunications",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C74172769",
+    "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+    "display_name": "Routing (electronic design automation)",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1080/03081079.2025.2548921",
+    "doi": "https://doi.org/10.1080/03081079.2025.2548921",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/03081079.2025.2548921",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S145553572",
+     "display_name": "International Journal of General Systems",
+     "issn_l": "0308-1079",
+     "issn": [
+      "0308-1079",
+      "1026-7492",
+      "1563-5104"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of General Systems",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.7207000255584717,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G3004263355",
+    "display_name": null,
+    "funder_award_id": "18ZDA103",
+    "funder_id": "https://openalex.org/F4320321001",
+    "funder_display_name": "National Natural Science Foundation of China"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 69,
+  "referenced_works": [
+   "https://openalex.org/W1988482440",
+   "https://openalex.org/W2811052531",
+   "https://openalex.org/W2890420205",
+   "https://openalex.org/W2924793913",
+   "https://openalex.org/W2931544713",
+   "https://openalex.org/W2967606169",
+   "https://openalex.org/W2983854832",
+   "https://openalex.org/W2999618241",
+   "https://openalex.org/W3006275750",
+   "https://openalex.org/W3020917412",
+   "https://openalex.org/W3092560364",
+   "https://openalex.org/W3109585892",
+   "https://openalex.org/W3123990710",
+   "https://openalex.org/W3125055412",
+   "https://openalex.org/W3128992509",
+   "https://openalex.org/W3138178192",
+   "https://openalex.org/W3172816745",
+   "https://openalex.org/W3181532009",
+   "https://openalex.org/W3193377851",
+   "https://openalex.org/W3198536111",
+   "https://openalex.org/W3199772947",
+   "https://openalex.org/W3209206097",
+   "https://openalex.org/W3209314316",
+   "https://openalex.org/W3209635021",
+   "https://openalex.org/W4205803874",
+   "https://openalex.org/W4210714644",
+   "https://openalex.org/W4224300514",
+   "https://openalex.org/W4225144589",
+   "https://openalex.org/W4282918345",
+   "https://openalex.org/W4294335565",
+   "https://openalex.org/W4295185430",
+   "https://openalex.org/W4296935009",
+   "https://openalex.org/W4307818375",
+   "https://openalex.org/W4308770718",
+   "https://openalex.org/W4311261673",
+   "https://openalex.org/W4311469613",
+   "https://openalex.org/W4312163173",
+   "https://openalex.org/W4320480845",
+   "https://openalex.org/W4360874227",
+   "https://openalex.org/W4362508036",
+   "https://openalex.org/W4366607179",
+   "https://openalex.org/W4377088856",
+   "https://openalex.org/W4377694760",
+   "https://openalex.org/W4377695412",
+   "https://openalex.org/W4385383260",
+   "https://openalex.org/W4385383331",
+   "https://openalex.org/W4385687110",
+   "https://openalex.org/W4385768749",
+   "https://openalex.org/W4385858083",
+   "https://openalex.org/W4386461664",
+   "https://openalex.org/W4386959364",
+   "https://openalex.org/W4387501773",
+   "https://openalex.org/W4387582072",
+   "https://openalex.org/W4388088957",
+   "https://openalex.org/W4388342628",
+   "https://openalex.org/W4388932068",
+   "https://openalex.org/W4390327479",
+   "https://openalex.org/W4390483298",
+   "https://openalex.org/W4391127214",
+   "https://openalex.org/W4391469576",
+   "https://openalex.org/W4392151232",
+   "https://openalex.org/W4392672995",
+   "https://openalex.org/W4392858512",
+   "https://openalex.org/W4396595914",
+   "https://openalex.org/W4400773523",
+   "https://openalex.org/W4400914215",
+   "https://openalex.org/W4401675535",
+   "https://openalex.org/W4406239318",
+   "https://openalex.org/W4410645224"
+  ],
+  "related_works": [
+   "https://openalex.org/W4411369795",
+   "https://openalex.org/W1999668066",
+   "https://openalex.org/W4391341255",
+   "https://openalex.org/W7162860552",
+   "https://openalex.org/W2092994132",
+   "https://openalex.org/W2091385079",
+   "https://openalex.org/W4285157368",
+   "https://openalex.org/W4211191312",
+   "https://openalex.org/W4297863730",
+   "https://openalex.org/W7204788856"
+  ],
+  "abstract_inverted_index": {
+   "Automated": [
+    0
+   ],
+   "guided": [
+    1
+   ],
+   "vehicles": [
+    2
+   ],
+   "(AGVs)": [
+    3
+   ],
+   "have": [
+    4
+   ],
+   "become": [
+    5
+   ],
+   "essential": [
+    6,
+    231
+   ],
+   "for": [
+    7,
+    34,
+    151,
+    162
+   ],
+   "job": [
+    8,
+    35
+   ],
+   "transportation": [
+    9
+   ],
+   "amid": [
+    10
+   ],
+   "the": [
+    11,
+    23,
+    57,
+    83,
+    171,
+    174,
+    194,
+    213,
+    226,
+    246,
+    250,
+    268
+   ],
+   "rise": [
+    12
+   ],
+   "of": [
+    13,
+    26,
+    59,
+    96,
+    173,
+    249
+   ],
+   "automated": [
+    14
+   ],
+   "manufacturing.": [
+    15
+   ],
+   "However,": [
+    16
+   ],
+   "space": [
+    17,
+    196,
+    228
+   ],
+   "constraints": [
+    18
+   ],
+   "in": [
+    19
+   ],
+   "many": [
+    20
+   ],
+   "workshops": [
+    21
+   ],
+   "limit": [
+    22
+   ],
+   "storage": [
+    24
+   ],
+   "capacity": [
+    25,
+    248
+   ],
+   "machines.": [
+    27
+   ],
+   "This": [
+    28
+   ],
+   "study": [
+    29,
+    259
+   ],
+   "explores": [
+    30
+   ],
+   "a": [
+    31,
+    50,
+    75,
+    105,
+    141,
+    147,
+    153,
+    158,
+    203,
+    238
+   ],
+   "scheduling": [
+    32
+   ],
+   "problem": [
+    33,
+    175
+   ],
+   "shops": [
+    36
+   ],
+   "considering": [
+    37
+   ],
+   "insufficient": [
+    38
+   ],
+   "machine": [
+    39
+   ],
+   "buffers": [
+    40
+   ],
+   "and": [
+    41,
+    64,
+    69,
+    90,
+    126,
+    157,
+    180,
+    210,
+    229
+   ],
+   "AGVs": [
+    42
+   ],
+   "(JSPIMBA).": [
+    43
+   ],
+   "To": [
+    44,
+    99
+   ],
+   "formulate": [
+    45
+   ],
+   "this": [
+    46,
+    101
+   ],
+   "problem,": [
+    47
+   ],
+   "we": [
+    48,
+    103,
+    139,
+    165,
+    236,
+    254
+   ],
+   "designed": [
+    49,
+    140,
+    184
+   ],
+   "tailored": [
+    51
+   ],
+   "disjunctive": [
+    52
+   ],
+   "graph": [
+    53
+   ],
+   "(TDG)": [
+    54
+   ],
+   "that": [
+    55,
+    206
+   ],
+   "captures": [
+    56
+   ],
+   "features": [
+    58
+   ],
+   "JSPIMBA,": [
+    60
+   ],
+   "explicitly": [
+    61
+   ],
+   "modeling": [
+    62
+   ],
+   "interactions": [
+    63
+   ],
+   "dependencies": [
+    65
+   ],
+   "among": [
+    66,
+    93,
+    134,
+    242
+   ],
+   "processing,": [
+    67
+   ],
+   "transportation,": [
+    68
+   ],
+   "buffer": [
+    70
+   ],
+   "tasks.": [
+    71
+   ],
+   "We": [
+    72
+   ],
+   "then": [
+    73
+   ],
+   "developed": [
+    74
+   ],
+   "mixed-integer": [
+    76
+   ],
+   "linear": [
+    77
+   ],
+   "programming": [
+    78
+   ],
+   "(MILP)": [
+    79
+   ],
+   "model": [
+    80
+   ],
+   "based": [
+    81,
+    169
+   ],
+   "on": [
+    82,
+    170,
+    260
+   ],
+   "TDG,": [
+    84
+   ],
+   "which": [
+    85
+   ],
+   "includes": [
+    86
+   ],
+   "four": [
+    87
+   ],
+   "decision": [
+    88
+   ],
+   "subproblems": [
+    89
+   ],
+   "reflects": [
+    91
+   ],
+   "relationships": [
+    92
+   ],
+   "three": [
+    94,
+    121,
+    167,
+    182
+   ],
+   "types": [
+    95
+   ],
+   "task": [
+    97
+   ],
+   "nodes.": [
+    98
+   ],
+   "address": [
+    100
+   ],
+   "challenge,": [
+    102
+   ],
+   "proposed": [
+    104
+   ],
+   "role": [
+    106,
+    239
+   ],
+   "reversal-based": [
+    107
+   ],
+   "evolutionary": [
+    108
+   ],
+   "algorithm": [
+    109
+   ],
+   "with": [
+    110,
+    143
+   ],
+   "neighborhood": [
+    111,
+    185
+   ],
+   "search": [
+    112,
+    186
+   ],
+   "(RREANS).": [
+    113
+   ],
+   "The": [
+    114
+   ],
+   "core": [
+    115
+   ],
+   "idea": [
+    116
+   ],
+   "is": [
+    117
+   ],
+   "to": [
+    118,
+    176,
+    188,
+    212,
+    219,
+    233,
+    244,
+    265
+   ],
+   "assign": [
+    119
+   ],
+   "individuals": [
+    120,
+    130,
+    243
+   ],
+   "distinct": [
+    122
+   ],
+   "roles:": [
+    123
+   ],
+   "leader,": [
+    124
+   ],
+   "follower,": [
+    125
+   ],
+   "explorer.": [
+    127
+   ],
+   "During": [
+    128
+   ],
+   "evolution,": [
+    129
+   ],
+   "are": [
+    131
+   ],
+   "dynamically": [
+    132
+   ],
+   "transitioned": [
+    133
+   ],
+   "these": [
+    135
+   ],
+   "roles.": [
+    136
+   ],
+   "For": [
+    137
+   ],
+   "leaders,": [
+    138,
+    200
+   ],
+   "heuristic": [
+    142
+   ],
+   "priority": [
+    144
+   ],
+   "weights,": [
+    145
+   ],
+   "incorporating": [
+    146
+   ],
+   "just-in-time": [
+    148
+   ],
+   "dispatching": [
+    149
+   ],
+   "rule": [
+    150,
+    161
+   ],
+   "AGVs,": [
+    152
+   ],
+   "first-in-first-out": [
+    154
+   ],
+   "(FIFO)": [
+    155
+   ],
+   "rule,": [
+    156
+   ],
+   "high-priority": [
+    159
+   ],
+   "weight-based": [
+    160
+   ],
+   "operations.": [
+    163
+   ],
+   "Furthermore,": [
+    164,
+    235
+   ],
+   "provided": [
+    166
+   ],
+   "theorems": [
+    168
+   ],
+   "characteristics": [
+    172
+   ],
+   "identify": [
+    177
+   ],
+   "non-critical": [
+    178
+   ],
+   "tasks": [
+    179
+   ],
+   "introduced": [
+    181
+   ],
+   "carefully": [
+    183
+   ],
+   "operators": [
+    187
+   ],
+   "improve": [
+    189
+   ],
+   "solution": [
+    190
+   ],
+   "quality.": [
+    191
+   ],
+   "Followers": [
+    192
+   ],
+   "utilized": [
+    193
+   ],
+   "objective": [
+    195,
+    227
+   ],
+   "by": [
+    197
+   ],
+   "clustering": [
+    198
+   ],
+   "around": [
+    199
+   ],
+   "selected": [
+    201
+   ],
+   "via": [
+    202
+   ],
+   "score-based": [
+    204
+   ],
+   "operator": [
+    205
+   ],
+   "evaluates": [
+    207
+   ],
+   "both": [
+    208
+   ],
+   "fitness": [
+    209
+   ],
+   "distance": [
+    211
+   ],
+   "best": [
+    214
+   ],
+   "individual.": [
+    215
+   ],
+   "Explorers,": [
+    216
+   ],
+   "generated": [
+    217
+   ],
+   "randomly": [
+    218
+   ],
+   "prevent": [
+    220
+   ],
+   "local": [
+    221
+   ],
+   "optima": [
+    222
+   ],
+   "entrapment,": [
+    223
+   ],
+   "independently": [
+    224
+   ],
+   "explore": [
+    225
+   ],
+   "provide": [
+    230
+   ],
+   "feedback": [
+    232
+   ],
+   "leaders.": [
+    234
+   ],
+   "implemented": [
+    237
+   ],
+   "reversal": [
+    240
+   ],
+   "mechanism": [
+    241
+   ],
+   "enhance": [
+    245
+   ],
+   "optimization": [
+    247
+   ],
+   "RREANS": [
+    251
+   ],
+   "algorithm.": [
+    252
+   ],
+   "Finally,": [
+    253
+   ],
+   "conducted": [
+    255
+   ],
+   "an": [
+    256
+   ],
+   "extensive": [
+    257
+   ],
+   "computational": [
+    258
+   ],
+   "40": [
+    261
+   ],
+   "modified": [
+    262
+   ],
+   "benchmark": [
+    263
+   ],
+   "instances": [
+    264
+   ],
+   "rigorously": [
+    266
+   ],
+   "evaluate": [
+    267
+   ],
+   "algorithm's": [
+    269
+   ],
+   "performance.": [
+    270
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4413318545",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-11-29T10:15:13.290424",
+  "created_date": "2025-10-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:55+07:00"
+}

@@ -1,0 +1,1276 @@
+{
+ "doi": "10.21680/2176-9036.2026v18n1id37490",
+ "status": "openalex",
+ "input": {
+  "source": "WoS",
+  "title": "Performance measurement: structuring the performance wheel in a micro-company in the furniture industry sector",
+  "abstract": "Objetivo: Elaborar o modelo de medição de desempenho Performance Wheel para uma microempresa do setor de movelaria. Metodologia: Estudo de caso que tem como estratégias de coleta de dados a entrevista semiestruturada e o grupo focal, realizando uma triangulação com análise documental e observação. A entrevista e o grupo focal foram realizados com sócios de uma microempresa de fabricação de móveis. A técnica de análise foi a análise do discurso por meio de categorização e codificação dos dados. Resultados: Os principais achados demonstraram que a empresa enfrenta dificuldades na gestão eficaz de seus estoques e do processo produtivo, bem como na mensuração de aspectos estratégicos essenciais, como tempo, inovação e desempenho financeiro. Diante desse cenário, o modelo de medição de desempenho Performance Wheel foi desenvolvido com indicadores estratégicos alinhados à missão, visão e estratégia da empresa, com o objetivo de impulsionar seu crescimento. Os indicadores selecionados foram: satisfação do cliente, marketing, contas a pagar, controle de estoque, tempo de entrega e montagem, horas de mão de obra, margem de contribuição, lucro e dias do ciclo financeiro. Contribuições do Estudo: O estudo destaca a viabilidade da aplicação de um modelo estruturado de mensuração de desempenho para pequenas empresas, contribuindo para a avaliação de áreas estratégicas por meio de indicadores alinhados às dimensões, visão e missão organizacional. Essa abordagem favorece a sustentabilidade e longevidade das pequenas empresas, auxiliando na superação de desafios, especialmente na medição de desempenho dentro de uma estrutura que equilibra custo e benefício.",
+  "abstract_source": "OpenAlex",
+  "authors": "De Almeida, SR; Maciel, ETP; Callado, AAC",
+  "year": "2026",
+  "journal": "REVISTA AMBIENTE CONTABIL",
+  "doi": "10.21680/2176-9036.2026v18n1id37490",
+  "issn": "2176-9036",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "Small business; Performance wheel; Performance measurement",
+  "source_id": "WOS:001665561100034"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7118345895",
+  "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+  "title": "Mensuração de desempenho: estruturação da performance wheel em uma microempresa do setor industrial de movelaria",
+  "display_name": "Mensuração de desempenho: estruturação da performance wheel em uma microempresa do setor industrial de movelaria",
+  "alternate_titles": [
+   "Performance measurement: structuring the performance wheel in a micro-company in the furniture industry sector",
+   "Medición del desempeño: estructuración de la rueda del desempeño en una microempresa del sector de la industria del mueble"
+  ],
+  "publication_year": 2026,
+  "publication_date": "2026-01-05",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7118345895",
+   "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id37490"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.21680/2176-9036.2026v18n1id37490",
+   "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+   "pdf_url": "https://periodicos.ufrn.br/ambiente/article/download/37490/21779",
+   "source": {
+    "id": "https://openalex.org/S4210178757",
+    "display_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte",
+    "issn_l": "2176-9036",
+    "issn": [
+     "2176-9036"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "doaj",
+     "poland-20",
+     "russia-white-list-4"
+    ],
+    "host_organization": "https://openalex.org/P4310312338",
+    "host_organization_name": "Federal University of Rio Grande do Norte",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312338"
+    ],
+    "host_organization_lineage_names": [
+     "Federal University of Rio Grande do Norte"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte - ISSN 2176-9036",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7118345895"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://periodicos.ufrn.br/ambiente/article/download/37490/21779",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5065496185",
+     "display_name": "Sabrina Ribeiro de Almeida",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9201-4172",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9201-4172"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I169045520",
+      "display_name": "Universidade Federal da Paraíba",
+      "ror": "https://ror.org/00p9vpz11",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I169045520"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sabrina Ribeiro de Almeida",
+    "raw_affiliation_strings": [
+     "Universidade Federal da Paraíba (UFPB)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9201-4172",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universidade Federal da Paraíba (UFPB)",
+      "institution_ids": [
+       "https://openalex.org/I169045520"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5028539992",
+     "display_name": "Emily Tavares Pessoa Maciel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6304-6653",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6304-6653"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I169045520",
+      "display_name": "Universidade Federal da Paraíba",
+      "ror": "https://ror.org/00p9vpz11",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I169045520"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Emily Tavares Pessoa Maciel",
+    "raw_affiliation_strings": [
+     "Universidade Federal da Paraíba (UFPB)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6304-6653",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universidade Federal da Paraíba (UFPB)",
+      "institution_ids": [
+       "https://openalex.org/I169045520"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5019196736",
+     "display_name": "Antônio André Cunha Callado",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5704-9265",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5704-9265"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62921916",
+      "display_name": "Universidade Federal Rural de Pernambuco",
+      "ror": "https://ror.org/02ksmb993",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62921916"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Antônio André Cunha Callado",
+    "raw_affiliation_strings": [
+     "Universidade Federal Rural de Pernambuco (UFRPE)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5704-9265",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universidade Federal Rural de Pernambuco (UFRPE)",
+      "institution_ids": [
+       "https://openalex.org/I62921916"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": true,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": "18",
+   "issue": "1",
+   "first_page": "452",
+   "last_page": "484"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10797",
+   "display_name": "Accounting and Organizational Management",
+   "score": 0.9911999702453613,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1402",
+    "display_name": "Accounting"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10797",
+    "display_name": "Accounting and Organizational Management",
+    "score": 0.9911999702453613,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1402",
+     "display_name": "Accounting"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14239",
+    "display_name": "Business, Education, Mathematics Research",
+    "score": 0.0027000000700354576,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1402",
+     "display_name": "Accounting"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12815",
+    "display_name": "Management and Organizational Practices",
+    "score": 0.0010000000474974513,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/performance-measurement",
+    "display_name": "performance measurement",
+    "score": 0.9070000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/microenterprises",
+    "display_name": "microenterprises",
+    "score": 0.6809999942779541
+   },
+   {
+    "id": "https://openalex.org/keywords/furniture-industry",
+    "display_name": "furniture industry",
+    "score": 0.9020000100135803
+   },
+   {
+    "id": "https://openalex.org/keywords/strategic-performance-indicators",
+    "display_name": "strategic performance indicators",
+    "score": 0.7120000123977661
+   },
+   {
+    "id": "https://openalex.org/keywords/small-business-management",
+    "display_name": "small business management",
+    "score": 0.6710000038146973
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.7749999761581421
+   },
+   {
+    "id": "https://openalex.org/keywords/delivery-time",
+    "display_name": "delivery time",
+    "score": 0.7459999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/customer-satisfaction",
+    "display_name": "customer satisfaction",
+    "score": 0.878000020980835
+   },
+   {
+    "id": "https://openalex.org/keywords/financial-cycles",
+    "display_name": "financial cycles",
+    "score": 0.6639999747276306
+   },
+   {
+    "id": "https://openalex.org/keywords/contribution-margin",
+    "display_name": "contribution margin",
+    "score": 0.6570000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/small-business-sustainability",
+    "display_name": "small business sustainability",
+    "score": 0.37400001287460327
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.45190000534057617
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.3407999873161316
+   },
+   {
+    "id": "https://openalex.org/C98045186",
+    "wikidata": "https://www.wikidata.org/wiki/Q205663",
+    "display_name": "Process (computing)",
+    "level": 2,
+    "score": 0.325300008058548
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.3093999922275543
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.29580000042915344
+   },
+   {
+    "id": "https://openalex.org/C195094911",
+    "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+    "display_name": "Process management",
+    "level": 1,
+    "score": 0.27959999442100525
+   },
+   {
+    "id": "https://openalex.org/C15708023",
+    "wikidata": "https://www.wikidata.org/wiki/Q80083",
+    "display_name": "Humanities",
+    "level": 1,
+    "score": 0.257099986076355
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.2549999952316284
+   },
+   {
+    "id": "https://openalex.org/C549774020",
+    "wikidata": "https://www.wikidata.org/wiki/Q851147",
+    "display_name": "Welfare economics",
+    "level": 1,
+    "score": 0.25450000166893005
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.2515999972820282
+   }
+  ],
+  "mesh": [],
+  "locations_count": 5,
+  "locations": [
+   {
+    "id": "doi:10.21680/2176-9036.2026v18n1id37490",
+    "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+    "pdf_url": "https://periodicos.ufrn.br/ambiente/article/download/37490/21779",
+    "source": {
+     "id": "https://openalex.org/S4210178757",
+     "display_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte",
+     "issn_l": "2176-9036",
+     "issn": [
+      "2176-9036"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "doaj",
+      "poland-20",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310312338",
+     "host_organization_name": "Federal University of Rio Grande do Norte",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310312338"
+     ],
+     "host_organization_lineage_names": [
+      "Federal University of Rio Grande do Norte"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte - ISSN 2176-9036",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "doi:10.21680/2176-9036.2026v18n1id42531",
+    "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id42531",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.21680/2176-9036.2026v18n1id42531",
+    "pdf_url": "https://periodicos.ufrn.br/ambiente/article/download/42531/21806",
+    "source": {
+     "id": "https://openalex.org/S4210178757",
+     "display_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte",
+     "issn_l": "2176-9036",
+     "issn": [
+      "2176-9036"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "doaj",
+      "poland-20",
+      "russia-white-list-4"
+     ],
+     "host_organization": "https://openalex.org/P4310312338",
+     "host_organization_name": "Federal University of Rio Grande do Norte",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310312338"
+     ],
+     "host_organization_lineage_names": [
+      "Federal University of Rio Grande do Norte"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by-nc-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte - ISSN 2176-9036",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:periodicos.ufrn.br:article/37490",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://periodicos.ufrn.br/ambiente/article/view/37490",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402641",
+     "display_name": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I4383465926",
+     "host_organization_name": "LA Referencia",
+     "host_organization_lineage": [
+      "https://openalex.org/I4383465926"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "instacron:UFRN",
+    "raw_type": "info:eu-repo/semantics/article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:60235123fdbf4d5fa0aeb14c2c536e6a",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/60235123fdbf4d5fa0aeb14c2c536e6a",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Revista Ambiente Contábil, Vol 18, Iss 1 (2026)",
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:b6a8613f20094b6fbea56d69f7a32d70",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/b6a8613f20094b6fbea56d69f7a32d70",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "Revista Ambiente Contábil, Vol 18, Iss 1 (2026)",
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.21680/2176-9036.2026v18n1id37490",
+   "doi": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.21680/2176-9036.2026v18n1id37490",
+   "pdf_url": "https://periodicos.ufrn.br/ambiente/article/download/37490/21779",
+   "source": {
+    "id": "https://openalex.org/S4210178757",
+    "display_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte",
+    "issn_l": "2176-9036",
+    "issn": [
+     "2176-9036"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "doaj",
+     "poland-20",
+     "russia-white-list-4"
+    ],
+    "host_organization": "https://openalex.org/P4310312338",
+    "host_organization_name": "Federal University of Rio Grande do Norte",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312338"
+    ],
+    "host_organization_lineage_names": [
+     "Federal University of Rio Grande do Norte"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "REVISTA AMBIENTE CONTÁBIL - Universidade Federal do Rio Grande do Norte - ISSN 2176-9036",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "display_name": "Decent work and economic growth",
+    "score": 0.9211000204086304,
+    "id": "https://metadata.un.org/sdg/8"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": true,
+   "pdf": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W7118345895.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W7118345895.grobid-xml"
+  },
+  "referenced_works_count": 34,
+  "referenced_works": [
+   "https://openalex.org/W89300383",
+   "https://openalex.org/W1548233523",
+   "https://openalex.org/W1596432671",
+   "https://openalex.org/W1925613010",
+   "https://openalex.org/W1974451892",
+   "https://openalex.org/W2000131322",
+   "https://openalex.org/W2007358660",
+   "https://openalex.org/W2034204064",
+   "https://openalex.org/W2039844539",
+   "https://openalex.org/W2065730915",
+   "https://openalex.org/W2160424828",
+   "https://openalex.org/W2418661598",
+   "https://openalex.org/W2911644166",
+   "https://openalex.org/W2914577402",
+   "https://openalex.org/W2922039604",
+   "https://openalex.org/W2965524461",
+   "https://openalex.org/W3083178357",
+   "https://openalex.org/W3169602377",
+   "https://openalex.org/W3176936111",
+   "https://openalex.org/W3198780508",
+   "https://openalex.org/W4221042753",
+   "https://openalex.org/W4313320512",
+   "https://openalex.org/W4313406628",
+   "https://openalex.org/W4375865533",
+   "https://openalex.org/W4385369280",
+   "https://openalex.org/W4391706895",
+   "https://openalex.org/W4392792321",
+   "https://openalex.org/W4400339699",
+   "https://openalex.org/W4400971036",
+   "https://openalex.org/W4401579596",
+   "https://openalex.org/W4401765637",
+   "https://openalex.org/W4404737421",
+   "https://openalex.org/W4404814595",
+   "https://openalex.org/W4405371793"
+  ],
+  "related_works": [
+   "https://openalex.org/W4401765637",
+   "https://openalex.org/W7005998885",
+   "https://openalex.org/W4308729102",
+   "https://openalex.org/W2222075806",
+   "https://openalex.org/W7011474691",
+   "https://openalex.org/W1485066144",
+   "https://openalex.org/W2465405186",
+   "https://openalex.org/W1898953543",
+   "https://openalex.org/W2467110574"
+  ],
+  "abstract_inverted_index": {
+   "Objetivo:": [
+    0
+   ],
+   "Elaborar": [
+    1
+   ],
+   "o": [
+    2,
+    33,
+    47,
+    115,
+    137
+   ],
+   "modelo": [
+    3,
+    116,
+    188
+   ],
+   "de": [
+    4,
+    6,
+    15,
+    19,
+    25,
+    27,
+    54,
+    57,
+    59,
+    63,
+    72,
+    91,
+    102,
+    117,
+    119,
+    139,
+    155,
+    158,
+    163,
+    165,
+    168,
+    186,
+    190,
+    192,
+    201,
+    206,
+    228,
+    233,
+    236
+   ],
+   "medição": [
+    5,
+    118,
+    232
+   ],
+   "desempenho": [
+    7,
+    110,
+    120,
+    193,
+    234
+   ],
+   "Performance": [
+    8,
+    121
+   ],
+   "Wheel": [
+    9,
+    122
+   ],
+   "para": [
+    10,
+    194,
+    198
+   ],
+   "uma": [
+    11,
+    37,
+    55,
+    237
+   ],
+   "microempresa": [
+    12,
+    56
+   ],
+   "do": [
+    13,
+    68,
+    95,
+    148,
+    173,
+    177
+   ],
+   "setor": [
+    14
+   ],
+   "movelaria.": [
+    16
+   ],
+   "Metodologia:": [
+    17
+   ],
+   "Estudo": [
+    18
+   ],
+   "caso": [
+    20
+   ],
+   "que": [
+    21,
+    83,
+    239
+   ],
+   "tem": [
+    22
+   ],
+   "como": [
+    23,
+    99,
+    106
+   ],
+   "estratégias": [
+    24
+   ],
+   "coleta": [
+    26
+   ],
+   "dados": [
+    28
+   ],
+   "a": [
+    29,
+    66,
+    84,
+    152,
+    182,
+    199,
+    218
+   ],
+   "entrevista": [
+    30,
+    45
+   ],
+   "semiestruturada": [
+    31
+   ],
+   "e": [
+    32,
+    42,
+    46,
+    74,
+    94,
+    109,
+    132,
+    160,
+    171,
+    212,
+    220,
+    242
+   ],
+   "grupo": [
+    34,
+    48
+   ],
+   "focal,": [
+    35
+   ],
+   "realizando": [
+    36
+   ],
+   "triangulação": [
+    38
+   ],
+   "com": [
+    39,
+    52,
+    125,
+    136
+   ],
+   "análise": [
+    40,
+    64,
+    67
+   ],
+   "documental": [
+    41
+   ],
+   "observação.": [
+    43
+   ],
+   "A": [
+    44,
+    61
+   ],
+   "focal": [
+    49
+   ],
+   "foram": [
+    50
+   ],
+   "realizados": [
+    51
+   ],
+   "sócios": [
+    53
+   ],
+   "fabricação": [
+    58
+   ],
+   "móveis.": [
+    60
+   ],
+   "técnica": [
+    62
+   ],
+   "foi": [
+    65,
+    123
+   ],
+   "discurso": [
+    69
+   ],
+   "por": [
+    70,
+    204
+   ],
+   "meio": [
+    71,
+    205
+   ],
+   "categorização": [
+    73
+   ],
+   "codificação": [
+    75
+   ],
+   "dos": [
+    76
+   ],
+   "dados.": [
+    77
+   ],
+   "Resultados:": [
+    78
+   ],
+   "Os": [
+    79,
+    143
+   ],
+   "principais": [
+    80
+   ],
+   "achados": [
+    81
+   ],
+   "demonstraram": [
+    82
+   ],
+   "empresa": [
+    85
+   ],
+   "enfrenta": [
+    86
+   ],
+   "dificuldades": [
+    87
+   ],
+   "na": [
+    88,
+    100,
+    226,
+    231
+   ],
+   "gestão": [
+    89
+   ],
+   "eficaz": [
+    90
+   ],
+   "seus": [
+    92
+   ],
+   "estoques": [
+    93
+   ],
+   "processo": [
+    96
+   ],
+   "produtivo,": [
+    97
+   ],
+   "bem": [
+    98
+   ],
+   "mensuração": [
+    101,
+    191
+   ],
+   "aspectos": [
+    103
+   ],
+   "estratégicos": [
+    104,
+    127
+   ],
+   "essenciais,": [
+    105
+   ],
+   "tempo,": [
+    107
+   ],
+   "inovação": [
+    108
+   ],
+   "financeiro.": [
+    111,
+    175
+   ],
+   "Diante": [
+    112
+   ],
+   "desse": [
+    113
+   ],
+   "cenário,": [
+    114
+   ],
+   "desenvolvido": [
+    124
+   ],
+   "indicadores": [
+    126,
+    144,
+    207
+   ],
+   "alinhados": [
+    128,
+    208
+   ],
+   "à": [
+    129
+   ],
+   "missão,": [
+    130
+   ],
+   "visão": [
+    131,
+    211
+   ],
+   "estratégia": [
+    133
+   ],
+   "da": [
+    134,
+    184
+   ],
+   "empresa,": [
+    135
+   ],
+   "objetivo": [
+    138
+   ],
+   "impulsionar": [
+    140
+   ],
+   "seu": [
+    141
+   ],
+   "crescimento.": [
+    142
+   ],
+   "selecionados": [
+    145
+   ],
+   "foram:": [
+    146
+   ],
+   "satisfação": [
+    147
+   ],
+   "cliente,": [
+    149
+   ],
+   "marketing,": [
+    150
+   ],
+   "contas": [
+    151
+   ],
+   "pagar,": [
+    153
+   ],
+   "controle": [
+    154
+   ],
+   "estoque,": [
+    156
+   ],
+   "tempo": [
+    157
+   ],
+   "entrega": [
+    159
+   ],
+   "montagem,": [
+    161
+   ],
+   "horas": [
+    162
+   ],
+   "mão": [
+    164
+   ],
+   "obra,": [
+    166
+   ],
+   "margem": [
+    167
+   ],
+   "contribuição,": [
+    169
+   ],
+   "lucro": [
+    170
+   ],
+   "dias": [
+    172
+   ],
+   "ciclo": [
+    174
+   ],
+   "Contribuições": [
+    176
+   ],
+   "Estudo:": [
+    178
+   ],
+   "O": [
+    179
+   ],
+   "estudo": [
+    180
+   ],
+   "destaca": [
+    181
+   ],
+   "viabilidade": [
+    183
+   ],
+   "aplicação": [
+    185
+   ],
+   "um": [
+    187
+   ],
+   "estruturado": [
+    189
+   ],
+   "pequenas": [
+    195,
+    223
+   ],
+   "empresas,": [
+    196,
+    224
+   ],
+   "contribuindo": [
+    197
+   ],
+   "avaliação": [
+    200
+   ],
+   "áreas": [
+    202
+   ],
+   "estratégicas": [
+    203
+   ],
+   "às": [
+    209
+   ],
+   "dimensões,": [
+    210
+   ],
+   "missão": [
+    213
+   ],
+   "organizacional.": [
+    214
+   ],
+   "Essa": [
+    215
+   ],
+   "abordagem": [
+    216
+   ],
+   "favorece": [
+    217
+   ],
+   "sustentabilidade": [
+    219
+   ],
+   "longevidade": [
+    221
+   ],
+   "das": [
+    222
+   ],
+   "auxiliando": [
+    225
+   ],
+   "superação": [
+    227
+   ],
+   "desafios,": [
+    229
+   ],
+   "especialmente": [
+    230
+   ],
+   "dentro": [
+    235
+   ],
+   "estrutura": [
+    238
+   ],
+   "equilibra": [
+    240
+   ],
+   "custo": [
+    241
+   ],
+   "benefício.": [
+    243
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7118345895",
+  "counts_by_year": [],
+  "updated_date": "2026-11-30T10:53:49.223530",
+  "created_date": "2026-01-08T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:13+07:00"
+}

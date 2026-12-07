@@ -1,0 +1,1038 @@
+{
+ "doi": "10.1109/isci65687.2025.11167262",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An Evaluation of YOLOv7 and YOLOv7-Tiny Models for Spool Counting Tasks on the Edge for Industrial Automation",
+  "abstract": "This study introduces an automated system for estimating the net weight of thread in baskets within a fishing net manufacturing facility, addressing the critical need for accurate weight measurement of surplus threads produced during manufacturing for inventory management. The precision of this estimation relies on the accuracy of the object detection model employed, as it directly impacts predefined weight calculations for each spool and basket. Currently, manual counting and weighing methods involve significant labour for lifting and measurement, leading to inefficiencies, errors and reliance on human effort. To address these challenges and align with the factory’s policy of adopting artificial intelligence to enhance efficiency and reduce human error, YOLOv7, an object detection model, is employed to count spools and estimate their weight by subtracting the calculated spool and basket weights from the total weight. A programmable logic controller (PLC) based system ensures seamless automation, enabling efficient material handling throughout the detection and weighing process. Experimental results show that YOLOv7-Tiny achieves a detection accuracy of $1.0 \\mathrm{mAP} \\text{@} 0.5$, while YOLOv7 achieves $0.98 \\mathrm{mAP} \\text{@} 0.5$ on the test dataset. Additionally, the edge-device implementation on the NVIDIA Jetson Nano delivers precise weight estimation and real-time performance with low energy consumption, operating in 10 W mode.",
+  "abstract_source": "OpenAlex",
+  "authors": "Sitatham M.",
+  "year": "2025",
+  "journal": "IEEE Symposium on Computers and Informatics Isci",
+  "doi": "10.1109/isci65687.2025.11167262",
+  "issn": "29966760",
+  "eissn": "29966752",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105030939819"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4414463738",
+  "doi": "https://doi.org/10.1109/isci65687.2025.11167262",
+  "title": "An Evaluation of YOLOv7 and YOLOv7-Tiny Models for Spool Counting Tasks on the Edge for Industrial Automation",
+  "display_name": "An Evaluation of YOLOv7 and YOLOv7-Tiny Models for Spool Counting Tasks on the Edge for Industrial Automation",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-08-09",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4414463738",
+   "doi": "https://doi.org/10.1109/isci65687.2025.11167262"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/isci65687.2025.11167262",
+   "doi": "https://doi.org/10.1109/isci65687.2025.11167262",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/isci65687.2025.11167262",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306497770",
+    "display_name": "IEEE Symposium on Computers & Informatics (ISCI)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 IEEE 7th Symposium on Computers &amp;amp; Informatics (ISCI)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4414462689",
+    "display_name": "2025 IEEE 7th Symposium on Computers & Informatics (ISCI)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4414463738",
+   "https://openalex.org/W4414462689"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119715028",
+     "display_name": "Manutsawee Sitatham",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405277729",
+      "display_name": "Rajamangala University of Technology Isan, Khon Kaen Campus",
+      "ror": "https://ror.org/03pzv5517",
+      "country_code": "TH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1285782058",
+       "https://openalex.org/I4405277729"
+      ]
+     }
+    ],
+    "countries": [
+     "TH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Manutsawee Sitatham",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering Rajamangala University of Technology Isan Khon Kaen Campus,AI and Sustainability Laboratory,Department of Mechanical Engineering,Khon Kaen,Thailand,40000"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering Rajamangala University of Technology Isan Khon Kaen Campus,AI and Sustainability Laboratory,Department of Mechanical Engineering,Khon Kaen,Thailand,40000",
+      "institution_ids": [
+       "https://openalex.org/I4405277729"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072632132",
+     "display_name": "Kanchit Rongchai",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7959-6059",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7959-6059"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405277729",
+      "display_name": "Rajamangala University of Technology Isan, Khon Kaen Campus",
+      "ror": "https://ror.org/03pzv5517",
+      "country_code": "TH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1285782058",
+       "https://openalex.org/I4405277729"
+      ]
+     }
+    ],
+    "countries": [
+     "TH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kanchit Rongchai",
+    "raw_affiliation_strings": [
+     "Faculty of Engineering Rajamangala University of Technology Isan Khon Kaen Campus,AI and Sustainability Laboratory,Department of Mechanical Engineering,Khon Kaen,Thailand,40000"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Engineering Rajamangala University of Technology Isan Khon Kaen Campus,AI and Sustainability Laboratory,Department of Mechanical Engineering,Khon Kaen,Thailand,40000",
+      "institution_ids": [
+       "https://openalex.org/I4405277729"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4405277729"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "21",
+   "last_page": "27"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10036",
+   "display_name": "Advanced Neural Network Applications",
+   "score": 0.9506999850273132,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10036",
+    "display_name": "Advanced Neural Network Applications",
+    "score": 0.9506999850273132,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1707",
+     "display_name": "Computer Vision and Pattern Recognition"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12111",
+    "display_name": "Industrial Vision Systems and Defect Detection",
+    "score": 0.04179999977350235,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10616",
+    "display_name": "Smart Agriculture and AI",
+    "score": 0.003800000064074993,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1110",
+     "display_name": "Plant Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/yolov7",
+    "display_name": "YOLOv7",
+    "score": 0.8740000128746033
+   },
+   {
+    "id": "https://openalex.org/keywords/yolov7-tiny",
+    "display_name": "YOLOv7-tiny",
+    "score": 0.9990000128746033
+   },
+   {
+    "id": "https://openalex.org/keywords/object-detection",
+    "display_name": "object detection",
+    "score": 0.8629999756813049
+   },
+   {
+    "id": "https://openalex.org/keywords/edge-computing",
+    "display_name": "edge computing",
+    "score": 0.847000002861023
+   },
+   {
+    "id": "https://openalex.org/keywords/nvidia-jetson-nano",
+    "display_name": "Jetson Nano",
+    "score": 0.9240000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/programmable-logic-controller",
+    "display_name": "programmable logic controller",
+    "score": 0.9810000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/industrial-automation",
+    "display_name": "industrial automation",
+    "score": 0.7580000162124634
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.7879999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/real-time-detection",
+    "display_name": "real-time detection",
+    "score": 0.6019999980926514
+   },
+   {
+    "id": "https://openalex.org/keywords/low-energy-consumption",
+    "display_name": "low energy consumption",
+    "score": 0.7179999947547913
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C115901376",
+    "wikidata": "https://www.wikidata.org/wiki/Q184199",
+    "display_name": "Automation",
+    "level": 2,
+    "score": 0.6991999745368958
+   },
+   {
+    "id": "https://openalex.org/C37374048",
+    "wikidata": "https://www.wikidata.org/wiki/Q188674",
+    "display_name": "Programmable logic controller",
+    "level": 2,
+    "score": 0.5031999945640564
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.44679999351501465
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.44179999828338623
+   },
+   {
+    "id": "https://openalex.org/C79403827",
+    "wikidata": "https://www.wikidata.org/wiki/Q3988",
+    "display_name": "Real-time computing",
+    "level": 1,
+    "score": 0.37929999828338623
+   },
+   {
+    "id": "https://openalex.org/C162307627",
+    "wikidata": "https://www.wikidata.org/wiki/Q204833",
+    "display_name": "Enhanced Data Rates for GSM Evolution",
+    "level": 2,
+    "score": 0.36890000104904175
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.33649998903274536
+   },
+   {
+    "id": "https://openalex.org/C2776151529",
+    "wikidata": "https://www.wikidata.org/wiki/Q3045304",
+    "display_name": "Object detection",
+    "level": 3,
+    "score": 0.311599999666214
+   },
+   {
+    "id": "https://openalex.org/C133731056",
+    "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+    "display_name": "Control engineering",
+    "level": 1,
+    "score": 0.30720001459121704
+   },
+   {
+    "id": "https://openalex.org/C203479927",
+    "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+    "display_name": "Controller (irrigation)",
+    "level": 2,
+    "score": 0.30379998683929443
+   },
+   {
+    "id": "https://openalex.org/C138101251",
+    "wikidata": "https://www.wikidata.org/wiki/Q213092",
+    "display_name": "Thread (computing)",
+    "level": 2,
+    "score": 0.2978000044822693
+   },
+   {
+    "id": "https://openalex.org/C2742236",
+    "wikidata": "https://www.wikidata.org/wiki/Q924713",
+    "display_name": "Efficient energy use",
+    "level": 2,
+    "score": 0.29580000042915344
+   },
+   {
+    "id": "https://openalex.org/C2780704645",
+    "wikidata": "https://www.wikidata.org/wiki/Q9251458",
+    "display_name": "Observer (physics)",
+    "level": 2,
+    "score": 0.27950000762939453
+   },
+   {
+    "id": "https://openalex.org/C193536780",
+    "wikidata": "https://www.wikidata.org/wiki/Q1513153",
+    "display_name": "Edge detection",
+    "level": 4,
+    "score": 0.2727000117301941
+   },
+   {
+    "id": "https://openalex.org/C186370098",
+    "wikidata": "https://www.wikidata.org/wiki/Q442787",
+    "display_name": "Energy (signal processing)",
+    "level": 2,
+    "score": 0.26409998536109924
+   },
+   {
+    "id": "https://openalex.org/C44154836",
+    "wikidata": "https://www.wikidata.org/wiki/Q45045",
+    "display_name": "Simulation",
+    "level": 1,
+    "score": 0.25540000200271606
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/isci65687.2025.11167262",
+    "doi": "https://doi.org/10.1109/isci65687.2025.11167262",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/isci65687.2025.11167262",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306497770",
+     "display_name": "IEEE Symposium on Computers & Informatics (ISCI)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2025 IEEE 7th Symposium on Computers &amp;amp; Informatics (ISCI)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5171999931335449,
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 15,
+  "referenced_works": [
+   "https://openalex.org/W1483870316",
+   "https://openalex.org/W2612624696",
+   "https://openalex.org/W2963857746",
+   "https://openalex.org/W4304128598",
+   "https://openalex.org/W4377195798",
+   "https://openalex.org/W4391742245",
+   "https://openalex.org/W4392543840",
+   "https://openalex.org/W4392939809",
+   "https://openalex.org/W4392981911",
+   "https://openalex.org/W4394962730",
+   "https://openalex.org/W4400019887",
+   "https://openalex.org/W4401707211",
+   "https://openalex.org/W4404030829",
+   "https://openalex.org/W4404954897",
+   "https://openalex.org/W4406266797"
+  ],
+  "related_works": [
+   "https://openalex.org/W4400585971",
+   "https://openalex.org/W7220322919",
+   "https://openalex.org/W4412345954",
+   "https://openalex.org/W7101427872",
+   "https://openalex.org/W7152400111",
+   "https://openalex.org/W4297808570",
+   "https://openalex.org/W4392646159",
+   "https://openalex.org/W4407461563",
+   "https://openalex.org/W4385576022",
+   "https://openalex.org/W1505654063"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "study": [
+    1
+   ],
+   "introduces": [
+    2
+   ],
+   "an": [
+    3,
+    109
+   ],
+   "automated": [
+    4
+   ],
+   "system": [
+    5,
+    140
+   ],
+   "for": [
+    6,
+    25,
+    35,
+    60,
+    74
+   ],
+   "estimating": [
+    7
+   ],
+   "the": [
+    8,
+    22,
+    45,
+    48,
+    94,
+    124,
+    131,
+    149,
+    176,
+    180,
+    184
+   ],
+   "net": [
+    9,
+    18
+   ],
+   "weight": [
+    10,
+    27,
+    58,
+    121,
+    190
+   ],
+   "of": [
+    11,
+    29,
+    40,
+    47,
+    97,
+    163
+   ],
+   "thread": [
+    12
+   ],
+   "in": [
+    13,
+    200
+   ],
+   "baskets": [
+    14
+   ],
+   "within": [
+    15
+   ],
+   "a": [
+    16,
+    160
+   ],
+   "fishing": [
+    17
+   ],
+   "manufacturing": [
+    19,
+    34
+   ],
+   "facility,": [
+    20
+   ],
+   "addressing": [
+    21
+   ],
+   "critical": [
+    23
+   ],
+   "need": [
+    24
+   ],
+   "accurate": [
+    26
+   ],
+   "measurement": [
+    28
+   ],
+   "surplus": [
+    30
+   ],
+   "threads": [
+    31
+   ],
+   "produced": [
+    32
+   ],
+   "during": [
+    33
+   ],
+   "inventory": [
+    36
+   ],
+   "management.": [
+    37
+   ],
+   "The": [
+    38
+   ],
+   "precision": [
+    39
+   ],
+   "this": [
+    41
+   ],
+   "estimation": [
+    42,
+    191
+   ],
+   "relies": [
+    43
+   ],
+   "on": [
+    44,
+    84,
+    175,
+    183
+   ],
+   "accuracy": [
+    46,
+    162
+   ],
+   "object": [
+    49,
+    110
+   ],
+   "detection": [
+    50,
+    111,
+    150,
+    161
+   ],
+   "model": [
+    51
+   ],
+   "employed,": [
+    52
+   ],
+   "as": [
+    53
+   ],
+   "it": [
+    54
+   ],
+   "directly": [
+    55
+   ],
+   "impacts": [
+    56
+   ],
+   "predefined": [
+    57
+   ],
+   "calculations": [
+    59
+   ],
+   "each": [
+    61
+   ],
+   "spool": [
+    62,
+    126
+   ],
+   "and": [
+    63,
+    68,
+    76,
+    82,
+    91,
+    104,
+    118,
+    127,
+    151,
+    192
+   ],
+   "basket.": [
+    64
+   ],
+   "Currently,": [
+    65
+   ],
+   "manual": [
+    66
+   ],
+   "counting": [
+    67
+   ],
+   "weighing": [
+    69,
+    152
+   ],
+   "methods": [
+    70
+   ],
+   "involve": [
+    71
+   ],
+   "significant": [
+    72
+   ],
+   "labour": [
+    73
+   ],
+   "lifting": [
+    75
+   ],
+   "measurement,": [
+    77
+   ],
+   "leading": [
+    78
+   ],
+   "to": [
+    79,
+    101,
+    115
+   ],
+   "inefficiencies,": [
+    80
+   ],
+   "errors": [
+    81
+   ],
+   "reliance": [
+    83
+   ],
+   "human": [
+    85,
+    106
+   ],
+   "effort.": [
+    86
+   ],
+   "To": [
+    87
+   ],
+   "address": [
+    88
+   ],
+   "these": [
+    89
+   ],
+   "challenges": [
+    90
+   ],
+   "align": [
+    92
+   ],
+   "with": [
+    93,
+    195
+   ],
+   "factory’s": [
+    95
+   ],
+   "policy": [
+    96
+   ],
+   "adopting": [
+    98
+   ],
+   "artificial": [
+    99
+   ],
+   "intelligence": [
+    100
+   ],
+   "enhance": [
+    102
+   ],
+   "efficiency": [
+    103
+   ],
+   "reduce": [
+    105
+   ],
+   "error,": [
+    107
+   ],
+   "YOLOv7,": [
+    108
+   ],
+   "model,": [
+    112
+   ],
+   "is": [
+    113
+   ],
+   "employed": [
+    114
+   ],
+   "count": [
+    116
+   ],
+   "spools": [
+    117
+   ],
+   "estimate": [
+    119
+   ],
+   "their": [
+    120
+   ],
+   "by": [
+    122
+   ],
+   "subtracting": [
+    123
+   ],
+   "calculated": [
+    125
+   ],
+   "basket": [
+    128
+   ],
+   "weights": [
+    129
+   ],
+   "from": [
+    130
+   ],
+   "total": [
+    132
+   ],
+   "weight.": [
+    133
+   ],
+   "A": [
+    134
+   ],
+   "programmable": [
+    135
+   ],
+   "logic": [
+    136
+   ],
+   "controller": [
+    137
+   ],
+   "(PLC)": [
+    138
+   ],
+   "based": [
+    139
+   ],
+   "ensures": [
+    141
+   ],
+   "seamless": [
+    142
+   ],
+   "automation,": [
+    143
+   ],
+   "enabling": [
+    144
+   ],
+   "efficient": [
+    145
+   ],
+   "material": [
+    146
+   ],
+   "handling": [
+    147
+   ],
+   "throughout": [
+    148
+   ],
+   "process.": [
+    153
+   ],
+   "Experimental": [
+    154
+   ],
+   "results": [
+    155
+   ],
+   "show": [
+    156
+   ],
+   "that": [
+    157
+   ],
+   "YOLOv7-Tiny": [
+    158
+   ],
+   "achieves": [
+    159,
+    170
+   ],
+   "$1.0": [
+    164
+   ],
+   "\\mathrm{mAP}": [
+    165,
+    172
+   ],
+   "\\text{@}": [
+    166,
+    173
+   ],
+   "0.5$,": [
+    167
+   ],
+   "while": [
+    168
+   ],
+   "YOLOv7": [
+    169
+   ],
+   "$0.98": [
+    171
+   ],
+   "0.5$": [
+    174
+   ],
+   "test": [
+    177
+   ],
+   "dataset.": [
+    178
+   ],
+   "Additionally,": [
+    179
+   ],
+   "edge-device": [
+    181
+   ],
+   "implementation": [
+    182
+   ],
+   "NVIDIA": [
+    185
+   ],
+   "Jetson": [
+    186
+   ],
+   "Nano": [
+    187
+   ],
+   "delivers": [
+    188
+   ],
+   "precise": [
+    189
+   ],
+   "real-time": [
+    193
+   ],
+   "performance": [
+    194
+   ],
+   "low": [
+    196
+   ],
+   "energy": [
+    197
+   ],
+   "consumption,": [
+    198
+   ],
+   "operating": [
+    199
+   ],
+   "10": [
+    201
+   ],
+   "W": [
+    202
+   ],
+   "mode.": [
+    203
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414463738",
+  "counts_by_year": [],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2025-10-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:31+07:00"
+}

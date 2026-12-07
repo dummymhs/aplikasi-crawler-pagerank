@@ -1,0 +1,1182 @@
+{
+ "doi": "10.1080/24725854.2023.2253294",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An efficient approximation to the pull policy for hybrid manufacturing and remanufacturing systems with setup costs",
+  "abstract": "We consider a continuous-review inventory control problem for a hybrid manufacturing and remanufacturing system with product recovery and setup costs. A pull policy has been proposed in the literature, however, finding its optimal parameters requires an exhaustive search and a single cost function evaluation is itself complex. We propose a tractable approach to finding these parameters using an interim policy called double (r, Q) with parameters (rm,Qm,rr,Qr). When the inventory position of the serviceable item reaches rr, a remanufacturing lot size Qr is setup if recoverable inventory is sufficient. Otherwise, we allow the inventory position to decrease further. As it drops to rm, a manufacturing lot size Qm is placed. Unlike the pull policy, this interim policy suspends the remanufacturing option when the inventory position is less than rr. This facilitates an efficient approximation of the recoverable inventory which decouples the double (r, Q) problem into two standard (r, Q) problems. It can then be efficiently solved using a modification of existing (r, Q) algorithms for two instances. Numerical studies show that our approach performs well relative to the optimal pull policy with parameters estimated from an extensive Simulation-Optimization method and other heuristics found in the literature. The approach is also extended to correlated demand and return arrivals.",
+  "abstract_source": "OpenAlex",
+  "authors": "Chua G.A.",
+  "year": "2024",
+  "journal": "Iise Transactions",
+  "doi": "10.1080/24725854.2023.2253294",
+  "issn": "24725854",
+  "eissn": "24725862",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85172459364"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4386244445",
+  "doi": "https://doi.org/10.1080/24725854.2023.2253294",
+  "title": "An efficient approximation to the pull policy for hybrid manufacturing and remanufacturing systems with setup costs",
+  "display_name": "An efficient approximation to the pull policy for hybrid manufacturing and remanufacturing systems with setup costs",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-09-27",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4386244445",
+   "doi": "https://doi.org/10.1080/24725854.2023.2253294"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1080/24725854.2023.2253294",
+   "doi": "https://doi.org/10.1080/24725854.2023.2253294",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1080/24725854.2023.2253294",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210225672",
+    "display_name": "IISE Transactions",
+    "issn_l": "2472-5854",
+    "issn": [
+     "2472-5854",
+     "2472-5862"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IISE Transactions",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4386244445"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5034880533",
+     "display_name": "Geoffrey A. Chua",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4278-5961",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4278-5961"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Geoffrey A. Chua",
+    "raw_affiliation_strings": [
+     "Nanyang Business School, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4278-5961",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nanyang Business School, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5004427885",
+     "display_name": "Feng Yan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8615-139X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8615-139X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210119942",
+      "display_name": "Wuhan Textile University",
+      "ror": "https://ror.org/02jgsf398",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210119942"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yan Feng",
+    "raw_affiliation_strings": [
+     "School of Management, Wuhan Textile University, Wuhan, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Management, Wuhan Textile University, Wuhan, China",
+      "institution_ids": [
+       "https://openalex.org/I4210119942"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5027515471",
+     "display_name": "Juan Ramon L. Senga",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1958-5147",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1958-5147"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Juan Ramon L. Senga",
+    "raw_affiliation_strings": [
+     "Nanyang Business School, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1958-5147",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nanyang Business School, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5102825089",
+     "display_name": "S. Viswanathan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6613-4488",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6613-4488"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I172675005",
+      "display_name": "Nanyang Technological University",
+      "ror": "https://ror.org/02e7b5302",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "S. Viswanathan",
+    "raw_affiliation_strings": [
+     "Nanyang Business School, Nanyang Technological University, Singapore"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6613-4488",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nanyang Business School, Nanyang Technological University, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I172675005"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5027515471"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I172675005"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.8137,
+  "has_fulltext": false,
+  "cited_by_count": 7,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.69249773,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 80,
+   "max": 82
+  },
+  "biblio": {
+   "volume": "56",
+   "issue": "11",
+   "first_page": "1216",
+   "last_page": "1229"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9682999849319458,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9682999849319458,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.029899999499320984,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.00019999999494757503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/product-recovery",
+    "display_name": "product recovery",
+    "score": 0.7570000290870667
+   },
+   {
+    "id": "https://openalex.org/keywords/setup-costs",
+    "display_name": "setup costs",
+    "score": 0.8119999766349792
+   },
+   {
+    "id": "https://openalex.org/keywords/simulation-optimization",
+    "display_name": "simulation-based optimization",
+    "score": 0.8740000128746033
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2778738845",
+    "wikidata": "https://www.wikidata.org/wiki/Q1521829",
+    "display_name": "Remanufacturing",
+    "level": 2,
+    "score": 0.9233913421630859
+   },
+   {
+    "id": "https://openalex.org/C198082294",
+    "wikidata": "https://www.wikidata.org/wiki/Q3399648",
+    "display_name": "Position (finance)",
+    "level": 2,
+    "score": 0.6217714548110962
+   },
+   {
+    "id": "https://openalex.org/C127705205",
+    "wikidata": "https://www.wikidata.org/wiki/Q5748245",
+    "display_name": "Heuristics",
+    "level": 2,
+    "score": 0.607390284538269
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5868782997131348
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.5704346299171448
+   },
+   {
+    "id": "https://openalex.org/C192365026",
+    "wikidata": "https://www.wikidata.org/wiki/Q5046829",
+    "display_name": "Holding cost",
+    "level": 2,
+    "score": 0.5657153725624084
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.535861074924469
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.46748632192611694
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.40499386191368103
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.2575814127922058
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.2397548258304596
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.1787397563457489
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.16576305031776428
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2524010",
+    "wikidata": "https://www.wikidata.org/wiki/Q8087",
+    "display_name": "Geometry",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1080/24725854.2023.2253294",
+    "doi": "https://doi.org/10.1080/24725854.2023.2253294",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/24725854.2023.2253294",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210225672",
+     "display_name": "IISE Transactions",
+     "issn_l": "2472-5854",
+     "issn": [
+      "2472-5854",
+      "2472-5862"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "norway-1",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IISE Transactions",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:RePEc:taf:uiiexx:v:56:y:2024:i:11:p:1216-1229",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://hdl.handle.net/10.1080/24725854.2023.2253294",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:dr.ntu.edu.sg:10356/231564",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://hdl.handle.net/10356/231564",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306402609",
+     "display_name": "DR-NTU (Nanyang Technological University)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I172675005",
+     "host_organization_name": "Nanyang Technological University",
+     "host_organization_lineage": [
+      "https://openalex.org/I172675005"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "Journal Article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.651199996471405,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   },
+   {
+    "score": 0.5925999879837036,
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320320671",
+    "display_name": "National Research Foundation",
+    "ror": "https://ror.org/05s0g1g46"
+   },
+   {
+    "id": "https://openalex.org/F4320320709",
+    "display_name": "National Research Foundation Singapore",
+    "ror": "https://ror.org/03cpyc314"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 29,
+  "referenced_works": [
+   "https://openalex.org/W1495771981",
+   "https://openalex.org/W2006051734",
+   "https://openalex.org/W2053313509",
+   "https://openalex.org/W2055060788",
+   "https://openalex.org/W2059244533",
+   "https://openalex.org/W2066158320",
+   "https://openalex.org/W2068419046",
+   "https://openalex.org/W2069659838",
+   "https://openalex.org/W2075448774",
+   "https://openalex.org/W2089981816",
+   "https://openalex.org/W2094051810",
+   "https://openalex.org/W2100019901",
+   "https://openalex.org/W2101325886",
+   "https://openalex.org/W2118221381",
+   "https://openalex.org/W2126885855",
+   "https://openalex.org/W2137593399",
+   "https://openalex.org/W2158048626",
+   "https://openalex.org/W2165567769",
+   "https://openalex.org/W2429050087",
+   "https://openalex.org/W2763841931",
+   "https://openalex.org/W2903938048",
+   "https://openalex.org/W2904092058",
+   "https://openalex.org/W2908608795",
+   "https://openalex.org/W2942157089",
+   "https://openalex.org/W2955798118",
+   "https://openalex.org/W2971258060",
+   "https://openalex.org/W3172008093",
+   "https://openalex.org/W3205998826",
+   "https://openalex.org/W4206650538"
+  ],
+  "related_works": [
+   "https://openalex.org/W2410025519",
+   "https://openalex.org/W1495771981",
+   "https://openalex.org/W1979741209",
+   "https://openalex.org/W7100077952",
+   "https://openalex.org/W2379150121",
+   "https://openalex.org/W2100019901",
+   "https://openalex.org/W2382637377",
+   "https://openalex.org/W7099217919",
+   "https://openalex.org/W2015137911",
+   "https://openalex.org/W2150060171"
+  ],
+  "abstract_inverted_index": {
+   "We": [
+    0,
+    47
+   ],
+   "consider": [
+    1
+   ],
+   "a": [
+    2,
+    8,
+    39,
+    49,
+    77,
+    103,
+    158
+   ],
+   "continuous-review": [
+    3
+   ],
+   "inventory": [
+    4,
+    69,
+    86,
+    93,
+    123,
+    137
+   ],
+   "control": [
+    5
+   ],
+   "problem": [
+    6,
+    144
+   ],
+   "for": [
+    7,
+    165
+   ],
+   "hybrid": [
+    9
+   ],
+   "manufacturing": [
+    10,
+    104
+   ],
+   "and": [
+    11,
+    17,
+    38,
+    190,
+    205
+   ],
+   "remanufacturing": [
+    12,
+    78,
+    119
+   ],
+   "system": [
+    13
+   ],
+   "with": [
+    14,
+    64,
+    182
+   ],
+   "product": [
+    15
+   ],
+   "recovery": [
+    16
+   ],
+   "setup": [
+    18,
+    83
+   ],
+   "costs.": [
+    19
+   ],
+   "A": [
+    20
+   ],
+   "pull": [
+    21,
+    112,
+    180
+   ],
+   "policy": [
+    22,
+    59,
+    116,
+    181
+   ],
+   "has": [
+    23
+   ],
+   "been": [
+    24
+   ],
+   "proposed": [
+    25
+   ],
+   "in": [
+    26,
+    194
+   ],
+   "the": [
+    27,
+    68,
+    72,
+    92,
+    111,
+    118,
+    122,
+    135,
+    140,
+    178,
+    195
+   ],
+   "literature,": [
+    28
+   ],
+   "however,": [
+    29
+   ],
+   "finding": [
+    30,
+    53
+   ],
+   "its": [
+    31
+   ],
+   "optimal": [
+    32,
+    179
+   ],
+   "parameters": [
+    33,
+    55,
+    65,
+    183
+   ],
+   "requires": [
+    34
+   ],
+   "an": [
+    35,
+    57,
+    131,
+    186
+   ],
+   "exhaustive": [
+    36
+   ],
+   "search": [
+    37
+   ],
+   "single": [
+    40
+   ],
+   "cost": [
+    41
+   ],
+   "function": [
+    42
+   ],
+   "evaluation": [
+    43
+   ],
+   "is": [
+    44,
+    82,
+    87,
+    108,
+    125,
+    199
+   ],
+   "itself": [
+    45
+   ],
+   "complex.": [
+    46
+   ],
+   "propose": [
+    48
+   ],
+   "tractable": [
+    50
+   ],
+   "approach": [
+    51,
+    173,
+    198
+   ],
+   "to": [
+    52,
+    95,
+    101,
+    177,
+    202
+   ],
+   "these": [
+    54
+   ],
+   "using": [
+    56,
+    157
+   ],
+   "interim": [
+    58,
+    115
+   ],
+   "called": [
+    60
+   ],
+   "double": [
+    61,
+    141
+   ],
+   "(r,": [
+    62,
+    142,
+    148,
+    162
+   ],
+   "Q)": [
+    63,
+    143,
+    149,
+    163
+   ],
+   "(rm,Qm,rr,Qr).": [
+    66
+   ],
+   "When": [
+    67
+   ],
+   "position": [
+    70,
+    94,
+    124
+   ],
+   "of": [
+    71,
+    134,
+    160
+   ],
+   "serviceable": [
+    73
+   ],
+   "item": [
+    74
+   ],
+   "reaches": [
+    75
+   ],
+   "rr,": [
+    76
+   ],
+   "lot": [
+    79,
+    105
+   ],
+   "size": [
+    80,
+    106
+   ],
+   "Qr": [
+    81
+   ],
+   "if": [
+    84
+   ],
+   "recoverable": [
+    85,
+    136
+   ],
+   "sufficient.": [
+    88
+   ],
+   "Otherwise,": [
+    89
+   ],
+   "we": [
+    90
+   ],
+   "allow": [
+    91
+   ],
+   "decrease": [
+    96
+   ],
+   "further.": [
+    97
+   ],
+   "As": [
+    98
+   ],
+   "it": [
+    99
+   ],
+   "drops": [
+    100
+   ],
+   "rm,": [
+    102
+   ],
+   "Qm": [
+    107
+   ],
+   "placed.": [
+    109
+   ],
+   "Unlike": [
+    110
+   ],
+   "policy,": [
+    113
+   ],
+   "this": [
+    114
+   ],
+   "suspends": [
+    117
+   ],
+   "option": [
+    120
+   ],
+   "when": [
+    121
+   ],
+   "less": [
+    126
+   ],
+   "than": [
+    127
+   ],
+   "rr.": [
+    128
+   ],
+   "This": [
+    129
+   ],
+   "facilitates": [
+    130
+   ],
+   "efficient": [
+    132
+   ],
+   "approximation": [
+    133
+   ],
+   "which": [
+    138
+   ],
+   "decouples": [
+    139
+   ],
+   "into": [
+    145
+   ],
+   "two": [
+    146,
+    166
+   ],
+   "standard": [
+    147
+   ],
+   "problems.": [
+    150
+   ],
+   "It": [
+    151
+   ],
+   "can": [
+    152
+   ],
+   "then": [
+    153
+   ],
+   "be": [
+    154
+   ],
+   "efficiently": [
+    155
+   ],
+   "solved": [
+    156
+   ],
+   "modification": [
+    159
+   ],
+   "existing": [
+    161
+   ],
+   "algorithms": [
+    164
+   ],
+   "instances.": [
+    167
+   ],
+   "Numerical": [
+    168
+   ],
+   "studies": [
+    169
+   ],
+   "show": [
+    170
+   ],
+   "that": [
+    171
+   ],
+   "our": [
+    172
+   ],
+   "performs": [
+    174
+   ],
+   "well": [
+    175
+   ],
+   "relative": [
+    176
+   ],
+   "estimated": [
+    184
+   ],
+   "from": [
+    185
+   ],
+   "extensive": [
+    187
+   ],
+   "Simulation-Optimization": [
+    188
+   ],
+   "method": [
+    189
+   ],
+   "other": [
+    191
+   ],
+   "heuristics": [
+    192
+   ],
+   "found": [
+    193
+   ],
+   "literature.": [
+    196
+   ],
+   "The": [
+    197
+   ],
+   "also": [
+    200
+   ],
+   "extended": [
+    201
+   ],
+   "correlated": [
+    203
+   ],
+   "demand": [
+    204
+   ],
+   "return": [
+    206
+   ],
+   "arrivals.": [
+    207
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4386244445",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-12-02T15:51:56.393564",
+  "created_date": "2023-08-30T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:11+07:00"
+}

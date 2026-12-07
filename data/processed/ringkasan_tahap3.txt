@@ -1,0 +1,40 @@
+LAPORAN TAHAP 3 - PEMBANGUNAN JARINGAN
+
+Jaringan sitasi (berarah)
+  simpul        : 3466
+  busur         : 3513
+  density       : 0.000293
+  rata-rata derajat: 2.03
+  paper seed    : 113
+  paper referensi: 3353
+  busur seed -> seed: 2
+
+Jaringan ko-sitasi (bobot >= 2)
+  simpul        : 104
+  busur         : 781
+  density       : 0.145818
+  rata-rata derajat: 15.02
+
+10 referensi dengan in-degree tertinggi:
+   1.  4x | An application of preservation technology in inventory control system with price dependent
+   2.  3x | ABC inventory classification with multiple-criteria using weighted linear optimization
+   3.  3x | The carbon-constrained EOQ model with carbon emission dependent demand
+   4.  3x | Industry 4.0: A survey on technologies, applications and open research issues
+   5.  3x | Recent trends in modeling of deteriorating inventory
+   6.  3x | Perishable Inventory Theory: A Review
+   7.  3x | Aggregate and Disaggregate Production Planning, Material Requirement, and Capacity Require
+   8.  3x | Information Distortion in a Supply Chain: The Bullwhip Effect
+   9.  3x | On the dynamics of closed-loop supply chains with capacity constraints
+  10.  3x | The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturin
+
+10 simpul ko-sitasi dengan PageRank tertinggi:
+   1. 0.017618 | On the dynamics of closed-loop supply chains with capacity constraints
+   2. 0.017618 | The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturin
+   3. 0.016801 | On the dynamics of closed-loop supply chains under remanufacturing lead time variability
+   4. 0.013243 | An application of preservation technology in inventory control system with price dependent
+   5. 0.011045 | Optimal disposal policies for a single‐item inventory system with returns
+   6. 0.011045 | Simple optimal replenishment and disposal policies for a product recovery system with lead
+   7. 0.011045 | An (s, Q) inventory model with remanufacturing and disposal
+   8. 0.011045 | Simple heuristics for push and pull remanufacturing policies
+   9. 0.011045 | Strategic design for inventory and production planning in closed-loop hybrid systems
+  10. 0.011045 | The impact of remanufacturing on total inventory cost and order variance

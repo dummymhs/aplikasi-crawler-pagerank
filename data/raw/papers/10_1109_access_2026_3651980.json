@@ -1,0 +1,1151 @@
+{
+ "doi": "10.1109/access.2026.3651980",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "IoT-Enabled Model Predictive Control for Perishable Goods Production With Dynamic Spoilage Mitigation",
+  "abstract": "The rapid spoilage of perishable goods poses a major challenge to production and inventory management systems, where inaccurate state information often leads to suboptimal decisions and significant economic losses. This paper proposes an IoT-enabled Model Predictive Control (MPC) framework that integrates real-time sensor data with dynamic optimization and Predictive Technology Interventions (PTIs) to reduce spoilage and operational costs. A layered IoT architecture, comprising temperature, humidity, and RFID sensors, wireless communication, edge/cloud processing, and digital twins, enables continuous state estimation through Kalman filtering. These real-time updates allow the MPC controller to adapt production, storage, and spoilage-mitigation interventions dynamically, improving responsiveness to environmental fluctuations and uncertainty. Through comparative simulations, we analyze three scenarios: baseline MPC, MPC with raw IoT overwrites, and MPC with IoT-driven state estimation. Monte Carlo experiments under varying sensor noise levels demonstrate that IoT feedback combined with PTIs significantly reduces spoilage rates and improves profitability compared to conventional MPC. The results highlight the potential of IoT-enabled MPC with PTIs to enhance sustainability, efficiency, and resilience in perishable supply chains.",
+  "abstract_source": "OpenAlex",
+  "authors": "Tadj L.",
+  "year": "2026",
+  "journal": "IEEE Access",
+  "doi": "10.1109/access.2026.3651980",
+  "issn": "",
+  "eissn": "21693536",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105027947822"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7123352458",
+  "doi": "https://doi.org/10.1109/access.2026.3651980",
+  "title": "IoT-Enabled Model Predictive Control for Perishable Goods Production With Dynamic Spoilage Mitigation",
+  "display_name": "IoT-Enabled Model Predictive Control for Perishable Goods Production With Dynamic Spoilage Mitigation",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W7123352458",
+   "doi": "https://doi.org/10.1109/access.2026.3651980"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/access.2026.3651980",
+   "doi": "https://doi.org/10.1109/access.2026.3651980",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1109/access.2026.3651980",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2485537415",
+    "display_name": "IEEE Access",
+    "issn_l": "2169-3536",
+    "issn": [
+     "2169-3536"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Access",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W7123352458"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1109/access.2026.3651980",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5060747918",
+     "display_name": "Lotfi Tadj",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9418-0895",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9418-0895"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I134359838",
+      "display_name": "Alfaisal University",
+      "ror": "https://ror.org/00cdrtq48",
+      "country_code": "SA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I134359838"
+      ]
+     }
+    ],
+    "countries": [
+     "SA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Lotfi Tadj",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Alfaisal University, Riyadh, Saudi Arabia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9418-0895",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Alfaisal University, Riyadh, Saudi Arabia",
+      "institution_ids": [
+       "https://openalex.org/I134359838"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5060747918"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I134359838"
+  ],
+  "apc_list": {
+   "value": 2075,
+   "currency": "USD",
+   "value_usd": 2075
+  },
+  "apc_paid": {
+   "value": 2075,
+   "currency": "USD",
+   "value_usd": 2075
+  },
+  "fwci": 4.67,
+  "has_fulltext": false,
+  "cited_by_count": 4,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.94165107,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 98,
+   "max": 99
+  },
+  "biblio": {
+   "volume": "14",
+   "issue": null,
+   "first_page": "6768",
+   "last_page": "6785"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10791",
+   "display_name": "Advanced Control Systems Optimization",
+   "score": 0.8970000147819519,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2207",
+    "display_name": "Control and Systems Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10791",
+    "display_name": "Advanced Control Systems Optimization",
+    "score": 0.8970000147819519,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2207",
+     "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T12486",
+    "display_name": "Food Supply Chain Traceability",
+    "score": 0.05790000036358833,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1106",
+     "display_name": "Food Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.02500000037252903,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/model-predictive-control",
+    "display_name": "model predictive control",
+    "score": 0.8149999976158142
+   },
+   {
+    "id": "https://openalex.org/keywords/internet-of-things",
+    "display_name": "Internet of Things",
+    "score": 0.828000009059906
+   },
+   {
+    "id": "https://openalex.org/keywords/perishable-products",
+    "display_name": "perishable goods",
+    "score": 0.8709999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/real-time-sensor-data",
+    "display_name": "real-time sensor data",
+    "score": 0.6589999794960022
+   },
+   {
+    "id": "https://openalex.org/keywords/kalman-filter",
+    "display_name": "Kalman filter",
+    "score": 0.8510000109672546
+   },
+   {
+    "id": "https://openalex.org/keywords/state-estimation",
+    "display_name": "state estimation",
+    "score": 0.8069999814033508
+   },
+   {
+    "id": "https://openalex.org/keywords/rfid-sensors",
+    "display_name": "RFID sensors",
+    "score": 0.7879999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/digital-twin",
+    "display_name": "digital twin",
+    "score": 0.8029999732971191
+   },
+   {
+    "id": "https://openalex.org/keywords/perishable-supply-chain",
+    "display_name": "perishable supply chain",
+    "score": 0.7730000019073486
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.8169999718666077
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C172205157",
+    "wikidata": "https://www.wikidata.org/wiki/Q1782962",
+    "display_name": "Model predictive control",
+    "level": 3,
+    "score": 0.755299985408783
+   },
+   {
+    "id": "https://openalex.org/C147490202",
+    "wikidata": "https://www.wikidata.org/wiki/Q5465528",
+    "display_name": "Food spoilage",
+    "level": 3,
+    "score": 0.7215999960899353
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6344000101089478
+   },
+   {
+    "id": "https://openalex.org/C129361004",
+    "wikidata": "https://www.wikidata.org/wiki/Q2470236",
+    "display_name": "Profitability index",
+    "level": 2,
+    "score": 0.6272000074386597
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.611299991607666
+   },
+   {
+    "id": "https://openalex.org/C157286648",
+    "wikidata": "https://www.wikidata.org/wiki/Q846780",
+    "display_name": "Kalman filter",
+    "level": 2,
+    "score": 0.5383999943733215
+   },
+   {
+    "id": "https://openalex.org/C2779585090",
+    "wikidata": "https://www.wikidata.org/wiki/Q3457762",
+    "display_name": "Resilience (materials science)",
+    "level": 2,
+    "score": 0.40950000286102295
+   },
+   {
+    "id": "https://openalex.org/C203479927",
+    "wikidata": "https://www.wikidata.org/wiki/Q5165939",
+    "display_name": "Controller (irrigation)",
+    "level": 2,
+    "score": 0.4018999934196472
+   },
+   {
+    "id": "https://openalex.org/C2775924081",
+    "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+    "display_name": "Control (management)",
+    "level": 2,
+    "score": 0.3646000027656555
+   },
+   {
+    "id": "https://openalex.org/C112930515",
+    "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+    "display_name": "Risk analysis (engineering)",
+    "level": 1,
+    "score": 0.35019999742507935
+   },
+   {
+    "id": "https://openalex.org/C555944384",
+    "wikidata": "https://www.wikidata.org/wiki/Q249",
+    "display_name": "Wireless",
+    "level": 2,
+    "score": 0.3386000096797943
+   },
+   {
+    "id": "https://openalex.org/C43214815",
+    "wikidata": "https://www.wikidata.org/wiki/Q7310987",
+    "display_name": "Reliability (semiconductor)",
+    "level": 3,
+    "score": 0.3296999931335449
+   },
+   {
+    "id": "https://openalex.org/C99498987",
+    "wikidata": "https://www.wikidata.org/wiki/Q2210247",
+    "display_name": "Noise (video)",
+    "level": 3,
+    "score": 0.32339999079704285
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.3188000023365021
+   },
+   {
+    "id": "https://openalex.org/C75684735",
+    "wikidata": "https://www.wikidata.org/wiki/Q858810",
+    "display_name": "Big data",
+    "level": 2,
+    "score": 0.31470000743865967
+   },
+   {
+    "id": "https://openalex.org/C28761237",
+    "wikidata": "https://www.wikidata.org/wiki/Q7805321",
+    "display_name": "Time horizon",
+    "level": 2,
+    "score": 0.298799991607666
+   },
+   {
+    "id": "https://openalex.org/C67186912",
+    "wikidata": "https://www.wikidata.org/wiki/Q367664",
+    "display_name": "Data modeling",
+    "level": 2,
+    "score": 0.29789999127388
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.29760000109672546
+   },
+   {
+    "id": "https://openalex.org/C105339364",
+    "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+    "display_name": "Software deployment",
+    "level": 2,
+    "score": 0.29739999771118164
+   },
+   {
+    "id": "https://openalex.org/C27415008",
+    "wikidata": "https://www.wikidata.org/wiki/Q7256382",
+    "display_name": "Psychological intervention",
+    "level": 2,
+    "score": 0.29440000653266907
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.287200003862381
+   },
+   {
+    "id": "https://openalex.org/C79403827",
+    "wikidata": "https://www.wikidata.org/wiki/Q3988",
+    "display_name": "Real-time computing",
+    "level": 1,
+    "score": 0.28610000014305115
+   },
+   {
+    "id": "https://openalex.org/C2779391423",
+    "wikidata": "https://www.wikidata.org/wiki/Q17009728",
+    "display_name": "Dynamic pricing",
+    "level": 2,
+    "score": 0.28439998626708984
+   },
+   {
+    "id": "https://openalex.org/C132964779",
+    "wikidata": "https://www.wikidata.org/wiki/Q2110223",
+    "display_name": "Raw data",
+    "level": 2,
+    "score": 0.28209999203681946
+   },
+   {
+    "id": "https://openalex.org/C98108635",
+    "wikidata": "https://www.wikidata.org/wiki/Q6497275",
+    "display_name": "Phenomics",
+    "level": 5,
+    "score": 0.271699994802475
+   },
+   {
+    "id": "https://openalex.org/C24590314",
+    "wikidata": "https://www.wikidata.org/wiki/Q336038",
+    "display_name": "Wireless sensor network",
+    "level": 2,
+    "score": 0.2703999876976013
+   },
+   {
+    "id": "https://openalex.org/C81860439",
+    "wikidata": "https://www.wikidata.org/wiki/Q251212",
+    "display_name": "Internet of Things",
+    "level": 2,
+    "score": 0.2651999890804291
+   },
+   {
+    "id": "https://openalex.org/C19499675",
+    "wikidata": "https://www.wikidata.org/wiki/Q232207",
+    "display_name": "Monte Carlo method",
+    "level": 2,
+    "score": 0.2612000107765198
+   },
+   {
+    "id": "https://openalex.org/C48103436",
+    "wikidata": "https://www.wikidata.org/wiki/Q599031",
+    "display_name": "State (computer science)",
+    "level": 2,
+    "score": 0.2515000104904175
+   }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.1109/access.2026.3651980",
+    "doi": "https://doi.org/10.1109/access.2026.3651980",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1109/access.2026.3651980",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2485537415",
+     "display_name": "IEEE Access",
+     "issn_l": "2169-3536",
+     "issn": [
+      "2169-3536"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "oarl",
+      "poland-100",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Access",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:e85daef0e3864628b3212364f87b9c4f",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/e85daef0e3864628b3212364f87b9c4f",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "IEEE Access, Vol 14, Pp 6768-6785 (2026)",
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1109/access.2026.3651980",
+   "doi": "https://doi.org/10.1109/access.2026.3651980",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1109/access.2026.3651980",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2485537415",
+    "display_name": "IEEE Access",
+    "issn_l": "2169-3536",
+    "issn": [
+     "2169-3536"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "oarl",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Access",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 0.8970999717712402,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   },
+   {
+    "score": 0.8799999952316284,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   },
+   {
+    "score": 0.40450000762939453,
+    "id": "https://metadata.un.org/sdg/2",
+    "display_name": "Zero hunger"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 25,
+  "referenced_works": [
+   "https://openalex.org/W117624858",
+   "https://openalex.org/W1526071765",
+   "https://openalex.org/W1966796293",
+   "https://openalex.org/W1978415596",
+   "https://openalex.org/W1984739833",
+   "https://openalex.org/W2019348145",
+   "https://openalex.org/W2049757356",
+   "https://openalex.org/W2051760630",
+   "https://openalex.org/W2061757541",
+   "https://openalex.org/W2068656912",
+   "https://openalex.org/W2086936050",
+   "https://openalex.org/W2105396741",
+   "https://openalex.org/W2146267581",
+   "https://openalex.org/W2336052160",
+   "https://openalex.org/W2512815939",
+   "https://openalex.org/W2606213502",
+   "https://openalex.org/W2939921778",
+   "https://openalex.org/W3005024004",
+   "https://openalex.org/W4200418438",
+   "https://openalex.org/W4210268070",
+   "https://openalex.org/W4297236664",
+   "https://openalex.org/W4367056173",
+   "https://openalex.org/W4392696726",
+   "https://openalex.org/W4411124405",
+   "https://openalex.org/W4417339509"
+  ],
+  "related_works": [
+   "https://openalex.org/W4417339509",
+   "https://openalex.org/W7160216900",
+   "https://openalex.org/W4415773401",
+   "https://openalex.org/W2896859490",
+   "https://openalex.org/W3208559841",
+   "https://openalex.org/W4412430600",
+   "https://openalex.org/W7132114935",
+   "https://openalex.org/W2764103120",
+   "https://openalex.org/W2754742520",
+   "https://openalex.org/W7119150203"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    150
+   ],
+   "rapid": [
+    1
+   ],
+   "spoilage": [
+    2,
+    54,
+    141
+   ],
+   "of": [
+    3,
+    155
+   ],
+   "perishable": [
+    4,
+    167
+   ],
+   "goods": [
+    5
+   ],
+   "poses": [
+    6
+   ],
+   "a": [
+    7
+   ],
+   "major": [
+    8
+   ],
+   "challenge": [
+    9
+   ],
+   "to": [
+    10,
+    22,
+    52,
+    89,
+    99,
+    147,
+    160
+   ],
+   "production": [
+    11
+   ],
+   "and": [
+    12,
+    25,
+    47,
+    55,
+    65,
+    72,
+    93,
+    102,
+    118,
+    143,
+    164
+   ],
+   "inventory": [
+    13
+   ],
+   "management": [
+    14
+   ],
+   "systems,": [
+    15
+   ],
+   "where": [
+    16
+   ],
+   "inaccurate": [
+    17
+   ],
+   "state": [
+    18,
+    77,
+    122
+   ],
+   "information": [
+    19
+   ],
+   "often": [
+    20
+   ],
+   "leads": [
+    21
+   ],
+   "suboptimal": [
+    23
+   ],
+   "decisions": [
+    24
+   ],
+   "significant": [
+    26
+   ],
+   "economic": [
+    27
+   ],
+   "losses.": [
+    28
+   ],
+   "This": [
+    29
+   ],
+   "paper": [
+    30
+   ],
+   "proposes": [
+    31
+   ],
+   "an": [
+    32
+   ],
+   "IoT-enabled": [
+    33,
+    156
+   ],
+   "Model": [
+    34
+   ],
+   "Predictive": [
+    35,
+    48
+   ],
+   "Control": [
+    36
+   ],
+   "(MPC)": [
+    37
+   ],
+   "framework": [
+    38
+   ],
+   "that": [
+    39,
+    133
+   ],
+   "integrates": [
+    40
+   ],
+   "real-time": [
+    41,
+    83
+   ],
+   "sensor": [
+    42,
+    129
+   ],
+   "data": [
+    43
+   ],
+   "with": [
+    44,
+    114,
+    120,
+    137,
+    158
+   ],
+   "dynamic": [
+    45
+   ],
+   "optimization": [
+    46
+   ],
+   "Technology": [
+    49
+   ],
+   "Interventions": [
+    50
+   ],
+   "(PTIs)": [
+    51
+   ],
+   "reduce": [
+    53
+   ],
+   "operational": [
+    56
+   ],
+   "costs.": [
+    57
+   ],
+   "A": [
+    58
+   ],
+   "layered": [
+    59
+   ],
+   "IoT": [
+    60,
+    116,
+    134
+   ],
+   "architecture,": [
+    61
+   ],
+   "comprising": [
+    62
+   ],
+   "temperature,": [
+    63
+   ],
+   "humidity,": [
+    64
+   ],
+   "RFID": [
+    66
+   ],
+   "sensors,": [
+    67
+   ],
+   "wireless": [
+    68
+   ],
+   "communication,": [
+    69
+   ],
+   "edge/cloud": [
+    70
+   ],
+   "processing,": [
+    71
+   ],
+   "digital": [
+    73
+   ],
+   "twins,": [
+    74
+   ],
+   "enables": [
+    75
+   ],
+   "continuous": [
+    76
+   ],
+   "estimation": [
+    78
+   ],
+   "through": [
+    79
+   ],
+   "Kalman": [
+    80
+   ],
+   "filtering.": [
+    81
+   ],
+   "These": [
+    82
+   ],
+   "updates": [
+    84
+   ],
+   "allow": [
+    85
+   ],
+   "the": [
+    86,
+    153
+   ],
+   "MPC": [
+    87,
+    113,
+    119,
+    157
+   ],
+   "controller": [
+    88
+   ],
+   "adapt": [
+    90
+   ],
+   "production,": [
+    91
+   ],
+   "storage,": [
+    92
+   ],
+   "spoilage-mitigation": [
+    94
+   ],
+   "interventions": [
+    95
+   ],
+   "dynamically,": [
+    96
+   ],
+   "improving": [
+    97
+   ],
+   "responsiveness": [
+    98
+   ],
+   "environmental": [
+    100
+   ],
+   "fluctuations": [
+    101
+   ],
+   "uncertainty.": [
+    103
+   ],
+   "Through": [
+    104
+   ],
+   "comparative": [
+    105
+   ],
+   "simulations,": [
+    106
+   ],
+   "we": [
+    107
+   ],
+   "analyze": [
+    108
+   ],
+   "three": [
+    109
+   ],
+   "scenarios:": [
+    110
+   ],
+   "baseline": [
+    111
+   ],
+   "MPC,": [
+    112
+   ],
+   "raw": [
+    115
+   ],
+   "overwrites,": [
+    117
+   ],
+   "IoT-driven": [
+    121
+   ],
+   "estimation.": [
+    123
+   ],
+   "Monte": [
+    124
+   ],
+   "Carlo": [
+    125
+   ],
+   "experiments": [
+    126
+   ],
+   "under": [
+    127
+   ],
+   "varying": [
+    128
+   ],
+   "noise": [
+    130
+   ],
+   "levels": [
+    131
+   ],
+   "demonstrate": [
+    132
+   ],
+   "feedback": [
+    135
+   ],
+   "combined": [
+    136
+   ],
+   "PTIs": [
+    138,
+    159
+   ],
+   "significantly": [
+    139
+   ],
+   "reduces": [
+    140
+   ],
+   "rates": [
+    142
+   ],
+   "improves": [
+    144
+   ],
+   "profitability": [
+    145
+   ],
+   "compared": [
+    146
+   ],
+   "conventional": [
+    148
+   ],
+   "MPC.": [
+    149
+   ],
+   "results": [
+    151
+   ],
+   "highlight": [
+    152
+   ],
+   "potential": [
+    154
+   ],
+   "enhance": [
+    161
+   ],
+   "sustainability,": [
+    162
+   ],
+   "efficiency,": [
+    163
+   ],
+   "resilience": [
+    165
+   ],
+   "in": [
+    166
+   ],
+   "supply": [
+    168
+   ],
+   "chains.": [
+    169
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7123352458",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2026-01-14T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:58+07:00"
+}

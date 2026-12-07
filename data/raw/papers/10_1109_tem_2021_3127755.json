@@ -1,0 +1,1408 @@
+{
+ "doi": "10.1109/tem.2021.3127755",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "The Impact of Return Disposal on Order Variance in a Hybrid Manufacturing and Remanufacturing System",
+  "abstract": "This article studies the impact of return disposal on production order variance in a hybrid production system with both manufacturing and remanufacturing options. Using discrete event simulation, Push- and Pull-Disposal inventory control strategies are compared in terms of production order variance, which causes the bullwhip effect. A variety of scenarios for each system, based on different disposal rates, manufacturing/remanufacturing lead time ratios, and various cost parameters, are considered. According to our findings in most of the scenarios increasing the disposal rate leads to lower production order variance values. Utilizing Push- or Pull-Disposal inventory control policies does not affect production order variance significantly. In cases where remanufacturing is markedly profitable and manufacturing and remanufacturing setup costs are close to each other, low disposal levels may result in higher order variance values, which cause additional costs due to missed production schedules, poorly conceived capacity plans, excessive inventory investment, and inefficient transportation. Managers who plan to remanufacture with disposal option should study the hybrid production system thoroughly to reveal hidden costs and take all the costs into account properly by their feasibility calculations. Managerial relevance statement:Remanufacturing is a product recovery process where the quality of recovered products are as good as manufactured new products. A manager considering remanufacturing along with manufacturing in the plant, should carefully examine the hybrid manufacturing and remanufacturing production system beforehand to reveal all hidden costs. These costs may be incurred by additional uncertainties specific to such hybrid production systems and cause production and inventory costs of such systems to be higher than that of traditional manufacturing systems. In this regard, remanufacturing may increase order variance in a plant and cause difficulty in capacity planning and thus induce additional costs. Therefore, managers should decide whether to remanufacture all returned products that are qualified for remanufacturing. Managers should be aware that remanufacturing all the returns might not be the best choice every time. Adopting other return handling options like disposal could be more cost-effective. To improve production stabilization, managers may determine an appropriate disposal level, which reduces order variance in the plant, by considering their specific productionparameter settings.",
+  "abstract_source": "OpenAlex",
+  "authors": "Ata M.",
+  "year": "2023",
+  "journal": "IEEE Transactions on Engineering Management",
+  "doi": "10.1109/tem.2021.3127755",
+  "issn": "00189391",
+  "eissn": "15580040",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85120854997"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4206650538",
+  "doi": "https://doi.org/10.1109/tem.2021.3127755",
+  "title": "The Impact of Return Disposal on Order Variance in a Hybrid Manufacturing and Remanufacturing System",
+  "display_name": "The Impact of Return Disposal on Order Variance in a Hybrid Manufacturing and Remanufacturing System",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-12-02",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4206650538",
+   "doi": "https://doi.org/10.1109/tem.2021.3127755"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/tem.2021.3127755",
+   "doi": "https://doi.org/10.1109/tem.2021.3127755",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/tem.2021.3127755",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S154533451",
+    "display_name": "IEEE Transactions on Engineering Management",
+    "issn_l": "0018-9391",
+    "issn": [
+     "0018-9391",
+     "1558-0040"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-2",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Transactions on Engineering Management",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4206650538"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5075363094",
+     "display_name": "Muharrem Ata",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0952-8058",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0952-8058"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I128277893",
+      "display_name": "Bahçeşehir University",
+      "ror": "https://ror.org/00yze4d93",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I128277893"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Muharrem Ata",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Bahcesehir University, Istanbul, Turkey"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0952-8058",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Bahcesehir University, Istanbul, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I128277893"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5058487532",
+     "display_name": "Adnan Çorum",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3613-6607",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3613-6607"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I128277893",
+      "display_name": "Bahçeşehir University",
+      "ror": "https://ror.org/00yze4d93",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I128277893"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Adnan Corum",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Bahcesehir University, Istanbul, Turkey"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3613-6607",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Bahcesehir University, Istanbul, Turkey",
+      "institution_ids": [
+       "https://openalex.org/I128277893"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I128277893"
+  ],
+  "apc_list": {
+   "value": 2045,
+   "currency": "USD",
+   "value_usd": 2045
+  },
+  "apc_paid": null,
+  "fwci": 0.8341,
+  "has_fulltext": false,
+  "cited_by_count": 15,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.69944964,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 84,
+   "max": 85
+  },
+  "biblio": {
+   "volume": "70",
+   "issue": "7",
+   "first_page": "2574",
+   "last_page": "2583"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.7060999870300293,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.7060999870300293,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.28859999775886536,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.0008999999845400453,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/remanufacturing",
+    "display_name": "remanufacturing",
+    "score": 0.8920000195503235
+   },
+   {
+    "id": "https://openalex.org/keywords/bullwhip-effect",
+    "display_name": "bullwhip effect",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.609000027179718
+   },
+   {
+    "id": "https://openalex.org/keywords/capacity-planning",
+    "display_name": "capacity planning",
+    "score": 0.5720000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/product-recovery",
+    "display_name": "product recovery",
+    "score": 0.640999972820282
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2778738845",
+    "wikidata": "https://www.wikidata.org/wiki/Q1521829",
+    "display_name": "Remanufacturing",
+    "level": 2,
+    "score": 0.971684992313385
+   },
+   {
+    "id": "https://openalex.org/C196083921",
+    "wikidata": "https://www.wikidata.org/wiki/Q7915758",
+    "display_name": "Variance (accounting)",
+    "level": 2,
+    "score": 0.6385363936424255
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.632673442363739
+   },
+   {
+    "id": "https://openalex.org/C182306322",
+    "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+    "display_name": "Order (exchange)",
+    "level": 2,
+    "score": 0.49434995651245117
+   },
+   {
+    "id": "https://openalex.org/C27548731",
+    "wikidata": "https://www.wikidata.org/wiki/Q88272",
+    "display_name": "Investment (military)",
+    "level": 3,
+    "score": 0.4724743068218231
+   },
+   {
+    "id": "https://openalex.org/C192365026",
+    "wikidata": "https://www.wikidata.org/wiki/Q5046829",
+    "display_name": "Holding cost",
+    "level": 2,
+    "score": 0.4587417542934418
+   },
+   {
+    "id": "https://openalex.org/C2779530757",
+    "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+    "display_name": "Quality (philosophy)",
+    "level": 2,
+    "score": 0.45456555485725403
+   },
+   {
+    "id": "https://openalex.org/C1199943",
+    "wikidata": "https://www.wikidata.org/wiki/Q451299",
+    "display_name": "Economic order quantity",
+    "level": 3,
+    "score": 0.43545979261398315
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.42026287317276
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.41622161865234375
+   },
+   {
+    "id": "https://openalex.org/C134560507",
+    "wikidata": "https://www.wikidata.org/wiki/Q753291",
+    "display_name": "Environmental economics",
+    "level": 1,
+    "score": 0.41430050134658813
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.34901946783065796
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.348638653755188
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.34692710638046265
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.32838934659957886
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.30380988121032715
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.23206683993339539
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.17390304803848267
+   },
+   {
+    "id": "https://openalex.org/C175444787",
+    "wikidata": "https://www.wikidata.org/wiki/Q39072",
+    "display_name": "Microeconomics",
+    "level": 1,
+    "score": 0.1590045988559723
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.15075615048408508
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.14430350065231323
+   },
+   {
+    "id": "https://openalex.org/C138885662",
+    "wikidata": "https://www.wikidata.org/wiki/Q5891",
+    "display_name": "Philosophy",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C17744445",
+    "wikidata": "https://www.wikidata.org/wiki/Q36442",
+    "display_name": "Political science",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C199539241",
+    "wikidata": "https://www.wikidata.org/wiki/Q7748",
+    "display_name": "Law",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C111472728",
+    "wikidata": "https://www.wikidata.org/wiki/Q9471",
+    "display_name": "Epistemology",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C121955636",
+    "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+    "display_name": "Accounting",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C94625758",
+    "wikidata": "https://www.wikidata.org/wiki/Q7163",
+    "display_name": "Politics",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2524010",
+    "wikidata": "https://www.wikidata.org/wiki/Q8087",
+    "display_name": "Geometry",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/tem.2021.3127755",
+    "doi": "https://doi.org/10.1109/tem.2021.3127755",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/tem.2021.3127755",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S154533451",
+     "display_name": "IEEE Transactions on Engineering Management",
+     "issn_l": "0018-9391",
+     "issn": [
+      "0018-9391",
+      "1558-0040"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "fnege-2",
+      "jufo-1",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Transactions on Engineering Management",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Responsible consumption and production",
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/12"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 39,
+  "referenced_works": [
+   "https://openalex.org/W7741801",
+   "https://openalex.org/W1495771981",
+   "https://openalex.org/W1967247491",
+   "https://openalex.org/W1974701471",
+   "https://openalex.org/W1978946110",
+   "https://openalex.org/W1979741209",
+   "https://openalex.org/W1981990922",
+   "https://openalex.org/W1998512041",
+   "https://openalex.org/W2006022227",
+   "https://openalex.org/W2007606266",
+   "https://openalex.org/W2029123070",
+   "https://openalex.org/W2034764791",
+   "https://openalex.org/W2047484222",
+   "https://openalex.org/W2053313509",
+   "https://openalex.org/W2055060788",
+   "https://openalex.org/W2059244533",
+   "https://openalex.org/W2072468453",
+   "https://openalex.org/W2088217445",
+   "https://openalex.org/W2088486461",
+   "https://openalex.org/W2094995270",
+   "https://openalex.org/W2100019901",
+   "https://openalex.org/W2104925392",
+   "https://openalex.org/W2111047600",
+   "https://openalex.org/W2116594306",
+   "https://openalex.org/W2128821753",
+   "https://openalex.org/W2137593399",
+   "https://openalex.org/W2144390583",
+   "https://openalex.org/W2157806109",
+   "https://openalex.org/W2170433057",
+   "https://openalex.org/W2368728618",
+   "https://openalex.org/W2414843941",
+   "https://openalex.org/W2429050087",
+   "https://openalex.org/W2568516492",
+   "https://openalex.org/W2597164314",
+   "https://openalex.org/W2903938048",
+   "https://openalex.org/W2904092058",
+   "https://openalex.org/W2942157089",
+   "https://openalex.org/W2958085740",
+   "https://openalex.org/W2971258060"
+  ],
+  "related_works": [
+   "https://openalex.org/W2059244533",
+   "https://openalex.org/W2955798118",
+   "https://openalex.org/W2170433057",
+   "https://openalex.org/W2574921748",
+   "https://openalex.org/W2184952587",
+   "https://openalex.org/W2116594306",
+   "https://openalex.org/W3205998826",
+   "https://openalex.org/W1554768215",
+   "https://openalex.org/W2034764791",
+   "https://openalex.org/W2382637377"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1
+   ],
+   "studies": [
+    2
+   ],
+   "the": [
+    3,
+    43,
+    75,
+    78,
+    159,
+    171,
+    189,
+    209,
+    214,
+    303,
+    308,
+    340
+   ],
+   "impact": [
+    4
+   ],
+   "of": [
+    5,
+    37,
+    48,
+    74,
+    191,
+    247,
+    255
+   ],
+   "return": [
+    6,
+    315
+   ],
+   "disposal": [
+    7,
+    56,
+    79,
+    121,
+    155,
+    319,
+    333
+   ],
+   "on": [
+    8,
+    54
+   ],
+   "production": [
+    9,
+    15,
+    38,
+    84,
+    98,
+    137,
+    161,
+    219,
+    239,
+    243,
+    326
+   ],
+   "order": [
+    10,
+    39,
+    85,
+    99,
+    127,
+    265,
+    337
+   ],
+   "variance": [
+    11,
+    86,
+    100,
+    128,
+    266,
+    338
+   ],
+   "in": [
+    12,
+    35,
+    72,
+    125,
+    208,
+    267,
+    273,
+    339
+   ],
+   "a": [
+    13,
+    184,
+    268
+   ],
+   "hybrid": [
+    14,
+    160,
+    215,
+    238
+   ],
+   "system": [
+    16,
+    162,
+    220
+   ],
+   "with": [
+    17,
+    154,
+    206
+   ],
+   "both": [
+    18
+   ],
+   "manufacturing": [
+    19,
+    110,
+    207,
+    216,
+    257
+   ],
+   "and": [
+    20,
+    28,
+    62,
+    109,
+    111,
+    146,
+    168,
+    217,
+    241,
+    244,
+    270,
+    276
+   ],
+   "remanufacturing": [
+    21,
+    105,
+    112,
+    204,
+    218,
+    262,
+    301
+   ],
+   "options.": [
+    22
+   ],
+   "Using": [
+    23
+   ],
+   "discrete": [
+    24
+   ],
+   "event": [
+    25
+   ],
+   "simulation,": [
+    26
+   ],
+   "Push-": [
+    27,
+    89
+   ],
+   "Pull-Disposal": [
+    29,
+    91
+   ],
+   "inventory": [
+    30,
+    92,
+    144,
+    245
+   ],
+   "control": [
+    31,
+    93
+   ],
+   "strategies": [
+    32
+   ],
+   "are": [
+    33,
+    66,
+    115,
+    194,
+    292
+   ],
+   "compared": [
+    34
+   ],
+   "terms": [
+    36
+   ],
+   "variance,": [
+    40
+   ],
+   "which": [
+    41,
+    130,
+    335
+   ],
+   "causes": [
+    42
+   ],
+   "bullwhip": [
+    44
+   ],
+   "effect.": [
+    45
+   ],
+   "A": [
+    46,
+    201
+   ],
+   "variety": [
+    47
+   ],
+   "scenarios": [
+    49,
+    76
+   ],
+   "for": [
+    50,
+    294
+   ],
+   "each": [
+    51,
+    118
+   ],
+   "system,": [
+    52
+   ],
+   "based": [
+    53
+   ],
+   "different": [
+    55
+   ],
+   "rates,": [
+    57
+   ],
+   "manufacturing/remanufacturing": [
+    58
+   ],
+   "lead": [
+    59
+   ],
+   "time": [
+    60
+   ],
+   "ratios,": [
+    61
+   ],
+   "various": [
+    63
+   ],
+   "cost": [
+    64
+   ],
+   "parameters,": [
+    65
+   ],
+   "considered.": [
+    67
+   ],
+   "According": [
+    68
+   ],
+   "to": [
+    69,
+    82,
+    117,
+    135,
+    152,
+    164,
+    222,
+    236,
+    250,
+    286
+   ],
+   "our": [
+    70
+   ],
+   "findings": [
+    71
+   ],
+   "most": [
+    73
+   ],
+   "increasing": [
+    77
+   ],
+   "rate": [
+    80
+   ],
+   "leads": [
+    81
+   ],
+   "lower": [
+    83
+   ],
+   "values.": [
+    87
+   ],
+   "Utilizing": [
+    88
+   ],
+   "or": [
+    90
+   ],
+   "policies": [
+    94
+   ],
+   "does": [
+    95
+   ],
+   "not": [
+    96,
+    306
+   ],
+   "affect": [
+    97
+   ],
+   "significantly.": [
+    101
+   ],
+   "In": [
+    102,
+    259
+   ],
+   "cases": [
+    103
+   ],
+   "where": [
+    104,
+    188
+   ],
+   "is": [
+    106,
+    183
+   ],
+   "markedly": [
+    107
+   ],
+   "profitable": [
+    108
+   ],
+   "setup": [
+    113
+   ],
+   "costs": [
+    114,
+    133,
+    167,
+    172,
+    228,
+    246
+   ],
+   "close": [
+    116
+   ],
+   "other,": [
+    119
+   ],
+   "low": [
+    120
+   ],
+   "levels": [
+    122
+   ],
+   "may": [
+    123,
+    229,
+    263,
+    329
+   ],
+   "result": [
+    124
+   ],
+   "higher": [
+    126,
+    252
+   ],
+   "values,": [
+    129
+   ],
+   "cause": [
+    131,
+    242,
+    271
+   ],
+   "additional": [
+    132,
+    233,
+    279
+   ],
+   "due": [
+    134
+   ],
+   "missed": [
+    136
+   ],
+   "schedules,": [
+    138
+   ],
+   "poorly": [
+    139
+   ],
+   "conceived": [
+    140
+   ],
+   "capacity": [
+    141,
+    274
+   ],
+   "plans,": [
+    142
+   ],
+   "excessive": [
+    143
+   ],
+   "investment,": [
+    145
+   ],
+   "inefficient": [
+    147
+   ],
+   "transportation.": [
+    148
+   ],
+   "Managers": [
+    149,
+    296
+   ],
+   "who": [
+    150
+   ],
+   "plan": [
+    151
+   ],
+   "remanufacture": [
+    153,
+    287
+   ],
+   "option": [
+    156
+   ],
+   "should": [
+    157,
+    211,
+    283,
+    297
+   ],
+   "study": [
+    158
+   ],
+   "thoroughly": [
+    163
+   ],
+   "reveal": [
+    165,
+    223
+   ],
+   "hidden": [
+    166,
+    225
+   ],
+   "take": [
+    169
+   ],
+   "all": [
+    170,
+    224,
+    288,
+    302
+   ],
+   "into": [
+    173
+   ],
+   "account": [
+    174
+   ],
+   "properly": [
+    175
+   ],
+   "by": [
+    176,
+    232,
+    342
+   ],
+   "their": [
+    177,
+    344
+   ],
+   "feasibility": [
+    178
+   ],
+   "calculations.": [
+    179
+   ],
+   "Managerial": [
+    180
+   ],
+   "relevance": [
+    181
+   ],
+   "statement:Remanufacturing": [
+    182
+   ],
+   "product": [
+    185
+   ],
+   "recovery": [
+    186
+   ],
+   "process": [
+    187
+   ],
+   "quality": [
+    190
+   ],
+   "recovered": [
+    192
+   ],
+   "products": [
+    193,
+    290
+   ],
+   "as": [
+    195,
+    197
+   ],
+   "good": [
+    196
+   ],
+   "manufactured": [
+    198
+   ],
+   "new": [
+    199
+   ],
+   "products.": [
+    200
+   ],
+   "manager": [
+    202
+   ],
+   "considering": [
+    203,
+    343
+   ],
+   "along": [
+    205
+   ],
+   "plant,": [
+    210,
+    341
+   ],
+   "carefully": [
+    212
+   ],
+   "examine": [
+    213
+   ],
+   "beforehand": [
+    221
+   ],
+   "costs.": [
+    226,
+    280
+   ],
+   "These": [
+    227
+   ],
+   "be": [
+    230,
+    251,
+    298,
+    307,
+    321
+   ],
+   "incurred": [
+    231
+   ],
+   "uncertainties": [
+    234
+   ],
+   "specific": [
+    235,
+    345
+   ],
+   "such": [
+    237,
+    248
+   ],
+   "systems": [
+    240,
+    249
+   ],
+   "than": [
+    253
+   ],
+   "that": [
+    254,
+    291,
+    300
+   ],
+   "traditional": [
+    256
+   ],
+   "systems.": [
+    258
+   ],
+   "this": [
+    260
+   ],
+   "regard,": [
+    261
+   ],
+   "increase": [
+    264
+   ],
+   "plant": [
+    269
+   ],
+   "difficulty": [
+    272
+   ],
+   "planning": [
+    275
+   ],
+   "thus": [
+    277
+   ],
+   "induce": [
+    278
+   ],
+   "Therefore,": [
+    281
+   ],
+   "managers": [
+    282,
+    328
+   ],
+   "decide": [
+    284
+   ],
+   "whether": [
+    285
+   ],
+   "returned": [
+    289
+   ],
+   "qualified": [
+    293
+   ],
+   "remanufacturing.": [
+    295
+   ],
+   "aware": [
+    299
+   ],
+   "returns": [
+    304
+   ],
+   "might": [
+    305
+   ],
+   "best": [
+    309
+   ],
+   "choice": [
+    310
+   ],
+   "every": [
+    311
+   ],
+   "time.": [
+    312
+   ],
+   "Adopting": [
+    313
+   ],
+   "other": [
+    314
+   ],
+   "handling": [
+    316
+   ],
+   "options": [
+    317
+   ],
+   "like": [
+    318
+   ],
+   "could": [
+    320
+   ],
+   "more": [
+    322
+   ],
+   "cost-effective.": [
+    323
+   ],
+   "To": [
+    324
+   ],
+   "improve": [
+    325
+   ],
+   "stabilization,": [
+    327
+   ],
+   "determine": [
+    330
+   ],
+   "an": [
+    331
+   ],
+   "appropriate": [
+    332
+   ],
+   "level,": [
+    334
+   ],
+   "reduces": [
+    336
+   ],
+   "productionparameter": [
+    346
+   ],
+   "settings.": [
+    347
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4206650538",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 6
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-11-29T10:15:13.290424",
+  "created_date": "2022-01-26T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:57+07:00"
+}

@@ -1,0 +1,706 @@
+{
+ "doi": "10.52202/078383-0071",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "VIMANA AEROTECH AND THE DEVELOPMENT OF A TAIL-SITTER VTOL DRONE FOR RESEARCH AS WELL AS COMMERCIAL FACILITATION",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Rohil J.",
+  "year": "2024",
+  "journal": "Proceedings of the International Astronautical Congress Iac",
+  "doi": "10.52202/078383-0071",
+  "issn": "00741795",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85218417040"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4407014805",
+  "doi": "https://doi.org/10.52202/078383-0071",
+  "title": "Vimana Aerotech and the Development of a Tail-Sitter VTOL Drone for Research as Well as Commercial Facilitation",
+  "display_name": "Vimana Aerotech and the Development of a Tail-Sitter VTOL Drone for Research as Well as Commercial Facilitation",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4407014805",
+   "doi": "https://doi.org/10.52202/078383-0071"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.52202/078383-0071",
+   "doi": "https://doi.org/10.52202/078383-0071",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.52202/078383-0071",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407097308",
+    "display_name": "IAF Business and Innovation Symposium",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IAF Businesses and Innovation Symposium",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4407017975",
+    "display_name": "IAF Businesses and Innovation Symposium",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4407014805",
+   "https://openalex.org/W4407017975"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5116095862",
+     "display_name": "Abhishek Kanodia",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Abhishek Kanodia",
+    "raw_affiliation_strings": [
+     "[unlisted]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "[unlisted]",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5116095863",
+     "display_name": "Jayat Rohil",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jayat Rohil",
+    "raw_affiliation_strings": [
+     "[unlisted]"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "[unlisted]",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Archit Jain",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Archit Jain",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040381807",
+     "display_name": "Arnav Singh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I74796645",
+      "display_name": "Birla Institute of Technology and Science, Pilani",
+      "ror": "https://ror.org/001p3jz28",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I74796645"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arnav Singh",
+    "raw_affiliation_strings": [
+     "Birla Institute of Technology and Science(BITS)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Birla Institute of Technology and Science(BITS)",
+      "institution_ids": [
+       "https://openalex.org/I74796645"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5118116628",
+     "display_name": "Gokula Krishna Tavva",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-2733-2695",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-2733-2695"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I74796645",
+      "display_name": "Birla Institute of Technology and Science, Pilani",
+      "ror": "https://ror.org/001p3jz28",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I74796645"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gokula Krishna Tavva",
+    "raw_affiliation_strings": [
+     "Birla Institute of Technology and Science(BITS)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Birla Institute of Technology and Science(BITS)",
+      "institution_ids": [
+       "https://openalex.org/I74796645"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "761",
+   "last_page": "771"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T12125",
+   "display_name": "Aerospace and Aviation Technology",
+   "score": 0.9564999938011169,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2202",
+    "display_name": "Aerospace Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T12125",
+    "display_name": "Aerospace and Aviation Technology",
+    "score": 0.9564999938011169,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2202",
+     "display_name": "Aerospace Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13855",
+    "display_name": "Aerospace Engineering and Control Systems",
+    "score": 0.01759999990463257,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2202",
+     "display_name": "Aerospace Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11524",
+    "display_name": "Advanced Aircraft Design and Technologies",
+    "score": 0.006300000008195639,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2202",
+     "display_name": "Aerospace Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/tail-sitter-aircraft",
+    "display_name": "tail-sitter aircraft",
+    "score": 0.828000009059906
+   },
+   {
+    "id": "https://openalex.org/keywords/vertical-takeoff-and-landing",
+    "display_name": "vertical takeoff and landing",
+    "score": 0.9240000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/vtol-drones",
+    "display_name": "VTOL drones",
+    "score": 0.8659999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/unmanned-aerial-vehicles",
+    "display_name": "unmanned aerial vehicles",
+    "score": 0.7879999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/drone-development",
+    "display_name": "drone development",
+    "score": 0.5
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C59519942",
+    "wikidata": "https://www.wikidata.org/wiki/Q650665",
+    "display_name": "Drone",
+    "level": 2,
+    "score": 0.8730685710906982
+   },
+   {
+    "id": "https://openalex.org/C1337776",
+    "wikidata": "https://www.wikidata.org/wiki/Q1941955",
+    "display_name": "Facilitation",
+    "level": 2,
+    "score": 0.8050663471221924
+   },
+   {
+    "id": "https://openalex.org/C146978453",
+    "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+    "display_name": "Aerospace engineering",
+    "level": 1,
+    "score": 0.4686258137226105
+   },
+   {
+    "id": "https://openalex.org/C178802073",
+    "wikidata": "https://www.wikidata.org/wiki/Q8421",
+    "display_name": "Aeronautics",
+    "level": 1,
+    "score": 0.42318424582481384
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4126586616039276
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2605375647544861
+   },
+   {
+    "id": "https://openalex.org/C15744967",
+    "wikidata": "https://www.wikidata.org/wiki/Q9418",
+    "display_name": "Psychology",
+    "level": 0,
+    "score": 0.13993406295776367
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.12068593502044678
+   },
+   {
+    "id": "https://openalex.org/C169760540",
+    "wikidata": "https://www.wikidata.org/wiki/Q207011",
+    "display_name": "Neuroscience",
+    "level": 1,
+    "score": 0.11840996146202087
+   },
+   {
+    "id": "https://openalex.org/C54355233",
+    "wikidata": "https://www.wikidata.org/wiki/Q7162",
+    "display_name": "Genetics",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.52202/078383-0071",
+    "doi": "https://doi.org/10.52202/078383-0071",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.52202/078383-0071",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407097308",
+     "display_name": "IAF Business and Innovation Symposium",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IAF Businesses and Innovation Symposium",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5378999710083008,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+   "https://openalex.org/W2332654577",
+   "https://openalex.org/W2953279840",
+   "https://openalex.org/W2661459076",
+   "https://openalex.org/W4245285542",
+   "https://openalex.org/W2334606640",
+   "https://openalex.org/W2159679657",
+   "https://openalex.org/W2401963514",
+   "https://openalex.org/W2950614622",
+   "https://openalex.org/W3160388056",
+   "https://openalex.org/W7116645235"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4407014805",
+  "counts_by_year": [],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2025-02-01T00:00:00"
+ },
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2025,
+     2,
+     1
+    ]
+   ],
+   "date-time": "2025-02-01T05:29:13Z",
+   "timestamp": 1738387753643,
+   "version": "3.35.0"
+  },
+  "publisher-location": "Paris, France",
+  "reference-count": 0,
+  "publisher": "International Astronautical Federation (IAF)",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.52202/078383-0071",
+  "type": "proceedings-article",
+  "created": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     31
+    ]
+   ],
+   "date-time": "2025-01-31T21:04:21Z",
+   "timestamp": 1738357461000
+  },
+  "page": "761-771",
+  "source": "Crossref",
+  "is-referenced-by-count": 0,
+  "title": [
+   "Vimana Aerotech and the Development of a Tail-Sitter VTOL Drone for Research as Well as Commercial Facilitation"
+  ],
+  "prefix": "10.52202",
+  "author": [
+   {
+    "given": "Abhishek",
+    "family": "Kanodia",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "[unlisted]"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jayat",
+    "family": "Rohil",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "[unlisted]"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Archit",
+    "family": "Jain",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Arnav",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Birla Institute of Technology and Science(BITS)"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Gokula Krishna",
+    "family": "Tavva",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Birla Institute of Technology and Science(BITS)"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "29733",
+  "event": {
+   "name": "IAF Businesses and Innovation Symposium, Held at the 75th International Astronautical Congress (IAC 2024)",
+   "theme": "Responsible Space for Sustainability",
+   "location": "Milan, Italy",
+   "acronym": "IAC 2024",
+   "number": "75",
+   "start": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      14
+     ]
+    ]
+   },
+   "end": {
+    "date-parts": [
+     [
+      2024,
+      10,
+      18
+     ]
+    ]
+   }
+  },
+  "container-title": [
+   "IAF Businesses and Innovation Symposium"
+  ],
+  "original-title": [],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     1,
+     31
+    ]
+   ],
+   "date-time": "2025-01-31T21:04:57Z",
+   "timestamp": 1738357497000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.proceedings.com/078383-0071.html"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "references-count": 0,
+  "URL": "https://doi.org/10.52202/078383-0071",
+  "relation": {},
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  }
+ },
+ "diambil_pada": "2026-12-05T17:16:20+07:00"
+}

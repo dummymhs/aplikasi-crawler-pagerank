@@ -1,0 +1,684 @@
+{
+ "doi": "10.1007/978-981-95-8872-5_32",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "A Multimodal AI Framework for Sustainable Inventory Management and Waste Reduction in the uPVC Fenestration Industry",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Ojuri S.",
+  "year": "2026",
+  "journal": "Lecture Notes in Civil Engineering",
+  "doi": "10.1007/978-981-95-8872-5_32",
+  "issn": "23662557",
+  "eissn": "23662565",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105045692056"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7167456570",
+  "doi": "https://doi.org/10.1007/978-981-95-8872-5_32",
+  "title": "A Multimodal AI Framework for Sustainable Inventory Management and Waste Reduction in the uPVC Fenestration Industry",
+  "display_name": "A Multimodal AI Framework for Sustainable Inventory Management and Waste Reduction in the uPVC Fenestration Industry",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-07-07",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7167456570",
+   "doi": "https://doi.org/10.1007/978-981-95-8872-5_32"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/978-981-95-8872-5_32",
+   "doi": "https://doi.org/10.1007/978-981-95-8872-5_32",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/978-981-95-8872-5_32",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210178770",
+    "display_name": "Lecture notes in civil engineering",
+    "issn_l": "2366-2565",
+    "issn": [
+     "2366-2565",
+     "2366-2557"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Civil Engineering",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7167518244",
+    "display_name": "Proceedings of the International Conference on Digital Frontiers in Buildings and Infrastructure",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7167456570",
+   "https://openalex.org/W7167518244"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5117349618",
+     "display_name": "Samuel Ojuri",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-0880-5601",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-0880-5601"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I874055015",
+      "display_name": "Teesside University",
+      "ror": "https://ror.org/03z28gk75",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Samuel Ojuri",
+    "raw_affiliation_strings": [
+     "Teesside University, Middlesbrough, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0004-0880-5601",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Teesside University, Middlesbrough, UK",
+      "institution_ids": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5078366259",
+     "display_name": "Carla Resendiz-Villasenor",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1752-1086",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1752-1086"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Carla Resendiz-Villasenor",
+    "raw_affiliation_strings": [
+     "Norscot Joinery Limited, Inverness, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1752-1086",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Norscot Joinery Limited, Inverness, UK",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035993068",
+     "display_name": "Farzad Pour Rahimian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7443-4723",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7443-4723"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I143804889",
+      "display_name": "Loughborough University",
+      "ror": "https://ror.org/04vg4w365",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I143804889"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Farzad Pour Rahimian",
+    "raw_affiliation_strings": [
+     "Loughborough University, Loughborough, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7443-4723",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Loughborough University, Loughborough, UK",
+      "institution_ids": [
+       "https://openalex.org/I143804889"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5052537136",
+     "display_name": "Alessandro Di Stefano",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4905-3309",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4905-3309"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I874055015",
+      "display_name": "Teesside University",
+      "ror": "https://ror.org/03z28gk75",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alessandro Di Stefano",
+    "raw_affiliation_strings": [
+     "Teesside University, Middlesbrough, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4905-3309",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Teesside University, Middlesbrough, UK",
+      "institution_ids": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5117349618"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I874055015"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "385",
+   "last_page": "400"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11006",
+   "display_name": "BIM and Construction Integration",
+   "score": 0.8539999723434448,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2215",
+    "display_name": "Building and Construction"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11006",
+    "display_name": "BIM and Construction Integration",
+    "score": 0.8539999723434448,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2215",
+     "display_name": "Building and Construction"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14260",
+    "display_name": "Impact of AI and Big Data on Business and Society",
+    "score": 0.10970000177621841,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10763",
+    "display_name": "Digital Transformation in Industry",
+    "score": 0.0071000000461936,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.8889999985694885
+   },
+   {
+    "id": "https://openalex.org/keywords/material-waste-reduction",
+    "display_name": "material waste reduction",
+    "score": 0.9679999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/off-site-construction",
+    "display_name": "offsite construction",
+    "score": 0.7509999871253967
+   },
+   {
+    "id": "https://openalex.org/keywords/multimodal-artificial-intelligence",
+    "display_name": "multimodal AI",
+    "score": 0.7250000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/variational-autoencoder",
+    "display_name": "variational autoencoder",
+    "score": 0.9829999804496765
+   },
+   {
+    "id": "https://openalex.org/keywords/lidar-scanning",
+    "display_name": "LiDAR scanning",
+    "score": 0.6869999766349792
+   },
+   {
+    "id": "https://openalex.org/keywords/hierarchical-clustering",
+    "display_name": "hierarchical clustering",
+    "score": 0.6779999732971191
+   },
+   {
+    "id": "https://openalex.org/keywords/resource-efficiency",
+    "display_name": "resource efficiency",
+    "score": 0.5860000252723694
+   },
+   {
+    "id": "https://openalex.org/keywords/sustainable-construction",
+    "display_name": "sustainable construction",
+    "score": 0.5600000023841858
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2777958785",
+    "wikidata": "https://www.wikidata.org/wiki/Q17120940",
+    "display_name": "Resource efficiency",
+    "level": 2,
+    "score": 0.5770999789237976
+   },
+   {
+    "id": "https://openalex.org/C2776600559",
+    "wikidata": "https://www.wikidata.org/wiki/Q16966036",
+    "display_name": "Material efficiency",
+    "level": 2,
+    "score": 0.536899983882904
+   },
+   {
+    "id": "https://openalex.org/C206588197",
+    "wikidata": "https://www.wikidata.org/wiki/Q846574",
+    "display_name": "Reuse",
+    "level": 2,
+    "score": 0.5121999979019165
+   },
+   {
+    "id": "https://openalex.org/C66204764",
+    "wikidata": "https://www.wikidata.org/wiki/Q219416",
+    "display_name": "Sustainability",
+    "level": 2,
+    "score": 0.45399999618530273
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4348999857902527
+   },
+   {
+    "id": "https://openalex.org/C206345919",
+    "wikidata": "https://www.wikidata.org/wiki/Q20380951",
+    "display_name": "Resource (disambiguation)",
+    "level": 2,
+    "score": 0.3921000063419342
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.3919999897480011
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.3578000068664551
+   },
+   {
+    "id": "https://openalex.org/C2778869765",
+    "wikidata": "https://www.wikidata.org/wiki/Q6028363",
+    "display_name": "Inefficiency",
+    "level": 2,
+    "score": 0.3481000065803528
+   },
+   {
+    "id": "https://openalex.org/C2778706760",
+    "wikidata": "https://www.wikidata.org/wiki/Q581950",
+    "display_name": "Life-cycle assessment",
+    "level": 3,
+    "score": 0.3292999863624573
+   },
+   {
+    "id": "https://openalex.org/C177606310",
+    "wikidata": "https://www.wikidata.org/wiki/Q5674297",
+    "display_name": "Adaptability",
+    "level": 2,
+    "score": 0.32690000534057617
+   },
+   {
+    "id": "https://openalex.org/C2778820799",
+    "wikidata": "https://www.wikidata.org/wiki/Q3454688",
+    "display_name": "Cost reduction",
+    "level": 2,
+    "score": 0.310699999332428
+   },
+   {
+    "id": "https://openalex.org/C194648553",
+    "wikidata": "https://www.wikidata.org/wiki/Q1364774",
+    "display_name": "Spare part",
+    "level": 2,
+    "score": 0.29980000853538513
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2989000082015991
+   },
+   {
+    "id": "https://openalex.org/C206139338",
+    "wikidata": "https://www.wikidata.org/wiki/Q192355",
+    "display_name": "Raw material",
+    "level": 2,
+    "score": 0.29429998993873596
+   },
+   {
+    "id": "https://openalex.org/C86251818",
+    "wikidata": "https://www.wikidata.org/wiki/Q816754",
+    "display_name": "Benchmarking",
+    "level": 2,
+    "score": 0.2793000042438507
+   },
+   {
+    "id": "https://openalex.org/C135510737",
+    "wikidata": "https://www.wikidata.org/wiki/Q860554",
+    "display_name": "Performance indicator",
+    "level": 2,
+    "score": 0.2734000086784363
+   },
+   {
+    "id": "https://openalex.org/C112930515",
+    "wikidata": "https://www.wikidata.org/wiki/Q4389547",
+    "display_name": "Risk analysis (engineering)",
+    "level": 1,
+    "score": 0.263700008392334
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.26010000705718994
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2574000060558319
+   },
+   {
+    "id": "https://openalex.org/C70401792",
+    "wikidata": "https://www.wikidata.org/wiki/Q2323664",
+    "display_name": "Industrial ecology",
+    "level": 3,
+    "score": 0.2547999918460846
+   },
+   {
+    "id": "https://openalex.org/C552854447",
+    "wikidata": "https://www.wikidata.org/wiki/Q131201",
+    "display_name": "Sustainable development",
+    "level": 2,
+    "score": 0.2531000077724457
+   },
+   {
+    "id": "https://openalex.org/C26517878",
+    "wikidata": "https://www.wikidata.org/wiki/Q228039",
+    "display_name": "Key (lock)",
+    "level": 2,
+    "score": 0.2515000104904175
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/978-981-95-8872-5_32",
+    "doi": "https://doi.org/10.1007/978-981-95-8872-5_32",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-981-95-8872-5_32",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210178770",
+     "display_name": "Lecture notes in civil engineering",
+     "issn_l": "2366-2565",
+     "issn": [
+      "2366-2565",
+      "2366-2557"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Lecture Notes in Civil Engineering",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 1.0
+   },
+   {
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12",
+    "score": 1.0
+   },
+   {
+    "display_name": "Climate action",
+    "id": "https://metadata.un.org/sdg/13",
+    "score": 0.5351999998092651
+   },
+   {
+    "display_name": "Sustainable cities and communities",
+    "id": "https://metadata.un.org/sdg/11",
+    "score": 0.5142999887466431
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 16,
+  "referenced_works": [
+   "https://openalex.org/W617946070",
+   "https://openalex.org/W2801638966",
+   "https://openalex.org/W3043327744",
+   "https://openalex.org/W3111082827",
+   "https://openalex.org/W3186802024",
+   "https://openalex.org/W4386266577",
+   "https://openalex.org/W4391023511",
+   "https://openalex.org/W4394911220",
+   "https://openalex.org/W4396774040",
+   "https://openalex.org/W4396927180",
+   "https://openalex.org/W4401476809",
+   "https://openalex.org/W4401892488",
+   "https://openalex.org/W4404068263",
+   "https://openalex.org/W4404919074",
+   "https://openalex.org/W4406558773",
+   "https://openalex.org/W4407762527"
+  ],
+  "related_works": [
+   "https://openalex.org/W4383876925",
+   "https://openalex.org/W4415411596",
+   "https://openalex.org/W4412605735",
+   "https://openalex.org/W7117986227",
+   "https://openalex.org/W7114915142",
+   "https://openalex.org/W7220709541",
+   "https://openalex.org/W7123480161",
+   "https://openalex.org/W7125601891",
+   "https://openalex.org/W7163644004",
+   "https://openalex.org/W7160208153"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7167456570",
+  "counts_by_year": [],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2026-07-07T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:08+07:00"
+}

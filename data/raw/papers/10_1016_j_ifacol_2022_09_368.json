@@ -1,0 +1,1166 @@
+{
+ "doi": "10.1016/j.ifacol.2022.09.368",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Balance efficient shuttle routing and fast order execution on a vehicle compound",
+  "abstract": "Vehicle compounds, especially at large seaports, are essential hubs for finished vehicle logistics. They serve as a link between different traffic carriers, i.e. vessels, trains and lorries. At the same time, they offer large storage areas, which act as a buffer for the inbound and outbound logistics. The increasing capacity of vessels and a decreasing number of lay days challenges the compounds to implement an efficient inter-terminal logistic to keep up with the resulting time restrictions. As vehicles have to be loaded/unloaded by drivers (roll-on/roll-off) and shuttles are used to transfer drivers to these vehicles, an efficient shuttle routing is crucial for picking up and dropping off drivers in appropriate time. A high productivity has to be ensured by proceeding many vehicles. While we formulate the assignment of vehicles to drivers as orders and optional usage of shuttles in an assignment problem, we separate the routing problem for the shuttles to attenuate the computational effort. While this separation allows for flexibility to choose different routing algorithms, they affect the overall performance, i.e. the number of completed orders. We implement a FIFO and a Branch and Bound routing algorithm. For the latter, we introduce penalty parameters to weight a fast execution of orders against an efficient shuttle routing. The parameters are explored in a full-factorial sampling to evaluate the performance.",
+  "abstract_source": "OpenAlex",
+  "authors": "Sprodowski T.",
+  "year": "2022",
+  "journal": "IFAC Papersonline",
+  "doi": "10.1016/j.ifacol.2022.09.368",
+  "issn": "",
+  "eissn": "24058963",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85144571103"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4312967706",
+  "doi": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+  "title": "Balance efficient shuttle routing and fast order execution on a vehicle compound",
+  "display_name": "Balance efficient shuttle routing and fast order execution on a vehicle compound",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4312967706",
+   "doi": "https://doi.org/10.1016/j.ifacol.2022.09.368"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.ifacol.2022.09.368",
+   "doi": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4312967706"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5091607528",
+     "display_name": "Tobias Sprodowski",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6792-5126",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6792-5126"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I180437899",
+      "display_name": "University of Bremen",
+      "ror": "https://ror.org/04ers2y35",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I180437899"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387156409",
+      "display_name": "Bremer Institut für Produktion und Logistik GmbH",
+      "ror": "https://ror.org/00j5we857",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4387156409"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tobias Sprodowski",
+    "raw_affiliation_strings": [
+     "BIBA - Bremer Institut für Produktion und Logistik GmbH at the University of Bremen, Hochschulring 20, 28359 Bremen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "BIBA - Bremer Institut für Produktion und Logistik GmbH at the University of Bremen, Hochschulring 20, 28359 Bremen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I180437899",
+       "https://openalex.org/I4387156409"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5009086655",
+     "display_name": "Marit Hoff-Hoffmeyer-Zlotnik",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5640-6155",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5640-6155"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I180437899",
+      "display_name": "University of Bremen",
+      "ror": "https://ror.org/04ers2y35",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I180437899"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387156409",
+      "display_name": "Bremer Institut für Produktion und Logistik GmbH",
+      "ror": "https://ror.org/00j5we857",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4387156409"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marit Hoff-Hoffmeyer-Zlotnik",
+    "raw_affiliation_strings": [
+     "BIBA - Bremer Institut für Produktion und Logistik GmbH at the University of Bremen, Hochschulring 20, 28359 Bremen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "BIBA - Bremer Institut für Produktion und Logistik GmbH at the University of Bremen, Hochschulring 20, 28359 Bremen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I180437899",
+       "https://openalex.org/I4387156409"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5005165934",
+     "display_name": "Michael Freitag",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1767-9104",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1767-9104"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I180437899",
+      "display_name": "University of Bremen",
+      "ror": "https://ror.org/04ers2y35",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I180437899"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Michael Freitag",
+    "raw_affiliation_strings": [
+     "University of Bremen, Faculty of Production Engineering, Badgasteiner Straße 1, 28359 Bremen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Bremen, Faculty of Production Engineering, Badgasteiner Straße 1, 28359 Bremen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I180437899"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+   "value": 0,
+   "currency": "USD",
+   "value_usd": 0
+  },
+  "apc_paid": null,
+  "fwci": 0.0904,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.32894344,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 50,
+   "max": 59
+  },
+  "biblio": {
+   "volume": "55",
+   "issue": "10",
+   "first_page": "61",
+   "last_page": "66"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11223",
+   "display_name": "Maritime Ports and Logistics",
+   "score": 0.7666000127792358,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11223",
+    "display_name": "Maritime Ports and Logistics",
+    "score": 0.7666000127792358,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10567",
+    "display_name": "Vehicle Routing Optimization Methods",
+    "score": 0.227400004863739,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 0.0017000000225380063,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/driver-assignment",
+    "display_name": "driver assignment",
+    "score": 0.5910000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/order-execution",
+    "display_name": "order execution",
+    "score": 0.6060000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/assignment-problem",
+    "display_name": "assignment problem",
+    "score": 0.671999990940094
+   },
+   {
+    "id": "https://openalex.org/keywords/branch-and-bound",
+    "display_name": "branch and bound",
+    "score": 0.7820000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/penalty-parameter",
+    "display_name": "penalty parameter",
+    "score": 0.8980000019073486
+   },
+   {
+    "id": "https://openalex.org/keywords/seaports",
+    "display_name": "seaports",
+    "score": 0.6549999713897705
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C74172769",
+    "wikidata": "https://www.wikidata.org/wiki/Q1446839",
+    "display_name": "Routing (electronic design automation)",
+    "level": 2,
+    "score": 0.6500022411346436
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.620278000831604
+   },
+   {
+    "id": "https://openalex.org/C2780598303",
+    "wikidata": "https://www.wikidata.org/wiki/Q65921492",
+    "display_name": "Flexibility (engineering)",
+    "level": 2,
+    "score": 0.5786504745483398
+   },
+   {
+    "id": "https://openalex.org/C123784306",
+    "wikidata": "https://www.wikidata.org/wiki/Q944041",
+    "display_name": "Vehicle routing problem",
+    "level": 3,
+    "score": 0.5393199324607849
+   },
+   {
+    "id": "https://openalex.org/C52121051",
+    "wikidata": "https://www.wikidata.org/wiki/Q43193",
+    "display_name": "Truck",
+    "level": 2,
+    "score": 0.48854097723960876
+   },
+   {
+    "id": "https://openalex.org/C168956720",
+    "wikidata": "https://www.wikidata.org/wiki/Q3123181",
+    "display_name": "Column generation",
+    "level": 2,
+    "score": 0.4825291335582733
+   },
+   {
+    "id": "https://openalex.org/C2777145635",
+    "wikidata": "https://www.wikidata.org/wiki/Q515636",
+    "display_name": "FIFO (computing and electronics)",
+    "level": 2,
+    "score": 0.456862211227417
+   },
+   {
+    "id": "https://openalex.org/C182306322",
+    "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+    "display_name": "Order (exchange)",
+    "level": 2,
+    "score": 0.44175484776496887
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3500513434410095
+   },
+   {
+    "id": "https://openalex.org/C31258907",
+    "wikidata": "https://www.wikidata.org/wiki/Q1301371",
+    "display_name": "Computer network",
+    "level": 1,
+    "score": 0.3131120204925537
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.23942053318023682
+   },
+   {
+    "id": "https://openalex.org/C171146098",
+    "wikidata": "https://www.wikidata.org/wiki/Q124192",
+    "display_name": "Automotive engineering",
+    "level": 1,
+    "score": 0.18399062752723694
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.18398603796958923
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.10451307892799377
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.0993959903717041
+   },
+   {
+    "id": "https://openalex.org/C105795698",
+    "wikidata": "https://www.wikidata.org/wiki/Q12483",
+    "display_name": "Statistics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C9390403",
+    "wikidata": "https://www.wikidata.org/wiki/Q3966",
+    "display_name": "Computer hardware",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.ifacol.2022.09.368",
+    "doi": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2898405271",
+     "display_name": "IFAC-PapersOnLine",
+     "issn_l": "2405-8963",
+     "issn": [
+      "2405-8963",
+      "2405-8971"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IFAC-PapersOnLine",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1016/j.ifacol.2022.09.368",
+   "doi": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.ifacol.2022.09.368",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2898405271",
+    "display_name": "IFAC-PapersOnLine",
+    "issn_l": "2405-8963",
+    "issn": [
+     "2405-8963",
+     "2405-8971"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IFAC-PapersOnLine",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "score": 0.5378999710083008,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G6104429194",
+    "display_name": null,
+    "funder_award_id": "FKZ 19H20001B",
+    "funder_id": "https://openalex.org/F4320310476",
+    "funder_display_name": "Bundesministerium für Verkehr und Digitale Infrastruktur"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320310476",
+    "display_name": "Bundesministerium für Verkehr und Digitale Infrastruktur",
+    "ror": "https://ror.org/00e3ns026"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 13,
+  "referenced_works": [
+   "https://openalex.org/W1989604479",
+   "https://openalex.org/W1991118735",
+   "https://openalex.org/W2018679674",
+   "https://openalex.org/W2018691209",
+   "https://openalex.org/W2045481516",
+   "https://openalex.org/W2060422572",
+   "https://openalex.org/W2580224639",
+   "https://openalex.org/W2737844259",
+   "https://openalex.org/W3042166865",
+   "https://openalex.org/W3125642975",
+   "https://openalex.org/W3129736740",
+   "https://openalex.org/W3144374151",
+   "https://openalex.org/W3159466381"
+  ],
+  "related_works": [
+   "https://openalex.org/W3144374151",
+   "https://openalex.org/W4379654046",
+   "https://openalex.org/W3003493775",
+   "https://openalex.org/W566977352",
+   "https://openalex.org/W4411728887",
+   "https://openalex.org/W3027376394",
+   "https://openalex.org/W2069907293",
+   "https://openalex.org/W4285194169",
+   "https://openalex.org/W4383556246",
+   "https://openalex.org/W2903922137"
+  ],
+  "abstract_inverted_index": {
+   "Vehicle": [
+    0
+   ],
+   "compounds,": [
+    1
+   ],
+   "especially": [
+    2
+   ],
+   "at": [
+    3
+   ],
+   "large": [
+    4,
+    33
+   ],
+   "seaports,": [
+    5
+   ],
+   "are": [
+    6,
+    87,
+    209
+   ],
+   "essential": [
+    7
+   ],
+   "hubs": [
+    8
+   ],
+   "for": [
+    9,
+    41,
+    101,
+    147,
+    159
+   ],
+   "finished": [
+    10
+   ],
+   "vehicle": [
+    11
+   ],
+   "logistics.": [
+    12,
+    46
+   ],
+   "They": [
+    13
+   ],
+   "serve": [
+    14
+   ],
+   "as": [
+    15,
+    38,
+    131
+   ],
+   "a": [
+    16,
+    39,
+    53,
+    179,
+    182,
+    197,
+    212
+   ],
+   "link": [
+    17
+   ],
+   "between": [
+    18
+   ],
+   "different": [
+    19,
+    163
+   ],
+   "traffic": [
+    20
+   ],
+   "carriers,": [
+    21
+   ],
+   "i.e.": [
+    22,
+    171
+   ],
+   "vessels,": [
+    23
+   ],
+   "trains": [
+    24
+   ],
+   "and": [
+    25,
+    44,
+    52,
+    85,
+    104,
+    133,
+    181,
+    184
+   ],
+   "lorries.": [
+    26
+   ],
+   "At": [
+    27
+   ],
+   "the": [
+    28,
+    42,
+    60,
+    72,
+    125,
+    144,
+    148,
+    152,
+    168,
+    172,
+    189,
+    217
+   ],
+   "same": [
+    29
+   ],
+   "time,": [
+    30
+   ],
+   "they": [
+    31,
+    166
+   ],
+   "offer": [
+    32
+   ],
+   "storage": [
+    34
+   ],
+   "areas,": [
+    35
+   ],
+   "which": [
+    36
+   ],
+   "act": [
+    37
+   ],
+   "buffer": [
+    40
+   ],
+   "inbound": [
+    43
+   ],
+   "outbound": [
+    45
+   ],
+   "The": [
+    47,
+    207
+   ],
+   "increasing": [
+    48
+   ],
+   "capacity": [
+    49
+   ],
+   "of": [
+    50,
+    56,
+    127,
+    136,
+    174,
+    200
+   ],
+   "vessels": [
+    51
+   ],
+   "decreasing": [
+    54
+   ],
+   "number": [
+    55,
+    173
+   ],
+   "lay": [
+    57
+   ],
+   "days": [
+    58
+   ],
+   "challenges": [
+    59
+   ],
+   "compounds": [
+    61
+   ],
+   "to": [
+    62,
+    68,
+    79,
+    89,
+    92,
+    115,
+    129,
+    150,
+    161,
+    195,
+    215
+   ],
+   "implement": [
+    63,
+    178
+   ],
+   "an": [
+    64,
+    95,
+    139,
+    203
+   ],
+   "efficient": [
+    65,
+    96,
+    204
+   ],
+   "inter-terminal": [
+    66
+   ],
+   "logistic": [
+    67
+   ],
+   "keep": [
+    69
+   ],
+   "up": [
+    70,
+    103
+   ],
+   "with": [
+    71
+   ],
+   "resulting": [
+    73
+   ],
+   "time": [
+    74
+   ],
+   "restrictions.": [
+    75
+   ],
+   "As": [
+    76
+   ],
+   "vehicles": [
+    77,
+    128
+   ],
+   "have": [
+    78
+   ],
+   "be": [
+    80,
+    116
+   ],
+   "loaded/unloaded": [
+    81
+   ],
+   "by": [
+    82,
+    118
+   ],
+   "drivers": [
+    83,
+    91,
+    107,
+    130
+   ],
+   "(roll-on/roll-off)": [
+    84
+   ],
+   "shuttles": [
+    86,
+    137,
+    149
+   ],
+   "used": [
+    88
+   ],
+   "transfer": [
+    90
+   ],
+   "these": [
+    93
+   ],
+   "vehicles,": [
+    94
+   ],
+   "shuttle": [
+    97,
+    205
+   ],
+   "routing": [
+    98,
+    145,
+    164,
+    186
+   ],
+   "is": [
+    99
+   ],
+   "crucial": [
+    100
+   ],
+   "picking": [
+    102
+   ],
+   "dropping": [
+    105
+   ],
+   "off": [
+    106
+   ],
+   "in": [
+    108,
+    138,
+    211
+   ],
+   "appropriate": [
+    109
+   ],
+   "time.": [
+    110
+   ],
+   "A": [
+    111
+   ],
+   "high": [
+    112
+   ],
+   "productivity": [
+    113
+   ],
+   "has": [
+    114
+   ],
+   "ensured": [
+    117
+   ],
+   "proceeding": [
+    119
+   ],
+   "many": [
+    120
+   ],
+   "vehicles.": [
+    121
+   ],
+   "While": [
+    122,
+    155
+   ],
+   "we": [
+    123,
+    142,
+    191
+   ],
+   "formulate": [
+    124
+   ],
+   "assignment": [
+    126,
+    140
+   ],
+   "orders": [
+    132,
+    201
+   ],
+   "optional": [
+    134
+   ],
+   "usage": [
+    135
+   ],
+   "problem,": [
+    141
+   ],
+   "separate": [
+    143
+   ],
+   "problem": [
+    146
+   ],
+   "attenuate": [
+    151
+   ],
+   "computational": [
+    153
+   ],
+   "effort.": [
+    154
+   ],
+   "this": [
+    156
+   ],
+   "separation": [
+    157
+   ],
+   "allows": [
+    158
+   ],
+   "flexibility": [
+    160
+   ],
+   "choose": [
+    162
+   ],
+   "algorithms,": [
+    165
+   ],
+   "affect": [
+    167
+   ],
+   "overall": [
+    169
+   ],
+   "performance,": [
+    170
+   ],
+   "completed": [
+    175
+   ],
+   "orders.": [
+    176
+   ],
+   "We": [
+    177
+   ],
+   "FIFO": [
+    180
+   ],
+   "Branch": [
+    183
+   ],
+   "Bound": [
+    185
+   ],
+   "algorithm.": [
+    187
+   ],
+   "For": [
+    188
+   ],
+   "latter,": [
+    190
+   ],
+   "introduce": [
+    192
+   ],
+   "penalty": [
+    193
+   ],
+   "parameters": [
+    194,
+    208
+   ],
+   "weight": [
+    196
+   ],
+   "fast": [
+    198
+   ],
+   "execution": [
+    199
+   ],
+   "against": [
+    202
+   ],
+   "routing.": [
+    206
+   ],
+   "explored": [
+    210
+   ],
+   "full-factorial": [
+    213
+   ],
+   "sampling": [
+    214
+   ],
+   "evaluate": [
+    216
+   ],
+   "performance.": [
+    218
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4312967706",
+  "counts_by_year": [
+   {
+    "year": 2023,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2023-01-05T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:52+07:00"
+}

@@ -1,0 +1,1149 @@
+{
+ "doi": "10.1088/1755-1315/1358/1/012026",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Measurement of Raw Material Inventory Performance at Halal Frozen Food Business",
+  "abstract": "Manufacturing companies often provide supplies of raw materials so that the production process runs smoothly. Initial observations on halal frozen food businesses that use chicken and shrimp as the main ingredients show that material procurement activities are carried out daily and materials are purchased more when prices on the market are down. The company’s historical data shows a shortage of chicken raw material supplies in April due to increased demand, while raw material supplies were insufficient, and raw material prices tended to be high. This research was conducted to measure the performance of raw material inventory at halal frozen food companies using the inventory turnover rate, inventory days of supply, and fill rate methods and to calculate the optimal amount of raw material inventory with EOQ, safety stock, and reorder point (ROP). The inventory turnover rate calculation for chicken raw materials shows the best value in June 2022 of 68.35, the results of the analysis of the best inventory turnover rate for shrimp raw materials in March 2022 are 68.79. The calculation of inventory days of supply for chicken raw materials shows the best value in December 2022 of 0.98 days, calculation of inventory days of supply for shrimp shows the best value in February 2023 of 0.91 days. The fill rate is 100%. The research results show that inventory performance in the halal frozen food business is good. To avoid raw material shortages in the future, companies can use the Economic Order Quantity guide in ordering raw materials.",
+  "abstract_source": "OpenAlex",
+  "authors": "Wahyuni D.",
+  "year": "2024",
+  "journal": "Iop Conference Series Earth and Environmental Science",
+  "doi": "10.1088/1755-1315/1358/1/012026",
+  "issn": "17551307",
+  "eissn": "17551315",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85197310474"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4399807781",
+  "doi": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+  "title": "Measurement of Raw Material Inventory Performance at Halal Frozen Food Business",
+  "display_name": "Measurement of Raw Material Inventory Performance at Halal Frozen Food Business",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-06-01",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4399807781",
+   "doi": "https://doi.org/10.1088/1755-1315/1358/1/012026"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1088/1755-1315/1358/1/012026",
+   "doi": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210195883",
+    "display_name": "IOP Conference Series Earth and Environmental Science",
+    "issn_l": "1755-1315",
+    "issn": [
+     "1755-1315",
+     "1755-1307"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320083",
+    "host_organization_name": "IOP Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320083",
+     "https://openalex.org/P4310311669"
+    ],
+    "host_organization_lineage_names": [
+     "IOP Publishing",
+     "Institute of Physics"
+    ],
+    "type": "conference"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IOP Conference Series: Earth and Environmental Science",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4399807781"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "diamond",
+   "oa_url": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5023572446",
+     "display_name": "Dini Wahyuni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6182-3607",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6182-3607"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I254887060",
+      "display_name": "Universitas Sumatera Utara",
+      "ror": "https://ror.org/01kknrc90",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dini Wahyuni",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara",
+      "institution_ids": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5025286363",
+     "display_name": "Mohammad Azmi Fadli",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I254887060",
+      "display_name": "Universitas Sumatera Utara",
+      "ror": "https://ror.org/01kknrc90",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mohammad Azmi Fadli",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara",
+      "institution_ids": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5041131860",
+     "display_name": "Irwan Budiman",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7816-2796",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7816-2796"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I254887060",
+      "display_name": "Universitas Sumatera Utara",
+      "ror": "https://ror.org/01kknrc90",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Irwan Budiman",
+    "raw_affiliation_strings": [
+     "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Faculty of Engineering, Universitas Sumatera Utara",
+      "institution_ids": [
+       "https://openalex.org/I254887060"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5023572446",
+   "https://openalex.org/A5025286363",
+   "https://openalex.org/A5041131860"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I254887060"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.6415,
+  "has_fulltext": false,
+  "cited_by_count": 2,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.6465941,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 65,
+   "max": 71
+  },
+  "biblio": {
+   "volume": "1358",
+   "issue": "1",
+   "first_page": "012026",
+   "last_page": "012026"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9897000193595886,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9897000193595886,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.0031999999191612005,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T14121",
+    "display_name": "Business Logistics and Inventory Control",
+    "score": 0.003100000089034438,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/fill-rate",
+    "display_name": "fill rate",
+    "score": 0.9980000257492065
+   },
+   {
+    "id": "https://openalex.org/keywords/economic-order-quantity",
+    "display_name": "economic order quantity",
+    "score": 0.9330000281333923
+   },
+   {
+    "id": "https://openalex.org/keywords/safety-stock",
+    "display_name": "safety stock",
+    "score": 0.9950000047683716
+   },
+   {
+    "id": "https://openalex.org/keywords/reorder-point",
+    "display_name": "reorder point",
+    "score": 0.9890000224113464
+   },
+   {
+    "id": "https://openalex.org/keywords/raw-material-shortages",
+    "display_name": "raw material shortages",
+    "score": 0.75
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C206139338",
+    "wikidata": "https://www.wikidata.org/wiki/Q192355",
+    "display_name": "Raw material",
+    "level": 2,
+    "score": 0.8591766357421875
+   },
+   {
+    "id": "https://openalex.org/C194051981",
+    "wikidata": "https://www.wikidata.org/wiki/Q1337691",
+    "display_name": "Economic shortage",
+    "level": 3,
+    "score": 0.6345008611679077
+   },
+   {
+    "id": "https://openalex.org/C201650216",
+    "wikidata": "https://www.wikidata.org/wiki/Q829492",
+    "display_name": "Procurement",
+    "level": 2,
+    "score": 0.6223147511482239
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.6018755435943604
+   },
+   {
+    "id": "https://openalex.org/C90357287",
+    "wikidata": "https://www.wikidata.org/wiki/Q3933138",
+    "display_name": "Reorder point",
+    "level": 4,
+    "score": 0.5723332166671753
+   },
+   {
+    "id": "https://openalex.org/C1199943",
+    "wikidata": "https://www.wikidata.org/wiki/Q451299",
+    "display_name": "Economic order quantity",
+    "level": 3,
+    "score": 0.5281980633735657
+   },
+   {
+    "id": "https://openalex.org/C2776841996",
+    "wikidata": "https://www.wikidata.org/wiki/Q1517781",
+    "display_name": "Shrimp",
+    "level": 2,
+    "score": 0.46313077211380005
+   },
+   {
+    "id": "https://openalex.org/C3018607231",
+    "wikidata": "https://www.wikidata.org/wiki/Q1460730",
+    "display_name": "Recovery rate",
+    "level": 2,
+    "score": 0.4197571277618408
+   },
+   {
+    "id": "https://openalex.org/C37621935",
+    "wikidata": "https://www.wikidata.org/wiki/Q3606845",
+    "display_name": "Agricultural science",
+    "level": 1,
+    "score": 0.41054463386535645
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.4041808247566223
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.365159273147583
+   },
+   {
+    "id": "https://openalex.org/C54750564",
+    "wikidata": "https://www.wikidata.org/wiki/Q26643",
+    "display_name": "Commerce",
+    "level": 1,
+    "score": 0.3261280655860901
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.26191312074661255
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.14286834001541138
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.13394969701766968
+   },
+   {
+    "id": "https://openalex.org/C505870484",
+    "wikidata": "https://www.wikidata.org/wiki/Q180538",
+    "display_name": "Fishery",
+    "level": 1,
+    "score": 0.11026856303215027
+   },
+   {
+    "id": "https://openalex.org/C185592680",
+    "wikidata": "https://www.wikidata.org/wiki/Q2329",
+    "display_name": "Chemistry",
+    "level": 0,
+    "score": 0.08974519371986389
+   },
+   {
+    "id": "https://openalex.org/C178790620",
+    "wikidata": "https://www.wikidata.org/wiki/Q11351",
+    "display_name": "Organic chemistry",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C138885662",
+    "wikidata": "https://www.wikidata.org/wiki/Q5891",
+    "display_name": "Philosophy",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2778137410",
+    "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+    "display_name": "Government (linguistics)",
+    "level": 2,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C43617362",
+    "wikidata": "https://www.wikidata.org/wiki/Q170050",
+    "display_name": "Chromatography",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C41895202",
+    "wikidata": "https://www.wikidata.org/wiki/Q8162",
+    "display_name": "Linguistics",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1088/1755-1315/1358/1/012026",
+    "doi": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210195883",
+     "display_name": "IOP Conference Series Earth and Environmental Science",
+     "issn_l": "1755-1315",
+     "issn": [
+      "1755-1315",
+      "1755-1307"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "norway-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320083",
+     "host_organization_name": "IOP Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320083",
+      "https://openalex.org/P4310311669"
+     ],
+     "host_organization_lineage_names": [
+      "IOP Publishing",
+      "Institute of Physics"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IOP Conference Series: Earth and Environmental Science",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1088/1755-1315/1358/1/012026",
+   "doi": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1088/1755-1315/1358/1/012026",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210195883",
+    "display_name": "IOP Conference Series Earth and Environmental Science",
+    "issn_l": "1755-1315",
+    "issn": [
+     "1755-1315",
+     "1755-1307"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320083",
+    "host_organization_name": "IOP Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320083",
+     "https://openalex.org/P4310311669"
+    ],
+    "host_organization_lineage_names": [
+     "IOP Publishing",
+     "Institute of Physics"
+    ],
+    "type": "conference"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IOP Conference Series: Earth and Environmental Science",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/2",
+    "score": 0.8409000039100647,
+    "display_name": "Zero hunger"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 7,
+  "referenced_works": [
+   "https://openalex.org/W2337220000",
+   "https://openalex.org/W2938435109",
+   "https://openalex.org/W2946500890",
+   "https://openalex.org/W3021548480",
+   "https://openalex.org/W3031069235",
+   "https://openalex.org/W4383340187",
+   "https://openalex.org/W7215033733"
+  ],
+  "related_works": [
+   "https://openalex.org/W7203600282",
+   "https://openalex.org/W7117448683",
+   "https://openalex.org/W7216482671",
+   "https://openalex.org/W7131621857",
+   "https://openalex.org/W4378909080",
+   "https://openalex.org/W7217117628",
+   "https://openalex.org/W3195998334",
+   "https://openalex.org/W3159033258",
+   "https://openalex.org/W4409890256",
+   "https://openalex.org/W3104694459"
+  ],
+  "abstract_inverted_index": {
+   "Manufacturing": [
+    0
+   ],
+   "companies": [
+    1,
+    100,
+    237
+   ],
+   "often": [
+    2
+   ],
+   "provide": [
+    3
+   ],
+   "supplies": [
+    4,
+    63,
+    73
+   ],
+   "of": [
+    5,
+    59,
+    92,
+    108,
+    120,
+    148,
+    152,
+    155,
+    172,
+    175,
+    188,
+    192,
+    195,
+    206
+   ],
+   "raw": [
+    6,
+    61,
+    71,
+    77,
+    93,
+    121,
+    139,
+    163,
+    179,
+    231,
+    247
+   ],
+   "materials": [
+    7,
+    41,
+    140,
+    164,
+    180
+   ],
+   "so": [
+    8
+   ],
+   "that": [
+    9,
+    22,
+    32,
+    218
+   ],
+   "the": [
+    10,
+    28,
+    48,
+    90,
+    102,
+    117,
+    142,
+    150,
+    153,
+    156,
+    182,
+    200,
+    222,
+    235,
+    240
+   ],
+   "production": [
+    11
+   ],
+   "process": [
+    12
+   ],
+   "runs": [
+    13
+   ],
+   "smoothly.": [
+    14
+   ],
+   "Initial": [
+    15
+   ],
+   "observations": [
+    16
+   ],
+   "on": [
+    17,
+    47
+   ],
+   "halal": [
+    18,
+    97,
+    223
+   ],
+   "frozen": [
+    19,
+    98,
+    224
+   ],
+   "food": [
+    20,
+    99,
+    225
+   ],
+   "businesses": [
+    21
+   ],
+   "use": [
+    23,
+    239
+   ],
+   "chicken": [
+    24,
+    60,
+    138,
+    178
+   ],
+   "and": [
+    25,
+    40,
+    76,
+    110,
+    114,
+    128
+   ],
+   "shrimp": [
+    26,
+    162,
+    198
+   ],
+   "as": [
+    27
+   ],
+   "main": [
+    29
+   ],
+   "ingredients": [
+    30
+   ],
+   "show": [
+    31,
+    217
+   ],
+   "material": [
+    33,
+    62,
+    72,
+    78,
+    94,
+    122,
+    232
+   ],
+   "procurement": [
+    34
+   ],
+   "activities": [
+    35
+   ],
+   "are": [
+    36,
+    42,
+    50,
+    168
+   ],
+   "carried": [
+    37
+   ],
+   "out": [
+    38
+   ],
+   "daily": [
+    39
+   ],
+   "purchased": [
+    43
+   ],
+   "more": [
+    44
+   ],
+   "when": [
+    45
+   ],
+   "prices": [
+    46,
+    79
+   ],
+   "market": [
+    49
+   ],
+   "down.": [
+    51
+   ],
+   "The": [
+    52,
+    132,
+    170,
+    209,
+    214
+   ],
+   "company’s": [
+    53
+   ],
+   "historical": [
+    54
+   ],
+   "data": [
+    55
+   ],
+   "shows": [
+    56,
+    141,
+    181,
+    199
+   ],
+   "a": [
+    57
+   ],
+   "shortage": [
+    58
+   ],
+   "in": [
+    64,
+    145,
+    165,
+    185,
+    203,
+    221,
+    234,
+    245
+   ],
+   "April": [
+    65
+   ],
+   "due": [
+    66
+   ],
+   "to": [
+    67,
+    81,
+    88,
+    115
+   ],
+   "increased": [
+    68
+   ],
+   "demand,": [
+    69
+   ],
+   "while": [
+    70
+   ],
+   "were": [
+    74
+   ],
+   "insufficient,": [
+    75
+   ],
+   "tended": [
+    80
+   ],
+   "be": [
+    82
+   ],
+   "high.": [
+    83
+   ],
+   "This": [
+    84
+   ],
+   "research": [
+    85,
+    215
+   ],
+   "was": [
+    86
+   ],
+   "conducted": [
+    87
+   ],
+   "measure": [
+    89
+   ],
+   "performance": [
+    91,
+    220
+   ],
+   "inventory": [
+    95,
+    103,
+    106,
+    123,
+    133,
+    158,
+    173,
+    193,
+    219
+   ],
+   "at": [
+    96
+   ],
+   "using": [
+    101
+   ],
+   "turnover": [
+    104,
+    134,
+    159
+   ],
+   "rate,": [
+    105
+   ],
+   "days": [
+    107,
+    174,
+    194
+   ],
+   "supply,": [
+    109
+   ],
+   "fill": [
+    111,
+    210
+   ],
+   "rate": [
+    112,
+    135,
+    160,
+    211
+   ],
+   "methods": [
+    113
+   ],
+   "calculate": [
+    116
+   ],
+   "optimal": [
+    118
+   ],
+   "amount": [
+    119
+   ],
+   "with": [
+    124
+   ],
+   "EOQ,": [
+    125
+   ],
+   "safety": [
+    126
+   ],
+   "stock,": [
+    127
+   ],
+   "reorder": [
+    129
+   ],
+   "point": [
+    130
+   ],
+   "(ROP).": [
+    131
+   ],
+   "calculation": [
+    136,
+    171,
+    191
+   ],
+   "for": [
+    137,
+    161,
+    177,
+    197
+   ],
+   "best": [
+    143,
+    157,
+    183,
+    201
+   ],
+   "value": [
+    144,
+    184,
+    202
+   ],
+   "June": [
+    146
+   ],
+   "2022": [
+    147,
+    167,
+    187
+   ],
+   "68.35,": [
+    149
+   ],
+   "results": [
+    151,
+    216
+   ],
+   "analysis": [
+    154
+   ],
+   "March": [
+    166
+   ],
+   "68.79.": [
+    169
+   ],
+   "supply": [
+    176,
+    196
+   ],
+   "December": [
+    186
+   ],
+   "0.98": [
+    189
+   ],
+   "days,": [
+    190
+   ],
+   "February": [
+    204
+   ],
+   "2023": [
+    205
+   ],
+   "0.91": [
+    207
+   ],
+   "days.": [
+    208
+   ],
+   "is": [
+    212,
+    227
+   ],
+   "100%.": [
+    213
+   ],
+   "business": [
+    226
+   ],
+   "good.": [
+    228
+   ],
+   "To": [
+    229
+   ],
+   "avoid": [
+    230
+   ],
+   "shortages": [
+    233
+   ],
+   "future,": [
+    236
+   ],
+   "can": [
+    238
+   ],
+   "Economic": [
+    241
+   ],
+   "Order": [
+    242
+   ],
+   "Quantity": [
+    243
+   ],
+   "guide": [
+    244
+   ],
+   "ordering": [
+    246
+   ],
+   "materials.": [
+    248
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399807781",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 2
+   }
+  ],
+  "updated_date": "2026-12-03T09:09:56.398399",
+  "created_date": "2024-06-20T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:07+07:00"
+}

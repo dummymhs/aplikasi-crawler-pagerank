@@ -1,0 +1,39 @@
+LAPORAN TAHAP 4 - JARINGAN PENULIS DAN KATA KUNCI
+
+Jaringan penulis (tak berarah)
+  simpul        : 407
+  busur         : 816
+  density       : 0.009876
+  rata-rata derajat: 4.01
+  penulis dengan >=2 paper: 13
+
+Jaringan kata kunci (tak berarah)
+  simpul        : 720
+  busur         : 3805
+  density       : 0.014700
+  rata-rata derajat: 10.57
+  kata kunci muncul di >=2 paper: 104
+
+10 penulis dengan paper terbanyak:
+   1.  3 paper | Lina Gozali | ID
+   2.  2 paper | Srikant Gupta | IN
+   3.  2 paper | Tedjo Sukmono | ID
+   4.  2 paper | Inggit Marodiyah | ID
+   5.  2 paper | Valery Lukinskiy | RU
+   6.  2 paper | Darya Bazhina | RU
+   7.  2 paper | Frans Jusuf Daywin | ID
+   8.  2 paper | Erfan Babaee Tırkolaee | TR
+   9.  2 paper | Ankur Das | IN
+  10.  2 paper | Santanu Das | IN
+
+10 kata kunci yang paling sering muncul:
+   1. 40 paper | inventory management
+   2. 13 paper | safety stock
+   3. 11 paper | demand forecasting
+   4.  7 paper | sensitivity analysis
+   5.  7 paper | production planning
+   6.  6 paper | material requirements planning
+   7.  6 paper | Industry 4.0
+   8.  6 paper | economic order quantity
+   9.  5 paper | supply chain management
+  10.  5 paper | production scheduling

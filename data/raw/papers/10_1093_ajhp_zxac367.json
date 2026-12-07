@@ -1,0 +1,1345 @@
+{
+ "doi": "10.1093/ajhp/zxac367",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Implementation of radio-frequency identification technology to optimize medication inventory management in the intraoperative setting",
+  "abstract": "PURPOSE: Manual restocking and tracking of noncontrolled medications in anesthesia workstations (AWSs) is complicated and time intensive, provides several opportunities for error, and lacks perpetual inventory transparency regarding expiration and lot number. This pre-post study assessed the impact of radio-frequency identification (RFID) technology on restocking of noncontrolled medications in AWSs in relation to workflow, improved patient safety due to reduced restocking errors, and restocking accuracy and efficiency, as well as the estimated costs of on-site medication RFID tagging versus purchase of pretagged products. SUMMARY: Pre- and postimplementation process steps were mapped. Randomized AWS tray audits were conducted to assess patient safety, and AWS tray restocking efficiency was measured through stopwatch studies. Time and costs associated with purchase of manufacturer RFID tagged medications versus manually tagging medications on-site were estimated. Pre-post comparisons were completed using descriptive statistics. Prior to implementation, manual AWS restocking took a mean (SD) of 37.9 (24.7) seconds (range, 4.6-135.9 seconds), compared to 145.9 (50.6) seconds (range, 43.4-314.3 seconds) after implementation. The automated workflow took technicians an average of 108 seconds (1.8 minutes) longer than the baseline time. However, restocking errors were reduced by 64.7% and outdated and missing medications eliminated. Manually applying tags to packages containing 25 vials took a mean (SD) of 174.8 (19.8) seconds (range, 131-218 seconds) for smaller vials, compared to 128.1 (21.6) seconds (range, 102-166 seconds) for larger vials. Manual tag application was also more expensive than purchasing of pretagged vials. CONCLUSION: Automated RFID technology for AWS restocking decreased restocking errors but increased the length of time to complete the restocking process.",
+  "abstract_source": "OpenAlex",
+  "authors": "Wilke C.",
+  "year": "2023",
+  "journal": "American Journal of Health System Pharmacy",
+  "doi": "10.1093/ajhp/zxac367",
+  "issn": "10792082",
+  "eissn": "15352900",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85150000349"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4310938216",
+  "doi": "https://doi.org/10.1093/ajhp/zxac367",
+  "title": "Implementation of radio-frequency identification technology to optimize medication inventory management in the intraoperative setting",
+  "display_name": "Implementation of radio-frequency identification technology to optimize medication inventory management in the intraoperative setting",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-12-08",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4310938216",
+   "doi": "https://doi.org/10.1093/ajhp/zxac367",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/36480316"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1093/ajhp/zxac367",
+   "doi": "https://doi.org/10.1093/ajhp/zxac367",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1093/ajhp/zxac367",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S105051383",
+    "display_name": "American Journal of Health-System Pharmacy",
+    "issn_l": "1079-2082",
+    "issn": [
+     "1079-2082",
+     "1535-2900"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-b",
+     "doyens",
+     "jufo-1",
+     "medline",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "American Journal of Health-System Pharmacy",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4310938216"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "pubmed"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5030476204",
+     "display_name": "Carlie Wilke",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I135310074",
+      "display_name": "University of Wisconsin–Madison",
+      "ror": "https://ror.org/01y2jtd41",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I135310074"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210132596",
+      "display_name": "University of Wisconsin Health",
+      "ror": "https://ror.org/03e3qgk42",
+      "country_code": "US",
+      "type": "healthcare",
+      "lineage": [
+       "https://openalex.org/I4210132596"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Carlie Wilke",
+    "raw_affiliation_strings": [
+     "University of Wisconsin Health Pharmacy Services , Madison, WI , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wisconsin Health Pharmacy Services , Madison, WI , USA",
+      "institution_ids": [
+       "https://openalex.org/I135310074",
+       "https://openalex.org/I4210132596"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000584907",
+     "display_name": "Ashley Bowden",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I223532165",
+      "display_name": "University of Utah",
+      "ror": "https://ror.org/03r0ha626",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ashley Bowden",
+    "raw_affiliation_strings": [
+     "University of Utah Health Pharmacy Services , Salt Lake City, UT , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Utah Health Pharmacy Services , Salt Lake City, UT , USA",
+      "institution_ids": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Tom Sanders",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I223532165",
+      "display_name": "University of Utah",
+      "ror": "https://ror.org/03r0ha626",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tom Sanders",
+    "raw_affiliation_strings": [
+     "University of Utah Health Pharmacy Services , Salt Lake City, UT , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Utah Health Pharmacy Services , Salt Lake City, UT , USA",
+      "institution_ids": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029782644",
+     "display_name": "Nancy A. Nickman",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3379-9261",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3379-9261"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I223532165",
+      "display_name": "University of Utah",
+      "ror": "https://ror.org/03r0ha626",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Nancy A Nickman",
+    "raw_affiliation_strings": [
+     "University of Utah College of Pharmacy, Salt Lake City, UT, and University of Utah Health Pharmacy Services , Salt Lake City, UT , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Utah College of Pharmacy, Salt Lake City, UT, and University of Utah Health Pharmacy Services , Salt Lake City, UT , USA",
+      "institution_ids": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5086377020",
+     "display_name": "Payson Ashmead",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2817-7062",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2817-7062"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I223532165",
+      "display_name": "University of Utah",
+      "ror": "https://ror.org/03r0ha626",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Payson Ashmead",
+    "raw_affiliation_strings": [
+     "University of Utah College of Pharmacy, Salt Lake City, UT, and University of Utah Health Pharmacy Services , Salt Lake City, UT , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Utah College of Pharmacy, Salt Lake City, UT, and University of Utah Health Pharmacy Services , Salt Lake City, UT , USA",
+      "institution_ids": [
+       "https://openalex.org/I223532165"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5029782644"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I223532165"
+  ],
+  "apc_list": {
+   "value": 4073,
+   "currency": "USD",
+   "value_usd": 4073
+  },
+  "apc_paid": null,
+  "fwci": 0.8599,
+  "has_fulltext": false,
+  "cited_by_count": 18,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.70170229,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 88,
+   "max": 89
+  },
+  "biblio": {
+   "volume": "80",
+   "issue": "6",
+   "first_page": "384",
+   "last_page": "389"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10986",
+   "display_name": "RFID technology advancements",
+   "score": 0.7856000065803528,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1705",
+    "display_name": "Computer Networks and Communications"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10986",
+    "display_name": "RFID technology advancements",
+    "score": 0.7856000065803528,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1705",
+     "display_name": "Computer Networks and Communications"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10508",
+    "display_name": "Patient Safety and Medication Errors",
+    "score": 0.08869999647140503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2739",
+     "display_name": "Public Health, Environmental and Occupational Health"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/27",
+     "display_name": "Medicine"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/4",
+     "display_name": "Health Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13690",
+    "display_name": "Quality and Safety in Healthcare",
+    "score": 0.02419999986886978,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3607",
+     "display_name": "Medical Laboratory Technology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/36",
+     "display_name": "Health Professions"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/4",
+     "display_name": "Health Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/radio-frequency-identification",
+    "display_name": "radio frequency identification",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/pharmaceutical-inventory-management",
+    "display_name": "drug inventory management",
+    "score": 0.7459999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/anesthesia-machines",
+    "display_name": "anesthesia machines",
+    "score": 0.8240000009536743
+   },
+   {
+    "id": "https://openalex.org/keywords/patient-safety",
+    "display_name": "patient safety",
+    "score": 0.8429999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/workflow-efficiency",
+    "display_name": "workflow efficiency",
+    "score": 0.5950000286102295
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C204222849",
+    "wikidata": "https://www.wikidata.org/wiki/Q104954",
+    "display_name": "Radio-frequency identification",
+    "level": 2,
+    "score": 0.5799362063407898
+   },
+   {
+    "id": "https://openalex.org/C206388871",
+    "wikidata": "https://www.wikidata.org/wiki/Q843994",
+    "display_name": "Stopwatch",
+    "level": 2,
+    "score": 0.5273464918136597
+   },
+   {
+    "id": "https://openalex.org/C199521495",
+    "wikidata": "https://www.wikidata.org/wiki/Q181487",
+    "display_name": "Audit",
+    "level": 2,
+    "score": 0.44604814052581787
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4433342218399048
+   },
+   {
+    "id": "https://openalex.org/C177212765",
+    "wikidata": "https://www.wikidata.org/wiki/Q627335",
+    "display_name": "Workflow",
+    "level": 2,
+    "score": 0.43862879276275635
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.4342251121997833
+   },
+   {
+    "id": "https://openalex.org/C2994044699",
+    "wikidata": "https://www.wikidata.org/wiki/Q1330121",
+    "display_name": "First pass",
+    "level": 2,
+    "score": 0.41936996579170227
+   },
+   {
+    "id": "https://openalex.org/C77088390",
+    "wikidata": "https://www.wikidata.org/wiki/Q8513",
+    "display_name": "Database",
+    "level": 1,
+    "score": 0.4026113748550415
+   },
+   {
+    "id": "https://openalex.org/C71924100",
+    "wikidata": "https://www.wikidata.org/wiki/Q11190",
+    "display_name": "Medicine",
+    "level": 0,
+    "score": 0.3612542748451233
+   },
+   {
+    "id": "https://openalex.org/C105795698",
+    "wikidata": "https://www.wikidata.org/wiki/Q12483",
+    "display_name": "Statistics",
+    "level": 1,
+    "score": 0.24512457847595215
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.2302362322807312
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.16159626841545105
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.1480475664138794
+   },
+   {
+    "id": "https://openalex.org/C121955636",
+    "wikidata": "https://www.wikidata.org/wiki/Q4116214",
+    "display_name": "Accounting",
+    "level": 1,
+    "score": 0.13961753249168396
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.1295638382434845
+   },
+   {
+    "id": "https://openalex.org/C94375191",
+    "wikidata": "https://www.wikidata.org/wiki/Q11205",
+    "display_name": "Arithmetic",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [
+   {
+    "descriptor_ui": "D003365",
+    "descriptor_name": "Costs and Cost Analysis",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D006801",
+    "descriptor_name": "Humans",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D057188",
+    "descriptor_name": "Workflow",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D057233",
+    "descriptor_name": "Radio Frequency Identification Device",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D061214",
+    "descriptor_name": "Patient Safety",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": false
+   }
+  ],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.1093/ajhp/zxac367",
+    "doi": "https://doi.org/10.1093/ajhp/zxac367",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1093/ajhp/zxac367",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S105051383",
+     "display_name": "American Journal of Health-System Pharmacy",
+     "issn_l": "1079-2082",
+     "issn": [
+      "1079-2082",
+      "1535-2900"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "doyens",
+      "jufo-1",
+      "medline",
+      "norway-1",
+      "poland-70",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "American Journal of Health-System Pharmacy",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmid:36480316",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/36480316",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+    "raw_type": "Journal Article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Good health and well-being",
+    "score": 0.9476000070571899,
+    "id": "https://metadata.un.org/sdg/3"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 4,
+  "referenced_works": [
+   "https://openalex.org/W1534154738",
+   "https://openalex.org/W1921168728",
+   "https://openalex.org/W1971301140",
+   "https://openalex.org/W2897072541"
+  ],
+  "related_works": [
+   "https://openalex.org/W2400820137",
+   "https://openalex.org/W2584331423",
+   "https://openalex.org/W2390242147",
+   "https://openalex.org/W2034822017",
+   "https://openalex.org/W89541444",
+   "https://openalex.org/W4311255616",
+   "https://openalex.org/W2004943787",
+   "https://openalex.org/W2561470665",
+   "https://openalex.org/W3009063925",
+   "https://openalex.org/W4411582494"
+  ],
+  "abstract_inverted_index": {
+   "PURPOSE:": [
+    0
+   ],
+   "Manual": [
+    1,
+    226
+   ],
+   "restocking": [
+    2,
+    44,
+    60,
+    63,
+    104,
+    141,
+    181,
+    244,
+    246,
+    257
+   ],
+   "and": [
+    3,
+    14,
+    22,
+    29,
+    62,
+    65,
+    85,
+    101,
+    112,
+    187,
+    189
+   ],
+   "tracking": [
+    4
+   ],
+   "of": [
+    5,
+    38,
+    45,
+    73,
+    80,
+    117,
+    146,
+    170,
+    205,
+    235,
+    252
+   ],
+   "noncontrolled": [
+    6,
+    46
+   ],
+   "medications": [
+    7,
+    47,
+    121,
+    125,
+    191
+   ],
+   "in": [
+    8,
+    48,
+    50
+   ],
+   "anesthesia": [
+    9
+   ],
+   "workstations": [
+    10
+   ],
+   "(AWSs)": [
+    11
+   ],
+   "is": [
+    12
+   ],
+   "complicated": [
+    13
+   ],
+   "time": [
+    15,
+    253
+   ],
+   "intensive,": [
+    16
+   ],
+   "provides": [
+    17
+   ],
+   "several": [
+    18
+   ],
+   "opportunities": [
+    19
+   ],
+   "for": [
+    20,
+    212,
+    223,
+    242
+   ],
+   "error,": [
+    21
+   ],
+   "lacks": [
+    23
+   ],
+   "perpetual": [
+    24
+   ],
+   "inventory": [
+    25
+   ],
+   "transparency": [
+    26
+   ],
+   "regarding": [
+    27
+   ],
+   "expiration": [
+    28
+   ],
+   "lot": [
+    30
+   ],
+   "number.": [
+    31
+   ],
+   "This": [
+    32
+   ],
+   "pre-post": [
+    33
+   ],
+   "study": [
+    34
+   ],
+   "assessed": [
+    35
+   ],
+   "the": [
+    36,
+    70,
+    177,
+    250,
+    256
+   ],
+   "impact": [
+    37
+   ],
+   "radio-frequency": [
+    39
+   ],
+   "identification": [
+    40
+   ],
+   "(RFID)": [
+    41
+   ],
+   "technology": [
+    42,
+    241
+   ],
+   "on": [
+    43
+   ],
+   "AWSs": [
+    49
+   ],
+   "relation": [
+    51
+   ],
+   "to": [
+    52,
+    58,
+    97,
+    137,
+    154,
+    196,
+    216,
+    254
+   ],
+   "workflow,": [
+    53
+   ],
+   "improved": [
+    54
+   ],
+   "patient": [
+    55,
+    99
+   ],
+   "safety": [
+    56
+   ],
+   "due": [
+    57
+   ],
+   "reduced": [
+    59,
+    184
+   ],
+   "errors,": [
+    61
+   ],
+   "accuracy": [
+    64
+   ],
+   "efficiency,": [
+    66
+   ],
+   "as": [
+    67,
+    69
+   ],
+   "well": [
+    68
+   ],
+   "estimated": [
+    71
+   ],
+   "costs": [
+    72,
+    113
+   ],
+   "on-site": [
+    74,
+    126
+   ],
+   "medication": [
+    75
+   ],
+   "RFID": [
+    76,
+    119,
+    240
+   ],
+   "tagging": [
+    77,
+    124
+   ],
+   "versus": [
+    78,
+    122
+   ],
+   "purchase": [
+    79,
+    116
+   ],
+   "pretagged": [
+    81,
+    236
+   ],
+   "products.": [
+    82
+   ],
+   "SUMMARY:": [
+    83
+   ],
+   "Pre-": [
+    84
+   ],
+   "postimplementation": [
+    86
+   ],
+   "process": [
+    87
+   ],
+   "steps": [
+    88
+   ],
+   "were": [
+    89,
+    95,
+    127,
+    131,
+    183
+   ],
+   "mapped.": [
+    90
+   ],
+   "Randomized": [
+    91
+   ],
+   "AWS": [
+    92,
+    102,
+    140,
+    243
+   ],
+   "tray": [
+    93,
+    103
+   ],
+   "audits": [
+    94
+   ],
+   "conducted": [
+    96
+   ],
+   "assess": [
+    98
+   ],
+   "safety,": [
+    100
+   ],
+   "efficiency": [
+    105
+   ],
+   "was": [
+    106,
+    229
+   ],
+   "measured": [
+    107
+   ],
+   "through": [
+    108
+   ],
+   "stopwatch": [
+    109
+   ],
+   "studies.": [
+    110
+   ],
+   "Time": [
+    111
+   ],
+   "associated": [
+    114
+   ],
+   "with": [
+    115
+   ],
+   "manufacturer": [
+    118
+   ],
+   "tagged": [
+    120
+   ],
+   "manually": [
+    123
+   ],
+   "estimated.": [
+    128
+   ],
+   "Pre-post": [
+    129
+   ],
+   "comparisons": [
+    130
+   ],
+   "completed": [
+    132
+   ],
+   "using": [
+    133
+   ],
+   "descriptive": [
+    134
+   ],
+   "statistics.": [
+    135
+   ],
+   "Prior": [
+    136
+   ],
+   "implementation,": [
+    138
+   ],
+   "manual": [
+    139
+   ],
+   "took": [
+    142,
+    166,
+    201
+   ],
+   "a": [
+    143,
+    202
+   ],
+   "mean": [
+    144,
+    203
+   ],
+   "(SD)": [
+    145,
+    204
+   ],
+   "37.9": [
+    147
+   ],
+   "(24.7)": [
+    148
+   ],
+   "seconds": [
+    149,
+    157,
+    172,
+    208,
+    219
+   ],
+   "(range,": [
+    150,
+    158,
+    209,
+    220
+   ],
+   "4.6-135.9": [
+    151
+   ],
+   "seconds),": [
+    152
+   ],
+   "compared": [
+    153,
+    215
+   ],
+   "145.9": [
+    155
+   ],
+   "(50.6)": [
+    156
+   ],
+   "43.4-314.3": [
+    159
+   ],
+   "seconds)": [
+    160,
+    211,
+    222
+   ],
+   "after": [
+    161
+   ],
+   "implementation.": [
+    162
+   ],
+   "The": [
+    163
+   ],
+   "automated": [
+    164
+   ],
+   "workflow": [
+    165
+   ],
+   "technicians": [
+    167
+   ],
+   "an": [
+    168
+   ],
+   "average": [
+    169
+   ],
+   "108": [
+    171
+   ],
+   "(1.8": [
+    173
+   ],
+   "minutes)": [
+    174
+   ],
+   "longer": [
+    175
+   ],
+   "than": [
+    176,
+    233
+   ],
+   "baseline": [
+    178
+   ],
+   "time.": [
+    179
+   ],
+   "However,": [
+    180
+   ],
+   "errors": [
+    182,
+    247
+   ],
+   "by": [
+    185
+   ],
+   "64.7%": [
+    186
+   ],
+   "outdated": [
+    188
+   ],
+   "missing": [
+    190
+   ],
+   "eliminated.": [
+    192
+   ],
+   "Manually": [
+    193
+   ],
+   "applying": [
+    194
+   ],
+   "tags": [
+    195
+   ],
+   "packages": [
+    197
+   ],
+   "containing": [
+    198
+   ],
+   "25": [
+    199
+   ],
+   "vials": [
+    200
+   ],
+   "174.8": [
+    206
+   ],
+   "(19.8)": [
+    207
+   ],
+   "131-218": [
+    210
+   ],
+   "smaller": [
+    213
+   ],
+   "vials,": [
+    214
+   ],
+   "128.1": [
+    217
+   ],
+   "(21.6)": [
+    218
+   ],
+   "102-166": [
+    221
+   ],
+   "larger": [
+    224
+   ],
+   "vials.": [
+    225,
+    237
+   ],
+   "tag": [
+    227
+   ],
+   "application": [
+    228
+   ],
+   "also": [
+    230
+   ],
+   "more": [
+    231
+   ],
+   "expensive": [
+    232
+   ],
+   "purchasing": [
+    234
+   ],
+   "CONCLUSION:": [
+    238
+   ],
+   "Automated": [
+    239
+   ],
+   "decreased": [
+    245
+   ],
+   "but": [
+    248
+   ],
+   "increased": [
+    249
+   ],
+   "length": [
+    251
+   ],
+   "complete": [
+    255
+   ],
+   "process.": [
+    258
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4310938216",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 7
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 6
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 5
+   }
+  ],
+  "updated_date": "2026-11-21T10:27:49.728292",
+  "created_date": "2022-12-21T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:59+07:00"
+}

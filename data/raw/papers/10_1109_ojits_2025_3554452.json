@@ -1,0 +1,1762 @@
+{
+ "doi": "10.1109/ojits.2025.3554452",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Modeling and Simulation of Automotive FMCW RADAR Sensor for Environmental Perception",
+  "abstract": "Frequency-modulated continuous wave (FMCW) radio detection and ranging (RADAR) sensors have become indispensable technologies for automated driving systems (ADS) due to their reliability in adverse weather conditions and their ability to simultaneously measure the distance to objects, relative radial velocity, and azimuth and elevation angles. The automotive industry has increasingly considered simulation-based testing of autonomous vehicles due to safety, cost, and time constraints. This raises the need for virtual environmental perception sensors that provide results close to reality. This work presents the design and structure of a ray-tracing-based, high-fidelity, tool-independent baseband FMCW RADAR sensor model. The RADAR sensor model is developed using the standardized functional mock-up interface (FMI) and open simulation interface (OSI) and is integrated into the co-simulation environment of commercial software to demonstrate its exchangeability. The RADAR FMU model incorporates a multiple input and multiple output (MIMO) 2D linear spacing virtual antenna array, non-coherent integration (NCI) of range-Doppler maps (RDMs) over receiver antennas, a constant false alarm rate (CFAR) to obtain an interim object detection list, and density-based spatial clustering of applications with noise (DBSCAN) to provide a single detection per object. The presented RADAR FMU model also includes RADAR sensor-specific impairments such as phase noise (PN), radio frequency (RF) group delay, phase imbalance (PI) of transmitter antennas, mixer non-linearity including third-order intermodulation products (IM3), and noise figure (NF) of receiver antennas. Additionally, this work presents a methodology for plausibly verifying the RADAR sensor model at the raw data level (range map (RM) and RDM) and object detection list level. The simulation results are compared with real sensor measurements to validate the modeling of sensor-specific impairments. The mean absolute percentage error (MAPE) metric is used to quantify the difference between the simulation and real sensor measurements. The results demonstrate that the complete signal processing toolchain and sensor-specific impairments of the RADAR sensor must be considered to achieve simulation results that closely resemble those of the real sensor.",
+  "abstract_source": "OpenAlex",
+  "authors": "Haider A.",
+  "year": "2025",
+  "journal": "IEEE Open Journal of Intelligent Transportation Systems",
+  "doi": "10.1109/ojits.2025.3554452",
+  "issn": "",
+  "eissn": "26877813",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105002574425"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4408805375",
+  "doi": "https://doi.org/10.1109/ojits.2025.3554452",
+  "title": "Modeling and Simulation of Automotive FMCW RADAR Sensor for Environmental Perception",
+  "display_name": "Modeling and Simulation of Automotive FMCW RADAR Sensor for Environmental Perception",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4408805375",
+   "doi": "https://doi.org/10.1109/ojits.2025.3554452"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/ojits.2025.3554452",
+   "doi": "https://doi.org/10.1109/ojits.2025.3554452",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1109/ojits.2025.3554452",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210239405",
+    "display_name": "IEEE Open Journal of Intelligent Transportation Systems",
+    "issn_l": "2687-7813",
+    "issn": [
+     "2687-7813"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Open Journal of Intelligent Transportation Systems",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4408805375"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "doaj"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://doi.org/10.1109/ojits.2025.3554452",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5043432795",
+     "display_name": "Arsalan Haider",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8777-8805",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8777-8805"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2802623092",
+      "display_name": "Kempten University of Applied Sciences",
+      "ror": "https://ror.org/02m4p8096",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arsalan Haider",
+    "raw_affiliation_strings": [
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8777-8805",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     },
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5028365375",
+     "display_name": "Abdülkadir Eryıldırım",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6210-7108",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6210-7108"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210131793",
+      "display_name": "Infineon Technologies (Austria)",
+      "ror": "https://ror.org/03msng824",
+      "country_code": "AT",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I137594350",
+       "https://openalex.org/I4210131793"
+      ]
+     }
+    ],
+    "countries": [
+     "AT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Abdulkadir Eryildirim",
+    "raw_affiliation_strings": [
+     "Infineon Technologies Austria AG, Linz, Austria",
+     "Infineon Technologies Austria AG, Donaufeldstrasse 5, Linz, Austria"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6210-7108",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Infineon Technologies Austria AG, Linz, Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210131793"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Infineon Technologies Austria AG, Donaufeldstrasse 5, Linz, Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210131793"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059976628",
+     "display_name": "Marcell Pigniczki",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2802623092",
+      "display_name": "Kempten University of Applied Sciences",
+      "ror": "https://ror.org/02m4p8096",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marcell Pigniczki",
+    "raw_affiliation_strings": [
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     },
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5058601246",
+     "display_name": "Lukas Haas",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5545-6126",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5545-6126"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2802623092",
+      "display_name": "Kempten University of Applied Sciences",
+      "ror": "https://ror.org/02m4p8096",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lukas Haas",
+    "raw_affiliation_strings": [
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5545-6126",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     },
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5012648636",
+     "display_name": "Birgit Schlager",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3290-5333",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3290-5333"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210112585",
+      "display_name": "Virtual Vehicle Research GmbH (Austria)",
+      "ror": "https://ror.org/029rc9g37",
+      "country_code": "AT",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4210112585"
+      ]
+     }
+    ],
+    "countries": [
+     "AT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Birgit Schlager",
+    "raw_affiliation_strings": [
+     "Automotive Electronics and Software, Virtual Vehicle Research GmbH, Graz, Austria",
+     "Virtual Vehicle Research GmbH, Inffeldgasse 21a, Graz, Austria"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3290-5333",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Automotive Electronics and Software, Virtual Vehicle Research GmbH, Graz, Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210112585"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Virtual Vehicle Research GmbH, Inffeldgasse 21a, Graz, Austria",
+      "institution_ids": [
+       "https://openalex.org/I4210112585"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038453288",
+     "display_name": "Thomas Zeh",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-9432-8192",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-9432-8192"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2802623092",
+      "display_name": "Kempten University of Applied Sciences",
+      "ror": "https://ror.org/02m4p8096",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thomas Zeh",
+    "raw_affiliation_strings": [
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+     "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Benningen am Neckar, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     },
+     {
+      "raw_affiliation_string": "IFM—Institute for Driving Assistance and Connected Mobility, Kempten University of Applied Sciences, Junkersstrasse 1A, Benningen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I2802623092"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "David Nickel",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David Nickel",
+    "raw_affiliation_strings": [
+     "AVL Deutschland GmbH - Advanced Solution Lab, Karlsruhe, Germany",
+     "AVL Deutschland GmbH -Advanced Solution Lab, Greschbachstrasse 3, Karlsruhe, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "AVL Deutschland GmbH - Advanced Solution Lab, Karlsruhe, Germany",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "AVL Deutschland GmbH -Advanced Solution Lab, Greschbachstrasse 3, Karlsruhe, Germany",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072750068",
+     "display_name": "Alexander Walter Koch",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3970-6951",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3970-6951"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alexander W. Koch",
+    "raw_affiliation_strings": [
+     "Institute for Measurement Systems and Sensor Technology, Technical University of Munich, Munich, Germany",
+     "Institute for Measurement Systems and Sensor Technology, Technical University of Munich, Theresienstrasse 90, Munich, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3970-6951",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Measurement Systems and Sensor Technology, Technical University of Munich, Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute for Measurement Systems and Sensor Technology, Technical University of Munich, Theresienstrasse 90, Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 4,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+   "value": 2075,
+   "currency": "USD",
+   "value_usd": 2075
+  },
+  "apc_paid": {
+   "value": 2075,
+   "currency": "USD",
+   "value_usd": 2075
+  },
+  "fwci": 3.6794,
+  "has_fulltext": false,
+  "cited_by_count": 14,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.94231606,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 96,
+   "max": 97
+  },
+  "biblio": {
+   "volume": "6",
+   "issue": null,
+   "first_page": "433",
+   "last_page": "455"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10891",
+   "display_name": "Radar Systems and Signal Processing",
+   "score": 0.9804999828338623,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2202",
+    "display_name": "Aerospace Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10891",
+    "display_name": "Radar Systems and Signal Processing",
+    "score": 0.9804999828338623,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2202",
+     "display_name": "Aerospace Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11038",
+    "display_name": "Advanced SAR Imaging Techniques",
+    "score": 0.004699999932199717,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2202",
+     "display_name": "Aerospace Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11099",
+    "display_name": "Autonomous Vehicle Technology and Safety",
+    "score": 0.0015999999595806003,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2203",
+     "display_name": "Automotive Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/fmcw-radar",
+    "display_name": "FMCW radar",
+    "score": 0.9290000200271606
+   },
+   {
+    "id": "https://openalex.org/keywords/environmental-perception",
+    "display_name": "environmental perception",
+    "score": 0.6579999923706055
+   },
+   {
+    "id": "https://openalex.org/keywords/autonomous-driving",
+    "display_name": "autonomous driving",
+    "score": 0.5540000200271606
+   },
+   {
+    "id": "https://openalex.org/keywords/functional-mock-up-interface",
+    "display_name": "Functional Mock-up Interface",
+    "score": 0.722000002861023
+   },
+   {
+    "id": "https://openalex.org/keywords/co-simulation",
+    "display_name": "co-simulation",
+    "score": 0.7720000147819519
+   },
+   {
+    "id": "https://openalex.org/keywords/ray-tracing",
+    "display_name": "ray tracing",
+    "score": 0.7260000109672546
+   },
+   {
+    "id": "https://openalex.org/keywords/virtual-antenna-array",
+    "display_name": "virtual antenna array",
+    "score": 0.8059999942779541
+   },
+   {
+    "id": "https://openalex.org/keywords/range-doppler-map",
+    "display_name": "range-Doppler map",
+    "score": 0.7950000166893005
+   },
+   {
+    "id": "https://openalex.org/keywords/constant-false-alarm-rate",
+    "display_name": "constant false alarm rate",
+    "score": 0.8840000033378601
+   },
+   {
+    "id": "https://openalex.org/keywords/phase-noise",
+    "display_name": "phase noise",
+    "score": 0.7080000042915344
+   },
+   {
+    "id": "https://openalex.org/keywords/phase-unbalance",
+    "display_name": "phase imbalance",
+    "score": 0.8949999809265137
+   },
+   {
+    "id": "https://openalex.org/keywords/intermodulation-products",
+    "display_name": "intermodulation products",
+    "score": 0.7459999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/noise-figure",
+    "display_name": "noise figure",
+    "score": 0.9850000143051147
+   },
+   {
+    "id": "https://openalex.org/keywords/simulation-based-testing",
+    "display_name": "simulation-based testing",
+    "score": 0.5329999923706055
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C554190296",
+    "wikidata": "https://www.wikidata.org/wiki/Q47528",
+    "display_name": "Radar",
+    "level": 2,
+    "score": 0.6456053256988525
+   },
+   {
+    "id": "https://openalex.org/C526921623",
+    "wikidata": "https://www.wikidata.org/wiki/Q190117",
+    "display_name": "Automotive industry",
+    "level": 2,
+    "score": 0.606063187122345
+   },
+   {
+    "id": "https://openalex.org/C59584813",
+    "wikidata": "https://www.wikidata.org/wiki/Q1029234",
+    "display_name": "Continuous-wave radar",
+    "level": 4,
+    "score": 0.4732566177845001
+   },
+   {
+    "id": "https://openalex.org/C62649853",
+    "wikidata": "https://www.wikidata.org/wiki/Q199687",
+    "display_name": "Remote sensing",
+    "level": 1,
+    "score": 0.4401733875274658
+   },
+   {
+    "id": "https://openalex.org/C26760741",
+    "wikidata": "https://www.wikidata.org/wiki/Q160402",
+    "display_name": "Perception",
+    "level": 2,
+    "score": 0.438217431306839
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.41191643476486206
+   },
+   {
+    "id": "https://openalex.org/C39432304",
+    "wikidata": "https://www.wikidata.org/wiki/Q188847",
+    "display_name": "Environmental science",
+    "level": 0,
+    "score": 0.3759167492389679
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.3198583126068115
+   },
+   {
+    "id": "https://openalex.org/C146978453",
+    "wikidata": "https://www.wikidata.org/wiki/Q3798668",
+    "display_name": "Aerospace engineering",
+    "level": 1,
+    "score": 0.22522801160812378
+   },
+   {
+    "id": "https://openalex.org/C10929652",
+    "wikidata": "https://www.wikidata.org/wiki/Q7279985",
+    "display_name": "Radar imaging",
+    "level": 3,
+    "score": 0.2205495834350586
+   },
+   {
+    "id": "https://openalex.org/C76155785",
+    "wikidata": "https://www.wikidata.org/wiki/Q418",
+    "display_name": "Telecommunications",
+    "level": 1,
+    "score": 0.2004247009754181
+   },
+   {
+    "id": "https://openalex.org/C15744967",
+    "wikidata": "https://www.wikidata.org/wiki/Q9418",
+    "display_name": "Psychology",
+    "level": 0,
+    "score": 0.17460891604423523
+   },
+   {
+    "id": "https://openalex.org/C205649164",
+    "wikidata": "https://www.wikidata.org/wiki/Q1071",
+    "display_name": "Geography",
+    "level": 0,
+    "score": 0.1510981321334839
+   },
+   {
+    "id": "https://openalex.org/C169760540",
+    "wikidata": "https://www.wikidata.org/wiki/Q207011",
+    "display_name": "Neuroscience",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1109/ojits.2025.3554452",
+    "doi": "https://doi.org/10.1109/ojits.2025.3554452",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1109/ojits.2025.3554452",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210239405",
+     "display_name": "IEEE Open Journal of Intelligent Transportation Systems",
+     "issn_l": "2687-7813",
+     "issn": [
+      "2687-7813"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "doaj",
+      "dongbi-c",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Open Journal of Intelligent Transportation Systems",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:doaj.org/article:30286496ef65462e8589d7ad2bb2ce11",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://doaj.org/article/30286496ef65462e8589d7ad2bb2ce11",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401280",
+     "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": "IEEE Open Journal of Intelligent Transportation Systems, Vol 6, Pp 433-455 (2025)",
+    "raw_type": "article"
+   },
+   {
+    "id": "pmh:oai:mediatum.ub.tum.de:node/1779594",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://mediatum.ub.tum.de/1779594",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306400453",
+     "display_name": "mediaTUM (Technical University of Munich)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I62916508",
+     "host_organization_name": "Technical University of Munich",
+     "host_organization_lineage": [
+      "https://openalex.org/I62916508"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1109/ojits.2025.3554452",
+   "doi": "https://doi.org/10.1109/ojits.2025.3554452",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1109/ojits.2025.3554452",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210239405",
+    "display_name": "IEEE Open Journal of Intelligent Transportation Systems",
+    "issn_l": "2687-7813",
+    "issn": [
+     "2687-7813"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "IEEE Open Journal of Intelligent Transportation Systems",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G5640838136",
+    "display_name": null,
+    "funder_award_id": "16ME0170",
+    "funder_id": "https://openalex.org/F4320324070",
+    "funder_display_name": "Ministry of Education and Research, Romania"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320324070",
+    "display_name": "Ministry of Education and Research, Romania",
+    "ror": "https://ror.org/00dh5gw98"
+   }
+  ],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 58,
+  "referenced_works": [
+   "https://openalex.org/W223048081",
+   "https://openalex.org/W331183621",
+   "https://openalex.org/W595851582",
+   "https://openalex.org/W1527702126",
+   "https://openalex.org/W1555964112",
+   "https://openalex.org/W1560787681",
+   "https://openalex.org/W1569638374",
+   "https://openalex.org/W1602284094",
+   "https://openalex.org/W1673310716",
+   "https://openalex.org/W1973157719",
+   "https://openalex.org/W1978226972",
+   "https://openalex.org/W1986776986",
+   "https://openalex.org/W2006336681",
+   "https://openalex.org/W2016348839",
+   "https://openalex.org/W2056268060",
+   "https://openalex.org/W2073703261",
+   "https://openalex.org/W2099995255",
+   "https://openalex.org/W2108923552",
+   "https://openalex.org/W2111460811",
+   "https://openalex.org/W2136646103",
+   "https://openalex.org/W2165616753",
+   "https://openalex.org/W2169376357",
+   "https://openalex.org/W2383176831",
+   "https://openalex.org/W2501732967",
+   "https://openalex.org/W2525936901",
+   "https://openalex.org/W2583716065",
+   "https://openalex.org/W2744098360",
+   "https://openalex.org/W2745093394",
+   "https://openalex.org/W2759201163",
+   "https://openalex.org/W2795246115",
+   "https://openalex.org/W2798666066",
+   "https://openalex.org/W2817652323",
+   "https://openalex.org/W2834772761",
+   "https://openalex.org/W2884212744",
+   "https://openalex.org/W2904997753",
+   "https://openalex.org/W2918926482",
+   "https://openalex.org/W2928684133",
+   "https://openalex.org/W2950529893",
+   "https://openalex.org/W2972718341",
+   "https://openalex.org/W2982537471",
+   "https://openalex.org/W3003139904",
+   "https://openalex.org/W3088793093",
+   "https://openalex.org/W3105123458",
+   "https://openalex.org/W3105950557",
+   "https://openalex.org/W3133537051",
+   "https://openalex.org/W3167365210",
+   "https://openalex.org/W3177698162",
+   "https://openalex.org/W3193820759",
+   "https://openalex.org/W4245313553",
+   "https://openalex.org/W4289529691",
+   "https://openalex.org/W4303981270",
+   "https://openalex.org/W4313162521",
+   "https://openalex.org/W4327983944",
+   "https://openalex.org/W4365141270",
+   "https://openalex.org/W4365790281",
+   "https://openalex.org/W4377692803",
+   "https://openalex.org/W4379742754",
+   "https://openalex.org/W7026998079"
+  ],
+  "related_works": [
+   "https://openalex.org/W4411800286",
+   "https://openalex.org/W4408790849",
+   "https://openalex.org/W4400263688",
+   "https://openalex.org/W7147245898",
+   "https://openalex.org/W4406610319",
+   "https://openalex.org/W4413145368",
+   "https://openalex.org/W2745093394",
+   "https://openalex.org/W2130041733",
+   "https://openalex.org/W6927095132",
+   "https://openalex.org/W1605629025"
+  ],
+  "abstract_inverted_index": {
+   "Frequency-modulated": [
+    0
+   ],
+   "continuous": [
+    1
+   ],
+   "wave": [
+    2
+   ],
+   "(FMCW)": [
+    3
+   ],
+   "radio": [
+    4,
+    199
+   ],
+   "detection": [
+    5,
+    166,
+    181,
+    249
+   ],
+   "and": [
+    6,
+    27,
+    40,
+    42,
+    60,
+    83,
+    108,
+    113,
+    135,
+    168,
+    217,
+    245,
+    247,
+    284,
+    297
+   ],
+   "ranging": [
+    7
+   ],
+   "(RADAR)": [
+    8
+   ],
+   "sensors": [
+    9,
+    71
+   ],
+   "have": [
+    10
+   ],
+   "become": [
+    11
+   ],
+   "indispensable": [
+    12
+   ],
+   "technologies": [
+    13
+   ],
+   "for": [
+    14,
+    67,
+    230
+   ],
+   "automated": [
+    15
+   ],
+   "driving": [
+    16
+   ],
+   "systems": [
+    17
+   ],
+   "(ADS)": [
+    18
+   ],
+   "due": [
+    19,
+    56
+   ],
+   "to": [
+    20,
+    30,
+    35,
+    57,
+    76,
+    123,
+    161,
+    177,
+    261,
+    277,
+    307
+   ],
+   "their": [
+    21,
+    28
+   ],
+   "reliability": [
+    22
+   ],
+   "in": [
+    23
+   ],
+   "adverse": [
+    24
+   ],
+   "weather": [
+    25
+   ],
+   "conditions": [
+    26
+   ],
+   "ability": [
+    29
+   ],
+   "simultaneously": [
+    31
+   ],
+   "measure": [
+    32
+   ],
+   "the": [
+    33,
+    65,
+    81,
+    102,
+    117,
+    233,
+    238,
+    263,
+    279,
+    282,
+    292,
+    301,
+    316
+   ],
+   "distance": [
+    34
+   ],
+   "objects,": [
+    36
+   ],
+   "relative": [
+    37
+   ],
+   "radial": [
+    38
+   ],
+   "velocity,": [
+    39
+   ],
+   "azimuth": [
+    41
+   ],
+   "elevation": [
+    43
+   ],
+   "angles.": [
+    44
+   ],
+   "The": [
+    45,
+    95,
+    127,
+    184,
+    252,
+    268,
+    288
+   ],
+   "automotive": [
+    46
+   ],
+   "industry": [
+    47
+   ],
+   "has": [
+    48
+   ],
+   "increasingly": [
+    49
+   ],
+   "considered": [
+    50,
+    306
+   ],
+   "simulation-based": [
+    51
+   ],
+   "testing": [
+    52
+   ],
+   "of": [
+    53,
+    85,
+    120,
+    148,
+    172,
+    207,
+    221,
+    265,
+    300,
+    315
+   ],
+   "autonomous": [
+    54
+   ],
+   "vehicles": [
+    55
+   ],
+   "safety,": [
+    58
+   ],
+   "cost,": [
+    59
+   ],
+   "time": [
+    61
+   ],
+   "constraints.": [
+    62
+   ],
+   "This": [
+    63,
+    78
+   ],
+   "raises": [
+    64
+   ],
+   "need": [
+    66
+   ],
+   "virtual": [
+    68,
+    142
+   ],
+   "environmental": [
+    69
+   ],
+   "perception": [
+    70
+   ],
+   "that": [
+    72,
+    291,
+    311
+   ],
+   "provide": [
+    73,
+    178
+   ],
+   "results": [
+    74,
+    254,
+    289,
+    310
+   ],
+   "close": [
+    75
+   ],
+   "reality.": [
+    77
+   ],
+   "work": [
+    79,
+    226
+   ],
+   "presents": [
+    80,
+    227
+   ],
+   "design": [
+    82
+   ],
+   "structure": [
+    84
+   ],
+   "a": [
+    86,
+    132,
+    155,
+    179,
+    228
+   ],
+   "ray-tracing-based,": [
+    87
+   ],
+   "high-fidelity,": [
+    88
+   ],
+   "tool-independent": [
+    89
+   ],
+   "baseband": [
+    90
+   ],
+   "FMCW": [
+    91
+   ],
+   "RADAR": [
+    92,
+    96,
+    128,
+    186,
+    191,
+    234,
+    302
+   ],
+   "sensor": [
+    93,
+    97,
+    235,
+    259,
+    286,
+    303
+   ],
+   "model.": [
+    94
+   ],
+   "model": [
+    98,
+    130,
+    188,
+    236
+   ],
+   "is": [
+    99,
+    114,
+    275
+   ],
+   "developed": [
+    100
+   ],
+   "using": [
+    101
+   ],
+   "standardized": [
+    103
+   ],
+   "functional": [
+    104
+   ],
+   "mock-up": [
+    105
+   ],
+   "interface": [
+    106,
+    111
+   ],
+   "(FMI)": [
+    107
+   ],
+   "open": [
+    109
+   ],
+   "simulation": [
+    110,
+    253,
+    283,
+    309
+   ],
+   "(OSI)": [
+    112
+   ],
+   "integrated": [
+    115
+   ],
+   "into": [
+    116
+   ],
+   "co-simulation": [
+    118
+   ],
+   "environment": [
+    119
+   ],
+   "commercial": [
+    121
+   ],
+   "software": [
+    122
+   ],
+   "demonstrate": [
+    124,
+    290
+   ],
+   "its": [
+    125
+   ],
+   "exchangeability.": [
+    126
+   ],
+   "FMU": [
+    129,
+    187
+   ],
+   "incorporates": [
+    131
+   ],
+   "multiple": [
+    133,
+    136
+   ],
+   "input": [
+    134
+   ],
+   "output": [
+    137
+   ],
+   "(MIMO)": [
+    138
+   ],
+   "2D": [
+    139
+   ],
+   "linear": [
+    140
+   ],
+   "spacing": [
+    141
+   ],
+   "antenna": [
+    143
+   ],
+   "array,": [
+    144
+   ],
+   "non-coherent": [
+    145
+   ],
+   "integration": [
+    146
+   ],
+   "(NCI)": [
+    147
+   ],
+   "range-Doppler": [
+    149
+   ],
+   "maps": [
+    150
+   ],
+   "(RDMs)": [
+    151
+   ],
+   "over": [
+    152
+   ],
+   "receiver": [
+    153,
+    222
+   ],
+   "antennas,": [
+    154,
+    209
+   ],
+   "constant": [
+    156
+   ],
+   "false": [
+    157
+   ],
+   "alarm": [
+    158
+   ],
+   "rate": [
+    159
+   ],
+   "(CFAR)": [
+    160
+   ],
+   "obtain": [
+    162
+   ],
+   "an": [
+    163
+   ],
+   "interim": [
+    164
+   ],
+   "object": [
+    165,
+    248
+   ],
+   "list,": [
+    167
+   ],
+   "density-based": [
+    169
+   ],
+   "spatial": [
+    170
+   ],
+   "clustering": [
+    171
+   ],
+   "applications": [
+    173
+   ],
+   "with": [
+    174,
+    257
+   ],
+   "noise": [
+    175,
+    197,
+    218
+   ],
+   "(DBSCAN)": [
+    176
+   ],
+   "single": [
+    180
+   ],
+   "per": [
+    182
+   ],
+   "object.": [
+    183
+   ],
+   "presented": [
+    185
+   ],
+   "also": [
+    189
+   ],
+   "includes": [
+    190
+   ],
+   "sensor-specific": [
+    192,
+    266,
+    298
+   ],
+   "impairments": [
+    193,
+    299
+   ],
+   "such": [
+    194
+   ],
+   "as": [
+    195
+   ],
+   "phase": [
+    196,
+    204
+   ],
+   "(PN),": [
+    198
+   ],
+   "frequency": [
+    200
+   ],
+   "(RF)": [
+    201
+   ],
+   "group": [
+    202
+   ],
+   "delay,": [
+    203
+   ],
+   "imbalance": [
+    205
+   ],
+   "(PI)": [
+    206
+   ],
+   "transmitter": [
+    208
+   ],
+   "mixer": [
+    210
+   ],
+   "non-linearity": [
+    211
+   ],
+   "including": [
+    212
+   ],
+   "third-order": [
+    213
+   ],
+   "intermodulation": [
+    214
+   ],
+   "products": [
+    215
+   ],
+   "(IM3),": [
+    216
+   ],
+   "figure": [
+    219
+   ],
+   "(NF)": [
+    220
+   ],
+   "antennas.": [
+    223
+   ],
+   "Additionally,": [
+    224
+   ],
+   "this": [
+    225
+   ],
+   "methodology": [
+    229
+   ],
+   "plausibly": [
+    231
+   ],
+   "verifying": [
+    232
+   ],
+   "at": [
+    237
+   ],
+   "raw": [
+    239
+   ],
+   "data": [
+    240
+   ],
+   "level": [
+    241
+   ],
+   "(range": [
+    242
+   ],
+   "map": [
+    243
+   ],
+   "(RM)": [
+    244
+   ],
+   "RDM)": [
+    246
+   ],
+   "list": [
+    250
+   ],
+   "level.": [
+    251
+   ],
+   "are": [
+    255
+   ],
+   "compared": [
+    256
+   ],
+   "real": [
+    258,
+    285,
+    317
+   ],
+   "measurements": [
+    260
+   ],
+   "validate": [
+    262
+   ],
+   "modeling": [
+    264
+   ],
+   "impairments.": [
+    267
+   ],
+   "mean": [
+    269
+   ],
+   "absolute": [
+    270
+   ],
+   "percentage": [
+    271
+   ],
+   "error": [
+    272
+   ],
+   "(MAPE)": [
+    273
+   ],
+   "metric": [
+    274
+   ],
+   "used": [
+    276
+   ],
+   "quantify": [
+    278
+   ],
+   "difference": [
+    280
+   ],
+   "between": [
+    281
+   ],
+   "measurements.": [
+    287
+   ],
+   "complete": [
+    293
+   ],
+   "signal": [
+    294
+   ],
+   "processing": [
+    295
+   ],
+   "toolchain": [
+    296
+   ],
+   "must": [
+    304
+   ],
+   "be": [
+    305
+   ],
+   "achieve": [
+    308
+   ],
+   "closely": [
+    312
+   ],
+   "resemble": [
+    313
+   ],
+   "those": [
+    314
+   ],
+   "sensor.": [
+    318
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4408805375",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 10
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 4
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2025-03-25T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:39+07:00"
+}

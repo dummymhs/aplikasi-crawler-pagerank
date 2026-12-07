@@ -1,0 +1,1026 @@
+{
+ "doi": "10.1504/ijism.2024.138820",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Integrated multi-product, multi-level supply chain inventory model with joint replenishment and loss sharing",
+  "abstract": "The size and frequency of orders placed by buyers affect the inventory replenishment policies of upstream supply chain members as well. Cooperation among supply chain parties plays a paramount role in improving the performance of inventory control and designing a cost-effective supply chain. This study develops an integrated inventory model for a three-tiered supply chain comprising of multiple suppliers delivering multiple products to a single manufacturer. Our paper makes the following contributions to the literature. First, a grouping method is proposed to handle cost and order calculation for multiple products. Second, we evaluate the total relevant cost for both the system and the supply chain members by employing a joint economic lot sizing model under various coordination scenarios. Finally, we propose a loss-sharing mechanism to compensate supply chain members who are worse off due to coordination. We use real data of an electronic device manufacturing company in extensive numerical studies and provide managerial implications.",
+  "abstract_source": "OpenAlex",
+  "authors": "Sultanov F.",
+  "year": "2024",
+  "journal": "International Journal of Integrated Supply Management",
+  "doi": "10.1504/ijism.2024.138820",
+  "issn": "14775360",
+  "eissn": "17418097",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85195205286"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4399260622",
+  "doi": "https://doi.org/10.1504/ijism.2024.138820",
+  "title": "Integrated multi-product, multi-level supply chain inventory model with joint replenishment and loss sharing",
+  "display_name": "Integrated multi-product, multi-level supply chain inventory model with joint replenishment and loss sharing",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-01-01",
+  "publication_date_precision": "year",
+  "ids": {
+   "openalex": "https://openalex.org/W4399260622",
+   "doi": "https://doi.org/10.1504/ijism.2024.138820"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1504/ijism.2024.138820",
+   "doi": "https://doi.org/10.1504/ijism.2024.138820",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1504/ijism.2024.138820",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S207627288",
+    "display_name": "International Journal of Integrated Supply Management",
+    "issn_l": "1477-5360",
+    "issn": [
+     "1477-5360",
+     "1741-8097"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310317825",
+    "host_organization_name": "Inderscience Publishers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310317825"
+    ],
+    "host_organization_lineage_names": [
+     "Inderscience Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Integrated Supply Management",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4399260622"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040548709",
+     "display_name": "Firudin Sultanov",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2672-1298",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2672-1298"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Firudin Sultanov",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072008153",
+     "display_name": "Parviz Hasanov",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Parviz Hasanov",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.6877,
+  "has_fulltext": false,
+  "cited_by_count": 4,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.66100592,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 75,
+   "max": 78
+  },
+  "biblio": {
+   "volume": "17",
+   "issue": "2",
+   "first_page": "176",
+   "last_page": "208"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.00019999999494757503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10164",
+    "display_name": "Quality and Supply Management",
+    "score": 0.0,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/multi-item-inventory",
+    "display_name": "multi-item inventory",
+    "score": 0.5759999752044678
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-echelon-supply-chain",
+    "display_name": "multi-echelon supply chain",
+    "score": 0.9750000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/joint-replenishment",
+    "display_name": "joint replenishment",
+    "score": 0.9829999804496765
+   },
+   {
+    "id": "https://openalex.org/keywords/loss-sharing",
+    "display_name": "loss sharing",
+    "score": 0.9710000157356262
+   },
+   {
+    "id": "https://openalex.org/keywords/joint-economic-lot-sizing",
+    "display_name": "joint economic lot sizing",
+    "score": 0.8939999938011169
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-chain-coordination",
+    "display_name": "supply chain coordination",
+    "score": 0.8410000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/three-echelon-supply-chain",
+    "display_name": "three-echelon supply chain",
+    "score": 0.7279999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/electronic-device-manufacturing",
+    "display_name": "electronic device manufacturing",
+    "score": 0.675000011920929
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-cost-reduction",
+    "display_name": "inventory cost minimization",
+    "score": 0.6470000147819519
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.7923665046691895
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.5937102437019348
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.5665225982666016
+   },
+   {
+    "id": "https://openalex.org/C18555067",
+    "wikidata": "https://www.wikidata.org/wiki/Q8375051",
+    "display_name": "Joint (building)",
+    "level": 2,
+    "score": 0.5537322163581848
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.4860868752002716
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.4570063352584839
+   },
+   {
+    "id": "https://openalex.org/C40700",
+    "wikidata": "https://www.wikidata.org/wiki/Q1411783",
+    "display_name": "Industrial organization",
+    "level": 1,
+    "score": 0.4272571802139282
+   },
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.41456666588783264
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.30956849455833435
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.15237200260162354
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.10500043630599976
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.07164859771728516
+   },
+   {
+    "id": "https://openalex.org/C170154142",
+    "wikidata": "https://www.wikidata.org/wiki/Q150737",
+    "display_name": "Architectural engineering",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2524010",
+    "wikidata": "https://www.wikidata.org/wiki/Q8087",
+    "display_name": "Geometry",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 2,
+  "locations": [
+   {
+    "id": "doi:10.1504/ijism.2024.138820",
+    "doi": "https://doi.org/10.1504/ijism.2024.138820",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1504/ijism.2024.138820",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S207627288",
+     "display_name": "International Journal of Integrated Supply Management",
+     "issn_l": "1477-5360",
+     "issn": [
+      "1477-5360",
+      "1741-8097"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310317825",
+     "host_organization_name": "Inderscience Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317825"
+     ],
+     "host_organization_lineage_names": [
+      "Inderscience Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "International Journal of Integrated Supply Management",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:RePEc:ids:ijisma:v:17:y:2024:i:2:p:176-208",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://www.inderscience.com/link.php?id=138820",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+   "https://openalex.org/W1599761976",
+   "https://openalex.org/W2063626604",
+   "https://openalex.org/W1987397483",
+   "https://openalex.org/W2384444087",
+   "https://openalex.org/W2132378972",
+   "https://openalex.org/W2112966928",
+   "https://openalex.org/W2149958760",
+   "https://openalex.org/W2990657173",
+   "https://openalex.org/W2031769193",
+   "https://openalex.org/W4232009869"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "size": [
+    1
+   ],
+   "and": [
+    2,
+    37,
+    84,
+    101,
+    150
+   ],
+   "frequency": [
+    3
+   ],
+   "of": [
+    4,
+    14,
+    34,
+    56,
+    140
+   ],
+   "orders": [
+    5
+   ],
+   "placed": [
+    6
+   ],
+   "by": [
+    7,
+    106
+   ],
+   "buyers": [
+    8
+   ],
+   "affect": [
+    9
+   ],
+   "the": [
+    10,
+    32,
+    69,
+    73,
+    93,
+    99,
+    102
+   ],
+   "inventory": [
+    11,
+    35,
+    48
+   ],
+   "replenishment": [
+    12
+   ],
+   "policies": [
+    13
+   ],
+   "upstream": [
+    15
+   ],
+   "supply": [
+    16,
+    23,
+    41,
+    53,
+    103,
+    126
+   ],
+   "chain": [
+    17,
+    24,
+    54,
+    104,
+    127
+   ],
+   "members": [
+    18,
+    105,
+    128
+   ],
+   "as": [
+    19
+   ],
+   "well.": [
+    20
+   ],
+   "Cooperation": [
+    21
+   ],
+   "among": [
+    22
+   ],
+   "parties": [
+    25
+   ],
+   "plays": [
+    26
+   ],
+   "a": [
+    27,
+    39,
+    51,
+    63,
+    76,
+    108,
+    121
+   ],
+   "paramount": [
+    28
+   ],
+   "role": [
+    29
+   ],
+   "in": [
+    30,
+    146
+   ],
+   "improving": [
+    31
+   ],
+   "performance": [
+    33
+   ],
+   "control": [
+    36
+   ],
+   "designing": [
+    38
+   ],
+   "cost-effective": [
+    40
+   ],
+   "chain.": [
+    42
+   ],
+   "This": [
+    43
+   ],
+   "study": [
+    44
+   ],
+   "develops": [
+    45
+   ],
+   "an": [
+    46,
+    141
+   ],
+   "integrated": [
+    47
+   ],
+   "model": [
+    49,
+    113
+   ],
+   "for": [
+    50,
+    87,
+    97
+   ],
+   "three-tiered": [
+    52
+   ],
+   "comprising": [
+    55
+   ],
+   "multiple": [
+    57,
+    60,
+    88
+   ],
+   "suppliers": [
+    58
+   ],
+   "delivering": [
+    59
+   ],
+   "products": [
+    61
+   ],
+   "to": [
+    62,
+    72,
+    81,
+    124,
+    134
+   ],
+   "single": [
+    64
+   ],
+   "manufacturer.": [
+    65
+   ],
+   "Our": [
+    66
+   ],
+   "paper": [
+    67
+   ],
+   "makes": [
+    68
+   ],
+   "following": [
+    70
+   ],
+   "contributions": [
+    71
+   ],
+   "literature.": [
+    74
+   ],
+   "First,": [
+    75
+   ],
+   "grouping": [
+    77
+   ],
+   "method": [
+    78
+   ],
+   "is": [
+    79
+   ],
+   "proposed": [
+    80
+   ],
+   "handle": [
+    82
+   ],
+   "cost": [
+    83,
+    96
+   ],
+   "order": [
+    85
+   ],
+   "calculation": [
+    86
+   ],
+   "products.": [
+    89
+   ],
+   "Second,": [
+    90
+   ],
+   "we": [
+    91,
+    119
+   ],
+   "evaluate": [
+    92
+   ],
+   "total": [
+    94
+   ],
+   "relevant": [
+    95
+   ],
+   "both": [
+    98
+   ],
+   "system": [
+    100
+   ],
+   "employing": [
+    107
+   ],
+   "joint": [
+    109
+   ],
+   "economic": [
+    110
+   ],
+   "lot": [
+    111
+   ],
+   "sizing": [
+    112
+   ],
+   "under": [
+    114
+   ],
+   "various": [
+    115
+   ],
+   "coordination": [
+    116
+   ],
+   "scenarios.": [
+    117
+   ],
+   "Finally,": [
+    118
+   ],
+   "propose": [
+    120
+   ],
+   "loss-sharing": [
+    122
+   ],
+   "mechanism": [
+    123
+   ],
+   "compensate": [
+    125
+   ],
+   "who": [
+    129
+   ],
+   "are": [
+    130
+   ],
+   "worse": [
+    131
+   ],
+   "off": [
+    132
+   ],
+   "due": [
+    133
+   ],
+   "coordination.": [
+    135
+   ],
+   "We": [
+    136
+   ],
+   "use": [
+    137
+   ],
+   "real": [
+    138
+   ],
+   "data": [
+    139
+   ],
+   "electronic": [
+    142
+   ],
+   "device": [
+    143
+   ],
+   "manufacturing": [
+    144
+   ],
+   "company": [
+    145
+   ],
+   "extensive": [
+    147
+   ],
+   "numerical": [
+    148
+   ],
+   "studies": [
+    149
+   ],
+   "provide": [
+    151
+   ],
+   "managerial": [
+    152
+   ],
+   "implications.": [
+    153
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4399260622",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 3
+   }
+  ],
+  "updated_date": "2026-11-24T14:10:38.155754",
+  "created_date": "2024-06-02T00:00:00"
+ },
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     4
+    ]
+   ],
+   "date-time": "2026-12-04T18:29:51Z",
+   "timestamp": 1796408991843,
+   "version": "4.11.3"
+  },
+  "reference-count": 0,
+  "publisher": "Inderscience Publishers",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "IJISM"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1504/ijism.2024.138820",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ],
+   "date-time": "2024-06-01T07:31:03Z",
+   "timestamp": 1717227063000
+  },
+  "page": "176-208",
+  "source": "Crossref",
+  "is-referenced-by-count": 4,
+  "title": [
+   "Integrated multi-product, multi-level supply chain inventory model with joint replenishment and loss sharing"
+  ],
+  "prefix": "10.1504",
+  "volume": "17",
+  "author": [
+   {
+    "given": "Firudin",
+    "family": "Sultanov",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Parviz",
+    "family": "Hasanov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "378",
+  "container-title": [
+   "International Journal of Integrated Supply Management"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.inderscienceonline.com/doi/full/10.1504/IJISM.2024.138820",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     1
+    ]
+   ],
+   "date-time": "2024-06-01T07:31:03Z",
+   "timestamp": 1717227063000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.inderscience.com/link.php?id=138820"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "references-count": 0,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1504/ijism.2024.138820",
+  "relation": {},
+  "ISSN": [
+   "1477-5360",
+   "1741-8097"
+  ],
+  "issn-type": [
+   {
+    "value": "1477-5360",
+    "type": "print"
+   },
+   {
+    "value": "1741-8097",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "article-number": "138820"
+ },
+ "diambil_pada": "2026-12-05T17:16:13+07:00"
+}

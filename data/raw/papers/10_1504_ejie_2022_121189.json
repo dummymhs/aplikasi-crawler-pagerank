@@ -1,0 +1,1100 @@
+{
+ "doi": "10.1504/ejie.2022.121189",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "Inventory control for the closed-loop supply chain with technological progress and planned shortages",
+  "abstract": "The impact of Industry 4.0 has received much attention in academic and practice fields. Therefore, understanding the effects of technological progress in production on closed-loop supply chain (CLSC) inventory management is critical. In view of profit efficiency, this paper investigates the effects of technological progress in production on inventory policies in a CLSC considering planned shortages. A CLSC production-inventory model is proposed to jointly determine sale and collection prices and production time points. The representative numerical results show that technological progress in manufacturing inconsistently has a positive impact on the NPU because the total quantity produced and cycle length vary. The impact of technological progress may be greater in the manufacturing process than in the remanufacturing process. The results can aid production managers in finding optimal production-inventory strategies considering technological progress and planned shortages. Additionally, the results provide useful information regarding the impact of technological progress in selecting investment targets. [Received: 5 August 2020; Accepted: 16 March 2021]",
+  "abstract_source": "OpenAlex",
+  "authors": "Chen, SP; Lin, YM",
+  "year": "2022",
+  "journal": "European Journal of Industrial Engineering",
+  "doi": "10.1504/ejie.2022.121189",
+  "issn": "17515254",
+  "eissn": "17515262",
+  "doc_type": "Article",
+  "keywords": "inventory; technological progress; remanufacturing; sequential quadratic programming; supply chain management; learning effects",
+  "source_id": "2-s2.0-85125856574"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W3196133527",
+  "doi": "https://doi.org/10.1504/ejie.2022.121189",
+  "title": "Inventory control for the closed-loop supply chain with technological progress and planned shortages",
+  "display_name": "Inventory control for the closed-loop supply chain with technological progress and planned shortages",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-08-17",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W3196133527",
+   "doi": "https://doi.org/10.1504/ejie.2022.121189",
+   "mag": "3196133527"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1504/ejie.2022.121189",
+   "doi": "https://doi.org/10.1504/ejie.2022.121189",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1504/ejie.2022.121189",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184386034",
+    "display_name": "European J of Industrial Engineering",
+    "issn_l": "1751-5254",
+    "issn": [
+     "1751-5254",
+     "1751-5262"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310317825",
+    "host_organization_name": "Inderscience Publishers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310317825"
+    ],
+    "host_organization_lineage_names": [
+     "Inderscience Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "European J. of Industrial Engineering",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W3196133527"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5111982926",
+     "display_name": "Yu Ming Lin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yu Ming Lin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Shih Pin Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shih Pin Chen",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.2383,
+  "has_fulltext": false,
+  "cited_by_count": 3,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.45277524,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 64,
+   "max": 68
+  },
+  "biblio": {
+   "volume": "16",
+   "issue": "2",
+   "first_page": "143",
+   "last_page": "143"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.8179000020027161,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.8179000020027161,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 0.17910000681877136,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/closed-loop-supply-chain",
+    "display_name": "closed-loop supply chain",
+    "score": 0.9679999947547913
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9829999804496765
+   },
+   {
+    "id": "https://openalex.org/keywords/technological-progress",
+    "display_name": "technological progress",
+    "score": 0.9210000038146973
+   },
+   {
+    "id": "https://openalex.org/keywords/production-inventory-model",
+    "display_name": "production-inventory model",
+    "score": 0.9660000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/remanufacturing",
+    "display_name": "remanufacturing",
+    "score": 0.8349999785423279
+   },
+   {
+    "id": "https://openalex.org/keywords/selling-price",
+    "display_name": "selling price",
+    "score": 0.8640000224113464
+   },
+   {
+    "id": "https://openalex.org/keywords/production-time",
+    "display_name": "production time",
+    "score": 0.5379999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/industry-4-0",
+    "display_name": "Industry 4.0",
+    "score": 0.7540000081062317
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C194051981",
+    "wikidata": "https://www.wikidata.org/wiki/Q1337691",
+    "display_name": "Economic shortage",
+    "level": 3,
+    "score": 0.8030789494514465
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.7502127885818481
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.5719059705734253
+   },
+   {
+    "id": "https://openalex.org/C3019251811",
+    "wikidata": "https://www.wikidata.org/wiki/Q5135346",
+    "display_name": "Closed loop",
+    "level": 2,
+    "score": 0.5232293009757996
+   },
+   {
+    "id": "https://openalex.org/C2775924081",
+    "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+    "display_name": "Control (management)",
+    "level": 2,
+    "score": 0.5152412056922913
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.5052986741065979
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.4619135856628418
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.4475015699863434
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.39916351437568665
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.37857192754745483
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.34619760513305664
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.2663222551345825
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.17581069469451904
+   },
+   {
+    "id": "https://openalex.org/C187736073",
+    "wikidata": "https://www.wikidata.org/wiki/Q2920921",
+    "display_name": "Management",
+    "level": 1,
+    "score": 0.12077650427818298
+   },
+   {
+    "id": "https://openalex.org/C133731056",
+    "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+    "display_name": "Control engineering",
+    "level": 1,
+    "score": 0.11876943707466125
+   },
+   {
+    "id": "https://openalex.org/C41895202",
+    "wikidata": "https://www.wikidata.org/wiki/Q8162",
+    "display_name": "Linguistics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C138885662",
+    "wikidata": "https://www.wikidata.org/wiki/Q5891",
+    "display_name": "Philosophy",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2778137410",
+    "wikidata": "https://www.wikidata.org/wiki/Q2732820",
+    "display_name": "Government (linguistics)",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+   {
+    "id": "doi:10.1504/ejie.2022.121189",
+    "doi": "https://doi.org/10.1504/ejie.2022.121189",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1504/ejie.2022.121189",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S184386034",
+     "display_name": "European J of Industrial Engineering",
+     "issn_l": "1751-5254",
+     "issn": [
+      "1751-5254",
+      "1751-5262"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310317825",
+     "host_organization_name": "Inderscience Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317825"
+     ],
+     "host_organization_lineage_names": [
+      "Inderscience Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "European J. of Industrial Engineering",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "doi:10.1504/ejie.2022.10040426",
+    "doi": "https://doi.org/10.1504/ejie.2022.10040426",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1504/ejie.2022.10040426",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S184386034",
+     "display_name": "European J of Industrial Engineering",
+     "issn_l": "1751-5254",
+     "issn": [
+      "1751-5254",
+      "1751-5262"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-2",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310317825",
+     "host_organization_name": "Inderscience Publishers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310317825"
+     ],
+     "host_organization_lineage_names": [
+      "Inderscience Publishers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "European J. of Industrial Engineering",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:RePEc:ids:eujine:v:16:y:2022:i:2:p:143-168",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://www.inderscience.com/link.php?id=121189",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306401271",
+     "display_name": "RePEc: Research Papers in Economics",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I77793887",
+     "host_organization_name": "Federal Reserve Bank of St. Louis",
+     "host_organization_lineage": [
+      "https://openalex.org/I77793887"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 1.0,
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure"
+   },
+   {
+    "score": 0.7811999917030334,
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 0,
+  "referenced_works": [],
+  "related_works": [
+   "https://openalex.org/W2781291458",
+   "https://openalex.org/W7221449849",
+   "https://openalex.org/W4301914347",
+   "https://openalex.org/W6903761194",
+   "https://openalex.org/W7170216405",
+   "https://openalex.org/W2262015119",
+   "https://openalex.org/W621903227",
+   "https://openalex.org/W6889361379",
+   "https://openalex.org/W2995741796",
+   "https://openalex.org/W1971130437"
+  ],
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    73,
+    100,
+    117
+   ],
+   "impact": [
+    1,
+    87,
+    101,
+    142
+   ],
+   "of": [
+    2,
+    18,
+    34,
+    42,
+    102,
+    143
+   ],
+   "Industry": [
+    3
+   ],
+   "4.0": [
+    4
+   ],
+   "has": [
+    5,
+    84
+   ],
+   "received": [
+    6
+   ],
+   "much": [
+    7
+   ],
+   "attention": [
+    8
+   ],
+   "in": [
+    9,
+    21,
+    45,
+    50,
+    81,
+    108,
+    113,
+    123,
+    146
+   ],
+   "academic": [
+    10
+   ],
+   "and": [
+    11,
+    66,
+    69,
+    96,
+    131
+   ],
+   "practice": [
+    12
+   ],
+   "fields.": [
+    13
+   ],
+   "Therefore,": [
+    14
+   ],
+   "understanding": [
+    15
+   ],
+   "the": [
+    16,
+    40,
+    89,
+    92,
+    109,
+    114,
+    135,
+    141
+   ],
+   "effects": [
+    17,
+    41
+   ],
+   "technological": [
+    19,
+    43,
+    79,
+    103,
+    129,
+    144
+   ],
+   "progress": [
+    20,
+    44,
+    80,
+    104,
+    130,
+    145
+   ],
+   "production": [
+    22,
+    46,
+    70,
+    121
+   ],
+   "on": [
+    23,
+    47,
+    88
+   ],
+   "closed-loop": [
+    24
+   ],
+   "supply": [
+    25
+   ],
+   "chain": [
+    26
+   ],
+   "(CLSC)": [
+    27
+   ],
+   "inventory": [
+    28,
+    48
+   ],
+   "management": [
+    29
+   ],
+   "is": [
+    30,
+    60
+   ],
+   "critical.": [
+    31
+   ],
+   "In": [
+    32
+   ],
+   "view": [
+    33
+   ],
+   "profit": [
+    35
+   ],
+   "efficiency,": [
+    36
+   ],
+   "this": [
+    37
+   ],
+   "paper": [
+    38
+   ],
+   "investigates": [
+    39
+   ],
+   "policies": [
+    49
+   ],
+   "a": [
+    51,
+    85
+   ],
+   "CLSC": [
+    52,
+    57
+   ],
+   "considering": [
+    53,
+    128
+   ],
+   "planned": [
+    54,
+    132
+   ],
+   "shortages.": [
+    55,
+    133
+   ],
+   "A": [
+    56
+   ],
+   "production-inventory": [
+    58,
+    126
+   ],
+   "model": [
+    59
+   ],
+   "proposed": [
+    61
+   ],
+   "to": [
+    62
+   ],
+   "jointly": [
+    63
+   ],
+   "determine": [
+    64
+   ],
+   "sale": [
+    65
+   ],
+   "collection": [
+    67
+   ],
+   "prices": [
+    68
+   ],
+   "time": [
+    71
+   ],
+   "points.": [
+    72
+   ],
+   "representative": [
+    74
+   ],
+   "numerical": [
+    75
+   ],
+   "results": [
+    76,
+    118,
+    136
+   ],
+   "show": [
+    77
+   ],
+   "that": [
+    78
+   ],
+   "manufacturing": [
+    82,
+    110
+   ],
+   "inconsistently": [
+    83
+   ],
+   "positive": [
+    86
+   ],
+   "NPU": [
+    90
+   ],
+   "because": [
+    91
+   ],
+   "total": [
+    93
+   ],
+   "quantity": [
+    94
+   ],
+   "produced": [
+    95
+   ],
+   "cycle": [
+    97
+   ],
+   "length": [
+    98
+   ],
+   "vary.": [
+    99
+   ],
+   "may": [
+    105
+   ],
+   "be": [
+    106
+   ],
+   "greater": [
+    107
+   ],
+   "process": [
+    111
+   ],
+   "than": [
+    112
+   ],
+   "remanufacturing": [
+    115
+   ],
+   "process.": [
+    116
+   ],
+   "can": [
+    119
+   ],
+   "aid": [
+    120
+   ],
+   "managers": [
+    122
+   ],
+   "finding": [
+    124
+   ],
+   "optimal": [
+    125
+   ],
+   "strategies": [
+    127
+   ],
+   "Additionally,": [
+    134
+   ],
+   "provide": [
+    137
+   ],
+   "useful": [
+    138
+   ],
+   "information": [
+    139
+   ],
+   "regarding": [
+    140
+   ],
+   "selecting": [
+    147
+   ],
+   "investment": [
+    148
+   ],
+   "targets.": [
+    149
+   ],
+   "[Received:": [
+    150
+   ],
+   "5": [
+    151
+   ],
+   "August": [
+    152
+   ],
+   "2020;": [
+    153
+   ],
+   "Accepted:": [
+    154
+   ],
+   "16": [
+    155
+   ],
+   "March": [
+    156
+   ],
+   "2021]": [
+    157
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3196133527",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2021-08-30T00:00:00"
+ },
+ "crossref": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     1,
+     20
+    ]
+   ],
+   "date-time": "2026-01-20T11:01:08Z",
+   "timestamp": 1768906868031,
+   "version": "3.49.0"
+  },
+  "reference-count": 0,
+  "publisher": "Inderscience Publishers",
+  "issue": "2",
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "EJIE"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1504/ejie.2022.121189",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     1
+    ]
+   ],
+   "date-time": "2022-03-01T12:31:17Z",
+   "timestamp": 1646137877000
+  },
+  "page": "143",
+  "source": "Crossref",
+  "is-referenced-by-count": 2,
+  "title": [
+   "Inventory control for the closed-loop supply chain with technological progress and planned shortages"
+  ],
+  "prefix": "10.1504",
+  "volume": "16",
+  "author": [
+   {
+    "given": "Shih Pin",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yu Min",
+    "family": "Lin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "378",
+  "container-title": [
+   "European J. of Industrial Engineering"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "http://www.inderscienceonline.com/doi/full/10.1504/EJIE.2022.121189",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2022,
+     3,
+     1
+    ]
+   ],
+   "date-time": "2022-03-01T12:31:22Z",
+   "timestamp": 1646137882000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "http://www.inderscience.com/link.php?id=121189"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "references-count": 0,
+  "aliases": [
+   "10.1504/ejie.2022.10040426"
+  ],
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   }
+  },
+  "URL": "https://doi.org/10.1504/ejie.2022.121189",
+  "relation": {},
+  "ISSN": [
+   "1751-5254",
+   "1751-5262"
+  ],
+  "issn-type": [
+   {
+    "value": "1751-5254",
+    "type": "print"
+   },
+   {
+    "value": "1751-5262",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "article-number": "121189"
+ },
+ "diambil_pada": "2026-12-05T17:15:51+07:00"
+}

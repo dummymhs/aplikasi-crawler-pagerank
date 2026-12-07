@@ -1,0 +1,631 @@
+{
+ "doi": "10.1109/icev63254.2024.10766007",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Detection, measurement, and segmentation of aluminum profiles",
+  "abstract": "This project addresses the need for computerized inspection of aluminum profiles in a manufacturing cell. For inventory management, it is necessary to automate the classification and measurement of the aluminum profile. The manufacturing cell's proposed configuration strategically positions two cameras and implements a YOLOv8 convolutional neural network for precise and rapid part identification. An online database is implemented for accurate stock management.",
+  "abstract_source": "OpenAlex",
+  "authors": "Villanueva D.",
+  "year": "2024",
+  "journal": "2024 IEEE International Conference on Engineering Veracruz Icev 2024",
+  "doi": "10.1109/icev63254.2024.10766007",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85213352373"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4404849245",
+  "doi": "https://doi.org/10.1109/icev63254.2024.10766007",
+  "title": "Detection, measurement, and segmentation of aluminum profiles",
+  "display_name": "Detection, measurement, and segmentation of aluminum profiles",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-10-21",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4404849245",
+   "doi": "https://doi.org/10.1109/icev63254.2024.10766007"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/icev63254.2024.10766007",
+   "doi": "https://doi.org/10.1109/icev63254.2024.10766007",
+   "is_oa": false,
+   "landing_page_url": "http://dx.doi.org/10.1109/icev63254.2024.10766007",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407086380",
+    "display_name": "IEEE International Conference on Engineering Veracruz (ICEV)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2024 IEEE International Conference on Engineering Veracruz (ICEV)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4404847741",
+    "display_name": "2024 IEEE International Conference on Engineering Veracruz (ICEV)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4404849245",
+   "https://openalex.org/W4404847741"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "David Villanueva",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David Villanueva",
+    "raw_affiliation_strings": [
+     "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093415663",
+     "display_name": "Juan-Gabino Díaz-Martínez",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-8693-0784",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-8693-0784"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Juan-Gabino Diaz-Martinez",
+    "raw_affiliation_strings": [
+     "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5020182452",
+     "display_name": "G. FLORES-ERAÑA",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "G. Flores-Erana",
+    "raw_affiliation_strings": [
+     "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5138348102",
+     "display_name": "Irandi Gutiérrez-Carmona",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Irandi Gutérrez-Carmona",
+    "raw_affiliation_strings": [
+     "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Engineer and Science School,Mechatronic Department,Tampico,Tamaulipas",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 0,
+  "institutions_distinct_count": 0,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.4435,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.49016171,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 54,
+   "max": 65
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "1",
+   "last_page": "6"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T12111",
+   "display_name": "Industrial Vision Systems and Defect Detection",
+   "score": 0.9355000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T12111",
+    "display_name": "Industrial Vision Systems and Defect Detection",
+    "score": 0.9355000257492065,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10036",
+    "display_name": "Advanced Neural Network Applications",
+    "score": 0.06159999966621399,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1707",
+     "display_name": "Computer Vision and Pattern Recognition"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10653",
+    "display_name": "Robot Manipulation and Learning",
+    "score": 0.000699999975040555,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2207",
+     "display_name": "Control and Systems Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/aluminum-profiles",
+    "display_name": "aluminum profiles",
+    "score": 0.9819999933242798
+   },
+   {
+    "id": "https://openalex.org/keywords/automated-visual-inspection",
+    "display_name": "automated visual inspection",
+    "score": 0.6330000162124634
+   },
+   {
+    "id": "https://openalex.org/keywords/part-classification",
+    "display_name": "part classification",
+    "score": 0.6000000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/yolov8",
+    "display_name": "YOLOv8",
+    "score": 0.7749999761581421
+   },
+   {
+    "id": "https://openalex.org/keywords/convolutional-neural-networks",
+    "display_name": "convolutional neural networks",
+    "score": 0.800000011920929
+   },
+   {
+    "id": "https://openalex.org/keywords/manufacturing-cells",
+    "display_name": "manufacturing cells",
+    "score": 0.4440000057220459
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.7609999775886536
+   },
+   {
+    "id": "https://openalex.org/keywords/image-segmentation",
+    "display_name": "image segmentation",
+    "score": 0.8550000190734863
+   },
+   {
+    "id": "https://openalex.org/keywords/camera-based-inspection",
+    "display_name": "camera-based inspection",
+    "score": 0.503000020980835
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.531940758228302
+   },
+   {
+    "id": "https://openalex.org/C89600930",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+    "display_name": "Segmentation",
+    "level": 2,
+    "score": 0.5047925710678101
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.43624347448349
+   },
+   {
+    "id": "https://openalex.org/C31972630",
+    "wikidata": "https://www.wikidata.org/wiki/Q844240",
+    "display_name": "Computer vision",
+    "level": 1,
+    "score": 0.3278830647468567
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/icev63254.2024.10766007",
+    "doi": "https://doi.org/10.1109/icev63254.2024.10766007",
+    "is_oa": false,
+    "landing_page_url": "http://dx.doi.org/10.1109/icev63254.2024.10766007",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407086380",
+     "display_name": "IEEE International Conference on Engineering Veracruz (ICEV)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2024 IEEE International Conference on Engineering Veracruz (ICEV)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5378999710083008,
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 7,
+  "referenced_works": [
+   "https://openalex.org/W1483870316",
+   "https://openalex.org/W1564428079",
+   "https://openalex.org/W1782702917",
+   "https://openalex.org/W2246690291",
+   "https://openalex.org/W2950284114",
+   "https://openalex.org/W4246233237",
+   "https://openalex.org/W4287010071"
+  ],
+  "related_works": [
+   "https://openalex.org/W4417338618",
+   "https://openalex.org/W3096454598",
+   "https://openalex.org/W7038509286",
+   "https://openalex.org/W3153137785",
+   "https://openalex.org/W4400279245",
+   "https://openalex.org/W4322769873",
+   "https://openalex.org/W4408200852",
+   "https://openalex.org/W4400355033",
+   "https://openalex.org/W4407403374",
+   "https://openalex.org/W4389724647"
+  ],
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "project": [
+    1
+   ],
+   "addresses": [
+    2
+   ],
+   "the": [
+    3,
+    23,
+    28
+   ],
+   "need": [
+    4
+   ],
+   "for": [
+    5,
+    47,
+    58
+   ],
+   "computerized": [
+    6
+   ],
+   "inspection": [
+    7
+   ],
+   "of": [
+    8,
+    27
+   ],
+   "aluminum": [
+    9,
+    29
+   ],
+   "profiles": [
+    10
+   ],
+   "in": [
+    11
+   ],
+   "a": [
+    12,
+    42
+   ],
+   "manufacturing": [
+    13,
+    32
+   ],
+   "cell.": [
+    14
+   ],
+   "For": [
+    15
+   ],
+   "inventory": [
+    16
+   ],
+   "management,": [
+    17
+   ],
+   "it": [
+    18
+   ],
+   "is": [
+    19,
+    56
+   ],
+   "necessary": [
+    20
+   ],
+   "to": [
+    21
+   ],
+   "automate": [
+    22
+   ],
+   "classification": [
+    24
+   ],
+   "and": [
+    25,
+    40,
+    49
+   ],
+   "measurement": [
+    26
+   ],
+   "profile.": [
+    30
+   ],
+   "The": [
+    31
+   ],
+   "cell's": [
+    33
+   ],
+   "proposed": [
+    34
+   ],
+   "configuration": [
+    35
+   ],
+   "strategically": [
+    36
+   ],
+   "positions": [
+    37
+   ],
+   "two": [
+    38
+   ],
+   "cameras": [
+    39
+   ],
+   "implements": [
+    41
+   ],
+   "YOLOv8": [
+    43
+   ],
+   "convolutional": [
+    44
+   ],
+   "neural": [
+    45
+   ],
+   "network": [
+    46
+   ],
+   "precise": [
+    48
+   ],
+   "rapid": [
+    50
+   ],
+   "part": [
+    51
+   ],
+   "identification.": [
+    52
+   ],
+   "An": [
+    53
+   ],
+   "online": [
+    54
+   ],
+   "database": [
+    55
+   ],
+   "implemented": [
+    57
+   ],
+   "accurate": [
+    59
+   ],
+   "stock": [
+    60
+   ],
+   "management.": [
+    61
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4404849245",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2024-11-30T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:12+07:00"
+}

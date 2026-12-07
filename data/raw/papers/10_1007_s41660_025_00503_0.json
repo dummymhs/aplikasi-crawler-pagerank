@@ -1,0 +1,581 @@
+{
+ "doi": "10.1007/s41660-025-00503-0",
+ "status": "openalex",
+ "input": {
+  "source": "WoS",
+  "title": "Critical Drivers of AI Integration in Industrial Processes for Enhancing Smart Sustainable Manufacturing: Decision-Making Framework",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Batwara, A; Kayande, RA; Kediya, S",
+  "year": "2025",
+  "journal": "PROCESS INTEGRATION AND OPTIMIZATION FOR SUSTAINABILITY",
+  "doi": "10.1007/s41660-025-00503-0",
+  "issn": "2509-4238",
+  "eissn": "2509-4246",
+  "doc_type": "Article",
+  "keywords": "Artificial intelligence (AI); Fuzzy AHP; Decision-making framework; Sensitivity analysis",
+  "source_id": "WOS:001461648600001"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4409250841",
+  "doi": "https://doi.org/10.1007/s41660-025-00503-0",
+  "title": "Critical Drivers of AI Integration in Industrial Processes for Enhancing Smart Sustainable Manufacturing: Decision-Making Framework",
+  "display_name": "Critical Drivers of AI Integration in Industrial Processes for Enhancing Smart Sustainable Manufacturing: Decision-Making Framework",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-04-08",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4409250841",
+   "doi": "https://doi.org/10.1007/s41660-025-00503-0"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/s41660-025-00503-0",
+   "doi": "https://doi.org/10.1007/s41660-025-00503-0",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s41660-025-00503-0",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210203412",
+    "display_name": "Process Integration and Optimization for Sustainability",
+    "issn_l": "2509-4246",
+    "issn": [
+     "2509-4246",
+     "2509-4238"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-2"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Process Integration and Optimization for Sustainability",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4409250841"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5010876283",
+     "display_name": "Amber Batwara",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4666-426X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4666-426X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I244572783",
+      "display_name": "Symbiosis International (Deemed University)",
+      "ror": "https://ror.org/005r2ww51",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I244572783"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Amber Batwara",
+    "raw_affiliation_strings": [
+     "Department of Management, Symbiosis Centre for Distance Learning, Pune, Maharashtra, India"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4666-426X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Management, Symbiosis Centre for Distance Learning, Pune, Maharashtra, India",
+      "institution_ids": [
+       "https://openalex.org/I244572783"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5084786637",
+     "display_name": "Ravindra Asharam Kayande",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8072-9592",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8072-9592"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ravindra A. Kayande",
+    "raw_affiliation_strings": [
+     "School of Logistics and Supply Chain Management, Symbiosis Skills and Professional University Pune, Maharashtra, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Logistics and Supply Chain Management, Symbiosis Skills and Professional University Pune, Maharashtra, India",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5036857683",
+     "display_name": "Shailesh O. Kediya",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2144-7800",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2144-7800"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shailesh Kediya",
+    "raw_affiliation_strings": [
+     "School of Logistics and Supply Chain Management, Symbiosis Skills and Professional University Pune, Maharashtra, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Logistics and Supply Chain Management, Symbiosis Skills and Professional University Pune, Maharashtra, India",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5010876283"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I244572783"
+  ],
+  "apc_list": {
+   "value": 3190,
+   "currency": "USD",
+   "value_usd": 3190
+  },
+  "apc_paid": null,
+  "fwci": 8.7551,
+  "has_fulltext": false,
+  "cited_by_count": 24,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.98308046,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+   "min": 98,
+   "max": 99
+  },
+  "biblio": {
+   "volume": "9",
+   "issue": "3",
+   "first_page": "955",
+   "last_page": "977"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T14260",
+   "display_name": "Impact of AI and Big Data on Business and Society",
+   "score": 0.8740000128746033,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T14260",
+    "display_name": "Impact of AI and Big Data on Business and Society",
+    "score": 0.8740000128746033,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10763",
+    "display_name": "Digital Transformation in Industry",
+    "score": 0.12359999865293503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10050",
+    "display_name": "Multi-Criteria Decision Making",
+    "score": 0.0005000000237487257,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/artificial-intelligence-integration",
+    "display_name": "artificial intelligence integration",
+    "score": 0.9210000038146973
+   },
+   {
+    "id": "https://openalex.org/keywords/ai-adoption-drivers",
+    "display_name": "AI adoption drivers",
+    "score": 0.675000011920929
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-criteria-decision-making",
+    "display_name": "multi-criteria decision making",
+    "score": 0.8330000042915344
+   },
+   {
+    "id": "https://openalex.org/keywords/fuzzy-analytic-hierarchy-process",
+    "display_name": "fuzzy analytic hierarchy process",
+    "score": 0.9559999704360962
+   },
+   {
+    "id": "https://openalex.org/keywords/sensitivity-analysis",
+    "display_name": "sensitivity analysis",
+    "score": 0.7820000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/industrial-process-optimization",
+    "display_name": "industrial process optimization",
+    "score": 0.5770000219345093
+   },
+   {
+    "id": "https://openalex.org/keywords/technology-adoption",
+    "display_name": "technology adoption",
+    "score": 0.32899999618530273
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2988642114",
+    "wikidata": "https://www.wikidata.org/wiki/Q25112020",
+    "display_name": "Smart manufacturing",
+    "level": 2,
+    "score": 0.4837346374988556
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.41818171739578247
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.4074552059173584
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.36285436153411865
+   },
+   {
+    "id": "https://openalex.org/C195094911",
+    "wikidata": "https://www.wikidata.org/wiki/Q14167904",
+    "display_name": "Process management",
+    "level": 1,
+    "score": 0.3371472954750061
+   },
+   {
+    "id": "https://openalex.org/C539667460",
+    "wikidata": "https://www.wikidata.org/wiki/Q2414942",
+    "display_name": "Management science",
+    "level": 1,
+    "score": 0.3308752179145813
+   },
+   {
+    "id": "https://openalex.org/C56739046",
+    "wikidata": "https://www.wikidata.org/wiki/Q192060",
+    "display_name": "Knowledge management",
+    "level": 1,
+    "score": 0.32008177042007446
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/s41660-025-00503-0",
+    "doi": "https://doi.org/10.1007/s41660-025-00503-0",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/s41660-025-00503-0",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210203412",
+     "display_name": "Process Integration and Optimization for Sustainability",
+     "issn_l": "2509-4246",
+     "issn": [
+      "2509-4246",
+      "2509-4238"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-d",
+      "jufo-1",
+      "norway-1",
+      "poland-20",
+      "russia-white-list-2"
+     ],
+     "host_organization": "https://openalex.org/P4310319900",
+     "host_organization_name": "Springer Science+Business Media",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319900",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Science+Business Media",
+      "Springer Nature"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Process Integration and Optimization for Sustainability",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 1.0
+   },
+   {
+    "id": "https://metadata.un.org/sdg/12",
+    "display_name": "Responsible consumption and production",
+    "score": 0.7811999917030334
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 85,
+  "referenced_works": [
+   "https://openalex.org/W764535507",
+   "https://openalex.org/W1535129021",
+   "https://openalex.org/W1965009340",
+   "https://openalex.org/W1966279506",
+   "https://openalex.org/W1972152282",
+   "https://openalex.org/W1985925863",
+   "https://openalex.org/W1995721528",
+   "https://openalex.org/W1999393241",
+   "https://openalex.org/W2004438130",
+   "https://openalex.org/W2004698524",
+   "https://openalex.org/W2009423917",
+   "https://openalex.org/W2010028439",
+   "https://openalex.org/W2014065015",
+   "https://openalex.org/W2017018726",
+   "https://openalex.org/W2020584633",
+   "https://openalex.org/W2024390183",
+   "https://openalex.org/W2028145591",
+   "https://openalex.org/W2034332963",
+   "https://openalex.org/W2038338100",
+   "https://openalex.org/W2038759020",
+   "https://openalex.org/W2044239833",
+   "https://openalex.org/W2047599207",
+   "https://openalex.org/W2061813197",
+   "https://openalex.org/W2065821535",
+   "https://openalex.org/W2067802406",
+   "https://openalex.org/W2101797107",
+   "https://openalex.org/W2116450703",
+   "https://openalex.org/W2136112347",
+   "https://openalex.org/W2154014663",
+   "https://openalex.org/W2160001534",
+   "https://openalex.org/W2168344315",
+   "https://openalex.org/W2276725944",
+   "https://openalex.org/W2342813756",
+   "https://openalex.org/W2403854746",
+   "https://openalex.org/W2468153653",
+   "https://openalex.org/W2588941434",
+   "https://openalex.org/W2764138653",
+   "https://openalex.org/W2792453939",
+   "https://openalex.org/W2792687402",
+   "https://openalex.org/W2799972844",
+   "https://openalex.org/W2884686506",
+   "https://openalex.org/W2898069736",
+   "https://openalex.org/W2901057844",
+   "https://openalex.org/W2933410936",
+   "https://openalex.org/W2934302500",
+   "https://openalex.org/W2964706851",
+   "https://openalex.org/W2969750664",
+   "https://openalex.org/W2980202986",
+   "https://openalex.org/W2980814588",
+   "https://openalex.org/W2987501367",
+   "https://openalex.org/W2992584342",
+   "https://openalex.org/W2998574317",
+   "https://openalex.org/W3011309082",
+   "https://openalex.org/W3021483748",
+   "https://openalex.org/W3027440130",
+   "https://openalex.org/W3029782888",
+   "https://openalex.org/W3034713566",
+   "https://openalex.org/W3042667087",
+   "https://openalex.org/W3043941844",
+   "https://openalex.org/W3089252064",
+   "https://openalex.org/W3090793158",
+   "https://openalex.org/W3092363736",
+   "https://openalex.org/W3092781914",
+   "https://openalex.org/W3093090100",
+   "https://openalex.org/W3097131663",
+   "https://openalex.org/W3105157533",
+   "https://openalex.org/W3111547024",
+   "https://openalex.org/W3133743901",
+   "https://openalex.org/W3134645650",
+   "https://openalex.org/W3165282860",
+   "https://openalex.org/W3166718597",
+   "https://openalex.org/W3172365935",
+   "https://openalex.org/W3175895850",
+   "https://openalex.org/W3180773654",
+   "https://openalex.org/W3193620804",
+   "https://openalex.org/W3197295646",
+   "https://openalex.org/W3198712339",
+   "https://openalex.org/W3213654060",
+   "https://openalex.org/W4214710754",
+   "https://openalex.org/W4243471741",
+   "https://openalex.org/W4285731606",
+   "https://openalex.org/W4317395252",
+   "https://openalex.org/W4323838913",
+   "https://openalex.org/W4396730771",
+   "https://openalex.org/W4398769253"
+  ],
+  "related_works": [
+   "https://openalex.org/W7124963926",
+   "https://openalex.org/W7171231400",
+   "https://openalex.org/W7217423018",
+   "https://openalex.org/W7165140024",
+   "https://openalex.org/W4417004069",
+   "https://openalex.org/W4379015200",
+   "https://openalex.org/W7134832322",
+   "https://openalex.org/W7162666150",
+   "https://openalex.org/W4409676224",
+   "https://openalex.org/W4386695693"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4409250841",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 13
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 11
+   }
+  ],
+  "updated_date": "2026-11-28T09:27:14.034486",
+  "created_date": "2025-04-08T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:12+07:00"
+}

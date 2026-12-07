@@ -1,0 +1,1339 @@
+{
+ "doi": "10.1109/cspa57446.2023.10087652",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Production and Capacity Planning as well as Inventory and Distribution Control in Snack Packaging Companies Using Open Source ERP Simulation",
+  "abstract": "PT. XYZ is a company that produces cardboard packaging. The product that is most in demand by customers is snack packaging. Snack packaging products have an erratic demand that affects the production process and ordering of raw materials. Therefore, companies need a more effective improvement proposal design starting from forecasting, inventory, distribution, production planning, and ERP simulation. The data needed to start the research are the raw materials used, data on demand for snack packaging products for the past 1 year, lead times for raw materials, machines used, and other data. Data processing begins with forecasting using the Double Moving Average, Single Moving Average, Weight Moving Average, Double Exponential Smoothing, Single Exponential Smoothing, Cyclic, Linear Regression, and decomposition methods followed by validation and verification of forecasting methods Mean Absolute Deviation, Mean Square Error, Mean Absolute Percent Error, and Standard Error of Estimate. Forecasting results that have been verified are followed by aggregate planning, Rough Cut Capacity Planning with Capacity Planning using Overall Factors, Bill of Labour Approach, Resource Profile Approach, safety stock methods, Material Requirement Planning with the Least Unit Cost, Lot for Lot, Silver Meal, Economic Order Quantity, Period Order Quantity, Capacity Requirement Planning, Distribution Requirement Planning, and Enterprise Resource Planning methods. The proper forecasting method used is the decomposition method which has the least error compared to PT. XYZ methods. The calculation of mixed aggregate planning (overtime and shifts) is the right method because it costs the least total cost, namely ${\\$}$ 34023.54. The results of Capacity Requirement Planning and Rough-Cut Capacity Planning calculations do not indicate a lack of capacity to meet the demand for the Master Production Schedule. The proper Material Requirement Planning method is the Period Order Quantity lotsizing method with a 47.6% savings compared to PT. XYZ. Proper distribution planning using the Distribution Requirement Planning method with a savings of 36.3% compared to PT. XYZ methods.",
+  "abstract_source": "OpenAlex",
+  "authors": "Budiono V.A.",
+  "year": "2023",
+  "journal": "2023 19th IEEE International Colloquium on Signal Processing and Its Applications Cspa 2023 Conference Proceedings",
+  "doi": "10.1109/cspa57446.2023.10087652",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85153717641"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4362605364",
+  "doi": "https://doi.org/10.1109/cspa57446.2023.10087652",
+  "title": "Production and Capacity Planning as well as Inventory and Distribution Control in Snack Packaging Companies Using Open Source ERP Simulation",
+  "display_name": "Production and Capacity Planning as well as Inventory and Distribution Control in Snack Packaging Companies Using Open Source ERP Simulation",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-03-03",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4362605364",
+   "doi": "https://doi.org/10.1109/cspa57446.2023.10087652"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/cspa57446.2023.10087652",
+   "doi": "https://doi.org/10.1109/cspa57446.2023.10087652",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/cspa57446.2023.10087652",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407086098",
+    "display_name": "IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4362646983",
+    "display_name": "2023 19th IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4362605364",
+   "https://openalex.org/W4362646983"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5090345679",
+     "display_name": "Vanessa Angelica Budiono",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vanessa Angelica Budiono",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5019327918",
+     "display_name": "Lina Gozali",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3071-0762",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3071-0762"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lina Gozali",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5066287393",
+     "display_name": "I Wayan Sukania",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9936-0070",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9936-0070"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1102219",
+      "display_name": "Tarumanagara University",
+      "ror": "https://ror.org/04r0rbk24",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "I Wayan Sukania",
+    "raw_affiliation_strings": [
+     "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+     "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tarumanagara University,Department of Industrial Engineering,Jakarta,Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Industrial Engineering, Tarumanagara University, Jakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I1102219"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I1102219"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 2.1566,
+  "has_fulltext": false,
+  "cited_by_count": 4,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.86332732,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 72,
+   "max": 75
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "64",
+   "last_page": "69"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T13706",
+   "display_name": "Management and Optimization Techniques",
+   "score": 0.7914999723434448,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1408",
+    "display_name": "Strategy and Management"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/14",
+    "display_name": "Business, Management and Accounting"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.7914999723434448,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11938",
+    "display_name": "ERP Systems Implementation and Impact",
+    "score": 0.07199999690055847,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1404",
+     "display_name": "Management Information Systems"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.03020000085234642,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/snack-packaging",
+    "display_name": "snack packaging",
+    "score": 0.8659999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/paperboard-packaging",
+    "display_name": "cardboard packaging",
+    "score": 0.7910000085830688
+   },
+   {
+    "id": "https://openalex.org/keywords/production-planning",
+    "display_name": "production planning",
+    "score": 0.7419999837875366
+   },
+   {
+    "id": "https://openalex.org/keywords/capacity-planning",
+    "display_name": "capacity planning",
+    "score": 0.9160000085830688
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.949999988079071
+   },
+   {
+    "id": "https://openalex.org/keywords/distribution-control",
+    "display_name": "distribution control",
+    "score": 0.8859999775886536
+   },
+   {
+    "id": "https://openalex.org/keywords/demand-forecasting",
+    "display_name": "demand forecasting",
+    "score": 0.7450000047683716
+   },
+   {
+    "id": "https://openalex.org/keywords/decomposition-method",
+    "display_name": "decomposition method",
+    "score": 0.7310000061988831
+   },
+   {
+    "id": "https://openalex.org/keywords/aggregate-production-planning",
+    "display_name": "aggregate planning",
+    "score": 0.9100000262260437
+   },
+   {
+    "id": "https://openalex.org/keywords/rough-cut-capacity-planning",
+    "display_name": "rough cut capacity planning",
+    "score": 0.8840000033378601
+   },
+   {
+    "id": "https://openalex.org/keywords/distribution-requirements-planning",
+    "display_name": "distribution requirements planning",
+    "score": 0.9129999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/material-requirements-planning",
+    "display_name": "material requirements planning",
+    "score": 0.9129999876022339
+   },
+   {
+    "id": "https://openalex.org/keywords/period-order-quantity",
+    "display_name": "period order quantity",
+    "score": 0.824999988079071
+   },
+   {
+    "id": "https://openalex.org/keywords/economic-order-quantity",
+    "display_name": "economic order quantity",
+    "score": 0.7089999914169312
+   },
+   {
+    "id": "https://openalex.org/keywords/safety-stock",
+    "display_name": "safety stock",
+    "score": 0.6970000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/erp-simulation",
+    "display_name": "ERP simulation",
+    "score": 0.6890000104904175
+   },
+   {
+    "id": "https://openalex.org/keywords/open-source-erp",
+    "display_name": "open source ERP",
+    "score": 0.8050000071525574
+   },
+   {
+    "id": "https://openalex.org/keywords/master-production-schedule",
+    "display_name": "master production schedule",
+    "score": 0.4869999885559082
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2777909354",
+    "wikidata": "https://www.wikidata.org/wiki/Q1386523",
+    "display_name": "Production planning",
+    "level": 3,
+    "score": 0.6627201437950134
+   },
+   {
+    "id": "https://openalex.org/C167523981",
+    "wikidata": "https://www.wikidata.org/wiki/Q1365335",
+    "display_name": "Material requirements planning",
+    "level": 3,
+    "score": 0.617999255657196
+   },
+   {
+    "id": "https://openalex.org/C133710760",
+    "wikidata": "https://www.wikidata.org/wiki/Q775837",
+    "display_name": "Exponential smoothing",
+    "level": 2,
+    "score": 0.6102967262268066
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5173786878585815
+   },
+   {
+    "id": "https://openalex.org/C160383950",
+    "wikidata": "https://www.wikidata.org/wiki/Q10350230",
+    "display_name": "Aggregate planning",
+    "level": 4,
+    "score": 0.50660240650177
+   },
+   {
+    "id": "https://openalex.org/C193809577",
+    "wikidata": "https://www.wikidata.org/wiki/Q3409300",
+    "display_name": "Demand forecasting",
+    "level": 2,
+    "score": 0.48182812333106995
+   },
+   {
+    "id": "https://openalex.org/C2781007418",
+    "wikidata": "https://www.wikidata.org/wiki/Q1456934",
+    "display_name": "Capacity planning",
+    "level": 2,
+    "score": 0.47113651037216187
+   },
+   {
+    "id": "https://openalex.org/C22679943",
+    "wikidata": "https://www.wikidata.org/wiki/Q159375",
+    "display_name": "Standard deviation",
+    "level": 2,
+    "score": 0.4434693157672882
+   },
+   {
+    "id": "https://openalex.org/C2781437837",
+    "wikidata": "https://www.wikidata.org/wiki/Q2736296",
+    "display_name": "Safety stock",
+    "level": 3,
+    "score": 0.42243367433547974
+   },
+   {
+    "id": "https://openalex.org/C2778348673",
+    "wikidata": "https://www.wikidata.org/wiki/Q739302",
+    "display_name": "Production (economics)",
+    "level": 2,
+    "score": 0.36077314615249634
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.3052625060081482
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2962353825569153
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.2756553590297699
+   },
+   {
+    "id": "https://openalex.org/C105795698",
+    "wikidata": "https://www.wikidata.org/wiki/Q12483",
+    "display_name": "Statistics",
+    "level": 1,
+    "score": 0.21215662360191345
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.19179749488830566
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.12216070294380188
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.10414794087409973
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.10172441601753235
+   },
+   {
+    "id": "https://openalex.org/C31972630",
+    "wikidata": "https://www.wikidata.org/wiki/Q844240",
+    "display_name": "Computer vision",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C139719470",
+    "wikidata": "https://www.wikidata.org/wiki/Q39680",
+    "display_name": "Macroeconomics",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/cspa57446.2023.10087652",
+    "doi": "https://doi.org/10.1109/cspa57446.2023.10087652",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/cspa57446.2023.10087652",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407086098",
+     "display_name": "IEEE International Colloquium on Signal Processing & Its Applications (CSPA)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2023 19th IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 9,
+  "referenced_works": [
+   "https://openalex.org/W2086894540",
+   "https://openalex.org/W2597150627",
+   "https://openalex.org/W2923129012",
+   "https://openalex.org/W3044186937",
+   "https://openalex.org/W3044719873",
+   "https://openalex.org/W3114174876",
+   "https://openalex.org/W3115036939",
+   "https://openalex.org/W4255678121",
+   "https://openalex.org/W7218337974"
+  ],
+  "related_works": [
+   "https://openalex.org/W4376639988",
+   "https://openalex.org/W3215011172",
+   "https://openalex.org/W4388506271",
+   "https://openalex.org/W3166300699",
+   "https://openalex.org/W2766726158",
+   "https://openalex.org/W4376118017",
+   "https://openalex.org/W4388484950",
+   "https://openalex.org/W7215592899",
+   "https://openalex.org/W4389462064",
+   "https://openalex.org/W2981752892"
+  ],
+  "abstract_inverted_index": {
+   "PT.": [
+    0,
+    219,
+    291,
+    309
+   ],
+   "XYZ": [
+    1,
+    220,
+    310
+   ],
+   "is": [
+    2,
+    12,
+    18,
+    208,
+    231,
+    278
+   ],
+   "a": [
+    3,
+    41,
+    259,
+    286,
+    303
+   ],
+   "company": [
+    4
+   ],
+   "that": [
+    5,
+    11,
+    28,
+    144
+   ],
+   "produces": [
+    6
+   ],
+   "cardboard": [
+    7
+   ],
+   "packaging.": [
+    8,
+    20
+   ],
+   "The": [
+    9,
+    57,
+    203,
+    222,
+    245,
+    272
+   ],
+   "product": [
+    10
+   ],
+   "most": [
+    13
+   ],
+   "in": [
+    14
+   ],
+   "demand": [
+    15,
+    27,
+    71,
+    266
+   ],
+   "by": [
+    16,
+    120,
+    150
+   ],
+   "customers": [
+    17
+   ],
+   "snack": [
+    19,
+    73
+   ],
+   "Snack": [
+    21
+   ],
+   "packaging": [
+    22,
+    74
+   ],
+   "products": [
+    23,
+    75
+   ],
+   "have": [
+    24,
+    145
+   ],
+   "an": [
+    25
+   ],
+   "erratic": [
+    26
+   ],
+   "affects": [
+    29
+   ],
+   "the": [
+    30,
+    62,
+    65,
+    77,
+    97,
+    177,
+    209,
+    214,
+    232,
+    238,
+    265,
+    268,
+    279,
+    297
+   ],
+   "production": [
+    31,
+    52
+   ],
+   "process": [
+    32
+   ],
+   "and": [
+    33,
+    54,
+    88,
+    116,
+    122,
+    137,
+    198,
+    229,
+    251
+   ],
+   "ordering": [
+    34
+   ],
+   "of": [
+    35,
+    124,
+    140,
+    164,
+    224,
+    247,
+    261,
+    305
+   ],
+   "raw": [
+    36,
+    66,
+    84
+   ],
+   "materials.": [
+    37
+   ],
+   "Therefore,": [
+    38
+   ],
+   "companies": [
+    39
+   ],
+   "need": [
+    40
+   ],
+   "more": [
+    42
+   ],
+   "effective": [
+    43
+   ],
+   "improvement": [
+    44
+   ],
+   "proposal": [
+    45
+   ],
+   "design": [
+    46
+   ],
+   "starting": [
+    47
+   ],
+   "from": [
+    48
+   ],
+   "forecasting,": [
+    49
+   ],
+   "inventory,": [
+    50
+   ],
+   "distribution,": [
+    51
+   ],
+   "planning,": [
+    53,
+    152
+   ],
+   "ERP": [
+    55
+   ],
+   "simulation.": [
+    56
+   ],
+   "data": [
+    58,
+    69
+   ],
+   "needed": [
+    59
+   ],
+   "to": [
+    60,
+    218,
+    263,
+    290,
+    308
+   ],
+   "start": [
+    61
+   ],
+   "research": [
+    63
+   ],
+   "are": [
+    64,
+    148
+   ],
+   "materials": [
+    67
+   ],
+   "used,": [
+    68,
+    87
+   ],
+   "on": [
+    70
+   ],
+   "for": [
+    72,
+    76,
+    83,
+    182,
+    267
+   ],
+   "past": [
+    78
+   ],
+   "1": [
+    79
+   ],
+   "year,": [
+    80
+   ],
+   "lead": [
+    81
+   ],
+   "times": [
+    82
+   ],
+   "materials,": [
+    85
+   ],
+   "machines": [
+    86
+   ],
+   "other": [
+    89
+   ],
+   "data.": [
+    90
+   ],
+   "Data": [
+    91
+   ],
+   "processing": [
+    92
+   ],
+   "begins": [
+    93
+   ],
+   "with": [
+    94,
+    157,
+    176,
+    285,
+    302
+   ],
+   "forecasting": [
+    95,
+    125,
+    205
+   ],
+   "using": [
+    96,
+    160,
+    296
+   ],
+   "Double": [
+    98,
+    107
+   ],
+   "Moving": [
+    99,
+    102,
+    105
+   ],
+   "Average,": [
+    100,
+    103,
+    106
+   ],
+   "Single": [
+    101,
+    110
+   ],
+   "Weight": [
+    104
+   ],
+   "Exponential": [
+    108,
+    111
+   ],
+   "Smoothing,": [
+    109,
+    112
+   ],
+   "Cyclic,": [
+    113
+   ],
+   "Linear": [
+    114
+   ],
+   "Regression,": [
+    115
+   ],
+   "decomposition": [
+    117,
+    210
+   ],
+   "methods": [
+    118,
+    126
+   ],
+   "followed": [
+    119,
+    149
+   ],
+   "validation": [
+    121
+   ],
+   "verification": [
+    123
+   ],
+   "Mean": [
+    127,
+    130,
+    133
+   ],
+   "Absolute": [
+    128,
+    134
+   ],
+   "Deviation,": [
+    129
+   ],
+   "Square": [
+    131
+   ],
+   "Error,": [
+    132,
+    136
+   ],
+   "Percent": [
+    135
+   ],
+   "Standard": [
+    138
+   ],
+   "Error": [
+    139
+   ],
+   "Estimate.": [
+    141
+   ],
+   "Forecasting": [
+    142
+   ],
+   "results": [
+    143,
+    246
+   ],
+   "been": [
+    146
+   ],
+   "verified": [
+    147
+   ],
+   "aggregate": [
+    151,
+    226
+   ],
+   "Rough": [
+    153
+   ],
+   "Cut": [
+    154
+   ],
+   "Capacity": [
+    155,
+    158,
+    192,
+    248,
+    253
+   ],
+   "Planning": [
+    156,
+    159,
+    175,
+    201,
+    250,
+    254,
+    276,
+    300
+   ],
+   "Overall": [
+    161
+   ],
+   "Factors,": [
+    162
+   ],
+   "Bill": [
+    163
+   ],
+   "Labour": [
+    165
+   ],
+   "Approach,": [
+    166,
+    169
+   ],
+   "Resource": [
+    167,
+    200
+   ],
+   "Profile": [
+    168
+   ],
+   "safety": [
+    170
+   ],
+   "stock": [
+    171
+   ],
+   "methods,": [
+    172
+   ],
+   "Material": [
+    173,
+    274
+   ],
+   "Requirement": [
+    174,
+    193,
+    196,
+    249,
+    275,
+    299
+   ],
+   "Least": [
+    178
+   ],
+   "Unit": [
+    179
+   ],
+   "Cost,": [
+    180
+   ],
+   "Lot": [
+    181
+   ],
+   "Lot,": [
+    183
+   ],
+   "Silver": [
+    184
+   ],
+   "Meal,": [
+    185
+   ],
+   "Economic": [
+    186
+   ],
+   "Order": [
+    187,
+    190,
+    281
+   ],
+   "Quantity,": [
+    188,
+    191
+   ],
+   "Period": [
+    189,
+    280
+   ],
+   "Planning,": [
+    194,
+    197
+   ],
+   "Distribution": [
+    195,
+    298
+   ],
+   "Enterprise": [
+    199
+   ],
+   "methods.": [
+    202,
+    221,
+    311
+   ],
+   "proper": [
+    204,
+    273
+   ],
+   "method": [
+    206,
+    211,
+    234,
+    277,
+    284,
+    301
+   ],
+   "used": [
+    207
+   ],
+   "which": [
+    212
+   ],
+   "has": [
+    213
+   ],
+   "least": [
+    215,
+    239
+   ],
+   "error": [
+    216
+   ],
+   "compared": [
+    217,
+    289,
+    307
+   ],
+   "calculation": [
+    223
+   ],
+   "mixed": [
+    225
+   ],
+   "planning": [
+    227,
+    295
+   ],
+   "(overtime": [
+    228
+   ],
+   "shifts)": [
+    230
+   ],
+   "right": [
+    233
+   ],
+   "because": [
+    235
+   ],
+   "it": [
+    236
+   ],
+   "costs": [
+    237
+   ],
+   "total": [
+    240
+   ],
+   "cost,": [
+    241
+   ],
+   "namely": [
+    242
+   ],
+   "${\\$}$": [
+    243
+   ],
+   "34023.54.": [
+    244
+   ],
+   "Rough-Cut": [
+    252
+   ],
+   "calculations": [
+    255
+   ],
+   "do": [
+    256
+   ],
+   "not": [
+    257
+   ],
+   "indicate": [
+    258
+   ],
+   "lack": [
+    260
+   ],
+   "capacity": [
+    262
+   ],
+   "meet": [
+    264
+   ],
+   "Master": [
+    269
+   ],
+   "Production": [
+    270
+   ],
+   "Schedule.": [
+    271
+   ],
+   "Quantity": [
+    282
+   ],
+   "lotsizing": [
+    283
+   ],
+   "47.6%": [
+    287
+   ],
+   "savings": [
+    288,
+    304
+   ],
+   "XYZ.": [
+    292
+   ],
+   "Proper": [
+    293
+   ],
+   "distribution": [
+    294
+   ],
+   "36.3%": [
+    306
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4362605364",
+  "counts_by_year": [
+   {
+    "year": 2025,
+    "cited_by_count": 2
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2023-04-06T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:01+07:00"
+}

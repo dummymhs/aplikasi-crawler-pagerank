@@ -1,0 +1,616 @@
+{
+ "doi": "10.1007/978-981-19-3053-9_29",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Effective Manpower Effort Reduction and Improving the Efficiency of Order Picking Process Using Class-Based Method in a Fabric Store",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Gowtham S.",
+  "year": "2023",
+  "journal": "Lecture Notes in Mechanical Engineering",
+  "doi": "10.1007/978-981-19-3053-9_29",
+  "issn": "21954356",
+  "eissn": "21954364",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85140441994"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4297491215",
+  "doi": "https://doi.org/10.1007/978-981-19-3053-9_29",
+  "title": "Effective Manpower Effort Reduction and Improving the Efficiency of Order Picking Process Using Class-Based Method in a Fabric Store",
+  "display_name": "Effective Manpower Effort Reduction and Improving the Efficiency of Order Picking Process Using Class-Based Method in a Fabric Store",
+  "alternate_titles": [],
+  "publication_year": 2022,
+  "publication_date": "2022-09-29",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4297491215",
+   "doi": "https://doi.org/10.1007/978-981-19-3053-9_29"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/978-981-19-3053-9_29",
+   "doi": "https://doi.org/10.1007/978-981-19-3053-9_29",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/978-981-19-3053-9_29",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210184193",
+    "display_name": "Lecture notes in mechanical engineering",
+    "issn_l": "2195-4356",
+    "issn": [
+     "2195-4356",
+     "2195-4364"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Mechanical Engineering",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4297491879",
+    "display_name": "Materials, Design and Manufacturing for Sustainable Environment: Select Proceedings of ICMDMSE 2022",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4297491215",
+   "https://openalex.org/W4297491879"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "book-chapter",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5090362711",
+     "display_name": "S. Sri Gowtham",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405254442",
+      "display_name": "PSG College of Technology",
+      "ror": "https://ror.org/01tez1r52",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "S. Gowtham",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India",
+      "institution_ids": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5047564923",
+     "display_name": "A. Prabukarthi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0467-5262",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0467-5262"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405254442",
+      "display_name": "PSG College of Technology",
+      "ror": "https://ror.org/01tez1r52",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "A. Prabukarthi",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India",
+      "institution_ids": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5063699972",
+     "display_name": "Ritesh Kumar U Ragul",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405254442",
+      "display_name": "PSG College of Technology",
+      "ror": "https://ror.org/01tez1r52",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "R. Ragul",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, PSG College of Technology, Coimbatore, Tamil Nadu, 641004, India",
+      "institution_ids": [
+       "https://openalex.org/I4405254442"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5090362711"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I4405254442"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.4817,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.57035964,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 50,
+   "max": 59
+  },
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "365",
+   "last_page": "379"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T11814",
+   "display_name": "Advanced Manufacturing and Logistics Optimization",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2209",
+    "display_name": "Industrial and Manufacturing Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T11814",
+    "display_name": "Advanced Manufacturing and Logistics Optimization",
+    "score": 0.9980000257492065,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2209",
+     "display_name": "Industrial and Manufacturing Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.00039999998989515007,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.00019999999494757503,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/order-picking-efficiency",
+    "display_name": "order picking efficiency",
+    "score": 0.8679999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/garment-industry",
+    "display_name": "apparel industry",
+    "score": 0.7350000143051147
+   },
+   {
+    "id": "https://openalex.org/keywords/fabric-cutting",
+    "display_name": "fabric cutting",
+    "score": 0.7739999890327454
+   },
+   {
+    "id": "https://openalex.org/keywords/value-stream-mapping",
+    "display_name": "value stream mapping",
+    "score": 0.7519999742507935
+   },
+   {
+    "id": "https://openalex.org/keywords/spaghetti-diagram",
+    "display_name": "spaghetti diagram",
+    "score": 0.7670000195503235
+   },
+   {
+    "id": "https://openalex.org/keywords/work-study",
+    "display_name": "work study",
+    "score": 0.7409999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/visual-management",
+    "display_name": "visual management",
+    "score": 0.8799999952316284
+   },
+   {
+    "id": "https://openalex.org/keywords/waste-elimination",
+    "display_name": "waste elimination",
+    "score": 0.656000018119812
+   },
+   {
+    "id": "https://openalex.org/keywords/bottleneck-analysis",
+    "display_name": "bottleneck analysis",
+    "score": 0.44999998807907104
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C51413319",
+    "wikidata": "https://www.wikidata.org/wiki/Q505996",
+    "display_name": "Pallet",
+    "level": 2,
+    "score": 0.8389411568641663
+   },
+   {
+    "id": "https://openalex.org/C2780513914",
+    "wikidata": "https://www.wikidata.org/wiki/Q18210350",
+    "display_name": "Bottleneck",
+    "level": 2,
+    "score": 0.6021141409873962
+   },
+   {
+    "id": "https://openalex.org/C2779343474",
+    "wikidata": "https://www.wikidata.org/wiki/Q3109175",
+    "display_name": "Context (archaeology)",
+    "level": 2,
+    "score": 0.5837551951408386
+   },
+   {
+    "id": "https://openalex.org/C98045186",
+    "wikidata": "https://www.wikidata.org/wiki/Q205663",
+    "display_name": "Process (computing)",
+    "level": 2,
+    "score": 0.5112991333007812
+   },
+   {
+    "id": "https://openalex.org/C201650216",
+    "wikidata": "https://www.wikidata.org/wiki/Q829492",
+    "display_name": "Procurement",
+    "level": 2,
+    "score": 0.47177696228027344
+   },
+   {
+    "id": "https://openalex.org/C2781018962",
+    "wikidata": "https://www.wikidata.org/wiki/Q5164884",
+    "display_name": "Container (type theory)",
+    "level": 2,
+    "score": 0.4687885046005249
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.4402887523174286
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.42005330324172974
+   },
+   {
+    "id": "https://openalex.org/C127413603",
+    "wikidata": "https://www.wikidata.org/wiki/Q11023",
+    "display_name": "Engineering",
+    "level": 0,
+    "score": 0.3897649645805359
+   },
+   {
+    "id": "https://openalex.org/C117671659",
+    "wikidata": "https://www.wikidata.org/wiki/Q11049265",
+    "display_name": "Manufacturing engineering",
+    "level": 1,
+    "score": 0.3509499430656433
+   },
+   {
+    "id": "https://openalex.org/C199639397",
+    "wikidata": "https://www.wikidata.org/wiki/Q1788588",
+    "display_name": "Engineering drawing",
+    "level": 1,
+    "score": 0.34378930926322937
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.2628474235534668
+   },
+   {
+    "id": "https://openalex.org/C78519656",
+    "wikidata": "https://www.wikidata.org/wiki/Q101333",
+    "display_name": "Mechanical engineering",
+    "level": 1,
+    "score": 0.222758948802948
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.08713293075561523
+   },
+   {
+    "id": "https://openalex.org/C111919701",
+    "wikidata": "https://www.wikidata.org/wiki/Q9135",
+    "display_name": "Operating system",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C151730666",
+    "wikidata": "https://www.wikidata.org/wiki/Q7205",
+    "display_name": "Paleontology",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162853370",
+    "wikidata": "https://www.wikidata.org/wiki/Q39809",
+    "display_name": "Marketing",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C2524010",
+    "wikidata": "https://www.wikidata.org/wiki/Q8087",
+    "display_name": "Geometry",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/978-981-19-3053-9_29",
+    "doi": "https://doi.org/10.1007/978-981-19-3053-9_29",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1007/978-981-19-3053-9_29",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210184193",
+     "display_name": "Lecture notes in mechanical engineering",
+     "issn_l": "2195-4356",
+     "issn": [
+      "2195-4356",
+      "2195-4364"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319965",
+     "host_organization_name": "Springer Nature",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Lecture Notes in Mechanical Engineering",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "score": 0.5925999879837036,
+    "display_name": "Responsible consumption and production",
+    "id": "https://metadata.un.org/sdg/12"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 8,
+  "referenced_works": [
+   "https://openalex.org/W1603372056",
+   "https://openalex.org/W2103237495",
+   "https://openalex.org/W2152965077",
+   "https://openalex.org/W2468433656",
+   "https://openalex.org/W2892233657",
+   "https://openalex.org/W3030540141",
+   "https://openalex.org/W4234714882",
+   "https://openalex.org/W4235069850"
+  ],
+  "related_works": [
+   "https://openalex.org/W2980188165",
+   "https://openalex.org/W4405918289",
+   "https://openalex.org/W7217550252",
+   "https://openalex.org/W4392399348",
+   "https://openalex.org/W2902112374",
+   "https://openalex.org/W2610483920",
+   "https://openalex.org/W7067553794",
+   "https://openalex.org/W7220869072",
+   "https://openalex.org/W4415274309",
+   "https://openalex.org/W2784465417"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4297491215",
+  "counts_by_year": [
+   {
+    "year": 2025,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-20T13:11:24.684918",
+  "created_date": "2022-09-29T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:04+07:00"
+}

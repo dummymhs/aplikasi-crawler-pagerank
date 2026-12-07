@@ -1,0 +1,30 @@
+LAPORAN TAHAP 2 - PEMBERSIHAN METADATA DAN RELASI
+Dibuat: 2026-12-05T17:18:47
+
+Paper diproses              : 113
+  metadata dari OpenAlex    : 112
+  metadata dari tidak ketemu: 1
+
+Punya daftar referensi      : 104 (92.0%)
+Tanpa daftar referensi      : 9
+Referensi mentah (gabungan) : 3513
+Referensi unik              : 3355
+  ketemu judul/DOI          : 3331
+  ada di dalam 113 seed     : 2
+Rata-rata per paper         : 31.1
+Median per paper            : 25
+Terbanyak satu paper        : 140
+
+Paper dengan penulis        : 113
+Paper dengan kata kunci     : 112
+
+Contoh paper tanpa referensi:
+  10.1049/icp.2023.3343 | OpenAlex | A system dynamics approach of a laptop manufacturing supply chain operation simu
+  10.1109/ic457434.2024.10486655 | OpenAlex | Image Classification of Nespresso Capsules by the Use of Convolutional Neural Ne
+  10.1504/ejie.2022.121189 | OpenAlex | Inventory control for the closed-loop supply chain with technological progress a
+  10.1504/ijism.2024.138820 | OpenAlex | Integrated multi-product, multi-level supply chain inventory model with joint re
+  10.15488/20976 | OpenAlex | A Smart Factory Framework for Real-Time Inventory Control and Process Optimizati
+  10.21872/2023iise_1984 | tidak ketemu | A Carbon-Conscious Closed Loop Multi Objective p-Hub Location Problem
+  10.3233/atde260680 | OpenAlex | A Comparative Analysis of Task Scheduling for Autonomous Mobile Robots in Smart 
+  10.52202/078373-0071 | OpenAlex | "Space Logistics Station"-Intelligenct Operation Spare Scheme of LEO Mega Conste
+  10.52202/078383-0071 | OpenAlex | Vimana Aerotech and the Development of a Tail-Sitter VTOL Drone for Research as 

@@ -1,0 +1,619 @@
+{
+ "doi": "10.1109/cac67268.2025.11486599",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Double-layer Optical Fiber Allocation based on Modified Proximal Policy Optimization Algorithm",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Luo Y.",
+  "year": "2025",
+  "journal": "Proceedings 2025 China Automation Congress Cac 2025",
+  "doi": "10.1109/cac67268.2025.11486599",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105040922830"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7159674910",
+  "doi": "https://doi.org/10.1109/cac67268.2025.11486599",
+  "title": "Double-layer Optical Fiber Allocation based on Modified Proximal Policy Optimization Algorithm",
+  "display_name": "Double-layer Optical Fiber Allocation based on Modified Proximal Policy Optimization Algorithm",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-09-26",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W7159674910",
+   "doi": "https://doi.org/10.1109/cac67268.2025.11486599"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/cac67268.2025.11486599",
+   "doi": "https://doi.org/10.1109/cac67268.2025.11486599",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/cac67268.2025.11486599",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4363604230",
+    "display_name": "China Automation Congress (CAC)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2025 China Automation Congress (CAC)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7158494814",
+    "display_name": "2025 China Automation Congress (CAC)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7159674910",
+   "https://openalex.org/W7158494814"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5110701375",
+     "display_name": "Yu Luo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2473-4933",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2473-4933"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I43922553",
+      "display_name": "Wuhan University of Science and Technology",
+      "ror": "https://ror.org/00e4hrk88",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yi Luo",
+    "raw_affiliation_strings": [
+     "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China",
+      "institution_ids": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5050032017",
+     "display_name": "Jia Ding",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0563-7273",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0563-7273"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jia Ding",
+    "raw_affiliation_strings": [
+     "East China Normal University,School of Economics and Management,Shanghai,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University,School of Economics and Management,Shanghai,China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5008723084",
+     "display_name": "Y J Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2617-8574",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2617-8574",
+      "https://orcid.org/0009-0001-1641-9602",
+      "https://orcid.org/0009-0007-1563-4056"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I43922553",
+      "display_name": "Wuhan University of Science and Technology",
+      "ror": "https://ror.org/00e4hrk88",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yong Zhang",
+    "raw_affiliation_strings": [
+     "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China",
+      "institution_ids": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5030070065",
+     "display_name": "Junyang Jin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7336-6682",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7336-6682"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Junyang Jin",
+    "raw_affiliation_strings": [
+     "Yuanshi Autonomy Co. Ltd,Nantong,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Yuanshi Autonomy Co. Ltd,Nantong,China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5144450378",
+     "display_name": "Feng Guo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I43922553",
+      "display_name": "Wuhan University of Science and Technology",
+      "ror": "https://ror.org/00e4hrk88",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Feng Guo",
+    "raw_affiliation_strings": [
+     "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China",
+      "institution_ids": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5008723084",
+     "display_name": "Y J Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2617-8574",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2617-8574",
+      "https://orcid.org/0009-0001-1641-9602",
+      "https://orcid.org/0009-0007-1563-4056"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I43922553",
+      "display_name": "Wuhan University of Science and Technology",
+      "ror": "https://ror.org/00e4hrk88",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ying Zhang",
+    "raw_affiliation_strings": [
+     "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Wuhan University of Science and Technology,School of Artificial Intelligence and Automation,Wuhan,China",
+      "institution_ids": [
+       "https://openalex.org/I43922553"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "5488",
+   "last_page": "5493"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10847",
+   "display_name": "Advanced Optical Network Technologies",
+   "score": 0.36820000410079956,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10847",
+    "display_name": "Advanced Optical Network Technologies",
+    "score": 0.36820000410079956,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10232",
+    "display_name": "Optical Network Technologies",
+    "score": 0.3628000020980835,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2208",
+     "display_name": "Electrical and Electronic Engineering"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10100",
+    "display_name": "Metaheuristic Optimization Algorithms Research",
+    "score": 0.061900001019239426,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1702",
+     "display_name": "Artificial Intelligence"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/optical-network-resource-allocation",
+    "display_name": "optical network resource allocation",
+    "score": 0.6159999966621399
+   },
+   {
+    "id": "https://openalex.org/keywords/deep-reinforcement-learning",
+    "display_name": "deep reinforcement learning",
+    "score": 0.7860000133514404
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5317000150680542
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.5121999979019165
+   },
+   {
+    "id": "https://openalex.org/C194232370",
+    "wikidata": "https://www.wikidata.org/wiki/Q162",
+    "display_name": "Optical fiber",
+    "level": 2,
+    "score": 0.4074999988079071
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.3894999921321869
+   },
+   {
+    "id": "https://openalex.org/C2987595161",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Optimization algorithm",
+    "level": 2,
+    "score": 0.33410000801086426
+   },
+   {
+    "id": "https://openalex.org/C519885992",
+    "wikidata": "https://www.wikidata.org/wiki/Q161",
+    "display_name": "Fiber",
+    "level": 2,
+    "score": 0.32100000977516174
+   },
+   {
+    "id": "https://openalex.org/C147764199",
+    "wikidata": "https://www.wikidata.org/wiki/Q6865248",
+    "display_name": "Minification",
+    "level": 2,
+    "score": 0.31690001487731934
+   },
+   {
+    "id": "https://openalex.org/C137836250",
+    "wikidata": "https://www.wikidata.org/wiki/Q984063",
+    "display_name": "Optimization problem",
+    "level": 2,
+    "score": 0.28619998693466187
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.2800000011920929
+   },
+   {
+    "id": "https://openalex.org/C26517878",
+    "wikidata": "https://www.wikidata.org/wiki/Q228039",
+    "display_name": "Key (lock)",
+    "level": 2,
+    "score": 0.2687000036239624
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/cac67268.2025.11486599",
+    "doi": "https://doi.org/10.1109/cac67268.2025.11486599",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/cac67268.2025.11486599",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363604230",
+     "display_name": "China Automation Congress (CAC)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2025 China Automation Congress (CAC)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Industry, innovation and infrastructure",
+    "id": "https://metadata.un.org/sdg/9",
+    "score": 0.5378999710083008
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320321001",
+    "display_name": "National Natural Science Foundation of China",
+    "ror": "https://ror.org/01h0zpd94"
+   }
+  ],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 16,
+  "referenced_works": [
+   "https://openalex.org/W1969355111",
+   "https://openalex.org/W2766133347",
+   "https://openalex.org/W2991859550",
+   "https://openalex.org/W3118721436",
+   "https://openalex.org/W3135963500",
+   "https://openalex.org/W3202546516",
+   "https://openalex.org/W4229037578",
+   "https://openalex.org/W4296558711",
+   "https://openalex.org/W4323922629",
+   "https://openalex.org/W4376478835",
+   "https://openalex.org/W4385259200",
+   "https://openalex.org/W4388913885",
+   "https://openalex.org/W4389990658",
+   "https://openalex.org/W4402773426",
+   "https://openalex.org/W4404756048",
+   "https://openalex.org/W4406826631"
+  ],
+  "related_works": [
+   "https://openalex.org/W2801946818",
+   "https://openalex.org/W2985189346",
+   "https://openalex.org/W1966229406",
+   "https://openalex.org/W3150945178",
+   "https://openalex.org/W2569571396",
+   "https://openalex.org/W1987102322",
+   "https://openalex.org/W3135215803",
+   "https://openalex.org/W6908134031",
+   "https://openalex.org/W2039022026",
+   "https://openalex.org/W1518999253"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7159674910",
+  "counts_by_year": [],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2026-05-02T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:37+07:00"
+}

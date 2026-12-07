@@ -1,0 +1,1837 @@
+{
+ "doi": "10.1093/nar/gkad340",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus; WoS",
+  "title": "AT-specific DNA visualization revisits the directionality of bacteriophage λ DNA ejection",
+  "abstract": "In this study, we specifically visualized DNA molecules at their AT base pairs after in vitro phage ejection. Our AT-specific visualization revealed that either end of the DNA molecule could be ejected first with a nearly 50% probability. This observation challenges the generally accepted theory of Last In First Out (LIFO), which states that the end of the phage λ DNA that enters the capsid last during phage packaging is the first to be ejected, and that both ends of the DNA are unable to move within the extremely condensed phage capsid. To support our observations, we conducted computer simulations that revealed that both ends of the DNA molecule are randomized, resulting in the observed near 50% probability. Additionally, we found that the length of the ejected DNA by LIFO was consistently longer than that by First In First Out (FIFO) during in vitro phage ejection. Our simulations attributed this difference in length to the stiffness difference of the remaining DNA within the phage capsid. In conclusion, this study demonstrates that a DNA molecule within an extremely dense phage capsid exhibits a degree of mobility, allowing it to switch ends during ejection.",
+  "abstract_source": "OpenAlex",
+  "authors": "Bong, S; Park, CB; Cho, SG; Bae, J; Hapsari, ND; Jin, XL; Heo, S; Lee, JE; Hashiya, K; Bando, T; Sugiyama, H; Jung, KH; Sung, BJ; Jo, K",
+  "year": "2023",
+  "journal": "Nucleic Acids Research",
+  "doi": "10.1093/nar/gkad340",
+  "issn": "03051048",
+  "eissn": "13624962",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85163930728"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4375954624",
+  "doi": "https://doi.org/10.1093/nar/gkad340",
+  "title": "AT-specific DNA visualization revisits the directionality of bacteriophage λ DNA ejection",
+  "display_name": "AT-specific DNA visualization revisits the directionality of bacteriophage λ DNA ejection",
+  "alternate_titles": [],
+  "publication_year": 2023,
+  "publication_date": "2023-05-09",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4375954624",
+   "doi": "https://doi.org/10.1093/nar/gkad340",
+   "pmid": "https://pubmed.ncbi.nlm.nih.gov/37158237",
+   "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/10287942"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1093/nar/gkad340",
+   "doi": "https://doi.org/10.1093/nar/gkad340",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/nar/gkad340",
+   "pdf_url": "https://academic.oup.com/nar/article-pdf/51/11/5634/50669728/gkad340.pdf",
+   "source": {
+    "id": "https://openalex.org/S134668137",
+    "display_name": "Nucleic Acids Research",
+    "issn_l": "0305-1048",
+    "issn": [
+     "0305-1048",
+     "1362-4954",
+     "1362-4962"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nucleic Acids Research",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4375954624"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref",
+   "pubmed"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "gold",
+   "oa_url": "https://academic.oup.com/nar/article-pdf/51/11/5634/50669728/gkad340.pdf",
+   "any_repository_has_fulltext": true
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5042676216",
+     "display_name": "Serang Bong",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Serang Bong",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5043376617",
+     "display_name": "Chung Bin Park",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6971-2546",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6971-2546"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chung Bin Park",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5026925557",
+     "display_name": "Shin‐Gyu Cho",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9259-7905",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9259-7905"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shin-Gyu Cho",
+    "raw_affiliation_strings": [
+     "Department of Life Science, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9259-7905",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Life Science, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Jaeyoung Bae",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jaeyoung Bae",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5082508942",
+     "display_name": "Natalia Diyah Hapsari",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5661-1631",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5661-1631"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I184925374",
+      "display_name": "Sanata Dharma University",
+      "ror": "https://ror.org/02105t278",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I184925374"
+      ]
+     }
+    ],
+    "countries": [
+     "ID",
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Natalia Diyah Hapsari",
+    "raw_affiliation_strings": [
+     "Chemistry Education Program, Department of Mathematics and Science Education, Sanata Dharma University , Yogyakarta 55282, Indonesia",
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Chemistry Education Program, Department of Mathematics and Science Education, Sanata Dharma University , Yogyakarta 55282, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I184925374"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5077679971",
+     "display_name": "Xuelin Jin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6731-777X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6731-777X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I1793135",
+      "display_name": "Yanbian University",
+      "ror": "https://ror.org/039xnh269",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1793135"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xuelin Jin",
+    "raw_affiliation_strings": [
+     "College of Agriculture, Yanbian University , Yanji 133000 , China",
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Agriculture, Yanbian University , Yanji 133000 , China",
+      "institution_ids": [
+       "https://openalex.org/I1793135"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5108749545",
+     "display_name": "Sujung Heo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sujung Heo",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Ji-eun Lee",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ji-eun Lee",
+    "raw_affiliation_strings": [
+     "Department of Life Science, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Life Science, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5088280872",
+     "display_name": "Kaori Hashiya",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I22299242",
+      "display_name": "Kyoto University",
+      "ror": "https://ror.org/02kpeqv85",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kaori Hashiya",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan",
+      "institution_ids": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102424104",
+     "display_name": "Toshikazu Bando",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I22299242",
+      "display_name": "Kyoto University",
+      "ror": "https://ror.org/02kpeqv85",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Toshikazu Bando",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan",
+      "institution_ids": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038984650",
+     "display_name": "Hiroshi Sugiyama",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8923-5946",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8923-5946"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I22299242",
+      "display_name": "Kyoto University",
+      "ror": "https://ror.org/02kpeqv85",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hiroshi Sugiyama",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8923-5946",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Graduate School of Science, Kyoto University , Sakyo-Ku , Kyoto 606-8502 , Japan",
+      "institution_ids": [
+       "https://openalex.org/I22299242"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065943380",
+     "display_name": "Kwang‐Hwan Jung",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0828-6539",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0828-6539"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kwang-Hwan Jung",
+    "raw_affiliation_strings": [
+     "Department of Life Science, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0828-6539",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Life Science, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5024538833",
+     "display_name": "Bong June Sung",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7717-1559",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7717-1559"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Bong June Sung",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5015611571",
+     "display_name": "Kyubong Jo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5551-8195",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5551-8195"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148751991",
+      "display_name": "Sogang University",
+      "ror": "https://ror.org/056tn4839",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kyubong Jo",
+    "raw_affiliation_strings": [
+     "Department of Chemistry, Sogang University , Seoul 04107, Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5551-8195",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Chemistry, Sogang University , Seoul 04107, Korea",
+      "institution_ids": [
+       "https://openalex.org/I148751991"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 4,
+  "institutions_distinct_count": 4,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5015611571",
+   "https://openalex.org/A5024538833",
+   "https://openalex.org/A5065943380"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I148751991"
+  ],
+  "apc_list": {
+   "value": 3630,
+   "currency": "USD",
+   "value_usd": 3630
+  },
+  "apc_paid": {
+   "value": 3630,
+   "currency": "USD",
+   "value_usd": 3630
+  },
+  "fwci": 0.647,
+  "has_fulltext": true,
+  "cited_by_count": 10,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.57811646,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 85,
+   "max": 86
+  },
+  "biblio": {
+   "volume": "51",
+   "issue": "11",
+   "first_page": "5634",
+   "last_page": "5646"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10432",
+   "display_name": "DNA and Nucleic Acid Chemistry",
+   "score": 0.6211000084877014,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10432",
+    "display_name": "DNA and Nucleic Acid Chemistry",
+    "score": 0.6211000084877014,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1312",
+     "display_name": "Molecular Biology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/13",
+     "display_name": "Biochemistry, Genetics and Molecular Biology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11048",
+    "display_name": "Bacteriophages and microbial interactions",
+    "score": 0.3334999978542328,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2406",
+     "display_name": "Virology"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/24",
+     "display_name": "Immunology and Microbiology"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10923",
+    "display_name": "Force Microscopy Techniques and Applications",
+    "score": 0.006099999882280827,
+    "subfield": {
+     "id": "https://openalex.org/subfields/3107",
+     "display_name": "Atomic and Molecular Physics, and Optics"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/31",
+     "display_name": "Physics and Astronomy"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/bacteriophage-lambda",
+    "display_name": "bacteriophage lambda",
+    "score": 0.9649999737739563
+   },
+   {
+    "id": "https://openalex.org/keywords/dna-ejection",
+    "display_name": "DNA ejection",
+    "score": 0.9039999842643738
+   },
+   {
+    "id": "https://openalex.org/keywords/phage-capsid",
+    "display_name": "phage capsid",
+    "score": 0.6809999942779541
+   },
+   {
+    "id": "https://openalex.org/keywords/a-t-base-pairs",
+    "display_name": "AT base pairs",
+    "score": 0.6740000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/lifo",
+    "display_name": "LIFO",
+    "score": 0.8330000042915344
+   },
+   {
+    "id": "https://openalex.org/keywords/fifo",
+    "display_name": "FIFO",
+    "score": 0.9850000143051147
+   },
+   {
+    "id": "https://openalex.org/keywords/dna-packaging",
+    "display_name": "DNA packaging",
+    "score": 0.6620000004768372
+   },
+   {
+    "id": "https://openalex.org/keywords/dna-stiffness",
+    "display_name": "DNA stiffness",
+    "score": 0.8629999756813049
+   },
+   {
+    "id": "https://openalex.org/keywords/dna-visualization",
+    "display_name": "DNA visualization",
+    "score": 0.3230000138282776
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C552990157",
+    "wikidata": "https://www.wikidata.org/wiki/Q7430",
+    "display_name": "DNA",
+    "level": 2,
+    "score": 0.7186649441719055
+   },
+   {
+    "id": "https://openalex.org/C86803240",
+    "wikidata": "https://www.wikidata.org/wiki/Q420",
+    "display_name": "Biology",
+    "level": 0,
+    "score": 0.6840025186538696
+   },
+   {
+    "id": "https://openalex.org/C202878990",
+    "wikidata": "https://www.wikidata.org/wiki/Q830465",
+    "display_name": "Capsid",
+    "level": 3,
+    "score": 0.6491326093673706
+   },
+   {
+    "id": "https://openalex.org/C2776441376",
+    "wikidata": "https://www.wikidata.org/wiki/Q165028",
+    "display_name": "Bacteriophage",
+    "level": 4,
+    "score": 0.6329189538955688
+   },
+   {
+    "id": "https://openalex.org/C12554922",
+    "wikidata": "https://www.wikidata.org/wiki/Q7100",
+    "display_name": "Biophysics",
+    "level": 1,
+    "score": 0.4326576590538025
+   },
+   {
+    "id": "https://openalex.org/C48721391",
+    "wikidata": "https://www.wikidata.org/wiki/Q1265942",
+    "display_name": "FIFO and LIFO accounting",
+    "level": 3,
+    "score": 0.4309028089046478
+   },
+   {
+    "id": "https://openalex.org/C29648211",
+    "wikidata": "https://www.wikidata.org/wiki/Q1995607",
+    "display_name": "Directionality",
+    "level": 2,
+    "score": 0.42890602350234985
+   },
+   {
+    "id": "https://openalex.org/C2781135666",
+    "wikidata": "https://www.wikidata.org/wiki/Q615868",
+    "display_name": "Lambda phage",
+    "level": 5,
+    "score": 0.41433364152908325
+   },
+   {
+    "id": "https://openalex.org/C153911025",
+    "wikidata": "https://www.wikidata.org/wiki/Q7202",
+    "display_name": "Molecular biology",
+    "level": 1,
+    "score": 0.40698903799057007
+   },
+   {
+    "id": "https://openalex.org/C54355233",
+    "wikidata": "https://www.wikidata.org/wiki/Q7162",
+    "display_name": "Genetics",
+    "level": 1,
+    "score": 0.26573920249938965
+   },
+   {
+    "id": "https://openalex.org/C547475151",
+    "wikidata": "https://www.wikidata.org/wiki/Q25419",
+    "display_name": "Escherichia coli",
+    "level": 3,
+    "score": 0.1554408073425293
+   },
+   {
+    "id": "https://openalex.org/C2777145635",
+    "wikidata": "https://www.wikidata.org/wiki/Q515636",
+    "display_name": "FIFO (computing and electronics)",
+    "level": 2,
+    "score": 0.09984007477760315
+   },
+   {
+    "id": "https://openalex.org/C2522874641",
+    "wikidata": "https://www.wikidata.org/wiki/Q808",
+    "display_name": "Virus",
+    "level": 2,
+    "score": 0.08463838696479797
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C9390403",
+    "wikidata": "https://www.wikidata.org/wiki/Q3966",
+    "display_name": "Computer hardware",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C104317684",
+    "wikidata": "https://www.wikidata.org/wiki/Q7187",
+    "display_name": "Gene",
+    "level": 2,
+    "score": 0.0
+   }
+  ],
+  "mesh": [
+   {
+    "descriptor_ui": "D000086482",
+    "descriptor_name": "Viral Genome Packaging",
+    "qualifier_ui": null,
+    "qualifier_name": null,
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D002213",
+    "descriptor_name": "Capsid",
+    "qualifier_ui": "Q000378",
+    "qualifier_name": "metabolism",
+    "is_major_topic": false
+   },
+   {
+    "descriptor_ui": "D004279",
+    "descriptor_name": "DNA, Viral",
+    "qualifier_ui": "Q000378",
+    "qualifier_name": "metabolism",
+    "is_major_topic": true
+   },
+   {
+    "descriptor_ui": "D010582",
+    "descriptor_name": "Bacteriophage lambda",
+    "qualifier_ui": "Q000502",
+    "qualifier_name": "physiology",
+    "is_major_topic": true
+   }
+  ],
+  "locations_count": 4,
+  "locations": [
+   {
+    "id": "doi:10.1093/nar/gkad340",
+    "doi": "https://doi.org/10.1093/nar/gkad340",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1093/nar/gkad340",
+    "pdf_url": "https://academic.oup.com/nar/article-pdf/51/11/5634/50669728/gkad340.pdf",
+    "source": {
+     "id": "https://openalex.org/S134668137",
+     "display_name": "Nucleic Acids Research",
+     "issn_l": "0305-1048",
+     "issn": [
+      "0305-1048",
+      "1362-4954",
+      "1362-4962"
+     ],
+     "is_oa": true,
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "doaj",
+      "dongbi-a",
+      "doyens",
+      "jufo-3",
+      "ki-jl-3",
+      "medline",
+      "norway-2",
+      "oarl",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310311648",
+     "host_organization_name": "Oxford University Press",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310311648",
+      "https://openalex.org/P4310311647"
+     ],
+     "host_organization_lineage_names": [
+      "Oxford University Press",
+      "University of Oxford"
+     ],
+     "type": "journal"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nucleic Acids Research",
+    "raw_type": "journal-article"
+   },
+   {
+    "id": "pmh:oai:pubmedcentral.nih.gov:10287942",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/10287942",
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10287942/pdf/gkad340.pdf",
+    "source": {
+     "id": "https://openalex.org/S2764455111",
+     "display_name": "PubMed Central",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nucleic Acids Res",
+    "raw_type": "Text"
+   },
+   {
+    "id": "pmid:37158237",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "https://pubmed.ncbi.nlm.nih.gov/37158237",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306525036",
+     "display_name": "PubMed",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I1299303238",
+     "host_organization_name": "National Institutes of Health",
+     "host_organization_lineage": [
+      "https://openalex.org/I1299303238"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Nucleic acids research",
+    "raw_type": "Journal Article"
+   },
+   {
+    "id": "pmh:oai:repository.usd.ac.id:48725",
+    "doi": null,
+    "is_oa": false,
+    "landing_page_url": "http://repository.usd.ac.id/48725/1/10340_AT-specific%2BDNA%2Bvisualization%2Brevisits%2Bthe.pdf",
+    "pdf_url": "https://repository.usd.ac.id/48725/1/10340_AT-specific%2BDNA%2Bvisualization%2Brevisits%2Bthe.pdf",
+    "source": {
+     "id": "https://openalex.org/S4306401339",
+     "display_name": "Universitas Sanata Dharma Repository (Universitas Sanata Dharma)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I184925374",
+     "host_organization_name": "Sanata Dharma University",
+     "host_organization_lineage": [
+      "https://openalex.org/I184925374"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Article"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1093/nar/gkad340",
+   "doi": "https://doi.org/10.1093/nar/gkad340",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/nar/gkad340",
+   "pdf_url": "https://academic.oup.com/nar/article-pdf/51/11/5634/50669728/gkad340.pdf",
+   "source": {
+    "id": "https://openalex.org/S134668137",
+    "display_name": "Nucleic Acids Research",
+    "issn_l": "0305-1048",
+    "issn": [
+     "0305-1048",
+     "1362-4954",
+     "1362-4962"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-a",
+     "doyens",
+     "jufo-3",
+     "ki-jl-3",
+     "medline",
+     "norway-2",
+     "oarl",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Nucleic Acids Research",
+   "raw_type": "journal-article"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [
+   {
+    "id": "https://openalex.org/G1100049497",
+    "display_name": null,
+    "funder_award_id": "2016R1A6A1A0 3012845",
+    "funder_id": "https://openalex.org/F4320322120",
+    "funder_display_name": "National Research Foundation of Korea"
+   },
+   {
+    "id": "https://openalex.org/G1269820953",
+    "display_name": null,
+    "funder_award_id": "NRF‐2016R1A6A1A03012845",
+    "funder_id": "https://openalex.org/F4320322120",
+    "funder_display_name": "National Research Foundation of Korea"
+   },
+   {
+    "id": "https://openalex.org/G1365387799",
+    "display_name": null,
+    "funder_award_id": "NRF-2019R1A2C2084053",
+    "funder_id": "https://openalex.org/F4320322120",
+    "funder_display_name": "National Research Foundation of Korea"
+   },
+   {
+    "id": "https://openalex.org/G4459681778",
+    "display_name": null,
+    "funder_award_id": "NRF-2020R1A2B5B02001831",
+    "funder_id": "https://openalex.org/F4320322120",
+    "funder_display_name": "National Research Foundation of Korea"
+   },
+   {
+    "id": "https://openalex.org/G7050230013",
+    "display_name": null,
+    "funder_award_id": "2019R1A2C2084053",
+    "funder_id": "https://openalex.org/F4320322120",
+    "funder_display_name": "National Research Foundation of Korea"
+   },
+   {
+    "id": "https://openalex.org/G7262890582",
+    "display_name": null,
+    "funder_award_id": "202211006.01",
+    "funder_id": "https://openalex.org/F4320321377",
+    "funder_display_name": "Sogang University"
+   }
+  ],
+  "funders": [
+   {
+    "id": "https://openalex.org/F4320320671",
+    "display_name": "National Research Foundation",
+    "ror": "https://ror.org/05s0g1g46"
+   },
+   {
+    "id": "https://openalex.org/F4320321377",
+    "display_name": "Sogang University",
+    "ror": "https://ror.org/056tn4839"
+   },
+   {
+    "id": "https://openalex.org/F4320322120",
+    "display_name": "National Research Foundation of Korea",
+    "ror": "https://ror.org/013aysd81"
+   }
+  ],
+  "has_content": {
+   "pdf": true,
+   "grobid_xml": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4375954624.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4375954624.grobid-xml"
+  },
+  "referenced_works_count": 78,
+  "referenced_works": [
+   "https://openalex.org/W1532579456",
+   "https://openalex.org/W1542872660",
+   "https://openalex.org/W1547044150",
+   "https://openalex.org/W1591841333",
+   "https://openalex.org/W1673769102",
+   "https://openalex.org/W1852279778",
+   "https://openalex.org/W1963252475",
+   "https://openalex.org/W1966204777",
+   "https://openalex.org/W1969185476",
+   "https://openalex.org/W1972286443",
+   "https://openalex.org/W1975007235",
+   "https://openalex.org/W1991011918",
+   "https://openalex.org/W1998591798",
+   "https://openalex.org/W2000243284",
+   "https://openalex.org/W2005307528",
+   "https://openalex.org/W2014073848",
+   "https://openalex.org/W2014396042",
+   "https://openalex.org/W2020135772",
+   "https://openalex.org/W2021584939",
+   "https://openalex.org/W2022936243",
+   "https://openalex.org/W2025505853",
+   "https://openalex.org/W2031025791",
+   "https://openalex.org/W2032379826",
+   "https://openalex.org/W2033744382",
+   "https://openalex.org/W2034110126",
+   "https://openalex.org/W2046957006",
+   "https://openalex.org/W2053188339",
+   "https://openalex.org/W2058144105",
+   "https://openalex.org/W2059753456",
+   "https://openalex.org/W2062913324",
+   "https://openalex.org/W2065853378",
+   "https://openalex.org/W2077814359",
+   "https://openalex.org/W2078925349",
+   "https://openalex.org/W2079521885",
+   "https://openalex.org/W2080912616",
+   "https://openalex.org/W2091087245",
+   "https://openalex.org/W2091214697",
+   "https://openalex.org/W2092347200",
+   "https://openalex.org/W2093528859",
+   "https://openalex.org/W2099334755",
+   "https://openalex.org/W2103808129",
+   "https://openalex.org/W2104531339",
+   "https://openalex.org/W2105063611",
+   "https://openalex.org/W2105887237",
+   "https://openalex.org/W2110272809",
+   "https://openalex.org/W2117208578",
+   "https://openalex.org/W2119701226",
+   "https://openalex.org/W2119910004",
+   "https://openalex.org/W2124753857",
+   "https://openalex.org/W2133161896",
+   "https://openalex.org/W2135013241",
+   "https://openalex.org/W2136111617",
+   "https://openalex.org/W2156484316",
+   "https://openalex.org/W2159736412",
+   "https://openalex.org/W2160989663",
+   "https://openalex.org/W2170353382",
+   "https://openalex.org/W2182799092",
+   "https://openalex.org/W2296818925",
+   "https://openalex.org/W2340376277",
+   "https://openalex.org/W2340984909",
+   "https://openalex.org/W2346049742",
+   "https://openalex.org/W2472858111",
+   "https://openalex.org/W2551836638",
+   "https://openalex.org/W2625085499",
+   "https://openalex.org/W2769235148",
+   "https://openalex.org/W2777230191",
+   "https://openalex.org/W2809423086",
+   "https://openalex.org/W2887031995",
+   "https://openalex.org/W2890828037",
+   "https://openalex.org/W2895692578",
+   "https://openalex.org/W2945305282",
+   "https://openalex.org/W2947914011",
+   "https://openalex.org/W2985881600",
+   "https://openalex.org/W3007283377",
+   "https://openalex.org/W3020826593",
+   "https://openalex.org/W3177828909",
+   "https://openalex.org/W3179041579",
+   "https://openalex.org/W3189032471"
+  ],
+  "related_works": [
+   "https://openalex.org/W2056483699",
+   "https://openalex.org/W2071854180",
+   "https://openalex.org/W2014073848",
+   "https://openalex.org/W1977701517",
+   "https://openalex.org/W3170037116",
+   "https://openalex.org/W2079521885",
+   "https://openalex.org/W2031025791",
+   "https://openalex.org/W1581260880",
+   "https://openalex.org/W2092347200",
+   "https://openalex.org/W2353565337"
+  ],
+  "abstract_inverted_index": {
+   "In": [
+    0,
+    47,
+    137,
+    165
+   ],
+   "this": [
+    1,
+    149,
+    167
+   ],
+   "study,": [
+    2
+   ],
+   "we": [
+    3,
+    96,
+    119
+   ],
+   "specifically": [
+    4
+   ],
+   "visualized": [
+    5
+   ],
+   "DNA": [
+    6,
+    27,
+    60,
+    81,
+    107,
+    127,
+    160,
+    172
+   ],
+   "molecules": [
+    7
+   ],
+   "at": [
+    8
+   ],
+   "their": [
+    9
+   ],
+   "AT": [
+    10
+   ],
+   "base": [
+    11
+   ],
+   "pairs": [
+    12
+   ],
+   "after": [
+    13
+   ],
+   "in": [
+    14,
+    112,
+    142,
+    151
+   ],
+   "vitro": [
+    15,
+    143
+   ],
+   "phage": [
+    16,
+    58,
+    67,
+    90,
+    144,
+    163,
+    178
+   ],
+   "ejection.": [
+    17,
+    145,
+    191
+   ],
+   "Our": [
+    18,
+    146
+   ],
+   "AT-specific": [
+    19
+   ],
+   "visualization": [
+    20
+   ],
+   "revealed": [
+    21,
+    101
+   ],
+   "that": [
+    22,
+    53,
+    61,
+    76,
+    100,
+    102,
+    121,
+    134,
+    170
+   ],
+   "either": [
+    23
+   ],
+   "end": [
+    24,
+    55
+   ],
+   "of": [
+    25,
+    45,
+    56,
+    79,
+    105,
+    124,
+    157,
+    183
+   ],
+   "the": [
+    26,
+    41,
+    54,
+    57,
+    63,
+    70,
+    80,
+    87,
+    106,
+    113,
+    122,
+    125,
+    154,
+    158,
+    162
+   ],
+   "molecule": [
+    28,
+    108,
+    173
+   ],
+   "could": [
+    29
+   ],
+   "be": [
+    30,
+    73
+   ],
+   "ejected": [
+    31,
+    126
+   ],
+   "first": [
+    32,
+    71
+   ],
+   "with": [
+    33
+   ],
+   "a": [
+    34,
+    171,
+    181
+   ],
+   "nearly": [
+    35
+   ],
+   "50%": [
+    36,
+    116
+   ],
+   "probability.": [
+    37,
+    117
+   ],
+   "This": [
+    38
+   ],
+   "observation": [
+    39
+   ],
+   "challenges": [
+    40
+   ],
+   "generally": [
+    42
+   ],
+   "accepted": [
+    43
+   ],
+   "theory": [
+    44
+   ],
+   "Last": [
+    46
+   ],
+   "First": [
+    48,
+    136,
+    138
+   ],
+   "Out": [
+    49,
+    139
+   ],
+   "(LIFO),": [
+    50
+   ],
+   "which": [
+    51
+   ],
+   "states": [
+    52
+   ],
+   "λ": [
+    59
+   ],
+   "enters": [
+    62
+   ],
+   "capsid": [
+    64,
+    179
+   ],
+   "last": [
+    65
+   ],
+   "during": [
+    66,
+    141,
+    190
+   ],
+   "packaging": [
+    68
+   ],
+   "is": [
+    69
+   ],
+   "to": [
+    72,
+    84,
+    153,
+    187
+   ],
+   "ejected,": [
+    74
+   ],
+   "and": [
+    75
+   ],
+   "both": [
+    77,
+    103
+   ],
+   "ends": [
+    78,
+    104,
+    189
+   ],
+   "are": [
+    82,
+    109
+   ],
+   "unable": [
+    83
+   ],
+   "move": [
+    85
+   ],
+   "within": [
+    86,
+    161,
+    174
+   ],
+   "extremely": [
+    88,
+    176
+   ],
+   "condensed": [
+    89
+   ],
+   "capsid.": [
+    91,
+    164
+   ],
+   "To": [
+    92
+   ],
+   "support": [
+    93
+   ],
+   "our": [
+    94
+   ],
+   "observations,": [
+    95
+   ],
+   "conducted": [
+    97
+   ],
+   "computer": [
+    98
+   ],
+   "simulations": [
+    99,
+    147
+   ],
+   "randomized,": [
+    110
+   ],
+   "resulting": [
+    111
+   ],
+   "observed": [
+    114
+   ],
+   "near": [
+    115
+   ],
+   "Additionally,": [
+    118
+   ],
+   "found": [
+    120
+   ],
+   "length": [
+    123,
+    152
+   ],
+   "by": [
+    128,
+    135
+   ],
+   "LIFO": [
+    129
+   ],
+   "was": [
+    130
+   ],
+   "consistently": [
+    131
+   ],
+   "longer": [
+    132
+   ],
+   "than": [
+    133
+   ],
+   "(FIFO)": [
+    140
+   ],
+   "attributed": [
+    148
+   ],
+   "difference": [
+    150,
+    156
+   ],
+   "stiffness": [
+    155
+   ],
+   "remaining": [
+    159
+   ],
+   "conclusion,": [
+    166
+   ],
+   "study": [
+    168
+   ],
+   "demonstrates": [
+    169
+   ],
+   "an": [
+    175
+   ],
+   "dense": [
+    177
+   ],
+   "exhibits": [
+    180
+   ],
+   "degree": [
+    182
+   ],
+   "mobility,": [
+    184
+   ],
+   "allowing": [
+    185
+   ],
+   "it": [
+    186
+   ],
+   "switch": [
+    188
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4375954624",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-11-29T10:15:13.290424",
+  "created_date": "2023-05-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:58+07:00"
+}

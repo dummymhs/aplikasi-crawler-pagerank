@@ -1,0 +1,1270 @@
+{
+ "doi": "10.1109/eicars71536.2026.11694686",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Sampling-Aware Belt-Coordinate Tracking for Areca Nut Counting Under Sparse Observations",
+  "abstract": "Areca nut is an economically important tropical crop whose grading, packaging, and inventory control require fast quantity measurement. Temporal subsampling in highthroughput inspection enlarges inter-frame displacement and fragments trajectories, so counting can fail despite accurate detections. We propose a framework centered on Sampling-Aware Belt-Coordinate Tracking and Counting (SA-BCT), supported by a Scale-Preserving Hierarchical Allocation You Only Look Once detector (SPHA-YOLO). SPHA-YOLO preserves the final high-resolution feature-pyramid output while reducing deeper outputs; SA-BCT removes shared belt motion before association and recovers continuous crossing events. SPHA-YOLO reduces parameters and billions of floating-point operations (GFLOPs) by 19.65 and 11.89 percent while preserving detection accuracy, with 2.60 percent higher one-pass frames per second (FPS). Counting is evaluated across 30 controlled real-image-derived reconstructed videos containing 124,633 recorded nuts. In a detector-specific end-to-end test on ten held-out videos, the complete SPHA-YOLO+SA-BCT pipeline reaches 99.93 percent at stride 4 and maintains counting accuracy above the 99-percent requirement through stride 5. Under controlled 20-40-60-40pixel piecewise displacement, SA-BCT retains 99.56 percent, whereas ByteTrack drops to 93.22 percent. These results support controlled sparse-observation robustness; native variable-speed operation remains to be validated.",
+  "abstract_source": "OpenAlex",
+  "authors": "Fu L.",
+  "year": "2026",
+  "journal": "2026 2nd International Conference on Electronic Information Computer and Aerospace Remote Sensing Eicars 2026",
+  "doi": "10.1109/eicars71536.2026.11694686",
+  "issn": "",
+  "eissn": "",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-105053533404"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W7214112815",
+  "doi": "https://doi.org/10.1109/eicars71536.2026.11694686",
+  "title": "Sampling-Aware Belt-Coordinate Tracking for Areca Nut Counting Under Sparse Observations",
+  "display_name": "Sampling-Aware Belt-Coordinate Tracking for Areca Nut Counting Under Sparse Observations",
+  "alternate_titles": [],
+  "publication_year": 2026,
+  "publication_date": "2026-08-01",
+  "publication_date_precision": "month",
+  "ids": {
+   "openalex": "https://openalex.org/W7214112815",
+   "doi": "https://doi.org/10.1109/eicars71536.2026.11694686"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1109/eicars71536.2026.11694686",
+   "doi": "https://doi.org/10.1109/eicars71536.2026.11694686",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1109/eicars71536.2026.11694686",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407097269",
+    "display_name": "International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "is_suspected_hijacked": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319808",
+    "host_organization_name": "Institute of Electrical and Electronics Engineers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319808"
+    ],
+    "host_organization_lineage_names": [
+     "Institute of Electrical and Electronics Engineers"
+    ],
+    "type": "conference"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2026 2nd International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+   "raw_type": "proceedings-article"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W7214120933",
+    "display_name": "2026 2nd International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W7214112815",
+   "https://openalex.org/W7214120933"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5152519068",
+     "display_name": "Laihui Fu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Laihui Fu",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5152531607",
+     "display_name": "Te Sun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Te Sun",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5122141112",
+     "display_name": "Fuqin Deng",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fuqin Deng",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5152545682",
+     "display_name": "Wenbo Luo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wenbo Luo",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5152543329",
+     "display_name": "Cuilin Ye",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cuilin Ye",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5152535447",
+     "display_name": "Zibin Deng",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210151615",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/0488wz367",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210151615"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98834328",
+      "display_name": "Wuyi University",
+      "ror": "https://ror.org/059djzq42",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zibin Deng",
+    "raw_affiliation_strings": [
+     "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Electronics and Information Engineering, Wuyi University, Jiangmen, China",
+      "institution_ids": [
+       "https://openalex.org/I4210151615",
+       "https://openalex.org/I98834328"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5152550763",
+     "display_name": "Lei Zhou",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405260597",
+      "display_name": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (Shenzhen)",
+      "ror": "https://ror.org/040g1y854",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405260597"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lei Zhou",
+    "raw_affiliation_strings": [
+     "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Guangdong Laboratory of Artificial Intelligence and Digital Economy (SZ), Shenzhen, China",
+      "institution_ids": [
+       "https://openalex.org/I4405260597"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5152547577",
+     "display_name": "Guangjun Huang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I180726961",
+      "display_name": "Shenzhen University",
+      "ror": "https://ror.org/01vy4gh70",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I180726961"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guangjun Huang",
+    "raw_affiliation_strings": [
+     "School of Applied Technology, Shenzhen University, Shenzhen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Applied Technology, Shenzhen University, Shenzhen, China",
+      "institution_ids": [
+       "https://openalex.org/I180726961"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 4,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": false,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "159",
+   "last_page": "162"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10331",
+   "display_name": "Video Surveillance and Tracking Methods",
+   "score": 0.5580999851226807,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10331",
+    "display_name": "Video Surveillance and Tracking Methods",
+    "score": 0.5580999851226807,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1707",
+     "display_name": "Computer Vision and Pattern Recognition"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10616",
+    "display_name": "Smart Agriculture and AI",
+    "score": 0.19269999861717224,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1110",
+     "display_name": "Plant Science"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/11",
+     "display_name": "Agricultural and Biological Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/1",
+     "display_name": "Life Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10036",
+    "display_name": "Advanced Neural Network Applications",
+    "score": 0.16670000553131104,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1707",
+     "display_name": "Computer Vision and Pattern Recognition"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/17",
+     "display_name": "Computer Science"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/sparse-observations",
+    "display_name": "sparse observations",
+    "score": 0.7049999833106995
+   },
+   {
+    "id": "https://openalex.org/keywords/temporal-subsampling",
+    "display_name": "temporal subsampling",
+    "score": 0.9079999923706055
+   },
+   {
+    "id": "https://openalex.org/keywords/object-tracking",
+    "display_name": "object tracking",
+    "score": 0.5759999752044678
+   },
+   {
+    "id": "https://openalex.org/keywords/high-throughput-inspection",
+    "display_name": "high-throughput inspection",
+    "score": 0.546999990940094
+   },
+   {
+    "id": "https://openalex.org/keywords/model-compression",
+    "display_name": "model compression",
+    "score": 0.3240000009536743
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C206391251",
+    "wikidata": "https://www.wikidata.org/wiki/Q1186738",
+    "display_name": "Nut",
+    "level": 2,
+    "score": 0.680400013923645
+   },
+   {
+    "id": "https://openalex.org/C2779741799",
+    "wikidata": "https://www.wikidata.org/wiki/Q157289",
+    "display_name": "Areca",
+    "level": 3,
+    "score": 0.657800018787384
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.555899977684021
+   },
+   {
+    "id": "https://openalex.org/C2775936607",
+    "wikidata": "https://www.wikidata.org/wiki/Q466845",
+    "display_name": "Tracking (education)",
+    "level": 2,
+    "score": 0.4805999994277954
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.47290000319480896
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.3937999904155731
+   },
+   {
+    "id": "https://openalex.org/C153180895",
+    "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+    "display_name": "Pattern recognition (psychology)",
+    "level": 2,
+    "score": 0.34139999747276306
+   },
+   {
+    "id": "https://openalex.org/C31972630",
+    "wikidata": "https://www.wikidata.org/wiki/Q844240",
+    "display_name": "Computer vision",
+    "level": 1,
+    "score": 0.2985000014305115
+   },
+   {
+    "id": "https://openalex.org/C154586513",
+    "wikidata": "https://www.wikidata.org/wiki/Q4420972",
+    "display_name": "Tracking system",
+    "level": 3,
+    "score": 0.2833000123500824
+   },
+   {
+    "id": "https://openalex.org/C105795698",
+    "wikidata": "https://www.wikidata.org/wiki/Q12483",
+    "display_name": "Statistics",
+    "level": 1,
+    "score": 0.2493000030517578
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1109/eicars71536.2026.11694686",
+    "doi": "https://doi.org/10.1109/eicars71536.2026.11694686",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/eicars71536.2026.11694686",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S7407097269",
+     "display_name": "International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2026 2nd International Conference on Electronic Information, Computer and Aerospace Remote Sensing (EICARS)",
+    "raw_type": "proceedings-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "display_name": "Zero hunger",
+    "score": 0.40450000762939453,
+    "id": "https://metadata.un.org/sdg/2"
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": false,
+   "pdf": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 13,
+  "referenced_works": [
+   "https://openalex.org/W4283748233",
+   "https://openalex.org/W4286904999",
+   "https://openalex.org/W4319866011",
+   "https://openalex.org/W4386076204",
+   "https://openalex.org/W4388823979",
+   "https://openalex.org/W4392809786",
+   "https://openalex.org/W4393154539",
+   "https://openalex.org/W4402754006",
+   "https://openalex.org/W4404043040",
+   "https://openalex.org/W4408145297",
+   "https://openalex.org/W4410006927",
+   "https://openalex.org/W4415795831",
+   "https://openalex.org/W4416763476"
+  ],
+  "related_works": [
+   "https://openalex.org/W6903891254",
+   "https://openalex.org/W2894906661",
+   "https://openalex.org/W2012953361",
+   "https://openalex.org/W2223512141",
+   "https://openalex.org/W6908611316",
+   "https://openalex.org/W2746428943",
+   "https://openalex.org/W3150634824",
+   "https://openalex.org/W1966610100",
+   "https://openalex.org/W4240794216",
+   "https://openalex.org/W2482006544"
+  ],
+  "abstract_inverted_index": {
+   "Areca": [
+    0
+   ],
+   "nut": [
+    1
+   ],
+   "is": [
+    2,
+    111
+   ],
+   "an": [
+    3
+   ],
+   "economically": [
+    4
+   ],
+   "important": [
+    5
+   ],
+   "tropical": [
+    6
+   ],
+   "crop": [
+    7
+   ],
+   "whose": [
+    8
+   ],
+   "grading,": [
+    9
+   ],
+   "packaging,": [
+    10
+   ],
+   "and": [
+    11,
+    26,
+    45,
+    78,
+    86,
+    94,
+    142
+   ],
+   "inventory": [
+    12
+   ],
+   "control": [
+    13
+   ],
+   "require": [
+    14
+   ],
+   "fast": [
+    15
+   ],
+   "quantity": [
+    16
+   ],
+   "measurement.": [
+    17
+   ],
+   "Temporal": [
+    18
+   ],
+   "subsampling": [
+    19
+   ],
+   "in": [
+    20
+   ],
+   "highthroughput": [
+    21
+   ],
+   "inspection": [
+    22
+   ],
+   "enlarges": [
+    23
+   ],
+   "inter-frame": [
+    24
+   ],
+   "displacement": [
+    25
+   ],
+   "fragments": [
+    27
+   ],
+   "trajectories,": [
+    28
+   ],
+   "so": [
+    29
+   ],
+   "counting": [
+    30,
+    144
+   ],
+   "can": [
+    31
+   ],
+   "fail": [
+    32
+   ],
+   "despite": [
+    33
+   ],
+   "accurate": [
+    34
+   ],
+   "detections.": [
+    35
+   ],
+   "We": [
+    36
+   ],
+   "propose": [
+    37
+   ],
+   "a": [
+    38,
+    50,
+    124
+   ],
+   "framework": [
+    39
+   ],
+   "centered": [
+    40
+   ],
+   "on": [
+    41,
+    128
+   ],
+   "Sampling-Aware": [
+    42
+   ],
+   "Belt-Coordinate": [
+    43
+   ],
+   "Tracking": [
+    44
+   ],
+   "Counting": [
+    46,
+    110
+   ],
+   "(SA-BCT),": [
+    47
+   ],
+   "supported": [
+    48
+   ],
+   "by": [
+    49,
+    92
+   ],
+   "Scale-Preserving": [
+    51
+   ],
+   "Hierarchical": [
+    52
+   ],
+   "Allocation": [
+    53
+   ],
+   "You": [
+    54
+   ],
+   "Only": [
+    55
+   ],
+   "Look": [
+    56
+   ],
+   "Once": [
+    57
+   ],
+   "detector": [
+    58
+   ],
+   "(SPHA-YOLO).": [
+    59
+   ],
+   "SPHA-YOLO": [
+    60,
+    83
+   ],
+   "preserves": [
+    61
+   ],
+   "the": [
+    62,
+    132,
+    147
+   ],
+   "final": [
+    63
+   ],
+   "high-resolution": [
+    64
+   ],
+   "feature-pyramid": [
+    65
+   ],
+   "output": [
+    66
+   ],
+   "while": [
+    67,
+    97
+   ],
+   "reducing": [
+    68
+   ],
+   "deeper": [
+    69
+   ],
+   "outputs;": [
+    70
+   ],
+   "SA-BCT": [
+    71,
+    158
+   ],
+   "removes": [
+    72
+   ],
+   "shared": [
+    73
+   ],
+   "belt": [
+    74
+   ],
+   "motion": [
+    75
+   ],
+   "before": [
+    76
+   ],
+   "association": [
+    77
+   ],
+   "recovers": [
+    79
+   ],
+   "continuous": [
+    80
+   ],
+   "crossing": [
+    81
+   ],
+   "events.": [
+    82
+   ],
+   "reduces": [
+    84
+   ],
+   "parameters": [
+    85
+   ],
+   "billions": [
+    87
+   ],
+   "of": [
+    88
+   ],
+   "floating-point": [
+    89
+   ],
+   "operations": [
+    90
+   ],
+   "(GFLOPs)": [
+    91
+   ],
+   "19.65": [
+    93
+   ],
+   "11.89": [
+    95
+   ],
+   "percent": [
+    96,
+    103,
+    138
+   ],
+   "preserving": [
+    98
+   ],
+   "detection": [
+    99
+   ],
+   "accuracy,": [
+    100
+   ],
+   "with": [
+    101
+   ],
+   "2.60": [
+    102
+   ],
+   "higher": [
+    104
+   ],
+   "one-pass": [
+    105
+   ],
+   "frames": [
+    106
+   ],
+   "per": [
+    107
+   ],
+   "second": [
+    108
+   ],
+   "(FPS).": [
+    109
+   ],
+   "evaluated": [
+    112
+   ],
+   "across": [
+    113
+   ],
+   "30": [
+    114
+   ],
+   "controlled": [
+    115,
+    154,
+    171
+   ],
+   "real-image-derived": [
+    116
+   ],
+   "reconstructed": [
+    117
+   ],
+   "videos": [
+    118
+   ],
+   "containing": [
+    119
+   ],
+   "124,633": [
+    120
+   ],
+   "recorded": [
+    121
+   ],
+   "nuts.": [
+    122
+   ],
+   "In": [
+    123
+   ],
+   "detector-specific": [
+    125
+   ],
+   "end-to-end": [
+    126
+   ],
+   "test": [
+    127
+   ],
+   "ten": [
+    129
+   ],
+   "held-out": [
+    130
+   ],
+   "videos,": [
+    131
+   ],
+   "complete": [
+    133
+   ],
+   "SPHA-YOLO+SA-BCT": [
+    134
+   ],
+   "pipeline": [
+    135
+   ],
+   "reaches": [
+    136
+   ],
+   "99.93": [
+    137
+   ],
+   "at": [
+    139
+   ],
+   "stride": [
+    140,
+    151
+   ],
+   "4": [
+    141
+   ],
+   "maintains": [
+    143
+   ],
+   "accuracy": [
+    145
+   ],
+   "above": [
+    146
+   ],
+   "99-percent": [
+    148
+   ],
+   "requirement": [
+    149
+   ],
+   "through": [
+    150
+   ],
+   "5.": [
+    152
+   ],
+   "Under": [
+    153
+   ],
+   "20-40-60-40pixel": [
+    155
+   ],
+   "piecewise": [
+    156
+   ],
+   "displacement,": [
+    157
+   ],
+   "retains": [
+    159
+   ],
+   "99.56": [
+    160
+   ],
+   "percent,": [
+    161
+   ],
+   "whereas": [
+    162
+   ],
+   "ByteTrack": [
+    163
+   ],
+   "drops": [
+    164
+   ],
+   "to": [
+    165,
+    178
+   ],
+   "93.22": [
+    166
+   ],
+   "percent.": [
+    167
+   ],
+   "These": [
+    168
+   ],
+   "results": [
+    169
+   ],
+   "support": [
+    170
+   ],
+   "sparse-observation": [
+    172
+   ],
+   "robustness;": [
+    173
+   ],
+   "native": [
+    174
+   ],
+   "variable-speed": [
+    175
+   ],
+   "operation": [
+    176
+   ],
+   "remains": [
+    177
+   ],
+   "be": [
+    179
+   ],
+   "validated.": [
+    180
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7214112815",
+  "counts_by_year": [],
+  "updated_date": "2026-11-22T12:46:00.618207",
+  "created_date": "2026-09-24T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:17:03+07:00"
+}

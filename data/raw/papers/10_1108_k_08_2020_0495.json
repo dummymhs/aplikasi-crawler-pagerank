@@ -1,0 +1,1605 @@
+{
+ "doi": "10.1108/k-08-2020-0495",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "An efficient stochastic programming approach for solving integrated multi-objective transportation and inventory management problem using goodness of fit",
+  "abstract": "Purpose Logistics is the part of the supply chain (SC) that plans, executes and handles forward and reverse movement and storage of products, services and related information, in order to respond to customers' needs effectively and efficiently. The main concern for logistics is to ensure that the correct product is placed at the right time. This paper introduces a linear model of shipping focused on decision-making, which includes configuration of shipping network, choosing of transport means and transfer of individual customer shipments through a particular transport system. Design/methodology/approach In this study, authors try to address the problem of supply chain network (SCN) where the primary goal is to determine the appropriate order allocation of products from different sources to different destinations. They also seek to minimize total transportation cost and inventory cost by simultaneously determining optimal locations, flows and shipment composition. The formulated problem of getting optimal allocation turns out to be a problem of multi-objective programming, and it is solved by using the max-addition fuzzy goal programming approach, for obtaining optimal order allocation of products. Furthermore, the problem demand and supply parameters have been considered random in nature, and the maximum likelihood estimation approach has been used to assess the unknown probabilistic distribution parameters with a specified probability level (SPL). Findings A case study has also been applied for examining the effectiveness and applicability of the developed multi-objective model and the proposed solution methods. Results of this study are very relevant for the manufacturing sector in particular, for those facing logistics issues in SCN. It enables researchers and managers to cope with various types of uncertainty and logistics risks associated with SCN. Research limitations/implications The principal contribution of the proposed model is the improved modelling of transportation and inventory, which are affected by different characteristics of SCN. To demonstrate computational information of the suggested methods and proposed model, a case illustration of SCN is provided. Also, environmentalism is increasingly becoming a significant global concern. Hence, the concept proposed could be extended to include environmental aspects as an objective function or constraint. Originality/value Efficient integration of logistical cost components, such as transportation costs, inventory costs, with mathematical programming models is an important open issue in logistics optimization. This study expands conventional facility location models to incorporate a range of logistic system elements such as transportation cost and different types of inventory cost, in a multi-product, multi-site network. The research is original and is focused on case studies of real life.",
+  "abstract_source": "OpenAlex",
+  "authors": "Gupta S.",
+  "year": "2022",
+  "journal": "Kybernetes",
+  "doi": "10.1108/k-08-2020-0495",
+  "issn": "0368492X",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-85107535111"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W3171778201",
+  "doi": "https://doi.org/10.1108/k-08-2020-0495",
+  "title": "An efficient stochastic programming approach for solving integrated multi-objective transportation and inventory management problem using goodness of fit",
+  "display_name": "An efficient stochastic programming approach for solving integrated multi-objective transportation and inventory management problem using goodness of fit",
+  "alternate_titles": [],
+  "publication_year": 2021,
+  "publication_date": "2021-06-01",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W3171778201",
+   "doi": "https://doi.org/10.1108/k-08-2020-0495",
+   "mag": "3171778201"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1108/k-08-2020-0495",
+   "doi": "https://doi.org/10.1108/k-08-2020-0495",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1108/k-08-2020-0495",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S168682784",
+    "display_name": "Kybernetes",
+    "issn_l": "0368-492X",
+    "issn": [
+     "0368-492X",
+     "1758-7883"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319811",
+    "host_organization_name": "Emerald Publishing Limited",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319811"
+    ],
+    "host_organization_lineage_names": [
+     "Emerald Publishing Limited"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Kybernetes",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W3171778201"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5007613745",
+     "display_name": "Srikant Gupta",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4158-2866",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4158-2866"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I26771391",
+      "display_name": "Jaipuria Institute of Management",
+      "ror": "https://ror.org/038dhfq97",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I26771391"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Srikant Gupta",
+    "raw_affiliation_strings": [
+     "Department of Decision Sciences, Jaipuria Institute of Management, Jaipur, India"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4158-2866",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Decision Sciences, Jaipuria Institute of Management, Jaipur, India",
+      "institution_ids": [
+       "https://openalex.org/I26771391"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5103201539",
+     "display_name": "Sachin Chaudhary",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9932-9858",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9932-9858"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sachin Chaudhary",
+    "raw_affiliation_strings": [
+     "Department of Community Medicine, Government Medical College, Kannauj, India"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9932-9858",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Community Medicine, Government Medical College, Kannauj, India",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087675371",
+     "display_name": "Prasenjit Chatterjee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7994-4252",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7994-4252"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Prasenjit Chatterjee",
+    "raw_affiliation_strings": [
+     "Department of Mechanical Engineering, MCKV Institute of Engineering, Howrah, India"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Mechanical Engineering, MCKV Institute of Engineering, Howrah, India",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5069319868",
+     "display_name": "Morteza Yazdani",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5526-8950",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5526-8950"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387154273",
+      "display_name": "ESIC University",
+      "ror": "https://ror.org/0230c9q89",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4387154273"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4401200333",
+      "display_name": "ESIC Business & Marketing School",
+      "ror": "https://ror.org/01db19a87",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4401200333"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Morteza Yazdani",
+    "raw_affiliation_strings": [
+     "ESIC Business and Marketing School, Madrid, Spain"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5526-8950",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ESIC Business and Marketing School, Madrid, Spain",
+      "institution_ids": [
+       "https://openalex.org/I4387154273",
+       "https://openalex.org/I4401200333"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5007613745"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I26771391"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.9533,
+  "has_fulltext": false,
+  "cited_by_count": 20,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.72553617,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 88,
+   "max": 89
+  },
+  "biblio": {
+   "volume": "51",
+   "issue": "2",
+   "first_page": "768",
+   "last_page": "803"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T12709",
+   "display_name": "Optimization and Mathematical Programming",
+   "score": 0.989300012588501,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T12709",
+    "display_name": "Optimization and Mathematical Programming",
+    "score": 0.989300012588501,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.00279999990016222,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T11502",
+    "display_name": "Facility Location and Emergency Management",
+    "score": 0.001500000013038516,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/supply-chain-network-design",
+    "display_name": "supply chain network design",
+    "score": 0.906000018119812
+   },
+   {
+    "id": "https://openalex.org/keywords/order-allocation",
+    "display_name": "order allocation",
+    "score": 0.6639999747276306
+   },
+   {
+    "id": "https://openalex.org/keywords/transportation-cost-minimization",
+    "display_name": "transportation cost minimization",
+    "score": 0.8220000267028809
+   },
+   {
+    "id": "https://openalex.org/keywords/inventory-cost-reduction",
+    "display_name": "inventory cost minimization",
+    "score": 0.9729999899864197
+   },
+   {
+    "id": "https://openalex.org/keywords/multi-objective-optimization",
+    "display_name": "multi-objective optimization",
+    "score": 0.7720000147819519
+   },
+   {
+    "id": "https://openalex.org/keywords/stochastic-programming",
+    "display_name": "stochastic programming",
+    "score": 0.9490000009536743
+   },
+   {
+    "id": "https://openalex.org/keywords/goodness-of-fit",
+    "display_name": "goodness of fit",
+    "score": 0.6919999718666077
+   },
+   {
+    "id": "https://openalex.org/keywords/maximum-likelihood-estimation",
+    "display_name": "maximum likelihood estimation",
+    "score": 0.9380000233650208
+   },
+   {
+    "id": "https://openalex.org/keywords/facility-location",
+    "display_name": "facility location",
+    "score": 0.6340000033378601
+   },
+   {
+    "id": "https://openalex.org/keywords/logistics-optimization",
+    "display_name": "logistics optimization",
+    "score": 0.5559999942779541
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.6909133195877075
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.6064609289169312
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.5884254574775696
+   },
+   {
+    "id": "https://openalex.org/C137631369",
+    "wikidata": "https://www.wikidata.org/wiki/Q7617831",
+    "display_name": "Stochastic programming",
+    "level": 2,
+    "score": 0.5861069560050964
+   },
+   {
+    "id": "https://openalex.org/C182306322",
+    "wikidata": "https://www.wikidata.org/wiki/Q1779371",
+    "display_name": "Order (exchange)",
+    "level": 2,
+    "score": 0.5249065160751343
+   },
+   {
+    "id": "https://openalex.org/C49937458",
+    "wikidata": "https://www.wikidata.org/wiki/Q2599292",
+    "display_name": "Probabilistic logic",
+    "level": 2,
+    "score": 0.5248508453369141
+   },
+   {
+    "id": "https://openalex.org/C41045048",
+    "wikidata": "https://www.wikidata.org/wiki/Q202843",
+    "display_name": "Linear programming",
+    "level": 2,
+    "score": 0.5204994082450867
+   },
+   {
+    "id": "https://openalex.org/C44104985",
+    "wikidata": "https://www.wikidata.org/wiki/Q492886",
+    "display_name": "Supply chain management",
+    "level": 3,
+    "score": 0.5173448920249939
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.4925757050514221
+   },
+   {
+    "id": "https://openalex.org/C2777382958",
+    "wikidata": "https://www.wikidata.org/wiki/Q1345498",
+    "display_name": "Reverse logistics",
+    "level": 3,
+    "score": 0.44943228363990784
+   },
+   {
+    "id": "https://openalex.org/C61157135",
+    "wikidata": "https://www.wikidata.org/wiki/Q1345279",
+    "display_name": "Goal programming",
+    "level": 2,
+    "score": 0.421282559633255
+   },
+   {
+    "id": "https://openalex.org/C2778397037",
+    "wikidata": "https://www.wikidata.org/wiki/Q17083947",
+    "display_name": "Supply chain network",
+    "level": 4,
+    "score": 0.4163108468055725
+   },
+   {
+    "id": "https://openalex.org/C33923547",
+    "wikidata": "https://www.wikidata.org/wiki/Q395",
+    "display_name": "Mathematics",
+    "level": 0,
+    "score": 0.11033797264099121
+   },
+   {
+    "id": "https://openalex.org/C17744445",
+    "wikidata": "https://www.wikidata.org/wiki/Q36442",
+    "display_name": "Political science",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C154945302",
+    "wikidata": "https://www.wikidata.org/wiki/Q11660",
+    "display_name": "Artificial intelligence",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C10138342",
+    "wikidata": "https://www.wikidata.org/wiki/Q43015",
+    "display_name": "Finance",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C11413529",
+    "wikidata": "https://www.wikidata.org/wiki/Q8366",
+    "display_name": "Algorithm",
+    "level": 1,
+    "score": 0.0
+   },
+   {
+    "id": "https://openalex.org/C199539241",
+    "wikidata": "https://www.wikidata.org/wiki/Q7748",
+    "display_name": "Law",
+    "level": 1,
+    "score": 0.0
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1108/k-08-2020-0495",
+    "doi": "https://doi.org/10.1108/k-08-2020-0495",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1108/k-08-2020-0495",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S168682784",
+     "display_name": "Kybernetes",
+     "issn_l": "0368-492X",
+     "issn": [
+      "0368-492X",
+      "1758-7883"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "fnege-4",
+      "jufo-1",
+      "norway-1",
+      "poland-40",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319811",
+     "host_organization_name": "Emerald Publishing Limited",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319811"
+     ],
+     "host_organization_lineage_names": [
+      "Emerald Publishing Limited"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Kybernetes",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [
+   {
+    "id": "https://metadata.un.org/sdg/9",
+    "display_name": "Industry, innovation and infrastructure",
+    "score": 0.7207000255584717
+   }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 49,
+  "referenced_works": [
+   "https://openalex.org/W1951800127",
+   "https://openalex.org/W1970952970",
+   "https://openalex.org/W1978181787",
+   "https://openalex.org/W1982983529",
+   "https://openalex.org/W1988131669",
+   "https://openalex.org/W1994618159",
+   "https://openalex.org/W1994967466",
+   "https://openalex.org/W2003610871",
+   "https://openalex.org/W2011080858",
+   "https://openalex.org/W2016972121",
+   "https://openalex.org/W2026046577",
+   "https://openalex.org/W2031456713",
+   "https://openalex.org/W2055109999",
+   "https://openalex.org/W2079216902",
+   "https://openalex.org/W2084122390",
+   "https://openalex.org/W2086735760",
+   "https://openalex.org/W2097336488",
+   "https://openalex.org/W2100140125",
+   "https://openalex.org/W2141363098",
+   "https://openalex.org/W2147402371",
+   "https://openalex.org/W2230231855",
+   "https://openalex.org/W2252530814",
+   "https://openalex.org/W2408928749",
+   "https://openalex.org/W2604232225",
+   "https://openalex.org/W2604854125",
+   "https://openalex.org/W2605438925",
+   "https://openalex.org/W2616834742",
+   "https://openalex.org/W2623394079",
+   "https://openalex.org/W2735186813",
+   "https://openalex.org/W2747133008",
+   "https://openalex.org/W2764010281",
+   "https://openalex.org/W2784141244",
+   "https://openalex.org/W2794886034",
+   "https://openalex.org/W2806823022",
+   "https://openalex.org/W2883849208",
+   "https://openalex.org/W2889357397",
+   "https://openalex.org/W2894553596",
+   "https://openalex.org/W2907367719",
+   "https://openalex.org/W2907561694",
+   "https://openalex.org/W2918950390",
+   "https://openalex.org/W2929127807",
+   "https://openalex.org/W2936986422",
+   "https://openalex.org/W2953014817",
+   "https://openalex.org/W2962981909",
+   "https://openalex.org/W2998994878",
+   "https://openalex.org/W4211007335",
+   "https://openalex.org/W4256183008",
+   "https://openalex.org/W4292158025",
+   "https://openalex.org/W6911951421"
+  ],
+  "related_works": [
+   "https://openalex.org/W4296700760",
+   "https://openalex.org/W3162035856",
+   "https://openalex.org/W3135550927",
+   "https://openalex.org/W2965109822",
+   "https://openalex.org/W2691671283",
+   "https://openalex.org/W2076702017",
+   "https://openalex.org/W7056846993",
+   "https://openalex.org/W1973145920",
+   "https://openalex.org/W2953014817",
+   "https://openalex.org/W2978351785"
+  ],
+  "abstract_inverted_index": {
+   "Purpose": [
+    0
+   ],
+   "Logistics": [
+    1
+   ],
+   "is": [
+    2,
+    42,
+    49,
+    106,
+    159,
+    282,
+    314,
+    318,
+    359,
+    399,
+    402
+   ],
+   "the": [
+    3,
+    6,
+    46,
+    52,
+    95,
+    103,
+    109,
+    163,
+    177,
+    190,
+    200,
+    221,
+    226,
+    231,
+    243,
+    279,
+    283,
+    303,
+    326
+   ],
+   "part": [
+    4
+   ],
+   "of": [
+    5,
+    21,
+    61,
+    69,
+    73,
+    78,
+    97,
+    113,
+    144,
+    154,
+    174,
+    225,
+    236,
+    265,
+    278,
+    286,
+    296,
+    302,
+    312,
+    345,
+    378,
+    389,
+    407
+   ],
+   "supply": [
+    7,
+    98,
+    181
+   ],
+   "chain": [
+    8,
+    99
+   ],
+   "(SC)": [
+    9
+   ],
+   "that": [
+    10,
+    45
+   ],
+   "plans,": [
+    11
+   ],
+   "executes": [
+    12
+   ],
+   "and": [
+    13,
+    16,
+    19,
+    24,
+    35,
+    76,
+    129,
+    138,
+    157,
+    180,
+    189,
+    223,
+    230,
+    258,
+    267,
+    288,
+    306,
+    386,
+    401
+   ],
+   "handles": [
+    14
+   ],
+   "forward": [
+    15
+   ],
+   "reverse": [
+    17
+   ],
+   "movement": [
+    18
+   ],
+   "storage": [
+    20
+   ],
+   "products,": [
+    22
+   ],
+   "services": [
+    23
+   ],
+   "related": [
+    25
+   ],
+   "information,": [
+    26
+   ],
+   "in": [
+    27,
+    187,
+    246,
+    253,
+    364,
+    392
+   ],
+   "order": [
+    28,
+    111,
+    172
+   ],
+   "to": [
+    29,
+    31,
+    43,
+    93,
+    107,
+    118,
+    124,
+    150,
+    198,
+    260,
+    332,
+    374
+   ],
+   "respond": [
+    30
+   ],
+   "customers'": [
+    32
+   ],
+   "needs": [
+    33
+   ],
+   "effectively": [
+    34
+   ],
+   "efficiently.": [
+    36
+   ],
+   "The": [
+    37,
+    141,
+    275,
+    397
+   ],
+   "main": [
+    38
+   ],
+   "concern": [
+    39
+   ],
+   "for": [
+    40,
+    169,
+    219,
+    242,
+    248
+   ],
+   "logistics": [
+    41,
+    251,
+    268,
+    365
+   ],
+   "ensure": [
+    44
+   ],
+   "correct": [
+    47
+   ],
+   "product": [
+    48
+   ],
+   "placed": [
+    50
+   ],
+   "at": [
+    51
+   ],
+   "right": [
+    53
+   ],
+   "time.": [
+    54
+   ],
+   "This": [
+    55,
+    367
+   ],
+   "paper": [
+    56
+   ],
+   "introduces": [
+    57
+   ],
+   "a": [
+    58,
+    83,
+    152,
+    206,
+    309,
+    321,
+    376,
+    393
+   ],
+   "linear": [
+    59
+   ],
+   "model": [
+    60,
+    229,
+    281
+   ],
+   "shipping": [
+    62,
+    70
+   ],
+   "focused": [
+    63,
+    403
+   ],
+   "on": [
+    64,
+    404
+   ],
+   "decision-making,": [
+    65
+   ],
+   "which": [
+    66,
+    290
+   ],
+   "includes": [
+    67
+   ],
+   "configuration": [
+    68
+   ],
+   "network,": [
+    71
+   ],
+   "choosing": [
+    72
+   ],
+   "transport": [
+    74,
+    85
+   ],
+   "means": [
+    75
+   ],
+   "transfer": [
+    77
+   ],
+   "individual": [
+    79
+   ],
+   "customer": [
+    80
+   ],
+   "shipments": [
+    81
+   ],
+   "through": [
+    82
+   ],
+   "particular": [
+    84
+   ],
+   "system.": [
+    86
+   ],
+   "Design/methodology/approach": [
+    87
+   ],
+   "In": [
+    88
+   ],
+   "this": [
+    89,
+    237
+   ],
+   "study,": [
+    90
+   ],
+   "authors": [
+    91
+   ],
+   "try": [
+    92
+   ],
+   "address": [
+    94
+   ],
+   "problem": [
+    96,
+    143,
+    153,
+    178
+   ],
+   "network": [
+    100
+   ],
+   "(SCN)": [
+    101
+   ],
+   "where": [
+    102
+   ],
+   "primary": [
+    104
+   ],
+   "goal": [
+    105,
+    166
+   ],
+   "determine": [
+    108
+   ],
+   "appropriate": [
+    110
+   ],
+   "allocation": [
+    112,
+    147,
+    173
+   ],
+   "products": [
+    114
+   ],
+   "from": [
+    115
+   ],
+   "different": [
+    116,
+    119,
+    294,
+    387
+   ],
+   "sources": [
+    117
+   ],
+   "destinations.": [
+    120
+   ],
+   "They": [
+    121
+   ],
+   "also": [
+    122,
+    216
+   ],
+   "seek": [
+    123
+   ],
+   "minimize": [
+    125
+   ],
+   "total": [
+    126
+   ],
+   "transportation": [
+    127,
+    287,
+    351,
+    384
+   ],
+   "cost": [
+    128,
+    131,
+    347,
+    385
+   ],
+   "inventory": [
+    130,
+    353,
+    390
+   ],
+   "by": [
+    132,
+    161,
+    293
+   ],
+   "simultaneously": [
+    133
+   ],
+   "determining": [
+    134
+   ],
+   "optimal": [
+    135,
+    146,
+    171
+   ],
+   "locations,": [
+    136
+   ],
+   "flows": [
+    137
+   ],
+   "shipment": [
+    139
+   ],
+   "composition.": [
+    140
+   ],
+   "formulated": [
+    142
+   ],
+   "getting": [
+    145
+   ],
+   "turns": [
+    148
+   ],
+   "out": [
+    149
+   ],
+   "be": [
+    151,
+    330
+   ],
+   "multi-objective": [
+    155,
+    228
+   ],
+   "programming,": [
+    156
+   ],
+   "it": [
+    158
+   ],
+   "solved": [
+    160
+   ],
+   "using": [
+    162
+   ],
+   "max-addition": [
+    164
+   ],
+   "fuzzy": [
+    165
+   ],
+   "programming": [
+    167,
+    357
+   ],
+   "approach,": [
+    168
+   ],
+   "obtaining": [
+    170
+   ],
+   "products.": [
+    175
+   ],
+   "Furthermore,": [
+    176
+   ],
+   "demand": [
+    179
+   ],
+   "parameters": [
+    182,
+    204
+   ],
+   "have": [
+    183
+   ],
+   "been": [
+    184,
+    196,
+    217
+   ],
+   "considered": [
+    185
+   ],
+   "random": [
+    186
+   ],
+   "nature,": [
+    188
+   ],
+   "maximum": [
+    191
+   ],
+   "likelihood": [
+    192
+   ],
+   "estimation": [
+    193
+   ],
+   "approach": [
+    194
+   ],
+   "has": [
+    195,
+    215
+   ],
+   "used": [
+    197
+   ],
+   "assess": [
+    199
+   ],
+   "unknown": [
+    201
+   ],
+   "probabilistic": [
+    202
+   ],
+   "distribution": [
+    203
+   ],
+   "with": [
+    205,
+    262,
+    271,
+    355
+   ],
+   "specified": [
+    207
+   ],
+   "probability": [
+    208
+   ],
+   "level": [
+    209
+   ],
+   "(SPL).": [
+    210
+   ],
+   "Findings": [
+    211
+   ],
+   "A": [
+    212
+   ],
+   "case": [
+    213,
+    310,
+    405
+   ],
+   "study": [
+    214,
+    238,
+    368
+   ],
+   "applied": [
+    218
+   ],
+   "examining": [
+    220
+   ],
+   "effectiveness": [
+    222
+   ],
+   "applicability": [
+    224
+   ],
+   "developed": [
+    227
+   ],
+   "proposed": [
+    232,
+    280,
+    307,
+    328
+   ],
+   "solution": [
+    233
+   ],
+   "methods.": [
+    234
+   ],
+   "Results": [
+    235
+   ],
+   "are": [
+    239,
+    291
+   ],
+   "very": [
+    240
+   ],
+   "relevant": [
+    241
+   ],
+   "manufacturing": [
+    244
+   ],
+   "sector": [
+    245
+   ],
+   "particular,": [
+    247
+   ],
+   "those": [
+    249
+   ],
+   "facing": [
+    250
+   ],
+   "issues": [
+    252
+   ],
+   "SCN.": [
+    254,
+    272,
+    297
+   ],
+   "It": [
+    255
+   ],
+   "enables": [
+    256
+   ],
+   "researchers": [
+    257
+   ],
+   "managers": [
+    259
+   ],
+   "cope": [
+    261
+   ],
+   "various": [
+    263
+   ],
+   "types": [
+    264,
+    388
+   ],
+   "uncertainty": [
+    266
+   ],
+   "risks": [
+    269
+   ],
+   "associated": [
+    270
+   ],
+   "Research": [
+    273
+   ],
+   "limitations/implications": [
+    274
+   ],
+   "principal": [
+    276
+   ],
+   "contribution": [
+    277
+   ],
+   "improved": [
+    284
+   ],
+   "modelling": [
+    285
+   ],
+   "inventory,": [
+    289
+   ],
+   "affected": [
+    292
+   ],
+   "characteristics": [
+    295
+   ],
+   "To": [
+    298
+   ],
+   "demonstrate": [
+    299
+   ],
+   "computational": [
+    300
+   ],
+   "information": [
+    301
+   ],
+   "suggested": [
+    304
+   ],
+   "methods": [
+    305
+   ],
+   "model,": [
+    308
+   ],
+   "illustration": [
+    311
+   ],
+   "SCN": [
+    313
+   ],
+   "provided.": [
+    315
+   ],
+   "Also,": [
+    316
+   ],
+   "environmentalism": [
+    317
+   ],
+   "increasingly": [
+    319
+   ],
+   "becoming": [
+    320
+   ],
+   "significant": [
+    322
+   ],
+   "global": [
+    323
+   ],
+   "concern.": [
+    324
+   ],
+   "Hence,": [
+    325
+   ],
+   "concept": [
+    327
+   ],
+   "could": [
+    329
+   ],
+   "extended": [
+    331
+   ],
+   "include": [
+    333
+   ],
+   "environmental": [
+    334
+   ],
+   "aspects": [
+    335
+   ],
+   "as": [
+    336,
+    350,
+    383
+   ],
+   "an": [
+    337,
+    360
+   ],
+   "objective": [
+    338
+   ],
+   "function": [
+    339
+   ],
+   "or": [
+    340
+   ],
+   "constraint.": [
+    341
+   ],
+   "Originality/value": [
+    342
+   ],
+   "Efficient": [
+    343
+   ],
+   "integration": [
+    344
+   ],
+   "logistical": [
+    346
+   ],
+   "components,": [
+    348
+   ],
+   "such": [
+    349,
+    382
+   ],
+   "costs,": [
+    352,
+    354
+   ],
+   "mathematical": [
+    356
+   ],
+   "models": [
+    358,
+    373
+   ],
+   "important": [
+    361
+   ],
+   "open": [
+    362
+   ],
+   "issue": [
+    363
+   ],
+   "optimization.": [
+    366
+   ],
+   "expands": [
+    369
+   ],
+   "conventional": [
+    370
+   ],
+   "facility": [
+    371
+   ],
+   "location": [
+    372
+   ],
+   "incorporate": [
+    375
+   ],
+   "range": [
+    377
+   ],
+   "logistic": [
+    379
+   ],
+   "system": [
+    380
+   ],
+   "elements": [
+    381
+   ],
+   "cost,": [
+    391
+   ],
+   "multi-product,": [
+    394
+   ],
+   "multi-site": [
+    395
+   ],
+   "network.": [
+    396
+   ],
+   "research": [
+    398
+   ],
+   "original": [
+    400
+   ],
+   "studies": [
+    406
+   ],
+   "real": [
+    408
+   ],
+   "life.": [
+    409
+   ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3171778201",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 3
+   },
+   {
+    "year": 2025,
+    "cited_by_count": 9
+   },
+   {
+    "year": 2024,
+    "cited_by_count": 4
+   },
+   {
+    "year": 2023,
+    "cited_by_count": 1
+   },
+   {
+    "year": 2022,
+    "cited_by_count": 3
+   }
+  ],
+  "updated_date": "2026-11-25T09:40:18.809321",
+  "created_date": "2021-06-22T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:15:48+07:00"
+}

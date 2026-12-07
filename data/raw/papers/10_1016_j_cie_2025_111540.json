@@ -1,0 +1,653 @@
+{
+ "doi": "10.1016/j.cie.2025.111540",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Optimal replenishment and inspection timing for expiring inventory with survival reset and curvature shift",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Herbon A.",
+  "year": "2025",
+  "journal": "Computers and Industrial Engineering",
+  "doi": "10.1016/j.cie.2025.111540",
+  "issn": "03608352",
+  "eissn": "",
+  "doc_type": "Article",
+  "keywords": "",
+  "source_id": "2-s2.0-105016727065"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4414396589",
+  "doi": "https://doi.org/10.1016/j.cie.2025.111540",
+  "title": "Optimal replenishment and inspection timing for expiring inventory with survival reset and curvature shift",
+  "display_name": "Optimal replenishment and inspection timing for expiring inventory with survival reset and curvature shift",
+  "alternate_titles": [],
+  "publication_year": 2025,
+  "publication_date": "2025-09-22",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4414396589",
+   "doi": "https://doi.org/10.1016/j.cie.2025.111540"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1016/j.cie.2025.111540",
+   "doi": "https://doi.org/10.1016/j.cie.2025.111540",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.cie.2025.111540",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S196821226",
+    "display_name": "Computers & Industrial Engineering",
+    "issn_l": "0360-8352",
+    "issn": [
+     "0360-8352",
+     "1879-0550"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "abdc-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "fnege-3",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Computers &amp; Industrial Engineering",
+   "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+   "https://openalex.org/W4414396589"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": false,
+   "oa_status": "closed",
+   "oa_url": null,
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5049811892",
+     "display_name": "Avi Herbon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0345-7789",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0345-7789"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I13955877",
+      "display_name": "Bar-Ilan University",
+      "ror": "https://ror.org/03kgsv495",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I13955877"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Avi Herbon",
+    "raw_affiliation_strings": [
+     "Department of Management, Bar-Ilan University, Ramat-Gan 52900, Israel"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Management, Bar-Ilan University, Ramat-Gan 52900, Israel",
+      "institution_ids": [
+       "https://openalex.org/I13955877"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5049811892"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I13955877"
+  ],
+  "apc_list": {
+   "value": 3790,
+   "currency": "USD",
+   "value_usd": 3790
+  },
+  "apc_paid": null,
+  "fwci": 0.3648,
+  "has_fulltext": false,
+  "cited_by_count": 1,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.51227513,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": {
+   "min": 69,
+   "max": 79
+  },
+  "biblio": {
+   "volume": "210",
+   "issue": null,
+   "first_page": "111540",
+   "last_page": "111540"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9994999766349792,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9994999766349792,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10539",
+    "display_name": "Sustainable Supply Chain Management",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10780",
+    "display_name": "Reliability and Maintenance Optimization",
+    "score": 9.999999747378752e-05,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2213",
+     "display_name": "Safety, Risk, Reliability and Quality"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/perishable-inventory",
+    "display_name": "perishable inventory",
+    "score": 0.8679999709129333
+   },
+   {
+    "id": "https://openalex.org/keywords/quality-defects",
+    "display_name": "quality defects",
+    "score": 0.593999981880188
+   },
+   {
+    "id": "https://openalex.org/keywords/inspection-timing",
+    "display_name": "inspection timing",
+    "score": 0.7160000205039978
+   },
+   {
+    "id": "https://openalex.org/keywords/replenishment-policy",
+    "display_name": "replenishment policy",
+    "score": 0.9169999957084656
+   },
+   {
+    "id": "https://openalex.org/keywords/mixed-integer-nonlinear-programming",
+    "display_name": "mixed-integer nonlinear programming",
+    "score": 0.7990000247955322
+   },
+   {
+    "id": "https://openalex.org/keywords/decomposition-method",
+    "display_name": "decomposition method",
+    "score": 0.6570000052452087
+   },
+   {
+    "id": "https://openalex.org/keywords/cold-chain",
+    "display_name": "cold chain",
+    "score": 0.7850000262260437
+   },
+   {
+    "id": "https://openalex.org/keywords/optimal-cycle-length",
+    "display_name": "optimal cycle time",
+    "score": 0.49900001287460327
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C2779795794",
+    "wikidata": "https://www.wikidata.org/wiki/Q7315343",
+    "display_name": "Reset (finance)",
+    "level": 2,
+    "score": 0.7271000146865845
+   },
+   {
+    "id": "https://openalex.org/C94196362",
+    "wikidata": "https://www.wikidata.org/wiki/Q5198153",
+    "display_name": "Cycle count",
+    "level": 2,
+    "score": 0.6288999915122986
+   },
+   {
+    "id": "https://openalex.org/C117938511",
+    "wikidata": "https://www.wikidata.org/wiki/Q3634830",
+    "display_name": "Inventory control",
+    "level": 2,
+    "score": 0.5551000237464905
+   },
+   {
+    "id": "https://openalex.org/C41008148",
+    "wikidata": "https://www.wikidata.org/wiki/Q21198",
+    "display_name": "Computer science",
+    "level": 0,
+    "score": 0.5385000109672546
+   },
+   {
+    "id": "https://openalex.org/C149629883",
+    "wikidata": "https://www.wikidata.org/wiki/Q660926",
+    "display_name": "Fraction (chemistry)",
+    "level": 2,
+    "score": 0.4916999936103821
+   },
+   {
+    "id": "https://openalex.org/C2781468064",
+    "wikidata": "https://www.wikidata.org/wiki/Q1267117",
+    "display_name": "Lead time",
+    "level": 2,
+    "score": 0.4844000041484833
+   },
+   {
+    "id": "https://openalex.org/C181622380",
+    "wikidata": "https://www.wikidata.org/wiki/Q26911",
+    "display_name": "Profit (economics)",
+    "level": 2,
+    "score": 0.476500004529953
+   },
+   {
+    "id": "https://openalex.org/C200601418",
+    "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+    "display_name": "Reliability engineering",
+    "level": 1,
+    "score": 0.4399000108242035
+   },
+   {
+    "id": "https://openalex.org/C2780584464",
+    "wikidata": "https://www.wikidata.org/wiki/Q898931",
+    "display_name": "Expiration date",
+    "level": 2,
+    "score": 0.4375999867916107
+   },
+   {
+    "id": "https://openalex.org/C42475967",
+    "wikidata": "https://www.wikidata.org/wiki/Q194292",
+    "display_name": "Operations research",
+    "level": 1,
+    "score": 0.4325999915599823
+   },
+   {
+    "id": "https://openalex.org/C1199943",
+    "wikidata": "https://www.wikidata.org/wiki/Q451299",
+    "display_name": "Economic order quantity",
+    "level": 3,
+    "score": 0.41429999470710754
+   },
+   {
+    "id": "https://openalex.org/C2779530757",
+    "wikidata": "https://www.wikidata.org/wiki/Q1207505",
+    "display_name": "Quality (philosophy)",
+    "level": 2,
+    "score": 0.4081999957561493
+   },
+   {
+    "id": "https://openalex.org/C192365026",
+    "wikidata": "https://www.wikidata.org/wiki/Q5046829",
+    "display_name": "Holding cost",
+    "level": 2,
+    "score": 0.40299999713897705
+   },
+   {
+    "id": "https://openalex.org/C126255220",
+    "wikidata": "https://www.wikidata.org/wiki/Q141495",
+    "display_name": "Mathematical optimization",
+    "level": 1,
+    "score": 0.39980000257492065
+   },
+   {
+    "id": "https://openalex.org/C26517878",
+    "wikidata": "https://www.wikidata.org/wiki/Q228039",
+    "display_name": "Key (lock)",
+    "level": 2,
+    "score": 0.39480000734329224
+   },
+   {
+    "id": "https://openalex.org/C115527620",
+    "wikidata": "https://www.wikidata.org/wiki/Q769909",
+    "display_name": "Nonlinear programming",
+    "level": 3,
+    "score": 0.3797999918460846
+   },
+   {
+    "id": "https://openalex.org/C90673727",
+    "wikidata": "https://www.wikidata.org/wiki/Q901718",
+    "display_name": "Product (mathematics)",
+    "level": 2,
+    "score": 0.3538999855518341
+   },
+   {
+    "id": "https://openalex.org/C37404715",
+    "wikidata": "https://www.wikidata.org/wiki/Q380679",
+    "display_name": "Dynamic programming",
+    "level": 2,
+    "score": 0.3472000062465668
+   },
+   {
+    "id": "https://openalex.org/C195065555",
+    "wikidata": "https://www.wikidata.org/wiki/Q214881",
+    "display_name": "Curvature",
+    "level": 2,
+    "score": 0.3447999954223633
+   },
+   {
+    "id": "https://openalex.org/C2781161759",
+    "wikidata": "https://www.wikidata.org/wiki/Q24451192",
+    "display_name": "Lost sales",
+    "level": 2,
+    "score": 0.33570000529289246
+   },
+   {
+    "id": "https://openalex.org/C158622935",
+    "wikidata": "https://www.wikidata.org/wiki/Q660848",
+    "display_name": "Nonlinear system",
+    "level": 2,
+    "score": 0.3319999873638153
+   },
+   {
+    "id": "https://openalex.org/C206729178",
+    "wikidata": "https://www.wikidata.org/wiki/Q2271896",
+    "display_name": "Scheduling (production processes)",
+    "level": 2,
+    "score": 0.33000001311302185
+   },
+   {
+    "id": "https://openalex.org/C2987549487",
+    "wikidata": "https://www.wikidata.org/wiki/Q6059951",
+    "display_name": "Inventory cost",
+    "level": 3,
+    "score": 0.3296999931335449
+   },
+   {
+    "id": "https://openalex.org/C18762648",
+    "wikidata": "https://www.wikidata.org/wiki/Q42213",
+    "display_name": "Work (physics)",
+    "level": 2,
+    "score": 0.3296000063419342
+   },
+   {
+    "id": "https://openalex.org/C14036430",
+    "wikidata": "https://www.wikidata.org/wiki/Q3736076",
+    "display_name": "Function (biology)",
+    "level": 2,
+    "score": 0.3111000061035156
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.29120001196861267
+   },
+   {
+    "id": "https://openalex.org/C77553402",
+    "wikidata": "https://www.wikidata.org/wiki/Q13222579",
+    "display_name": "Upper and lower bounds",
+    "level": 2,
+    "score": 0.2879999876022339
+   },
+   {
+    "id": "https://openalex.org/C24373527",
+    "wikidata": "https://www.wikidata.org/wiki/Q252073",
+    "display_name": "Inventory theory",
+    "level": 3,
+    "score": 0.28439998626708984
+   },
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.2775999903678894
+   },
+   {
+    "id": "https://openalex.org/C147297375",
+    "wikidata": "https://www.wikidata.org/wiki/Q6674930",
+    "display_name": "Look-ahead",
+    "level": 2,
+    "score": 0.2759999930858612
+   },
+   {
+    "id": "https://openalex.org/C122637931",
+    "wikidata": "https://www.wikidata.org/wiki/Q118084",
+    "display_name": "Unit (ring theory)",
+    "level": 2,
+    "score": 0.2734000086784363
+   },
+   {
+    "id": "https://openalex.org/C108713360",
+    "wikidata": "https://www.wikidata.org/wiki/Q1824206",
+    "display_name": "Supply chain",
+    "level": 2,
+    "score": 0.2621999979019165
+   },
+   {
+    "id": "https://openalex.org/C36181114",
+    "wikidata": "https://www.wikidata.org/wiki/Q3130009",
+    "display_name": "Newsvendor model",
+    "level": 3,
+    "score": 0.25920000672340393
+   },
+   {
+    "id": "https://openalex.org/C2780451532",
+    "wikidata": "https://www.wikidata.org/wiki/Q759676",
+    "display_name": "Task (project management)",
+    "level": 2,
+    "score": 0.2540999948978424
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1016/j.cie.2025.111540",
+    "doi": "https://doi.org/10.1016/j.cie.2025.111540",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.cie.2025.111540",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S196821226",
+     "display_name": "Computers & Industrial Engineering",
+     "issn_l": "0360-8352",
+     "issn": [
+      "0360-8352",
+      "1879-0550"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "abdc-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-b",
+      "fnege-3",
+      "jufo-1",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Computers &amp; Industrial Engineering",
+    "raw_type": "journal-article"
+   }
+  ],
+  "best_oa_location": null,
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "pdf": false,
+   "grobid_xml": false
+  },
+  "content_urls": null,
+  "referenced_works_count": 28,
+  "referenced_works": [
+   "https://openalex.org/W1978415596",
+   "https://openalex.org/W1984193002",
+   "https://openalex.org/W2032465746",
+   "https://openalex.org/W2043407954",
+   "https://openalex.org/W2068656912",
+   "https://openalex.org/W2084773902",
+   "https://openalex.org/W2193634318",
+   "https://openalex.org/W2530270643",
+   "https://openalex.org/W2591091887",
+   "https://openalex.org/W2612701027",
+   "https://openalex.org/W2742230312",
+   "https://openalex.org/W2766154735",
+   "https://openalex.org/W2791541569",
+   "https://openalex.org/W2797226193",
+   "https://openalex.org/W2897811020",
+   "https://openalex.org/W2920969732",
+   "https://openalex.org/W2934053255",
+   "https://openalex.org/W2967081589",
+   "https://openalex.org/W2999206578",
+   "https://openalex.org/W3107634936",
+   "https://openalex.org/W3133276632",
+   "https://openalex.org/W3161820315",
+   "https://openalex.org/W3164314903",
+   "https://openalex.org/W3183248504",
+   "https://openalex.org/W4200121270",
+   "https://openalex.org/W4220925261",
+   "https://openalex.org/W4361247967",
+   "https://openalex.org/W4400614392"
+  ],
+  "related_works": [
+   "https://openalex.org/W2193634318",
+   "https://openalex.org/W7215328702",
+   "https://openalex.org/W2797226193",
+   "https://openalex.org/W2955886338",
+   "https://openalex.org/W2179522358",
+   "https://openalex.org/W2592076437",
+   "https://openalex.org/W2019663404",
+   "https://openalex.org/W2967081589",
+   "https://openalex.org/W3133276632",
+   "https://openalex.org/W2227054514"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4414396589",
+  "counts_by_year": [
+   {
+    "year": 2026,
+    "cited_by_count": 1
+   }
+  ],
+  "updated_date": "2026-08-21T09:56:20.448147",
+  "created_date": "2025-10-10T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:23+07:00"
+}

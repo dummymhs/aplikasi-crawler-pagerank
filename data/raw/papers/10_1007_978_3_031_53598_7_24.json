@@ -1,0 +1,643 @@
+{
+ "doi": "10.1007/978-3-031-53598-7_24",
+ "status": "openalex",
+ "input": {
+  "source": "Scopus",
+  "title": "Inventory Management Under Dependent Demand in the Conditions of Risk",
+  "abstract": "",
+  "abstract_source": "",
+  "authors": "Lukinskiy V.",
+  "year": "2024",
+  "journal": "Lecture Notes in Networks and Systems",
+  "doi": "10.1007/978-3-031-53598-7_24",
+  "issn": "23673370",
+  "eissn": "23673389",
+  "doc_type": "Conference Paper",
+  "keywords": "",
+  "source_id": "2-s2.0-85188462614"
+ },
+ "openalex": {
+  "id": "https://openalex.org/W4391392578",
+  "doi": "https://doi.org/10.1007/978-3-031-53598-7_24",
+  "title": "Inventory Management Under Dependent Demand in the Conditions of Risk",
+  "display_name": "Inventory Management Under Dependent Demand in the Conditions of Risk",
+  "alternate_titles": [],
+  "publication_year": 2024,
+  "publication_date": "2024-02-01",
+  "publication_date_precision": "day",
+  "ids": {
+   "openalex": "https://openalex.org/W4391392578",
+   "doi": "https://doi.org/10.1007/978-3-031-53598-7_24"
+  },
+  "language": "en",
+  "primary_location": {
+   "id": "doi:10.1007/978-3-031-53598-7_24",
+   "doi": "https://doi.org/10.1007/978-3-031-53598-7_24",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/978-3-031-53598-7_24",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-53598-7_24.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210169156",
+    "display_name": "Lecture notes in networks and systems",
+    "issn_l": "2367-3389",
+    "issn": [
+     "2367-3389",
+     "2367-3370"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319972",
+    "host_organization_name": "Springer International Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319972",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer International Publishing",
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Networks and Systems",
+   "raw_type": "book-chapter"
+  },
+  "parent_works": [
+   {
+    "id": "https://openalex.org/W4391405462",
+    "display_name": "Reliability and Statistics in Transportation and Communication: Selected Papers from the 23rd International Multidisciplinary Conference on Reliability and Statistics in Transportation and Communication: Digital Twins - From Development to Application, RelStat-2023, October 19-21, 2023, Riga, Latvia",
+    "relationship": "volume",
+    "link_type": "volume"
+   }
+  ],
+  "lineage": [
+   "https://openalex.org/W4391392578",
+   "https://openalex.org/W4391405462"
+  ],
+  "child_works_count": 0,
+  "pull_notice_works": [],
+  "type": "conference-paper",
+  "is_traditional": true,
+  "indexed_in": [
+   "crossref"
+  ],
+  "open_access": {
+   "is_oa": true,
+   "oa_status": "bronze",
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-53598-7_24.pdf",
+   "any_repository_has_fulltext": false
+  },
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5112269203",
+     "display_name": "Valery Lukinskiy",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2497-8826",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2497-8826"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118501908",
+      "display_name": "National Research University Higher School of Economics",
+      "ror": "https://ror.org/055f7t516",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Valery Lukinskiy",
+    "raw_affiliation_strings": [
+     "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia",
+      "institution_ids": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073953503",
+     "display_name": "Vladislav Lukinskiy",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-4716-3090",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-4716-3090"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118501908",
+      "display_name": "National Research University Higher School of Economics",
+      "ror": "https://ror.org/055f7t516",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vladislav Lukinskiy",
+    "raw_affiliation_strings": [
+     "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia",
+      "institution_ids": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113932608",
+     "display_name": "Darya Bazhina",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6539-7932",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6539-7932"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118501908",
+      "display_name": "National Research University Higher School of Economics",
+      "ror": "https://ror.org/055f7t516",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Darya Bazhina",
+    "raw_affiliation_strings": [
+     "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia",
+      "institution_ids": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038469045",
+     "display_name": "Ekaterina Gazizova",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9473-4432",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9473-4432"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118501908",
+      "display_name": "National Research University Higher School of Economics",
+      "ror": "https://ror.org/055f7t516",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ekaterina Gazizova",
+    "raw_affiliation_strings": [
+     "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia",
+      "institution_ids": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5058795675",
+     "display_name": "Николаевский Николай Николаевич",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118501908",
+      "display_name": "National Research University Higher School of Economics",
+      "ror": "https://ror.org/055f7t516",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nikolay Nikolaevskiy",
+    "raw_affiliation_strings": [
+     "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Research University Higher School of Economics (HSE University), St. Petersburg, Russia",
+      "institution_ids": [
+       "https://openalex.org/I118501908"
+      ]
+     }
+    ]
+   }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 1,
+  "institutions_distinct_count": 1,
+  "corresponding_author_ids": [
+   "https://openalex.org/A5112269203"
+  ],
+  "corresponding_institution_ids": [
+   "https://openalex.org/I118501908"
+  ],
+  "apc_list": null,
+  "apc_paid": null,
+  "fwci": 0.0,
+  "has_fulltext": true,
+  "cited_by_count": 0,
+  "reviewed_by_count": 0,
+  "citation_normalized_percentile": {
+   "value": 0.0,
+   "is_in_top_1_percent": false,
+   "is_in_top_10_percent": false
+  },
+  "cited_by_percentile_year": null,
+  "biblio": {
+   "volume": null,
+   "issue": null,
+   "first_page": "269",
+   "last_page": "277"
+  },
+  "is_retracted": false,
+  "is_pulled": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+   "id": "https://openalex.org/T10328",
+   "display_name": "Supply Chain and Inventory Management",
+   "score": 0.9980000257492065,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1803",
+    "display_name": "Management Science and Operations Research"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/18",
+    "display_name": "Decision Sciences"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/2",
+    "display_name": "Social Sciences"
+   }
+  },
+  "topics": [
+   {
+    "id": "https://openalex.org/T10328",
+    "display_name": "Supply Chain and Inventory Management",
+    "score": 0.9980000257492065,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1803",
+     "display_name": "Management Science and Operations Research"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/18",
+     "display_name": "Decision Sciences"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T13706",
+    "display_name": "Management and Optimization Techniques",
+    "score": 0.0007999999797903001,
+    "subfield": {
+     "id": "https://openalex.org/subfields/1408",
+     "display_name": "Strategy and Management"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/14",
+     "display_name": "Business, Management and Accounting"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/2",
+     "display_name": "Social Sciences"
+    }
+   },
+   {
+    "id": "https://openalex.org/T10780",
+    "display_name": "Reliability and Maintenance Optimization",
+    "score": 0.0003000000142492354,
+    "subfield": {
+     "id": "https://openalex.org/subfields/2213",
+     "display_name": "Safety, Risk, Reliability and Quality"
+    },
+    "field": {
+     "id": "https://openalex.org/fields/22",
+     "display_name": "Engineering"
+    },
+    "domain": {
+     "id": "https://openalex.org/domains/3",
+     "display_name": "Physical Sciences"
+    }
+   }
+  ],
+  "keywords": [
+   {
+    "id": "https://openalex.org/keywords/inventory-management",
+    "display_name": "inventory management",
+    "score": 0.9750000238418579
+   },
+   {
+    "id": "https://openalex.org/keywords/dependent-demand",
+    "display_name": "dependent demand",
+    "score": 0.996999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/safety-stock",
+    "display_name": "safety stock",
+    "score": 0.7049999833106995
+   },
+   {
+    "id": "https://openalex.org/keywords/material-requirements-planning",
+    "display_name": "material requirements planning",
+    "score": 0.746999979019165
+   },
+   {
+    "id": "https://openalex.org/keywords/defective-components",
+    "display_name": "defective components",
+    "score": 0.9670000076293945
+   },
+   {
+    "id": "https://openalex.org/keywords/random-variable",
+    "display_name": "random variables",
+    "score": 0.6029999852180481
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-chain-reliability",
+    "display_name": "supply chain reliability",
+    "score": 0.7459999918937683
+   },
+   {
+    "id": "https://openalex.org/keywords/supply-risk",
+    "display_name": "supply risk",
+    "score": 0.5189999938011169
+   },
+   {
+    "id": "https://openalex.org/keywords/manufacturing-firms",
+    "display_name": "manufacturing companies",
+    "score": 0.7009999752044678
+   },
+   {
+    "id": "https://openalex.org/keywords/cost-accounting",
+    "display_name": "cost accounting",
+    "score": 0.44200000166893005
+   }
+  ],
+  "concepts": [
+   {
+    "id": "https://openalex.org/C3018434026",
+    "wikidata": "https://www.wikidata.org/wiki/Q3761396",
+    "display_name": "Inventory management",
+    "level": 2,
+    "score": 0.523163914680481
+   },
+   {
+    "id": "https://openalex.org/C144133560",
+    "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+    "display_name": "Business",
+    "level": 0,
+    "score": 0.4410867989063263
+   },
+   {
+    "id": "https://openalex.org/C21547014",
+    "wikidata": "https://www.wikidata.org/wiki/Q1423657",
+    "display_name": "Operations management",
+    "level": 1,
+    "score": 0.25461268424987793
+   },
+   {
+    "id": "https://openalex.org/C162324750",
+    "wikidata": "https://www.wikidata.org/wiki/Q8134",
+    "display_name": "Economics",
+    "level": 0,
+    "score": 0.22187203168869019
+   }
+  ],
+  "mesh": [],
+  "locations_count": 1,
+  "locations": [
+   {
+    "id": "doi:10.1007/978-3-031-53598-7_24",
+    "doi": "https://doi.org/10.1007/978-3-031-53598-7_24",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1007/978-3-031-53598-7_24",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-53598-7_24.pdf",
+    "source": {
+     "id": "https://openalex.org/S4210169156",
+     "display_name": "Lecture notes in networks and systems",
+     "issn_l": "2367-3389",
+     "issn": [
+      "2367-3389",
+      "2367-3370"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false,
+     "listed_in": [
+      "cwts-core",
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319972",
+     "host_organization_name": "Springer International Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319972",
+      "https://openalex.org/P4310319965"
+     ],
+     "host_organization_lineage_names": [
+      "Springer International Publishing",
+      "Springer Nature"
+     ],
+     "type": "book series"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Lecture Notes in Networks and Systems",
+    "raw_type": "book-chapter"
+   }
+  ],
+  "best_oa_location": {
+   "id": "doi:10.1007/978-3-031-53598-7_24",
+   "doi": "https://doi.org/10.1007/978-3-031-53598-7_24",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/978-3-031-53598-7_24",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-53598-7_24.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210169156",
+    "display_name": "Lecture notes in networks and systems",
+    "issn_l": "2367-3389",
+    "issn": [
+     "2367-3389",
+     "2367-3370"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "is_suspected_hijacked": false,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319972",
+    "host_organization_name": "Springer International Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319972",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer International Publishing",
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Lecture Notes in Networks and Systems",
+   "raw_type": "book-chapter"
+  },
+  "sustainable_development_goals": [],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+   "grobid_xml": true,
+   "pdf": true
+  },
+  "content_urls": {
+   "pdf": "https://content.openalex.org/works/W4391392578.pdf",
+   "grobid_xml": "https://content.openalex.org/works/W4391392578.grobid-xml"
+  },
+  "referenced_works_count": 19,
+  "referenced_works": [
+   "https://openalex.org/W1583820936",
+   "https://openalex.org/W1976011727",
+   "https://openalex.org/W1976343963",
+   "https://openalex.org/W1996584646",
+   "https://openalex.org/W2024939863",
+   "https://openalex.org/W2044985551",
+   "https://openalex.org/W2050706489",
+   "https://openalex.org/W2738725431",
+   "https://openalex.org/W2771486105",
+   "https://openalex.org/W2949545676",
+   "https://openalex.org/W2997328982",
+   "https://openalex.org/W3021950250",
+   "https://openalex.org/W3029120641",
+   "https://openalex.org/W3041238038",
+   "https://openalex.org/W3137143164",
+   "https://openalex.org/W4292408705",
+   "https://openalex.org/W4308919241",
+   "https://openalex.org/W4310750288",
+   "https://openalex.org/W4321441094"
+  ],
+  "related_works": [
+   "https://openalex.org/W2618297424",
+   "https://openalex.org/W4413803861",
+   "https://openalex.org/W2155820538",
+   "https://openalex.org/W45593902",
+   "https://openalex.org/W1621329332",
+   "https://openalex.org/W2010745332",
+   "https://openalex.org/W7221507225",
+   "https://openalex.org/W4234721535",
+   "https://openalex.org/W2031278313",
+   "https://openalex.org/W3122475016"
+  ],
+  "abstract_inverted_index": null,
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4391392578",
+  "counts_by_year": [],
+  "updated_date": "2026-11-30T10:53:49.223530",
+  "created_date": "2024-02-01T00:00:00"
+ },
+ "crossref": null,
+ "diambil_pada": "2026-12-05T17:16:08+07:00"
+}
