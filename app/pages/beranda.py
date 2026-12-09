@@ -28,9 +28,9 @@ with kiri:
 with kanan:
     st.subheader("Jaringan Paper")
     st.write(
-        "Jaringan sitasi, ko-sitasi, penulis, dan kata kunci dari 113 paper "
-        "tentang sistem informasi gudang label. Data bisa diunduh sebagai "
-        "CSV atau GraphML."
+        "Jaringan sitasi, ko-sitasi, kopling bibliografis, penulis, dan kata "
+        "kunci dari 112 paper tentang sistem informasi gudang label. Data bisa "
+        "diunduh sebagai CSV atau GraphML."
     )
     st.page_link(
         "pages/2_Jaringan_Paper.py",

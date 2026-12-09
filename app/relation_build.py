@@ -6,6 +6,7 @@ Keluaran: data/processed/paper_master.csv
           data/processed/relasi_penulis.csv
           data/processed/relasi_kata_kunci.csv
           data/processed/tanpa_referensi.csv
+          data/processed/duplikat_digabung.csv
           data/processed/laporan_tahap2.txt
 """
 
@@ -13,7 +14,9 @@ from __future__ import annotations
 
 import csv
 import json
+import re
 import statistics
+from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
@@ -114,6 +117,86 @@ def pisah_kata_kunci(teks: str) -> list[str]:
     return [k.strip() for k in teks.replace(",", ";").split(";") if k.strip()]
 
 
+def normalisasi_judul(teks: str) -> str:
+    teks = re.sub(r"[^a-z0-9]+", " ", (teks or "").lower())
+    return " ".join(teks.split())
+
+
+def _judul_rekaman(rec: dict[str, Any]) -> str:
+    oa = ringkas_openalex(rec.get("openalex"))
+    cr = ringkas_crossref(rec.get("crossref"))
+    seed = rec.get("input") or {}
+    return oa.get("judul") or cr.get("judul") or seed.get("title") or ""
+
+
+def _kunci_rekaman(rec: dict[str, Any]) -> str:
+    """Kunci pengenal karya: ID OpenAlex dulu, lalu judul, terakhir DOI."""
+    oa = ringkas_openalex(rec.get("openalex"))
+    if oa.get("openalex_id"):
+        return f"oa:{oa['openalex_id']}"
+    judul = normalisasi_judul(_judul_rekaman(rec))
+    if len(judul) >= 30:
+        return f"judul:{judul}"
+    doi = normalisasi_doi(rec.get("doi"))
+    return f"doi:{doi}" if doi else f"lain:{id(rec)}"
+
+
+def _skor_rekaman(rec: dict[str, Any]) -> tuple[int, int, int, int]:
+    oa = ringkas_openalex(rec.get("openalex"))
+    cr = ringkas_crossref(rec.get("crossref"))
+    return (
+        len(oa.get("referensi") or []) + len(cr.get("referensi") or []),
+        int(bool(oa)),
+        int(bool(oa.get("abstrak_ada"))),
+        int(bool(cr)),
+    )
+
+
+def gabung_duplikat(
+    rekaman: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, str]]]:
+    """Buang rekaman kembar, misalnya satu paper yang masuk dua kali dari WoS.
+
+    Rekaman dianggap kembar kalau ID OpenAlex-nya sama, atau kalau judulnya
+    sama setelah dinormalisasi. Yang disimpan adalah rekaman dengan metadata
+    terlengkap; kalau seri, DOI yang lebih kecil dipakai supaya hasilnya tetap.
+    """
+    grup: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for rec in rekaman:
+        grup[_kunci_rekaman(rec)].append(rec)
+
+    dipakai: set[int] = set()
+    dibuang: list[dict[str, str]] = []
+    for kunci, isi in grup.items():
+        urut = sorted(isi, key=lambda r: normalisasi_doi(r.get("doi")))
+        utama = max(urut, key=_skor_rekaman)
+        dipakai.add(id(utama))
+        for lain in urut:
+            if lain is utama:
+                continue
+            dibuang.append(
+                {
+                    "doi_dipakai": normalisasi_doi(utama.get("doi")),
+                    "doi_dibuang": normalisasi_doi(lain.get("doi")),
+                    "openalex_dipakai": ringkas_openalex(utama.get("openalex")).get(
+                        "openalex_id", ""
+                    ),
+                    "openalex_dibuang": ringkas_openalex(lain.get("openalex")).get(
+                        "openalex_id", ""
+                    ),
+                    "judul": _judul_rekaman(utama),
+                    "alasan": (
+                        "ID OpenAlex sama"
+                        if kunci.startswith("oa:")
+                        else "judul sama"
+                    ),
+                }
+            )
+
+    urutan_asli = [rec for rec in rekaman if id(rec) in dipakai]
+    return urutan_asli, dibuang
+
+
 def jalankan_tahap2(
     raw_dir: str | Path,
     processed_dir: str | Path,
@@ -126,6 +209,23 @@ def jalankan_tahap2(
     rekaman = muat_rekaman(raw)
     if not rekaman:
         raise RuntimeError("Tidak ada rekaman di data/raw/papers. Jalankan tahap 1 dulu.")
+
+    rekaman, duplikat = gabung_duplikat(rekaman)
+    if duplikat:
+        print(f"Tahap 2: {len(duplikat)} rekaman kembar digabung")
+        for d in duplikat:
+            print(f"  buang {d['doi_dibuang'] or '(tanpa DOI)'} "
+                  f"-> pakai {d['doi_dipakai'] or '(tanpa DOI)'}")
+    alias_doi = {
+        d["doi_dibuang"]: d["doi_dipakai"]
+        for d in duplikat
+        if d["doi_dibuang"] and d["doi_dipakai"]
+    }
+    alias_oa = {
+        d["openalex_dibuang"]: d["openalex_dipakai"]
+        for d in duplikat
+        if d["openalex_dibuang"] and d["openalex_dipakai"]
+    }
 
     # --- kumpulkan ID referensi untuk diambil detailnya ---
     semua_id: set[str] = set()
@@ -177,8 +277,10 @@ def jalankan_tahap2(
         # --- referensi: OpenAlex (ID) + Crossref (DOI), digabung tanpa duplikat ---
         target: dict[str, dict[str, Any]] = {}
         for wid in oa.get("referensi") or []:
+            wid = alias_oa.get(wid, wid)
             detail = cache.get(wid) or {}
             doi_t = normalisasi_doi(detail.get("doi"))
+            doi_t = alias_doi.get(doi_t, doi_t)
             kunci = f"doi:{doi_t}" if doi_t else f"oa:{wid}"
             target.setdefault(
                 kunci,
@@ -196,6 +298,7 @@ def jalankan_tahap2(
             doi_t = r.get("doi") or ""
             if not doi_t:
                 continue
+            doi_t = alias_doi.get(doi_t, doi_t)
             kunci = f"doi:{doi_t}"
             entri = target.setdefault(
                 kunci,
@@ -377,6 +480,18 @@ def jalankan_tahap2(
         ],
         ["doi", "judul", "tahun", "sumber_metadata"],
     )
+    _tulis_csv(
+        out / "duplikat_digabung.csv",
+        duplikat,
+        [
+            "doi_dipakai",
+            "doi_dibuang",
+            "openalex_dipakai",
+            "openalex_dibuang",
+            "judul",
+            "alasan",
+        ],
+    )
 
     # --- ringkasan ---
     jumlah_ref_unik = len({(r["tujuan_doi"] or r["tujuan_openalex"]) for r in ref_rows})
@@ -392,6 +507,7 @@ def jalankan_tahap2(
 
     ringkasan = {
         "jumlah_paper": len(master),
+        "duplikat_digabung": len(duplikat),
         "sumber_metadata": hitung_meta,
         "punya_referensi": len(ada_ref),
         "tanpa_referensi": len(master) - len(ada_ref),
@@ -412,7 +528,13 @@ def jalankan_tahap2(
         f"Dibuat: {__import__('datetime').datetime.now().isoformat(timespec='seconds')}",
         "",
         f"Paper diproses              : {ringkasan['jumlah_paper']}",
+        f"Rekaman kembar digabung     : {len(duplikat)}",
     ]
+    for d in duplikat:
+        baris_laporan.append(
+            f"  buang {d['doi_dibuang'] or '(tanpa DOI)'}"
+            f" -> pakai {d['doi_dipakai'] or '(tanpa DOI)'}"
+        )
     for sumber, jumlah in sorted(hitung_meta.items()):
         baris_laporan.append(f"  metadata dari {sumber:<12}: {jumlah}")
     baris_laporan += [
@@ -423,7 +545,7 @@ def jalankan_tahap2(
         f"Referensi mentah (gabungan) : {jumlah_ref_mentah}",
         f"Referensi unik              : {jumlah_ref_unik}",
         f"  ketemu judul/DOI          : {ref_ketemu}",
-        f"  ada di dalam 113 seed     : {ref_di_seed}",
+        f"  ada di dalam {len(master):>3} seed : {ref_di_seed}",
         f"Rata-rata per paper         : {ringkasan['rata_rata_per_paper']}",
         f"Median per paper            : {ringkasan['median_per_paper']}",
         f"Terbanyak satu paper        : {ringkasan['maks_per_paper']}",

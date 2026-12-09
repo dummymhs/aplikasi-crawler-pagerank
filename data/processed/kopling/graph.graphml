@@ -1,0 +1,1035 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d11" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d10" for="node" attr.name="bobot_total" attr.type="long"/>
+<key id="d9" for="node" attr.name="derajat" attr.type="long"/>
+<key id="d8" for="node" attr.name="pagerank" attr.type="double"/>
+<key id="d7" for="node" attr.name="jumlah_referensi" attr.type="long"/>
+<key id="d6" for="node" attr.name="sitasi" attr.type="long"/>
+<key id="d5" for="node" attr.name="openalex_id" attr.type="string"/>
+<key id="d4" for="node" attr.name="doi" attr.type="string"/>
+<key id="d3" for="node" attr.name="jurnal" attr.type="string"/>
+<key id="d2" for="node" attr.name="tahun" attr.type="string"/>
+<key id="d1" for="node" attr.name="judul" attr.type="string"/>
+<key id="d0" for="node" attr.name="jenis" attr.type="string"/>
+<graph edgedefault="undirected"><node id="10.1007/978-3-031-53598-7_24">
+  <data key="d0">seed</data>
+  <data key="d1">Inventory Management Under Dependent Demand in the Conditions of Risk</data>
+  <data key="d2">2024</data>
+  <data key="d3">Lecture notes in networks and systems</data>
+  <data key="d4">10.1007/978-3-031-53598-7_24</data>
+  <data key="d5">W4391392578</data>
+  <data key="d6">0</data>
+  <data key="d7">19</data>
+  <data key="d8">0.0228218869</data>
+  <data key="d9">1</data>
+  <data key="d10">7</data>
+</node>
+<node id="10.1016/j.arcontrol.2026.101077">
+  <data key="d0">seed</data>
+  <data key="d1">A survey on selection of supply strategies in material requirements planning based on the assessments of safety stock levels</data>
+  <data key="d2">2026</data>
+  <data key="d3">Annual Reviews in Control</data>
+  <data key="d4">10.1016/j.arcontrol.2026.101077</data>
+  <data key="d5">W7221507225</data>
+  <data key="d6">0</data>
+  <data key="d7">59</data>
+  <data key="d8">0.0376456411</data>
+  <data key="d9">5</data>
+  <data key="d10">11</data>
+</node>
+<node id="10.1007/978-3-031-80760-2_8">
+  <data key="d0">seed</data>
+  <data key="d1">An Inventory Management Support Tool Through Indirect Q-Value Estimation: A Combined Optimization and Forecasting Approach</data>
+  <data key="d2">2025</data>
+  <data key="d3">Communications in computer and information science</data>
+  <data key="d4">10.1007/978-3-031-80760-2_8</data>
+  <data key="d5">W4407364688</data>
+  <data key="d6">0</data>
+  <data key="d7">24</data>
+  <data key="d8">0.0097909898</data>
+  <data key="d9">3</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1007/978-981-19-9285-8_62">
+  <data key="d0">seed</data>
+  <data key="d1">Performance of Multi-criteria Inventory Control Strategies for a Pump Manufacturing Organization</data>
+  <data key="d2">2023</data>
+  <data key="d3">Lecture notes in mechanical engineering</data>
+  <data key="d4">10.1007/978-981-19-9285-8_62</data>
+  <data key="d5">W4362711264</data>
+  <data key="d6">1</data>
+  <data key="d7">23</data>
+  <data key="d8">0.0236971933</data>
+  <data key="d9">2</data>
+  <data key="d10">12</data>
+</node>
+<node id="10.1007/978-981-96-8070-2_13">
+  <data key="d0">seed</data>
+  <data key="d1">Multi-attributes Inventory Management Policy for a Pump Manufacturing Industry Using Modified Pythagorean Fuzzy TODIM Approach</data>
+  <data key="d2">2025</data>
+  <data key="d3">Lecture notes in electrical engineering</data>
+  <data key="d4">10.1007/978-981-96-8070-2_13</data>
+  <data key="d5">W4415555079</data>
+  <data key="d6">0</data>
+  <data key="d7">22</data>
+  <data key="d8">0.0236971933</data>
+  <data key="d9">2</data>
+  <data key="d10">12</data>
+</node>
+<node id="10.1109/icetsis68266.2026.11549243">
+  <data key="d0">seed</data>
+  <data key="d1">AI-Driven Demand Forecasting Framework for Inventory Risk Evaluation in Make-to-Stock Cement Production Systems</data>
+  <data key="d2">2026</data>
+  <data key="d3">ASU International Conference in Emerging Technologies for Sustainability and Intelligent Systems (ICETSIS)</data>
+  <data key="d4">10.1109/icetsis68266.2026.11549243</data>
+  <data key="d5">W7164499100</data>
+  <data key="d6">0</data>
+  <data key="d7">52</data>
+  <data key="d8">0.0280579131</data>
+  <data key="d9">6</data>
+  <data key="d10">6</data>
+</node>
+<node id="10.1007/978-3-032-12983-3_25">
+  <data key="d0">seed</data>
+  <data key="d1">Sustainable EOQ Model with Carbon Emission Caps and Renewable Sourcing in Inventory Decisions</data>
+  <data key="d2">2026</data>
+  <data key="d3">Smart innovation, systems and technologies</data>
+  <data key="d4">10.1007/978-3-032-12983-3_25</data>
+  <data key="d5">W7118010129</data>
+  <data key="d6">0</data>
+  <data key="d7">34</data>
+  <data key="d8">0.0185585679</data>
+  <data key="d9">4</data>
+  <data key="d10">6</data>
+</node>
+<node id="10.17683/ijomam/issue19.12">
+  <data key="d0">seed</data>
+  <data key="d1">MATERIAL SHORTAGE ESTIMATION USING MONTE CARLO SIMULATION FOR RUBBER PART SUBCONTRACTOR</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Journal of Mechatronics and Applied Mechanics</data>
+  <data key="d4">10.17683/ijomam/issue19.12</data>
+  <data key="d5">W4408650487</data>
+  <data key="d6">0</data>
+  <data key="d7">37</data>
+  <data key="d8">0.0129589165</data>
+  <data key="d9">3</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1007/s41660-026-00820-y">
+  <data key="d0">seed</data>
+  <data key="d1">A Digital Twin and Blockchain-Enabled Sustainable Industry 4.0 Framework for Deteriorating Items under Carbon Regulation</data>
+  <data key="d2">2026</data>
+  <data key="d3">Process Integration and Optimization for Sustainability</data>
+  <data key="d4">10.1007/s41660-026-00820-y</data>
+  <data key="d5">W7168906419</data>
+  <data key="d6">0</data>
+  <data key="d7">62</data>
+  <data key="d8">0.037541648</data>
+  <data key="d9">10</data>
+  <data key="d10">12</data>
+</node>
+<node id="10.33889/ijmems.2026.11.1.015">
+  <data key="d0">seed</data>
+  <data key="d1">An Integrated Inventory Model for Imperfect Production with Environmental Costs and Carbon Taxation</data>
+  <data key="d2">2026</data>
+  <data key="d3">International Journal of Mathematical Engineering and Management Sciences</data>
+  <data key="d4">10.33889/ijmems.2026.11.1.015</data>
+  <data key="d5">W7118145112</data>
+  <data key="d6">2</data>
+  <data key="d7">33</data>
+  <data key="d8">0.0134978474</data>
+  <data key="d9">4</data>
+  <data key="d10">5</data>
+</node>
+<node id="10.1007/s12008-023-01672-3">
+  <data key="d0">seed</data>
+  <data key="d1">Interval number approach for two-warehouse inventory management of deteriorating items with preservation technology investment using analytical optimization methods</data>
+  <data key="d2">2024</data>
+  <data key="d3">International Journal on Interactive Design and Manufacturing (IJIDeM)</data>
+  <data key="d4">10.1007/s12008-023-01672-3</data>
+  <data key="d5">W4390604329</data>
+  <data key="d6">46</data>
+  <data key="d7">44</data>
+  <data key="d8">0.015216171</data>
+  <data key="d9">5</data>
+  <data key="d10">6</data>
+</node>
+<node id="10.1007/978-981-19-3053-9_29">
+  <data key="d0">seed</data>
+  <data key="d1">Effective Manpower Effort Reduction and Improving the Efficiency of Order Picking Process Using Class-Based Method in a Fabric Store</data>
+  <data key="d2">2022</data>
+  <data key="d3">Lecture notes in mechanical engineering</data>
+  <data key="d4">10.1007/978-981-19-3053-9_29</data>
+  <data key="d5">W4297491215</data>
+  <data key="d6">1</data>
+  <data key="d7">8</data>
+  <data key="d8">0.0064088073</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1016/j.engappai.2026.115251">
+  <data key="d0">seed</data>
+  <data key="d1">An integrated decision-making framework to assess the lean logistics performance of suppliers under complex uncertain environment</data>
+  <data key="d2">2026</data>
+  <data key="d3">Engineering Applications of Artificial Intelligence</data>
+  <data key="d4">10.1016/j.engappai.2026.115251</data>
+  <data key="d5">W7163425837</data>
+  <data key="d6">0</data>
+  <data key="d7">140</data>
+  <data key="d8">0.0325276898</data>
+  <data key="d9">5</data>
+  <data key="d10">7</data>
+</node>
+<node id="10.1007/978-981-95-8872-5_32">
+  <data key="d0">seed</data>
+  <data key="d1">A Multimodal AI Framework for Sustainable Inventory Management and Waste Reduction in the uPVC Fenestration Industry</data>
+  <data key="d2">2026</data>
+  <data key="d3">Lecture notes in civil engineering</data>
+  <data key="d4">10.1007/978-981-95-8872-5_32</data>
+  <data key="d5">W7167456570</data>
+  <data key="d6">0</data>
+  <data key="d7">16</data>
+  <data key="d8">0.0064338874</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1007/s00521-021-06513-6">
+  <data key="d0">seed</data>
+  <data key="d1">An optimization model for a manufacturing-inventory system with rework process based on failure severity under multiple constraints</data>
+  <data key="d2">2021</data>
+  <data key="d3">Neural Computing and Applications</data>
+  <data key="d4">10.1007/s00521-021-06513-6</data>
+  <data key="d5">W3210102771</data>
+  <data key="d6">19</data>
+  <data key="d7">58</data>
+  <data key="d8">0.0061307094</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1007/s10479-022-04795-0">
+  <data key="d0">seed</data>
+  <data key="d1">An integrated multi-objective multi-product inventory managed production planning problem under uncertain environment</data>
+  <data key="d2">2022</data>
+  <data key="d3">Annals of Operations Research</data>
+  <data key="d4">10.1007/s10479-022-04795-0</data>
+  <data key="d5">W4283277068</data>
+  <data key="d6">31</data>
+  <data key="d7">99</data>
+  <data key="d8">0.0280007938</data>
+  <data key="d9">5</data>
+  <data key="d10">14</data>
+</node>
+<node id="10.1108/k-08-2020-0495">
+  <data key="d0">seed</data>
+  <data key="d1">An efficient stochastic programming approach for solving integrated multi-objective transportation and inventory management problem using goodness of fit</data>
+  <data key="d2">2021</data>
+  <data key="d3">Kybernetes</data>
+  <data key="d4">10.1108/k-08-2020-0495</data>
+  <data key="d5">W3171778201</data>
+  <data key="d6">20</data>
+  <data key="d7">49</data>
+  <data key="d8">0.0194594979</data>
+  <data key="d9">1</data>
+  <data key="d10">10</data>
+</node>
+<node id="10.1007/s40819-025-01982-y">
+  <data key="d0">seed</data>
+  <data key="d1">The Impact of Preservation Technologies on a Production Model in the Face of Inflation and Shortages</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Journal of Applied and Computational Mathematics</data>
+  <data key="d4">10.1007/s40819-025-01982-y</data>
+  <data key="d5">W4413363183</data>
+  <data key="d6">0</data>
+  <data key="d7">41</data>
+  <data key="d8">0.0183858305</data>
+  <data key="d9">3</data>
+  <data key="d10">8</data>
+</node>
+<node id="10.1007/s41660-025-00499-7">
+  <data key="d0">seed</data>
+  <data key="d1">A Green Inventory Model for a Greenhouse Firm System with Controllable Deterioration Under Stock-Dependent Demand</data>
+  <data key="d2">2025</data>
+  <data key="d3">Process Integration and Optimization for Sustainability</data>
+  <data key="d4">10.1007/s41660-025-00499-7</data>
+  <data key="d5">W4408308207</data>
+  <data key="d6">21</data>
+  <data key="d7">60</data>
+  <data key="d8">0.0233306294</data>
+  <data key="d9">5</data>
+  <data key="d10">10</data>
+</node>
+<node id="10.1109/access.2026.3651980">
+  <data key="d0">seed</data>
+  <data key="d1">IoT-Enabled Model Predictive Control for Perishable Goods Production With Dynamic Spoilage Mitigation</data>
+  <data key="d2">2026</data>
+  <data key="d3">IEEE Access</data>
+  <data key="d4">10.1109/access.2026.3651980</data>
+  <data key="d5">W7123352458</data>
+  <data key="d6">4</data>
+  <data key="d7">25</data>
+  <data key="d8">0.0238859621</data>
+  <data key="d9">5</data>
+  <data key="d10">8</data>
+</node>
+<node id="10.1007/s41660-025-00503-0">
+  <data key="d0">seed</data>
+  <data key="d1">Critical Drivers of AI Integration in Industrial Processes for Enhancing Smart Sustainable Manufacturing: Decision-Making Framework</data>
+  <data key="d2">2025</data>
+  <data key="d3">Process Integration and Optimization for Sustainability</data>
+  <data key="d4">10.1007/s41660-025-00503-0</data>
+  <data key="d5">W4409250841</data>
+  <data key="d6">24</data>
+  <data key="d7">85</data>
+  <data key="d8">0.013228671</data>
+  <data key="d9">3</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.18517/ijaseit.15.3.20835">
+  <data key="d0">seed</data>
+  <data key="d1">Optimal Lot-Sizing Decisions in Production Systems Using the Wagner-Whitin Algorithm for Data-Driven Inventory Control</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Journal on Advanced Science Engineering and Information Technology</data>
+  <data key="d4">10.18517/ijaseit.15.3.20835</data>
+  <data key="d5">W7128240279</data>
+  <data key="d6">2</data>
+  <data key="d7">28</data>
+  <data key="d8">0.014684695</data>
+  <data key="d9">3</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1080/21681015.2026.2694529">
+  <data key="d0">seed</data>
+  <data key="d1">Closed-loop deterministic inventory optimization with real-time IoT-based demand tracking in sustainable smart manufacturing</data>
+  <data key="d2">2026</data>
+  <data key="d3">Journal of Industrial and Production Engineering</data>
+  <data key="d4">10.1080/21681015.2026.2694529</data>
+  <data key="d5">W7166106448</data>
+  <data key="d6">0</data>
+  <data key="d7">11</data>
+  <data key="d8">0.0139315412</data>
+  <data key="d9">3</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1080/23311975.2023.2298535">
+  <data key="d0">seed</data>
+  <data key="d1">An assessment of the effect of inventory control systems on organisational performance in the mining sector in Zimbabwe</data>
+  <data key="d2">2024</data>
+  <data key="d3">Cogent Business &amp; Management</data>
+  <data key="d4">10.1080/23311975.2023.2298535</data>
+  <data key="d5">W4391225009</data>
+  <data key="d6">11</data>
+  <data key="d7">42</data>
+  <data key="d8">0.0051182165</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/tem.2021.3127755">
+  <data key="d0">seed</data>
+  <data key="d1">The Impact of Return Disposal on Order Variance in a Hybrid Manufacturing and Remanufacturing System</data>
+  <data key="d2">2021</data>
+  <data key="d3">IEEE Transactions on Engineering Management</data>
+  <data key="d4">10.1109/tem.2021.3127755</data>
+  <data key="d5">W4206650538</data>
+  <data key="d6">15</data>
+  <data key="d7">39</data>
+  <data key="d8">0.038158007</data>
+  <data key="d9">5</data>
+  <data key="d10">22</data>
+</node>
+<node id="10.1109/smartindustrycon68821.2026.11493077">
+  <data key="d0">seed</data>
+  <data key="d1">Cloud and High-Performance Computing for Smart Manufacturing</data>
+  <data key="d2">2026</data>
+  <data key="d3">International Russian Smart Industry Conference (SmartIndustryCon)</data>
+  <data key="d4">10.1109/smartindustrycon68821.2026.11493077</data>
+  <data key="d5">W7155813502</data>
+  <data key="d6">0</data>
+  <data key="d7">10</data>
+  <data key="d8">0.0076560999</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.3390/app15010425">
+  <data key="d0">seed</data>
+  <data key="d1">Machine Selection for Inventory Tracking with a Continuous Intuitionistic Fuzzy Approach</data>
+  <data key="d2">2025</data>
+  <data key="d3">Applied Sciences</data>
+  <data key="d4">10.3390/app15010425</data>
+  <data key="d5">W4406099590</data>
+  <data key="d6">2</data>
+  <data key="d7">41</data>
+  <data key="d8">0.0169675892</data>
+  <data key="d9">2</data>
+  <data key="d10">4</data>
+</node>
+<node id="10.1016/j.apm.2022.01.036">
+  <data key="d0">seed</data>
+  <data key="d1">Production control problem with semi-Markov jump under stochastic demands and deteriorating inventories</data>
+  <data key="d2">2022</data>
+  <data key="d3">Applied Mathematical Modelling</data>
+  <data key="d4">10.1016/j.apm.2022.01.036</data>
+  <data key="d5">W4212875520</data>
+  <data key="d6">24</data>
+  <data key="d7">38</data>
+  <data key="d8">0.0155171826</data>
+  <data key="d9">2</data>
+  <data key="d10">5</data>
+</node>
+<node id="10.1016/j.cie.2025.111540">
+  <data key="d0">seed</data>
+  <data key="d1">Optimal replenishment and inspection timing for expiring inventory with survival reset and curvature shift</data>
+  <data key="d2">2025</data>
+  <data key="d3">Computers &amp; Industrial Engineering</data>
+  <data key="d4">10.1016/j.cie.2025.111540</data>
+  <data key="d5">W4414396589</data>
+  <data key="d6">1</data>
+  <data key="d7">28</data>
+  <data key="d8">0.0128106254</data>
+  <data key="d9">2</data>
+  <data key="d10">4</data>
+</node>
+<node id="10.1016/j.ijpe.2025.109529">
+  <data key="d0">seed</data>
+  <data key="d1">Integration of machine learning and optimization models for a data-driven lot sizing problem with random yield</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Journal of Production Economics</data>
+  <data key="d4">10.1016/j.ijpe.2025.109529</data>
+  <data key="d5">W4406822243</data>
+  <data key="d6">10</data>
+  <data key="d7">31</data>
+  <data key="d8">0.0053679979</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/icces67310.2025.11336907">
+  <data key="d0">seed</data>
+  <data key="d1">Hybrid Fuzzy Logic-Genetic Algorithm Framework for Optimized Supply Chain Management in Smart Manufacturing</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Conference on Communication and Electronics Systems (ICCES)</data>
+  <data key="d4">10.1109/icces67310.2025.11336907</data>
+  <data key="d5">W7125517824</data>
+  <data key="d6">30</data>
+  <data key="d7">19</data>
+  <data key="d8">0.0053679979</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1080/00207543.2026.2732142">
+  <data key="d0">seed</data>
+  <data key="d1">Inventory-kit modelling and delay-level construction for assembled products with production-transportation collaboration in two-echelon suppliers</data>
+  <data key="d2">2026</data>
+  <data key="d3">International Journal of Production Research</data>
+  <data key="d4">10.1080/00207543.2026.2732142</data>
+  <data key="d5">W7213243178</data>
+  <data key="d6">2</data>
+  <data key="d7">56</data>
+  <data key="d8">0.011676183</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1016/j.cie.2021.107854">
+  <data key="d0">seed</data>
+  <data key="d1">Modeling and predicting inventory variation for multistage steel production processes based on a new spatio-temporal Markov model</data>
+  <data key="d2">2021</data>
+  <data key="d3">Computers &amp; Industrial Engineering</data>
+  <data key="d4">10.1016/j.cie.2021.107854</data>
+  <data key="d5">W4200609557</data>
+  <data key="d6">13</data>
+  <data key="d7">41</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/case69030.2026.11704460">
+  <data key="d0">seed</data>
+  <data key="d1">Production-Inventory Planning in Equipment Manufacturing with Shared Molds and Sequence-Dependent Setups</data>
+  <data key="d2">2026</data>
+  <data key="d3">IEEE International Conference on Automation Science and Engineering (CASE)</data>
+  <data key="d4">10.1109/case69030.2026.11704460</data>
+  <data key="d5">W7220662794</data>
+  <data key="d6">0</data>
+  <data key="d7">10</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1016/j.cor.2025.107284">
+  <data key="d0">seed</data>
+  <data key="d1">A novel mathematical model for the scheduling of a zero inventory production: an application of process scheduling in fog computing</data>
+  <data key="d2">2025</data>
+  <data key="d3">Computers &amp; Operations Research</data>
+  <data key="d4">10.1016/j.cor.2025.107284</data>
+  <data key="d5">W4414413940</data>
+  <data key="d6">1</data>
+  <data key="d7">44</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/tase.2024.3422473">
+  <data key="d0">seed</data>
+  <data key="d1">A Knowledge-Driven Cooperative Coevolutionary Algorithm for Integrated Distributed Production and Transportation Scheduling Problem</data>
+  <data key="d2">2024</data>
+  <data key="d3">IEEE Transactions on Automation Science and Engineering</data>
+  <data key="d4">10.1109/tase.2024.3422473</data>
+  <data key="d5">W4400433337</data>
+  <data key="d6">45</data>
+  <data key="d7">38</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1016/j.tre.2025.104297">
+  <data key="d0">seed</data>
+  <data key="d1">Inventory routing problem of automotive parts considering time-varying demands: A machine learning enhanced branch-and-price approach</data>
+  <data key="d2">2025</data>
+  <data key="d3">Transportation Research Part E Logistics and Transportation Review</data>
+  <data key="d4">10.1016/j.tre.2025.104297</data>
+  <data key="d5">W4412515202</data>
+  <data key="d6">9</data>
+  <data key="d7">37</data>
+  <data key="d8">0.0133056301</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1063/5.0308468">
+  <data key="d0">seed</data>
+  <data key="d1">Integrating time series, EOQ, and MRP to reduce excess inventory in the Peruvian food industry: A case study on operational efficiency improvement</data>
+  <data key="d2">2026</data>
+  <data key="d3">AIP conference proceedings</data>
+  <data key="d4">10.1063/5.0308468</data>
+  <data key="d5">W7139926896</data>
+  <data key="d6">0</data>
+  <data key="d7">17</data>
+  <data key="d8">0.0103560773</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1016/j.ets.2026.100079">
+  <data key="d0">seed</data>
+  <data key="d1">Economic growth, mobility, and the additive manufacturing in Europe</data>
+  <data key="d2">2026</data>
+  <data key="d3">European transport studies.</data>
+  <data key="d4">10.1016/j.ets.2026.100079</data>
+  <data key="d5">W7204156864</data>
+  <data key="d6">0</data>
+  <data key="d7">24</data>
+  <data key="d8">0.007881028</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1016/j.procir.2026.05.277">
+  <data key="d0">seed</data>
+  <data key="d1">Assessing the suitability of additive manufacturing technologies for spare part production</data>
+  <data key="d2">2026</data>
+  <data key="d3">Procedia CIRP</data>
+  <data key="d4">10.1016/j.procir.2026.05.277</data>
+  <data key="d5">W7163993987</data>
+  <data key="d6">1</data>
+  <data key="d7">20</data>
+  <data key="d8">0.0255153488</data>
+  <data key="d9">3</data>
+  <data key="d10">4</data>
+</node>
+<node id="10.1016/j.ifacol.2022.09.368">
+  <data key="d0">seed</data>
+  <data key="d1">Balance efficient shuttle routing and fast order execution on a vehicle compound</data>
+  <data key="d2">2022</data>
+  <data key="d3">IFAC-PapersOnLine</data>
+  <data key="d4">10.1016/j.ifacol.2022.09.368</data>
+  <data key="d5">W4312967706</data>
+  <data key="d6">1</data>
+  <data key="d7">13</data>
+  <data key="d8">0.0081139092</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1016/j.ijpe.2021.108339">
+  <data key="d0">seed</data>
+  <data key="d1">Age-based preventive maintenance with multiple printing options</data>
+  <data key="d2">2021</data>
+  <data key="d3">International Journal of Production Economics</data>
+  <data key="d4">10.1016/j.ijpe.2021.108339</data>
+  <data key="d5">W3208662492</data>
+  <data key="d6">69</data>
+  <data key="d7">59</data>
+  <data key="d8">0.0132451607</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1016/j.ijpe.2026.110094">
+  <data key="d0">seed</data>
+  <data key="d1">Artificial intelligence-enabled generative design for additive manufacturing inventory pooling: An economic and environmental sustainability analysis in aviation spare parts supply chain</data>
+  <data key="d2">2026</data>
+  <data key="d3">International Journal of Production Economics</data>
+  <data key="d4">10.1016/j.ijpe.2026.110094</data>
+  <data key="d5">W7162852960</data>
+  <data key="d6">2</data>
+  <data key="d7">65</data>
+  <data key="d8">0.0189322329</data>
+  <data key="d9">2</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1016/j.tre.2026.104895">
+  <data key="d0">seed</data>
+  <data key="d1">Product portfolio depth in competitive manufacturing systems with inventory and production complexity</data>
+  <data key="d2">2026</data>
+  <data key="d3">Transportation Research Part E Logistics and Transportation Review</data>
+  <data key="d4">10.1016/j.tre.2026.104895</data>
+  <data key="d5">W7155188722</data>
+  <data key="d6">0</data>
+  <data key="d7">52</data>
+  <data key="d8">0.0077783497</data>
+  <data key="d9">1</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1109/tem.2026.3699371">
+  <data key="d0">seed</data>
+  <data key="d1">Examining the Dynamics of Vertical Integration Strategies: Implications for Inventory Performance and Supply Chain Positioning</data>
+  <data key="d2">2026</data>
+  <data key="d3">IEEE Transactions on Engineering Management</data>
+  <data key="d4">10.1109/tem.2026.3699371</data>
+  <data key="d5">W7163137276</data>
+  <data key="d6">0</data>
+  <data key="d7">66</data>
+  <data key="d8">0.0219031371</data>
+  <data key="d9">6</data>
+  <data key="d10">7</data>
+</node>
+<node id="10.1063/5.0126626">
+  <data key="d0">seed</data>
+  <data key="d1">Designing production planning and control systems in cable rack products (cable tray) with programming language at PT. Baruna Trayindo Jaya for industry 4.0</data>
+  <data key="d2">2023</data>
+  <data key="d3">AIP conference proceedings</data>
+  <data key="d4">10.1063/5.0126626</data>
+  <data key="d5">W4389462064</data>
+  <data key="d6">2</data>
+  <data key="d7">4</data>
+  <data key="d8">0.0112122089</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1109/cspa57446.2023.10087652">
+  <data key="d0">seed</data>
+  <data key="d1">Production and Capacity Planning as well as Inventory and Distribution Control in Snack Packaging Companies Using Open Source ERP Simulation</data>
+  <data key="d2">2023</data>
+  <data key="d3">IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)</data>
+  <data key="d4">10.1109/cspa57446.2023.10087652</data>
+  <data key="d5">W4362605364</data>
+  <data key="d6">4</data>
+  <data key="d7">9</data>
+  <data key="d8">0.0201441833</data>
+  <data key="d9">3</data>
+  <data key="d10">4</data>
+</node>
+<node id="10.1109/cspa57446.2023.10087715">
+  <data key="d0">seed</data>
+  <data key="d1">Management of Raw Material Needs and Safety Stock Based on Data Forecast and System Dynamics Modeling</data>
+  <data key="d2">2023</data>
+  <data key="d3">IEEE International Colloquium on Signal Processing &amp; Its Applications (CSPA)</data>
+  <data key="d4">10.1109/cspa57446.2023.10087715</data>
+  <data key="d5">W4362605331</data>
+  <data key="d6">9</data>
+  <data key="d7">12</data>
+  <data key="d8">0.0157854831</data>
+  <data key="d9">2</data>
+  <data key="d10">3</data>
+</node>
+<node id="10.1063/5.0297718">
+  <data key="d0">seed</data>
+  <data key="d1">Optimizing cigarette raw material inventory using fuzzy EOQ method</data>
+  <data key="d2">2026</data>
+  <data key="d3">AIP conference proceedings</data>
+  <data key="d4">10.1063/5.0297718</data>
+  <data key="d5">W7118213549</data>
+  <data key="d6">0</data>
+  <data key="d7">12</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/dasa68193.2025.11498790">
+  <data key="d0">seed</data>
+  <data key="d1">Recommendations for Veneer Inventory Control Using Demand Forecasting and Min-Max Method</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Conference on Decision Aid Sciences and Applications (DASA)</data>
+  <data key="d4">10.1109/dasa68193.2025.11498790</data>
+  <data key="d5">W7160422777</data>
+  <data key="d6">0</data>
+  <data key="d7">21</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1080/00207543.2026.2690394">
+  <data key="d0">seed</data>
+  <data key="d1">Investigating total closed-loop supply chain variance amplification using a Monte-Carlo system dynamics method</data>
+  <data key="d2">2026</data>
+  <data key="d3">International Journal of Production Research</data>
+  <data key="d4">10.1080/00207543.2026.2690394</data>
+  <data key="d5">W7165619136</data>
+  <data key="d6">0</data>
+  <data key="d7">55</data>
+  <data key="d8">0.0182514096</data>
+  <data key="d9">3</data>
+  <data key="d10">10</data>
+</node>
+<node id="10.1080/24725854.2023.2253294">
+  <data key="d0">seed</data>
+  <data key="d1">An efficient approximation to the pull policy for hybrid manufacturing and remanufacturing systems with setup costs</data>
+  <data key="d2">2023</data>
+  <data key="d3">IISE Transactions</data>
+  <data key="d4">10.1080/24725854.2023.2253294</data>
+  <data key="d5">W4386244445</data>
+  <data key="d6">7</data>
+  <data key="d7">29</data>
+  <data key="d8">0.0268988657</data>
+  <data key="d9">3</data>
+  <data key="d10">16</data>
+</node>
+<node id="10.1080/03081079.2025.2548921">
+  <data key="d0">seed</data>
+  <data key="d1">Roles reversal evolutionary algorithm with neighborhood search for job shop scheduling problem considering insufficient machine buffer and AGVs</data>
+  <data key="d2">2025</data>
+  <data key="d3">International Journal of General Systems</data>
+  <data key="d4">10.1080/03081079.2025.2548921</data>
+  <data key="d5">W4413318545</data>
+  <data key="d6">4</data>
+  <data key="d7">69</data>
+  <data key="d8">0.007421394</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1080/21693277.2026.2735161">
+  <data key="d0">seed</data>
+  <data key="d1">The key to improving the trade-off between service and inventory levels in make-to-stock production: sequencing and capacity control</data>
+  <data key="d2">2026</data>
+  <data key="d3">Production &amp; Manufacturing Research</data>
+  <data key="d4">10.1080/21693277.2026.2735161</data>
+  <data key="d5">W7214075611</data>
+  <data key="d6">0</data>
+  <data key="d7">48</data>
+  <data key="d8">0.0103811574</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1111/itor.13175">
+  <data key="d0">seed</data>
+  <data key="d1">Managing production and inventory in a remanufacturing supply chain with two classes of cores under consignment stock agreement</data>
+  <data key="d2">2022</data>
+  <data key="d3">International Transactions in Operational Research</data>
+  <data key="d4">10.1111/itor.13175</data>
+  <data key="d5">W4285794294</data>
+  <data key="d6">15</data>
+  <data key="d7">52</data>
+  <data key="d8">0.0146941815</data>
+  <data key="d9">4</data>
+  <data key="d10">7</data>
+</node>
+<node id="10.1088/1755-1315/1358/1/012026">
+  <data key="d0">seed</data>
+  <data key="d1">Measurement of Raw Material Inventory Performance at Halal Frozen Food Business</data>
+  <data key="d2">2024</data>
+  <data key="d3">IOP Conference Series Earth and Environmental Science</data>
+  <data key="d4">10.1088/1755-1315/1358/1/012026</data>
+  <data key="d5">W4399807781</data>
+  <data key="d6">2</data>
+  <data key="d7">7</data>
+  <data key="d8">0.010594551</data>
+  <data key="d9">2</data>
+  <data key="d10">2</data>
+</node>
+<node id="10.1088/1755-1315/1454/1/012051">
+  <data key="d0">seed</data>
+  <data key="d1">Analysis of inventory control of label sticker raw materials using the continuous review (q) and periodic review (p) methods</data>
+  <data key="d2">2025</data>
+  <data key="d3">IOP Conference Series Earth and Environmental Science</data>
+  <data key="d4">10.1088/1755-1315/1454/1/012051</data>
+  <data key="d5">W6960136376</data>
+  <data key="d6">1</data>
+  <data key="d7">27</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.3390/electronics11213454">
+  <data key="d0">seed</data>
+  <data key="d1">Multi-Period Spare Parts Supply Chain Network Optimization under (T, s, S) Inventory Control Policy with Improved Dynamic Particle Swarm Optimization</data>
+  <data key="d2">2022</data>
+  <data key="d3">Electronics</data>
+  <data key="d4">10.3390/electronics11213454</data>
+  <data key="d5">W4307238778</data>
+  <data key="d6">17</data>
+  <data key="d7">45</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/icev63254.2024.10766007">
+  <data key="d0">seed</data>
+  <data key="d1">Detection, measurement, and segmentation of aluminum profiles</data>
+  <data key="d2">2024</data>
+  <data key="d3">IEEE International Conference on Engineering Veracruz (ICEV)</data>
+  <data key="d4">10.1109/icev63254.2024.10766007</data>
+  <data key="d5">W4404849245</data>
+  <data key="d6">1</data>
+  <data key="d7">7</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1109/isci65687.2025.11167262">
+  <data key="d0">seed</data>
+  <data key="d1">An Evaluation of YOLOv7 and YOLOv7-Tiny Models for Spool Counting Tasks on the Edge for Industrial Automation</data>
+  <data key="d2">2025</data>
+  <data key="d3">IEEE Symposium on Computers &amp; Informatics (ISCI)</data>
+  <data key="d4">10.1109/isci65687.2025.11167262</data>
+  <data key="d5">W4414463738</data>
+  <data key="d6">0</data>
+  <data key="d7">15</data>
+  <data key="d8">0.0163934426</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<node id="10.1287/mnsc.2022.4476">
+  <data key="d0">seed</data>
+  <data key="d1">Manufacturing Productivity with Worker Turnover</data>
+  <data key="d2">2022</data>
+  <data key="d3">Management Science</data>
+  <data key="d4">10.1287/mnsc.2022.4476</data>
+  <data key="d5">W4297816545</data>
+  <data key="d6">86</data>
+  <data key="d7">59</data>
+  <data key="d8">0.005118683</data>
+  <data key="d9">1</data>
+  <data key="d10">1</data>
+</node>
+<edge source="10.1007/978-3-031-53598-7_24" target="10.1016/j.arcontrol.2026.101077">
+  <data key="d11">7</data>
+</edge>
+<edge source="10.1016/j.arcontrol.2026.101077" target="10.1007/s10479-022-04795-0">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.arcontrol.2026.101077" target="10.1016/j.ijpe.2025.109529">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.arcontrol.2026.101077" target="10.1109/icces67310.2025.11336907">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.arcontrol.2026.101077" target="10.1080/00207543.2026.2732142">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-031-80760-2_8" target="10.1007/978-981-19-9285-8_62">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-031-80760-2_8" target="10.1007/978-981-96-8070-2_13">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-031-80760-2_8" target="10.1109/icetsis68266.2026.11549243">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-981-19-9285-8_62" target="10.1007/978-981-96-8070-2_13">
+  <data key="d11">11</data>
+</edge>
+<edge source="10.1109/icetsis68266.2026.11549243" target="10.1007/978-981-95-8872-5_32">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/icetsis68266.2026.11549243" target="10.1080/21693277.2026.2735161">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/icetsis68266.2026.11549243" target="10.1088/1755-1315/1358/1/012026">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/icetsis68266.2026.11549243" target="10.18517/ijaseit.15.3.20835">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/icetsis68266.2026.11549243" target="10.1109/cspa57446.2023.10087652">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-032-12983-3_25" target="10.17683/ijomam/issue19.12">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-032-12983-3_25" target="10.1007/s41660-026-00820-y">
+  <data key="d11">3</data>
+</edge>
+<edge source="10.1007/978-3-032-12983-3_25" target="10.33889/ijmems.2026.11.1.015">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-3-032-12983-3_25" target="10.1007/s12008-023-01672-3">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.17683/ijomam/issue19.12" target="10.1007/s00521-021-06513-6">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.17683/ijomam/issue19.12" target="10.1109/tem.2026.3699371">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.33889/ijmems.2026.11.1.015">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1007/s41660-025-00499-7">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1007/s41660-025-00503-0">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1080/21681015.2026.2694529">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1080/23311975.2023.2298535">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1109/tem.2021.3127755">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1109/access.2026.3651980">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.1109/smartindustrycon68821.2026.11493077">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s41660-026-00820-y" target="10.3390/app15010425">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.33889/ijmems.2026.11.1.015" target="10.1007/s41660-025-00499-7">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.33889/ijmems.2026.11.1.015" target="10.1111/itor.13175">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s12008-023-01672-3" target="10.1007/s10479-022-04795-0">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s12008-023-01672-3" target="10.1007/s40819-025-01982-y">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1007/s12008-023-01672-3" target="10.1007/s41660-025-00499-7">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s12008-023-01672-3" target="10.1109/access.2026.3651980">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/978-981-19-3053-9_29" target="10.1016/j.engappai.2026.115251">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.engappai.2026.115251" target="10.1007/s41660-025-00503-0">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.engappai.2026.115251" target="10.3390/app15010425">
+  <data key="d11">3</data>
+</edge>
+<edge source="10.1016/j.engappai.2026.115251" target="10.1016/j.tre.2025.104297">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.engappai.2026.115251" target="10.1063/5.0308468">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s10479-022-04795-0" target="10.1108/k-08-2020-0495">
+  <data key="d11">10</data>
+</edge>
+<edge source="10.1007/s10479-022-04795-0" target="10.1007/s40819-025-01982-y">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s10479-022-04795-0" target="10.1007/s41660-025-00499-7">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1007/s40819-025-01982-y" target="10.1007/s41660-025-00499-7">
+  <data key="d11">5</data>
+</edge>
+<edge source="10.1109/access.2026.3651980" target="10.1109/smartindustrycon68821.2026.11493077">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/access.2026.3651980" target="10.1016/j.apm.2022.01.036">
+  <data key="d11">3</data>
+</edge>
+<edge source="10.1109/access.2026.3651980" target="10.1016/j.cie.2025.111540">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1007/s41660-025-00503-0" target="10.18517/ijaseit.15.3.20835">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.18517/ijaseit.15.3.20835" target="10.1088/1755-1315/1358/1/012026">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1080/21681015.2026.2694529" target="10.1063/5.0308468">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1080/21681015.2026.2694529" target="10.1080/21693277.2026.2735161">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/tem.2021.3127755" target="10.1080/00207543.2026.2690394">
+  <data key="d11">6</data>
+</edge>
+<edge source="10.1109/tem.2021.3127755" target="10.1109/tem.2026.3699371">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/tem.2021.3127755" target="10.1080/24725854.2023.2253294">
+  <data key="d11">11</data>
+</edge>
+<edge source="10.1109/tem.2021.3127755" target="10.1111/itor.13175">
+  <data key="d11">3</data>
+</edge>
+<edge source="10.1016/j.apm.2022.01.036" target="10.1016/j.cie.2025.111540">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1080/00207543.2026.2732142" target="10.1080/03081079.2025.2548921">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.cie.2021.107854" target="10.1109/case69030.2026.11704460">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.cor.2025.107284" target="10.1109/tase.2024.3422473">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.tre.2025.104297" target="10.1016/j.ifacol.2022.09.368">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.ets.2026.100079" target="10.1016/j.procir.2026.05.277">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.procir.2026.05.277" target="10.1016/j.ijpe.2021.108339">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.procir.2026.05.277" target="10.1016/j.ijpe.2026.110094">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1016/j.ijpe.2021.108339" target="10.1016/j.ijpe.2026.110094">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1016/j.tre.2026.104895" target="10.1109/tem.2026.3699371">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1109/tem.2026.3699371" target="10.1080/00207543.2026.2690394">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/tem.2026.3699371" target="10.1111/itor.13175">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/tem.2026.3699371" target="10.1287/mnsc.2022.4476">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1063/5.0126626" target="10.1109/cspa57446.2023.10087652">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1063/5.0126626" target="10.1109/cspa57446.2023.10087715">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/cspa57446.2023.10087652" target="10.1109/cspa57446.2023.10087715">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1063/5.0297718" target="10.1109/dasa68193.2025.11498790">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1080/00207543.2026.2690394" target="10.1080/24725854.2023.2253294">
+  <data key="d11">3</data>
+</edge>
+<edge source="10.1080/24725854.2023.2253294" target="10.1111/itor.13175">
+  <data key="d11">2</data>
+</edge>
+<edge source="10.1088/1755-1315/1454/1/012051" target="10.3390/electronics11213454">
+  <data key="d11">1</data>
+</edge>
+<edge source="10.1109/icev63254.2024.10766007" target="10.1109/isci65687.2025.11167262">
+  <data key="d11">1</data>
+</edge>
+</graph></graphml>

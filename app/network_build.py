@@ -1,4 +1,4 @@
-"""Tahap 3: bangun graph sitasi dan ko-sitasi dari tabel relasi tahap 2.
+"""Tahap 3: bangun graph sitasi, ko-sitasi, dan kopling bibliografis.
 
 Masukan : data/processed/paper_master.csv
           data/processed/relasi_referensi.csv
@@ -8,6 +8,9 @@ Keluaran: data/processed/sitasi/nodes.csv
           data/processed/kositasi/nodes.csv
           data/processed/kositasi/edges.csv
           data/processed/kositasi/graph.graphml
+          data/processed/kopling/nodes.csv
+          data/processed/kopling/edges.csv
+          data/processed/kopling/graph.graphml
           data/processed/ringkasan_tahap3.txt
 """
 
@@ -155,6 +158,65 @@ def bangun_graph_kositasi(
     return graph
 
 
+def bangun_graph_kopling(
+    master: list[dict[str, str]],
+    relasi: list[dict[str, str]],
+    bobot_min: int = 1,
+) -> nx.Graph:
+    """Graph tak berarah: dua paper seed terhubung kalau berbagi referensi.
+
+    Bobot busur = jumlah referensi yang dipakai bersama. Berbeda dengan
+    ko-sitasi yang menghubungkan referensi, di sini simpulnya paper seed,
+    jadi jaringan bisa dibentuk tanpa menunggu paper lain mengutipnya.
+    """
+    info_seed: dict[str, dict[str, str]] = {}
+    referensi: dict[str, set[str]] = defaultdict(set)
+
+    for baris in master:
+        doi = normalisasi_doi(baris.get("doi"))
+        if doi:
+            info_seed[doi] = baris
+
+    for baris in relasi:
+        sumber = normalisasi_doi(baris.get("sumber_doi"))
+        tujuan = id_tujuan(baris)
+        if not sumber or not tujuan or sumber == tujuan:
+            continue
+        referensi[sumber].add(tujuan)
+
+    pemakai: dict[str, set[str]] = defaultdict(set)
+    for seed, daftar in referensi.items():
+        for acuan in daftar:
+            pemakai[acuan].add(seed)
+
+    pasangan: Counter[tuple[str, str]] = Counter()
+    for seeds in pemakai.values():
+        for a, b in combinations(sorted(seeds), 2):
+            pasangan[(a, b)] += 1
+
+    graph = nx.Graph()
+    for (a, b), bobot in pasangan.items():
+        if bobot < bobot_min:
+            continue
+        graph.add_edge(a, b, weight=int(bobot))
+
+    for simpul in graph.nodes:
+        baris = info_seed.get(simpul) or {}
+        graph.nodes[simpul].update(
+            jenis="seed",
+            judul=baris.get("judul") or "",
+            tahun=baris.get("tahun") or "",
+            jurnal=baris.get("jurnal") or "",
+            doi=simpul,
+            openalex_id=baris.get("openalex_id") or "",
+            sitasi=int(baris.get("sitasi") or 0),
+            jumlah_referensi=len(referensi.get(simpul, ())),
+        )
+
+    _lengkapi_metrik(graph)
+    return graph
+
+
 def simpan_graph(
     graph: nx.Graph,
     folder: Path,
@@ -207,7 +269,11 @@ def _ringkas_graph(graph: nx.Graph, judul: str) -> list[str]:
     ]
 
 
-def jalankan_tahap3(processed_dir: str | Path, bobot_min: int = 2) -> dict[str, Any]:
+def jalankan_tahap3(
+    processed_dir: str | Path,
+    bobot_min: int = 2,
+    bobot_kopling: int = 1,
+) -> dict[str, Any]:
     out = Path(processed_dir)
     master = baca_csv(out / "paper_master.csv")
     relasi = baca_csv(out / "relasi_referensi.csv")
@@ -254,6 +320,27 @@ def jalankan_tahap3(processed_dir: str | Path, bobot_min: int = 2) -> dict[str, 
         kolom_edge=["weight"],
     )
 
+    # --- kopling bibliografis ---
+    kopling = bangun_graph_kopling(master, relasi, bobot_min=bobot_kopling)
+    simpan_graph(
+        kopling,
+        out / "kopling",
+        kolom_node=[
+            "jenis",
+            "judul",
+            "tahun",
+            "jurnal",
+            "doi",
+            "openalex_id",
+            "sitasi",
+            "jumlah_referensi",
+            "derajat",
+            "bobot_total",
+            "pagerank",
+        ],
+        kolom_edge=["weight"],
+    )
+
     # --- ringkasan ---
     seed = [n for n, d in sitasi.nodes(data=True) if d.get("jenis") == "seed"]
     referensi = sitasi.number_of_nodes() - len(seed)
@@ -282,6 +369,10 @@ def jalankan_tahap3(processed_dir: str | Path, bobot_min: int = 2) -> dict[str, 
         "",
         *_ringkas_graph(kositasi, f"Jaringan ko-sitasi (bobot >= {bobot_min})"),
         "",
+        *_ringkas_graph(
+            kopling, f"Jaringan kopling bibliografis (bobot >= {bobot_kopling})"
+        ),
+        "",
         "10 referensi dengan in-degree tertinggi:",
     ]
     for nomor, (simpul, data) in enumerate(paling_dikutip, start=1):
@@ -302,6 +393,19 @@ def jalankan_tahap3(processed_dir: str | Path, bobot_min: int = 2) -> dict[str, 
             f"{(data.get('judul') or '(tanpa judul)')[:90]}"
         )
 
+    baris += ["", "10 pasangan paper seed dengan referensi sama terbanyak:"]
+    pasangan_teratas = sorted(
+        kopling.edges(data=True),
+        key=lambda x: int(x[2].get("weight") or 0),
+        reverse=True,
+    )[:10]
+    for a, b, data in pasangan_teratas:
+        baris.append(
+            f"  {int(data.get('weight') or 0):2d} ref | "
+            f"{(kopling.nodes[a].get('judul') or a)[:60]} <> "
+            f"{(kopling.nodes[b].get('judul') or b)[:60]}"
+        )
+
     teks = "\n".join(baris)
     (out / "ringkasan_tahap3.txt").write_text(teks, encoding="utf-8")
     print()
@@ -312,6 +416,8 @@ def jalankan_tahap3(processed_dir: str | Path, bobot_min: int = 2) -> dict[str, 
         "sitasi_busur": sitasi.number_of_edges(),
         "kositasi_simpul": kositasi.number_of_nodes(),
         "kositasi_busur": kositasi.number_of_edges(),
+        "kopling_simpul": kopling.number_of_nodes(),
+        "kopling_busur": kopling.number_of_edges(),
     }
 
 

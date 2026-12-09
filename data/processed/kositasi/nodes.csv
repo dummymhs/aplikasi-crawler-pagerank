@@ -1,105 +1,71 @@
 ﻿id,jenis,judul,tahun,doi,openalex_id,jumlah_dikutip,derajat,bobot_total,pagerank
-10.1016/j.cie.2018.12.003,referensi,On the dynamics of closed-loop supply chains with capacity constraints,2018,10.1016/j.cie.2018.12.003,W2903938048,3,15,31,0.017617521
-10.1016/j.ejor.2019.04.019,referensi,The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturing-remanufacturing systems,2019,10.1016/j.ejor.2019.04.019,W2942157089,3,15,31,0.017617521
-10.1016/j.omega.2019.102106,referensi,On the dynamics of closed-loop supply chains under remanufacturing lead time variability,2019,10.1016/j.omega.2019.102106,W2971258060,3,13,26,0.0168005037
-10.1016/j.aej.2020.03.006,referensi,An application of preservation technology in inventory control system with price dependent demand and partial backlogging,2020,10.1016/j.aej.2020.03.006,W3012339183,4,5,10,0.0132425171
-10.1002/nav.3800240302,referensi,Optimal disposal policies for a single‐item inventory system with returns,1977,10.1002/nav.3800240302,W2055060788,2,10,20,0.0110445593
-10.1007/bf01545510,referensi,Simple optimal replenishment and disposal policies for a product recovery system with leadtimes,1997,10.1007/bf01545510,W2053313509,2,10,20,0.0110445593
-10.1016/0925-5273(95)00020-8,referensi,"An (s, Q) inventory model with remanufacturing and disposal",1996,10.1016/0925-5273(95)00020-8,W2137593399,2,10,20,0.0110445593
-10.1016/j.ejor.2005.06.030,referensi,Simple heuristics for push and pull remanufacturing policies,2005,10.1016/j.ejor.2005.06.030,W1495771981,2,10,20,0.0110445593
-10.1016/j.ijpe.2016.06.017,referensi,Strategic design for inventory and production planning in closed-loop hybrid systems,2016,10.1016/j.ijpe.2016.06.017,W2429050087,2,10,20,0.0110445593
-10.1016/j.jclepro.2014.06.024,referensi,The impact of remanufacturing on total inventory cost and order variance,2014,10.1016/j.jclepro.2014.06.024,W2059244533,2,10,20,0.0110445593
-10.1016/j.jmsy.2018.12.004,referensi,Production and setup control policy for unreliable hybrid manufacturing-remanufacturing systems,2018,10.1016/j.jmsy.2018.12.004,W2904092058,2,10,20,0.0110445593
-10.1287/mnsc.45.5.733,referensi,Inventory Control in Hybrid Systems with Remanufacturing,1999,10.1287/mnsc.45.5.733,W2100019901,2,10,20,0.0110445593
-10.1016/s0377-2217(00)00248-4,referensi,Recent trends in modeling of deteriorating inventory,2001,10.1016/s0377-2217(00)00248-4,W1978415596,3,2,5,0.0102253157
-10.1287/opre.30.4.680,referensi,Perishable Inventory Theory: A Review,1982,10.1287/opre.30.4.680,W2068656912,3,2,5,0.0102253157
-10.1007/s12351-017-0302-0,referensi,Optimal replenishment policy and preservation technology investment for a non-instantaneous deteriorating item with stock-dependent demand,2017,10.1007/s12351-017-0302-0,W2589565892,2,4,8,0.0101890637
-10.1016/j.ejor.2011.10.016,referensi,An optimal replenishment policy for deteriorating items with effective investment in preservation technology,2011,10.1016/j.ejor.2011.10.016,W1980143082,2,4,8,0.0101890637
-10.1016/j.omega.2012.11.002,referensi,The effect of preservation technology investment on a non-instantaneous deteriorating inventory model,2012,10.1016/j.omega.2012.11.002,W2082241823,2,4,8,0.0101890637
-10.1155/2013/793568,referensi,Optimizing Inventory and Pricing Policy for Seasonal Deteriorating Products with Preservation Technology Investment,2013,10.1155/2013/793568,W1969073446,2,4,8,0.0101890637
-10.1007/bf01471107,referensi,KBLS: A prototype knowledge-based system for the selection of lot-sizing models,1991,10.1007/bf01471107,W2050706489,2,6,12,0.0096153846
-10.1007/s10845-007-0015-y,referensi,How to manage robust tactical planning with an APS (Advanced Planning Systems),2007,10.1007/s10845-007-0015-y,W1976011727,2,6,12,0.0096153846
-10.1007/s10845-012-0687-9,referensi,The state of the art on buffer allocation problem: a comprehensive survey,2012,10.1007/s10845-012-0687-9,W1996584646,2,6,12,0.0096153846
-10.1007/s10845-017-1383-6,referensi,Optimal control model for finite capacity continuous MRP with deteriorating items,2017,10.1007/s10845-017-1383-6,W2771486105,2,6,12,0.0096153846
-10.1016/j.ifacol.2019.11.224,referensi,Scenario-based stochastic linear programming model for multi-period disassembly lot-sizing problems under random lead time,2019,10.1016/j.ifacol.2019.11.224,W2997328982,2,6,12,0.0096153846
-10.1134/s0005117917070098,referensi,Analysis of a multicriterial buffer capacity optimization problem for a production line,2017,10.1134/s0005117917070098,W2738725431,2,6,12,0.0096153846
-10.1134/s1990478919020054,referensi,A Local Search Algorithm for the Single Machine Scheduling Problem with Setups and a Storage,2019,10.1134/s1990478919020054,W2949545676,2,6,12,0.0096153846
-10.1016/j.ijpe.2013.06.026,referensi,A sustainable EOQ model: Theoretical formulation and applications,2013,10.1016/j.ijpe.2013.06.026,W2082349554,2,2,4,0.0096153846
-10.1016/j.ijpe.2014.11.022,referensi,The carbon-constrained EOQ model with carbon emission dependent demand,2014,10.1016/j.ijpe.2014.11.022,W2073637408,3,2,4,0.0096153846
-10.1016/j.orl.2012.12.003,referensi,The carbon-constrained EOQ,2012,10.1016/j.orl.2012.12.003,W2034824130,2,2,4,0.0096153846
-10.1007/978-3-319-29504-6_26,referensi,A New Hybrid Weighted Optimization Model for Multi Criteria ABC Inventory Classification,2016,10.1007/978-3-319-29504-6_26,W2470684347,2,10,20,0.0096153846
-10.1016/0272-6963(90)90010-b,referensi,Operations related groups (ORGs): A clustering procedure for production/inventory systems,1990,10.1016/0272-6963(90)90010-b,W2060765502,2,10,20,0.0096153846
-10.1016/0895-7177(92)90021-c,referensi,Management of multicriteria inventory classification,1992,10.1016/0895-7177(92)90021-c,W2066901868,2,10,20,0.0096153846
-10.1016/j.cor.2004.07.014,referensi,ABC inventory classification with multiple-criteria using weighted linear optimization,2004,10.1016/j.cor.2004.07.014,W2056736038,3,10,20,0.0096153846
-10.1016/j.ejor.2005.11.018,referensi,A simple classifier for multiple criteria ABC analysis,2006,10.1016/j.ejor.2005.11.018,W2093228212,2,10,20,0.0096153846
-10.1016/j.ejor.2006.08.052,referensi,A note on multi-criteria ABC inventory classification using weighted linear optimization,2006,10.1016/j.ejor.2006.08.052,W1969242179,2,10,20,0.0096153846
-10.1016/j.ejor.2009.04.013,referensi,An improvement to multiple criteria ABC inventory classification,2009,10.1016/j.ejor.2009.04.013,W2017862096,2,10,20,0.0096153846
-10.1016/j.ijpe.2014.05.015,referensi,New AHP-based approaches for multi-criteria inventory classification,2014,10.1016/j.ijpe.2014.05.015,W2008886915,2,10,20,0.0096153846
-10.1016/s0377-2217(97)00039-8,referensi,Multicriteria inventory classification using a genetic algorithm,1998,10.1016/s0377-2217(97)00039-8,W2017157407,2,10,20,0.0096153846
-10.1080/00207543.2014.952791,referensi,On the inventory performance of multi-criteria classification methods: empirical investigation,2014,10.1080/00207543.2014.952791,W2092624473,2,10,20,0.0096153846
-10.1080/21693277.2017.1322544,referensi,Statistical analysis of multi-criteria inventory classification models in the presence of forecast upsides,2017,10.1080/21693277.2017.1322544,W2618970841,2,10,20,0.0096153846
-10.1007/s00170-018-3204-2,referensi,Fuzzy multi-objective optimization for multi-site integrated production and distribution planning in two echelon supply chain,2019,10.1007/s00170-018-3204-2,W2907561694,2,9,18,0.0096153846
-10.1007/s12597-018-0340-2,referensi,Multi-objective bi-level supply chain network order allocation problem under fuzziness,2018,10.1007/s12597-018-0340-2,W2894553596,2,9,18,0.0096153846
-10.1007/s40819-018-0511-0,referensi,Efficient Fuzzy Goal Programming Model for Multi-objective Production Distribution Problem,2018,10.1007/s40819-018-0511-0,W2794886034,2,9,18,0.0096153846
-10.1016/j.amc.2013.12.137,referensi,An interpolating by pass to Pareto optimality in intuitionistic fuzzy technique for a EOQ model with time sensitive backlogging,2014,10.1016/j.amc.2013.12.137,W2079216902,2,9,18,0.0096153846
-10.1080/00207721.2013.860639,referensi,Application of fuzzy goal programming approach to multi-objective linear fractional inventory model,2013,10.1080/00207721.2013.860639,W2003610871,2,9,18,0.0096153846
-10.1080/00949655.2010.550291,referensi,Reliability estimation in Maxwell distribution with progressively Type-II censored data,2011,10.1080/00949655.2010.550291,W2026046577,2,9,18,0.0096153846
-10.1080/00949655.2013.822871,referensi,Estimation procedures for Maxwell distribution under type-I progressive hybrid censoring scheme,2013,10.1080/00949655.2013.822871,W2016972121,2,9,18,0.0096153846
-10.1080/09720510.2017.1308064,referensi,Estimation ofP[Y < X] for Maxwell distribution,2017,10.1080/09720510.2017.1308064,W2747133008,2,9,18,0.0096153846
-10.1080/sta-200066424,referensi,Reliability Characteristics of the Maxwell Distribution: A Bayes Estimation Study,2005,10.1080/sta-200066424,W1978181787,2,9,18,0.0096153846
-10.1108/02656710910928815,referensi,Reliability estimation in Maxwell distribution with Type‐II censored data,2009,10.1108/02656710910928815,W1982983529,2,9,18,0.0096153846
-10.1007/s10668-023-04271-0,referensi,"A sustainable production-inventory model with CO2 emission, electricity and fuel consumption under quality degradation and stochastic demand: a case study in the agri-food industry",2024,10.1007/s10668-023-04271-0,W4390611636,2,1,2,0.0096153846
-10.1016/j.jclepro.2020.123699,referensi,Optimum sustainable inventory management with backorder and deterioration under controllable carbon emissions,2020,10.1016/j.jclepro.2020.123699,W3080178381,2,1,2,0.0096153846
-10.1007/978-3-031-39438-6_8,referensi,A Hesitant Fuzzy AHP: Material Handling Equipment Selection for Manufacturing Systems Driven by Lean Principles,2023,10.1007/978-3-031-39438-6_8,W4388004022,2,2,4,0.0096153846
-10.1080/16258312.2017.1293466,referensi,A new fuzzy logic-based metric to measure lean warehousing performance,2017,10.1080/16258312.2017.1293466,W2616864023,2,2,4,0.0096153846
-10.3233/jifs-181401,referensi,Spherical fuzzy sets and spherical fuzzy TOPSIS method,2018,10.3233/jifs-181401,W2903466805,2,2,4,0.0096153846
-10.1016/j.compind.2013.07.008,referensi,Additive manufacturing in the spare parts supply chain,2013,10.1016/j.compind.2013.07.008,W1972102832,2,1,2,0.0096153846
-10.3390/su12219130,referensi,"Sustainable Business Models–Canvas for Sustainability, Evaluation Method, and Their Application to Additive Manufacturing in Aircraft Maintenance",2020,10.3390/su12219130,W3096205062,2,1,2,0.0096153846
-10.1016/j.ijpe.2017.02.002,referensi,"The negative impact of product variety: Forecast bias, inventory levels, and the role of vertical integration",2017,10.1016/j.ijpe.2017.02.002,W2588207315,2,1,2,0.0096153846
-10.1016/j.ijpe.2019.09.024,referensi,In search of the negative relationship between product variety and inventory turnover,2019,10.1016/j.ijpe.2019.09.024,W2977506384,2,1,2,0.0096153846
-10.1088/1757-899x/1007/1/012023,referensi,Forecasting Using Artificial Neural Networks and Aggregate Production Planning and Dynamic Model of Inventory Control for Rib and Single Knit Fabric,2020,10.1088/1757-899x/1007/1/012023,W3115036939,2,1,2,0.0096153846
-10.1088/1757-899x/852/1/012123,referensi,"Aggregate and Disaggregate Production Planning, Material Requirement, and Capacity Requirement in PT. XYZ",2020,10.1088/1757-899x/852/1/012123,W3044186937,3,1,2,0.0096153846
-10.1016/j.bushor.2022.03.005,referensi,Thirty years with the balanced scorecard: What we have learned,2022,10.1016/j.bushor.2022.03.005,W4221042753,2,33,66,0.0096153846
-10.1016/j.compind.2005.03.001,referensi,A review of performance measurement: Towards performance management,2005,10.1016/j.compind.2005.03.001,W2000131322,2,33,66,0.0096153846
-10.1016/j.jbusres.2019.02.004,referensi,Social entrepreneurship and organizational performance: A study of the mediating role of distinctive competencies in marketing,2019,10.1016/j.jbusres.2019.02.004,W2911644166,2,33,66,0.0096153846
-10.1016/j.jbusres.2019.08.002,referensi,The linkage between knowledge risk management and organizational performance,2019,10.1016/j.jbusres.2019.08.002,W2965524461,2,33,66,0.0096153846
-10.1016/s0361-3682(00)00040-4,referensi,Management accounting systems and organizational configuration: a life-cycle perspective,2001,10.1016/s0361-3682(00)00040-4,W2039844539,2,33,66,0.0096153846
-10.1108/09675421211281308,referensi,New performance measurement and management control systems,2012,10.1108/09675421211281308,W2034204064,2,33,66,0.0096153846
-10.1108/11766090810856769,referensi,Design of MACS in growth and revival stages of the organizational life‐cycle,2008,10.1108/11766090810856769,W2160424828,2,33,66,0.0096153846
-10.1108/eb010791,referensi,The Impact of Internal Marketing on Customer Service in a Retail Bank,1986,10.1108/eb010791,W2007358660,2,33,66,0.0096153846
-10.1108/ijqrm-02-2022-0071,referensi,An adaptable end-to-end maintenance performance diagnostic framework,2023,10.1108/ijqrm-02-2022-0071,W4385369280,2,33,66,0.0096153846
-10.1108/jaoc-07-2022-0100,referensi,Management accounting adoption in small businesses: interfaces with challenges and performance,2023,10.1108/jaoc-07-2022-0100,W4375865533,2,33,66,0.0096153846
-10.1108/jmtm-02-2022-0069,referensi,A system dynamics approach to the balanced scorecard: a review and dynamic strategy map for operations management,2024,10.1108/jmtm-02-2022-0069,W4391706895,2,33,66,0.0096153846
-10.1108/md-11-2019-1596,referensi,System dynamics applications in performance measurement research: progress and challenges,2020,10.1108/md-11-2019-1596,W3083178357,2,33,66,0.0096153846
-10.1177/0149206308330560,referensi,Measuring Organizational Performance: Towards Methodological Best Practice,2009,10.1177/0149206308330560,W1974451892,2,33,66,0.0096153846
-10.13037/gr.vol40.e20248637,referensi,BALANCED SCORECARD: 30 ANOS DE SUA PRODUÇÃO CIENTÍFICA À LUZ DA ANÁLISE DE REDES SOCIAIS,2024,10.13037/gr.vol40.e20248637,W4404814595,2,33,66,0.0096153846
-10.1386/hosp_00031_1,referensi,Stakeholder theory in the hospitality field: Insights drawn from a systematic literature review,2021,10.1386/hosp_00031_1,W3169602377,2,33,66,0.0096153846
-10.18046/j.estger.2024.172.6436,referensi,"Sistema de medição de desempenho habilitante: efeito na motivação, nas atitudes gerenciais e no desempenho gerencial",2024,10.18046/j.estger.2024.172.6436,W4404737421,2,33,66,0.0096153846
-10.21714/1984-3925_2018v21n3a3,referensi,Avaliação de desempenho e contabilidade gerencial: revisão integrativa da literatura para superar as dificuldades de aplicação prática da avaliação de desempenho na gestão organizacional,2018,10.21714/1984-3925_2018v21n3a3,W3198780508,2,33,66,0.0096153846
-10.2307/41165876,referensi,Linking the Balanced Scorecard to Strategy,1996,10.2307/41165876,W2065730915,2,33,66,0.0096153846
-10.24302/agora.v27.4281,referensi,Estágio evolutivo da contabilidade gerencial em micro e pequenas empresas,2022,10.24302/agora.v27.4281,W4313320512,2,33,66,0.0096153846
-10.26710/jafee.v10i2.2869,referensi,Implementation of Performance Management Systems in Small Medium and Micro Enterprises,2024,10.26710/jafee.v10i2.2869,W4400339699,2,33,66,0.0096153846
-10.3390/su11061557,referensi,Do Firm and Entrepreneur Characteristics Play a Role in SMEs’ Sustainable Growth in a Middle-Income Economy like Côte d’Ivoire?,2019,10.3390/su11061557,W2922039604,2,33,66,0.0096153846
-10.37811/cl_rcm.v6i6.4193,referensi,"Estrategias de marketing mix aplicadas por las microempresas del rubro de belleza, en la ciudad de Pilar, año 2021",2023,10.37811/cl_rcm.v6i6.4193,W4313406628,2,33,66,0.0096153846
-10.4102/apsdpr.v7i1.210,referensi,The causes and impact of business failure among small to micro and medium enterprises in South Africa,2019,10.4102/apsdpr.v7i1.210,W2914577402,2,33,66,0.0096153846
-10.48099/1982-2537/2023v17n3p3250,referensi,Revisão sistemática da literatura sobre desempenho organizacional em pequenas empresas e identificação de construtos emergentes,2024,10.48099/1982-2537/2023v17n3p3250,W4392792321,2,33,66,0.0096153846
-10.52292/j.eca.2023.4454,referensi,Mensuração de desempenho: construção da framework performance wheel para pequeñas empresas,2024,10.52292/j.eca.2023.4454,W4401765637,2,33,66,0.0096153846
-10.5380/rcc.v16i2.89877,referensi,"Análise de Estudos Sobre Sistemas de Medição de Desempenho na Área de Negócios, Gestão e Contabilidade",2024,10.5380/rcc.v16i2.89877,W4405371793,2,33,66,0.0096153846
-10.54372/pc.2024.v19.3705,referensi,Revisão Sistemática da Literatura sobre barreiras à inovação em pequenas e médias empresas de 2012 a 2022,2024,10.54372/pc.2024.v19.3705,W4401579596,2,33,66,0.0096153846
-10.56238/levv15n38-065,referensi,Tradição e inovação: A resistência à mudança das pequenas empresas familiares do varejo,2024,10.56238/levv15n38-065,W4400971036,2,33,66,0.0096153846
-W:W1548233523,referensi,CICLO DE VIDA ORGANIZACIONAL E CONTROLE GERENCIAL: UMA ANÁLISE DOS ARTIGOS EM PERIÓDICOS INTERNACIONAIS DE CONTABILIDADE,2013,,W1548233523,2,33,66,0.0096153846
-W:W1596432671,referensi,The balanced scorecard--measures that drive performance.,1992,,W1596432671,2,33,66,0.0096153846
-W:W1925613010,referensi,Enhancing the quality and credibility of qualitative analysis.,1999,,W1925613010,2,33,66,0.0096153846
-W:W2418661598,referensi,Analyzing Trends In Performance Measurement To Support Strategy Execution,2016,,W2418661598,2,33,66,0.0096153846
-W:W3176936111,referensi,"An integrated framework for performance measurement in small and medium enterprises : the case of Cape Metropole, South Africa",2020,,W3176936111,2,33,66,0.0096153846
-W:W89300383,referensi,The performance wheel and the small business pyramid: The next generation of performance scorecards,2010,,W89300383,2,33,66,0.0096153846
-10.1057/jors.1991.4,referensi,Survey of Literature on Continuously Deteriorating Inventory Models,1991,10.1057/jors.1991.4,W1966796293,2,2,4,0.0083955224
-10.1007/s00291-005-0009-0,referensi,Bullwhip and inventory variance in a closed loop supply chain,2005,10.1007/s00291-005-0009-0,W2007606266,2,5,10,0.0068868399
-10.1080/00207540410001716499,referensi,The impact of information transparency on the dynamic behaviour of a hybrid manufacturing/remanufacturing system,2004,10.1080/00207540410001716499,W2088217445,2,5,10,0.0068868399
-10.1080/00207540600857375,referensi,Cost performance and bullwhip effect in a hybrid manufacturing and remanufacturing system with different control policies,2006,10.1080/00207540600857375,W1979741209,2,5,10,0.0068868399
-10.1287/mnsc.43.4.546,referensi,Information Distortion in a Supply Chain: The Bullwhip Effect,1997,10.1287/mnsc.43.4.546,W2104925392,3,5,10,0.0068868399
-10.1002/nav.3800140310,referensi,A deterministic inventory model for reparable items,1967,10.1002/nav.3800140310,W1978946110,2,2,4,0.0044187869
-10.1287/opre.26.2.270,referensi,Optimum Solution Structure for a Repairable Inventory Problem,1978,10.1287/opre.26.2.270,W1974701471,2,2,4,0.0044187869
-10.1016/j.ijpe.2009.11.034,referensi,Preservation technology investment for deteriorating inventory,2009,10.1016/j.ijpe.2009.11.034,W2091526600,2,1,2,0.0036935356
-10.1016/j.ejor.2021.10.031,referensi,Push or Pull? The impact of ordering policy choice on the dynamics of a hybrid closed-loop supply chain,2021,10.1016/j.ejor.2021.10.031,W3205998826,2,2,4,0.0033745519
-10.1111/poms.12987,referensi,Managing Perishable Inventory Systems with Product Returns and Remanufacturing,2019,10.1111/poms.12987,W2908608795,2,1,2,0.0025408022
+10.1016/j.cie.2018.12.003,referensi,On the dynamics of closed-loop supply chains with capacity constraints,2018,10.1016/j.cie.2018.12.003,W2903938048,3,15,31,0.0261746034
+10.1016/j.ejor.2019.04.019,referensi,The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturing-remanufacturing systems,2019,10.1016/j.ejor.2019.04.019,W2942157089,3,15,31,0.0261746034
+10.1016/j.omega.2019.102106,referensi,On the dynamics of closed-loop supply chains under remanufacturing lead time variability,2019,10.1016/j.omega.2019.102106,W2971258060,3,13,26,0.0249607469
+10.1016/j.aej.2020.03.006,referensi,An application of preservation technology in inventory control system with price dependent demand and partial backlogging,2020,10.1016/j.aej.2020.03.006,W3012339183,4,5,10,0.0196745969
+10.1002/nav.3800240302,referensi,Optimal disposal policies for a single‐item inventory system with returns,1977,10.1002/nav.3800240302,W2055060788,2,10,20,0.0164090593
+10.1007/bf01545510,referensi,Simple optimal replenishment and disposal policies for a product recovery system with leadtimes,1997,10.1007/bf01545510,W2053313509,2,10,20,0.0164090593
+10.1016/0925-5273(95)00020-8,referensi,"An (s, Q) inventory model with remanufacturing and disposal",1996,10.1016/0925-5273(95)00020-8,W2137593399,2,10,20,0.0164090593
+10.1016/j.ejor.2005.06.030,referensi,Simple heuristics for push and pull remanufacturing policies,2005,10.1016/j.ejor.2005.06.030,W1495771981,2,10,20,0.0164090593
+10.1016/j.ijpe.2016.06.017,referensi,Strategic design for inventory and production planning in closed-loop hybrid systems,2016,10.1016/j.ijpe.2016.06.017,W2429050087,2,10,20,0.0164090593
+10.1016/j.jclepro.2014.06.024,referensi,The impact of remanufacturing on total inventory cost and order variance,2014,10.1016/j.jclepro.2014.06.024,W2059244533,2,10,20,0.0164090593
+10.1016/j.jmsy.2018.12.004,referensi,Production and setup control policy for unreliable hybrid manufacturing-remanufacturing systems,2018,10.1016/j.jmsy.2018.12.004,W2904092058,2,10,20,0.0164090593
+10.1287/mnsc.45.5.733,referensi,Inventory Control in Hybrid Systems with Remanufacturing,1999,10.1287/mnsc.45.5.733,W2100019901,2,10,20,0.0164090593
+10.1016/s0377-2217(00)00248-4,referensi,Recent trends in modeling of deteriorating inventory,2001,10.1016/s0377-2217(00)00248-4,W1978415596,3,2,5,0.0151918977
+10.1287/opre.30.4.680,referensi,Perishable Inventory Theory: A Review,1982,10.1287/opre.30.4.680,W2068656912,3,2,5,0.0151918977
+10.1007/s12351-017-0302-0,referensi,Optimal replenishment policy and preservation technology investment for a non-instantaneous deteriorating item with stock-dependent demand,2017,10.1007/s12351-017-0302-0,W2589565892,2,4,8,0.0151380376
+10.1016/j.ejor.2011.10.016,referensi,An optimal replenishment policy for deteriorating items with effective investment in preservation technology,2011,10.1016/j.ejor.2011.10.016,W1980143082,2,4,8,0.0151380376
+10.1016/j.omega.2012.11.002,referensi,The effect of preservation technology investment on a non-instantaneous deteriorating inventory model,2012,10.1016/j.omega.2012.11.002,W2082241823,2,4,8,0.0151380376
+10.1155/2013/793568,referensi,Optimizing Inventory and Pricing Policy for Seasonal Deteriorating Products with Preservation Technology Investment,2013,10.1155/2013/793568,W1969073446,2,4,8,0.0151380376
+10.1007/bf01471107,referensi,KBLS: A prototype knowledge-based system for the selection of lot-sizing models,1991,10.1007/bf01471107,W2050706489,2,6,12,0.0142857143
+10.1007/s10845-007-0015-y,referensi,How to manage robust tactical planning with an APS (Advanced Planning Systems),2007,10.1007/s10845-007-0015-y,W1976011727,2,6,12,0.0142857143
+10.1007/s10845-012-0687-9,referensi,The state of the art on buffer allocation problem: a comprehensive survey,2012,10.1007/s10845-012-0687-9,W1996584646,2,6,12,0.0142857143
+10.1007/s10845-017-1383-6,referensi,Optimal control model for finite capacity continuous MRP with deteriorating items,2017,10.1007/s10845-017-1383-6,W2771486105,2,6,12,0.0142857143
+10.1016/j.ifacol.2019.11.224,referensi,Scenario-based stochastic linear programming model for multi-period disassembly lot-sizing problems under random lead time,2019,10.1016/j.ifacol.2019.11.224,W2997328982,2,6,12,0.0142857143
+10.1134/s0005117917070098,referensi,Analysis of a multicriterial buffer capacity optimization problem for a production line,2017,10.1134/s0005117917070098,W2738725431,2,6,12,0.0142857143
+10.1134/s1990478919020054,referensi,A Local Search Algorithm for the Single Machine Scheduling Problem with Setups and a Storage,2019,10.1134/s1990478919020054,W2949545676,2,6,12,0.0142857143
+10.1016/j.ijpe.2013.06.026,referensi,A sustainable EOQ model: Theoretical formulation and applications,2013,10.1016/j.ijpe.2013.06.026,W2082349554,2,2,4,0.0142857143
+10.1016/j.ijpe.2014.11.022,referensi,The carbon-constrained EOQ model with carbon emission dependent demand,2014,10.1016/j.ijpe.2014.11.022,W2073637408,3,2,4,0.0142857143
+10.1016/j.orl.2012.12.003,referensi,The carbon-constrained EOQ,2012,10.1016/j.orl.2012.12.003,W2034824130,2,2,4,0.0142857143
+10.1007/978-3-319-29504-6_26,referensi,A New Hybrid Weighted Optimization Model for Multi Criteria ABC Inventory Classification,2016,10.1007/978-3-319-29504-6_26,W2470684347,2,10,20,0.0142857143
+10.1016/0272-6963(90)90010-b,referensi,Operations related groups (ORGs): A clustering procedure for production/inventory systems,1990,10.1016/0272-6963(90)90010-b,W2060765502,2,10,20,0.0142857143
+10.1016/0895-7177(92)90021-c,referensi,Management of multicriteria inventory classification,1992,10.1016/0895-7177(92)90021-c,W2066901868,2,10,20,0.0142857143
+10.1016/j.cor.2004.07.014,referensi,ABC inventory classification with multiple-criteria using weighted linear optimization,2004,10.1016/j.cor.2004.07.014,W2056736038,3,10,20,0.0142857143
+10.1016/j.ejor.2005.11.018,referensi,A simple classifier for multiple criteria ABC analysis,2006,10.1016/j.ejor.2005.11.018,W2093228212,2,10,20,0.0142857143
+10.1016/j.ejor.2006.08.052,referensi,A note on multi-criteria ABC inventory classification using weighted linear optimization,2006,10.1016/j.ejor.2006.08.052,W1969242179,2,10,20,0.0142857143
+10.1016/j.ejor.2009.04.013,referensi,An improvement to multiple criteria ABC inventory classification,2009,10.1016/j.ejor.2009.04.013,W2017862096,2,10,20,0.0142857143
+10.1016/j.ijpe.2014.05.015,referensi,New AHP-based approaches for multi-criteria inventory classification,2014,10.1016/j.ijpe.2014.05.015,W2008886915,2,10,20,0.0142857143
+10.1016/s0377-2217(97)00039-8,referensi,Multicriteria inventory classification using a genetic algorithm,1998,10.1016/s0377-2217(97)00039-8,W2017157407,2,10,20,0.0142857143
+10.1080/00207543.2014.952791,referensi,On the inventory performance of multi-criteria classification methods: empirical investigation,2014,10.1080/00207543.2014.952791,W2092624473,2,10,20,0.0142857143
+10.1080/21693277.2017.1322544,referensi,Statistical analysis of multi-criteria inventory classification models in the presence of forecast upsides,2017,10.1080/21693277.2017.1322544,W2618970841,2,10,20,0.0142857143
+10.1007/s00170-018-3204-2,referensi,Fuzzy multi-objective optimization for multi-site integrated production and distribution planning in two echelon supply chain,2019,10.1007/s00170-018-3204-2,W2907561694,2,9,18,0.0142857143
+10.1007/s12597-018-0340-2,referensi,Multi-objective bi-level supply chain network order allocation problem under fuzziness,2018,10.1007/s12597-018-0340-2,W2894553596,2,9,18,0.0142857143
+10.1007/s40819-018-0511-0,referensi,Efficient Fuzzy Goal Programming Model for Multi-objective Production Distribution Problem,2018,10.1007/s40819-018-0511-0,W2794886034,2,9,18,0.0142857143
+10.1016/j.amc.2013.12.137,referensi,An interpolating by pass to Pareto optimality in intuitionistic fuzzy technique for a EOQ model with time sensitive backlogging,2014,10.1016/j.amc.2013.12.137,W2079216902,2,9,18,0.0142857143
+10.1080/00207721.2013.860639,referensi,Application of fuzzy goal programming approach to multi-objective linear fractional inventory model,2013,10.1080/00207721.2013.860639,W2003610871,2,9,18,0.0142857143
+10.1080/00949655.2010.550291,referensi,Reliability estimation in Maxwell distribution with progressively Type-II censored data,2011,10.1080/00949655.2010.550291,W2026046577,2,9,18,0.0142857143
+10.1080/00949655.2013.822871,referensi,Estimation procedures for Maxwell distribution under type-I progressive hybrid censoring scheme,2013,10.1080/00949655.2013.822871,W2016972121,2,9,18,0.0142857143
+10.1080/09720510.2017.1308064,referensi,Estimation ofP[Y < X] for Maxwell distribution,2017,10.1080/09720510.2017.1308064,W2747133008,2,9,18,0.0142857143
+10.1080/sta-200066424,referensi,Reliability Characteristics of the Maxwell Distribution: A Bayes Estimation Study,2005,10.1080/sta-200066424,W1978181787,2,9,18,0.0142857143
+10.1108/02656710910928815,referensi,Reliability estimation in Maxwell distribution with Type‐II censored data,2009,10.1108/02656710910928815,W1982983529,2,9,18,0.0142857143
+10.1007/s10668-023-04271-0,referensi,"A sustainable production-inventory model with CO2 emission, electricity and fuel consumption under quality degradation and stochastic demand: a case study in the agri-food industry",2024,10.1007/s10668-023-04271-0,W4390611636,2,1,2,0.0142857143
+10.1016/j.jclepro.2020.123699,referensi,Optimum sustainable inventory management with backorder and deterioration under controllable carbon emissions,2020,10.1016/j.jclepro.2020.123699,W3080178381,2,1,2,0.0142857143
+10.1007/978-3-031-39438-6_8,referensi,A Hesitant Fuzzy AHP: Material Handling Equipment Selection for Manufacturing Systems Driven by Lean Principles,2023,10.1007/978-3-031-39438-6_8,W4388004022,2,2,4,0.0142857143
+10.1080/16258312.2017.1293466,referensi,A new fuzzy logic-based metric to measure lean warehousing performance,2017,10.1080/16258312.2017.1293466,W2616864023,2,2,4,0.0142857143
+10.3233/jifs-181401,referensi,Spherical fuzzy sets and spherical fuzzy TOPSIS method,2018,10.3233/jifs-181401,W2903466805,2,2,4,0.0142857143
+10.1016/j.compind.2013.07.008,referensi,Additive manufacturing in the spare parts supply chain,2013,10.1016/j.compind.2013.07.008,W1972102832,2,1,2,0.0142857143
+10.3390/su12219130,referensi,"Sustainable Business Models–Canvas for Sustainability, Evaluation Method, and Their Application to Additive Manufacturing in Aircraft Maintenance",2020,10.3390/su12219130,W3096205062,2,1,2,0.0142857143
+10.1016/j.ijpe.2017.02.002,referensi,"The negative impact of product variety: Forecast bias, inventory levels, and the role of vertical integration",2017,10.1016/j.ijpe.2017.02.002,W2588207315,2,1,2,0.0142857143
+10.1016/j.ijpe.2019.09.024,referensi,In search of the negative relationship between product variety and inventory turnover,2019,10.1016/j.ijpe.2019.09.024,W2977506384,2,1,2,0.0142857143
+10.1088/1757-899x/1007/1/012023,referensi,Forecasting Using Artificial Neural Networks and Aggregate Production Planning and Dynamic Model of Inventory Control for Rib and Single Knit Fabric,2020,10.1088/1757-899x/1007/1/012023,W3115036939,2,1,2,0.0142857143
+10.1088/1757-899x/852/1/012123,referensi,"Aggregate and Disaggregate Production Planning, Material Requirement, and Capacity Requirement in PT. XYZ",2020,10.1088/1757-899x/852/1/012123,W3044186937,3,1,2,0.0142857143
+10.1057/jors.1991.4,referensi,Survey of Literature on Continuously Deteriorating Inventory Models,1991,10.1057/jors.1991.4,W1966796293,2,2,4,0.0124733475
+10.1007/s00291-005-0009-0,referensi,Bullwhip and inventory variance in a closed loop supply chain,2005,10.1007/s00291-005-0009-0,W2007606266,2,5,10,0.0102318773
+10.1080/00207540410001716499,referensi,The impact of information transparency on the dynamic behaviour of a hybrid manufacturing/remanufacturing system,2004,10.1080/00207540410001716499,W2088217445,2,5,10,0.0102318773
+10.1080/00207540600857375,referensi,Cost performance and bullwhip effect in a hybrid manufacturing and remanufacturing system with different control policies,2006,10.1080/00207540600857375,W1979741209,2,5,10,0.0102318773
+10.1287/mnsc.43.4.546,referensi,Information Distortion in a Supply Chain: The Bullwhip Effect,1997,10.1287/mnsc.43.4.546,W2104925392,3,5,10,0.0102318773
+10.1002/nav.3800140310,referensi,A deterministic inventory model for reparable items,1967,10.1002/nav.3800140310,W1978946110,2,2,4,0.0065650541
+10.1287/opre.26.2.270,referensi,Optimum Solution Structure for a Repairable Inventory Problem,1978,10.1287/opre.26.2.270,W1974701471,2,2,4,0.0065650541
+10.1016/j.ijpe.2009.11.034,referensi,Preservation technology investment for deteriorating inventory,2009,10.1016/j.ijpe.2009.11.034,W2091526600,2,1,2,0.0054875386
+10.1016/j.ejor.2021.10.031,referensi,Push or Pull? The impact of ordering policy choice on the dynamics of a hybrid closed-loop supply chain,2021,10.1016/j.ejor.2021.10.031,W3205998826,2,2,4,0.0050136201
+10.1111/poms.12987,referensi,Managing Perishable Inventory Systems with Product Returns and Remanufacturing,2019,10.1111/poms.12987,W2908608795,2,1,2,0.003774906

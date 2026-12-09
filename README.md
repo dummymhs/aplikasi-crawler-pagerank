@@ -12,8 +12,9 @@ systematic literature review.
 
 Kedua modul bisa dibuka lewat menu di sidebar. Modul crawler mengambil halaman
 dari satu website, membentuk graph tautan antarhalaman, lalu menghitung skor
-PageRank. Modul jaringan paper memakai 113 paper tentang sistem informasi gudang
-label dan membangun jaringan sitasi, ko-sitasi, penulis, serta kata kunci.
+PageRank. Modul jaringan paper memakai 112 paper tentang sistem informasi gudang
+label dan membangun jaringan sitasi, ko-sitasi, kopling bibliografis, penulis,
+serta kata kunci.
 
 Aplikasi disiapkan untuk server kampus dengan Docker pada port 9006.
 
@@ -33,7 +34,7 @@ Tujuan proyek:
 1. Membuat crawler yang bisa mengambil halaman, mengekstrak tautan, dan
    menghitung PageRank.
 2. Menyediakan versi terminal untuk crawl dalam jumlah besar.
-3. Membangun empat jaringan paper dari metadata dan daftar referensi.
+3. Membangun lima jaringan paper dari metadata dan daftar referensi.
 4. Menyediakan visualisasi interaktif serta unduhan CSV dan GraphML.
 5. Menyiapkan deployment Docker untuk server laboratorium.
 
@@ -46,9 +47,11 @@ Tujuan proyek:
 - Antarmuka web membatasi crawl sampai 300 halaman. Untuk jumlah besar dipakai
   `run_crawl.py`.
 - Data paper yang dipakai terbit 2021 sampai 2026. Ada 115 baris unik, 113 di
-  antaranya punya DOI.
+  antaranya punya DOI. Satu rekaman kembar dari WoS digabung karena ID OpenAlex
+  dan judulnya sama, sehingga tersisa 112 paper.
 - Analisis paper memakai metadata dan daftar referensi, bukan isi penuh PDF.
-- Bibliographic coupling belum dibuat.
+- Hanya 2 busur sitasi yang menghubungkan sesama paper seed, karena sampelnya
+  kecil dan terbit dalam rentang waktu yang pendek.
 
 ## 4. Metode
 
@@ -74,15 +77,21 @@ Tahap pertama mengambil metadata tiap DOI dari OpenAlex. Respons mentah
 disimpan di `data/raw/papers/`, sedangkan detail referensi disimpan di
 `data/raw/referensi_detail.json`.
 
-Tahap kedua menormalisasi DOI, judul, tahun, penulis, dan kata kunci. Referensi
-dicocokkan ke paper seed lain atau ke referensi lain lewat DOI atau ID OpenAlex.
-Hasilnya berupa tabel paper, tabel relasi referensi, relasi penulis, relasi kata
-kunci, dan daftar paper tanpa referensi.
+Tahap kedua menormalisasi DOI, judul, tahun, penulis, dan kata kunci. Rekaman
+yang menunjuk karya yang sama digabung lebih dulu, yaitu kalau ID OpenAlex atau
+judul bersihnya identik. Setelah itu referensi dicocokkan ke paper seed lain
+atau ke referensi lain lewat DOI atau ID OpenAlex. Hasilnya berupa tabel paper,
+tabel relasi referensi, relasi penulis, relasi kata kunci, daftar paper tanpa
+referensi, dan catatan rekaman kembar.
 
-Tahap ketiga membangun jaringan sitasi dan ko-sitasi. Sitasi memakai graf
-berarah dari paper pengutip ke paper yang dikutip. Ko-sitasi menghubungkan dua
-referensi yang dikutip bersama oleh paper seed; bobot busur adalah jumlah paper
-yang mengutip pasangan itu.
+Tahap ketiga membangun jaringan sitasi, ko-sitasi, dan kopling bibliografis.
+Sitasi memakai graf berarah dari paper pengutip ke paper yang dikutip.
+Ko-sitasi menghubungkan dua referensi yang dikutip bersama oleh paper seed;
+bobot busur adalah jumlah paper yang mengutip pasangan itu. Kopling
+bibliografis menghubungkan dua paper seed yang berbagi referensi; bobot busur
+adalah jumlah referensi yang sama. Ko-sitasi melihat ke belakang karena
+bergantung pada paper yang mengutip, sedangkan kopling bisa dibentuk begitu
+paper terbit.
 
 Tahap keempat membangun jaringan penulis dan kata kunci. Dua penulis terhubung
 kalau pernah menulis bersama. Dua kata kunci terhubung kalau muncul di paper
@@ -112,36 +121,48 @@ diubah.
 
 Dataset:
 
-- 113 paper dengan DOI unik.
-- 93 paper hanya Scopus, 12 paper ada di Scopus dan WoS, 8 paper hanya WoS.
-- 112 paper ditemukan di OpenAlex.
-- 104 paper punya daftar referensi, 9 paper tidak.
-- 3.513 referensi mentah, 3.355 referensi unik, 3.331 punya judul atau DOI.
-- Rata-rata 31,1 referensi per paper, median 25, terbanyak 140.
+- 112 paper dengan DOI unik setelah satu rekaman kembar WoS digabung.
+- 93 paper hanya Scopus, 12 paper ada di Scopus dan WoS, 7 paper hanya WoS.
+- 111 paper ditemukan di OpenAlex, 1 tidak.
+- 103 paper punya daftar referensi, 9 paper tidak.
+- 3.479 referensi mentah, 3.355 referensi unik, 3.331 punya judul atau DOI.
+- Rata-rata 31,1 referensi per paper, median 24,5, terbanyak 140.
 
 Jaringan sitasi:
 
-- 3.466 simpul, 3.513 busur, density 0,000293.
-- 113 paper seed dan 3.353 referensi.
+- 3.465 simpul, 3.479 busur, density 0,000290.
+- 112 paper seed dan 3.353 referensi.
 - Hanya 2 busur yang menghubungkan sesama paper seed.
 
 Jaringan ko-sitasi (bobot minimal 2):
 
-- 104 simpul, 781 busur, density 0,1458, rata-rata derajat 15,02.
+- 70 simpul, 220 busur, density 0,0911, rata-rata derajat 6,29.
 - Rujukan yang paling sering dikutip bersama antara lain preservation technology,
   ABC classification, carbon-constrained EOQ, Industry 4.0, dan bullwhip effect.
+- Angka ini lebih kecil dari hasil sebelum penggabungan duplikat, karena satu
+  rekaman kembar sebelumnya menambah bobot pada semua pasangan dari daftar
+  referensi yang sama.
+
+Jaringan kopling bibliografis (bobot minimal 1):
+
+- 61 simpul, 76 busur, density 0,0415, rata-rata derajat 2,49.
+- 61 dari 103 paper yang punya referensi ikut terhubung; 19 pasangan berbagi
+  minimal dua referensi.
+- Pasangan terkuat berbagi 11 referensi, misalnya dua paper tentang kebijakan
+  persediaan multi-kriteria dan dua paper tentang pull policy pada sistem
+  manufaktur hibrida.
 
 Jaringan penulis:
 
 - 407 penulis, 816 busur, density 0,009876.
-- 13 penulis menulis lebih dari satu paper seed.
+- 10 penulis menulis lebih dari satu paper seed.
 - Lina Gozali menulis 3 paper, terbanyak di sampel ini.
 
 Jaringan kata kunci:
 
 - 720 kata kunci, 3.805 busur, density 0,0147.
-- 104 kata kunci muncul di minimal dua paper.
-- inventory management muncul di 40 paper, safety stock 13, demand forecasting
+- 95 kata kunci muncul di minimal dua paper.
+- inventory management muncul di 39 paper, safety stock 13, demand forecasting
   11, sensitivity analysis 7, production planning 7.
 
 ### 5.3 Pengujian aplikasi
@@ -149,7 +170,7 @@ Jaringan kata kunci:
 - Seluruh modul Python berhasil dikompilasi.
 - Aplikasi berjalan headless dan merespons HTTP 200.
 - Halaman beranda, crawler, dan jaringan paper bisa dibuka lewat menu.
-- Empat mode jaringan paper tampil tanpa error.
+- Lima mode jaringan paper tampil tanpa error, termasuk kopling bibliografis.
 - Build Docker belum diuji lokal karena Docker tidak terpasang di komputer
   pengembang.
 
@@ -162,14 +183,24 @@ ini mengurangi efek tersebut, walau tidak menghilangkan semua tautan template.
 
 Pada jaringan paper, PageRank sitasi lebih tepat dipakai untuk memeringkat
 referensi. Hanya ada 2 busur sesama seed, jadi paper seed hampir tidak saling
-menaikkan skor. Sebaliknya, ko-sitasi dan kata kunci lebih membantu melihat
-klaster tema.
+menaikkan skor. Sebaliknya, ko-sitasi, kopling, dan kata kunci lebih membantu
+melihat klaster tema.
 
 Ko-sitasi bersifat retrospektif karena bergantung pada paper yang sudah terbit
-dan mengutip pasangan referensi yang sama. Bibliographic coupling bersifat
+dan mengutip pasangan referensi yang sama. Kopling bibliografis bersifat
 prospektif: dua paper dihubungkan kalau punya referensi yang sama, sehingga
-paper baru bisa langsung terlihat dekat dengan paper lain. Jaringan itu belum
-dibuat dan menjadi pengembangan berikutnya.
+paper baru bisa langsung terlihat dekat dengan paper lain. Di aplikasi ini
+kopling terbentuk dari 103 paper yang punya referensi dan menghasilkan 61
+simpul serta 76 busur, jauh lebih padat daripada 2 busur sitasi sesama seed.
+Untuk sampel yang kecil dan baru, kopling lebih informatif karena tidak
+menunggu paper seed saling mengutip. Ko-sitasi tetap berguna untuk melihat
+rujukan yang menjadi dasar bersama.
+
+Satu rekaman kembar dari WoS sempat membuat bobot ko-sitasi dobel, karena
+daftar referensinya identik dengan rekaman pasangannya. Setelah digabung,
+jaringan ko-sitasi turun menjadi 70 simpul dan 220 busur. Ini menunjukkan
+pembersihan duplikat bukan cuma merapikan tabel, tapi juga mengubah hasil
+analisis.
 
 Dengan dua modul dalam satu aplikasi, alur kerja jadi lebih singkat. Analisis
 tautan website dan analisis bibliografi paper bisa didemokan dari satu
@@ -242,9 +273,9 @@ aplikasi-crawler-pagerank/
 
 Data paper di `data/processed/` terdiri atas `paper_master.csv`,
 `relasi_referensi.csv`, `relasi_penulis.csv`, `relasi_kata_kunci.csv`,
-`tanpa_referensi.csv`, dan folder `sitasi/`, `kositasi/`, `penulis/`,
-`kata_kunci/`. Tiap folder jaringan berisi `nodes.csv`, `edges.csv`, dan
-`graph.graphml`.
+`tanpa_referensi.csv`, `duplikat_digabung.csv`, dan folder `sitasi/`,
+`kositasi/`, `kopling/`, `penulis/`, `kata_kunci/`. Tiap folder jaringan
+berisi `nodes.csv`, `edges.csv`, dan `graph.graphml`.
 
 ## 9. Keterbatasan
 
@@ -253,23 +284,23 @@ Data paper di `data/processed/` terdiri atas `paper_master.csv`,
 - Crawl besar bergantung pada kecepatan server target. Jeda request perlu
   diatur supaya tidak membebani server.
 - Data paper masih gabungan Scopus dan Web of Science. Kalau hanya Scopus,
-  jumlah paper ber-DOI menjadi 105; kalau hanya WoS, 20.
-- 9 paper tidak punya daftar referensi.
+  jumlah paper ber-DOI menjadi 105; kalau hanya WoS, 19.
+- 9 paper tidak punya daftar referensi, jadi tidak bisa masuk jaringan kopling
+  dan tidak menambah busur ko-sitasi.
 - Satu paper tidak ditemukan di OpenAlex.
 - Hanya 12 dari 115 paper yang PDF-nya berhasil diunduh.
-- Bibliographic coupling belum ada.
 - Build Docker belum diuji lokal.
 
 ## 10. Kesimpulan
 
 Aplikasi Web Mining sudah menggabungkan crawler PageRank dan jaringan paper
 dalam satu menu. Modul crawler bisa mengambil halaman, membentuk graph tautan,
-dan menghitung PageRank. Modul paper membangun empat jaringan dari 113 paper
+dan menghitung PageRank. Modul paper membangun lima jaringan dari 112 paper
 dan 3.355 referensi unik. Aplikasi sudah disiapkan untuk server kampus pada
 port 9006.
 
-Pengembangan berikutnya: menambahkan bibliographic coupling dan menyaring paper
-seed ke satu basis data.
+Pengembangan berikutnya: menyaring paper seed ke satu basis data dan memakai
+isi PDF untuk melengkapi metadata yang tidak tersedia di OpenAlex.
 
 ## 11. Referensi
 

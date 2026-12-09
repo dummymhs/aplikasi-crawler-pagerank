@@ -1,22 +1,24 @@
 LAPORAN TAHAP 2 - PEMBERSIHAN METADATA DAN RELASI
-Dibuat: 2026-12-05T17:18:47
+Dibuat: 2026-12-09T22:15:05
 
-Paper diproses              : 113
-  metadata dari OpenAlex    : 112
+Paper diproses              : 112
+Rekaman kembar digabung     : 1
+  buang 10.21680/2176-9036.2026v18n1id42531 -> pakai 10.21680/2176-9036.2026v18n1id37490
+  metadata dari OpenAlex    : 111
   metadata dari tidak ketemu: 1
 
-Punya daftar referensi      : 104 (92.0%)
+Punya daftar referensi      : 103 (92.0%)
 Tanpa daftar referensi      : 9
-Referensi mentah (gabungan) : 3513
+Referensi mentah (gabungan) : 3479
 Referensi unik              : 3355
   ketemu judul/DOI          : 3331
-  ada di dalam 113 seed     : 2
+  ada di dalam 112 seed : 2
 Rata-rata per paper         : 31.1
-Median per paper            : 25
+Median per paper            : 24.5
 Terbanyak satu paper        : 140
 
-Paper dengan penulis        : 113
-Paper dengan kata kunci     : 112
+Paper dengan penulis        : 112
+Paper dengan kata kunci     : 111
 
 Contoh paper tanpa referensi:
   10.1049/icp.2023.3343 | OpenAlex | A system dynamics approach of a laptop manufacturing supply chain operation simu

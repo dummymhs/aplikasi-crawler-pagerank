@@ -337,16 +337,16 @@ inventory management,human-machine interaction,1
 inventory management,robot mobility,1
 inventory management,thingspeak,1
 inventory management,warehouse automation,1
-inventory management,contribution margin,2
-inventory management,customer satisfaction,2
-inventory management,delivery time,2
-inventory management,financial cycles,2
-inventory management,furniture industry,2
-inventory management,microenterprises,2
-inventory management,performance measurement,2
-inventory management,small business management,2
-inventory management,small business sustainability,2
-inventory management,strategic performance indicators,2
+inventory management,contribution margin,1
+inventory management,customer satisfaction,1
+inventory management,delivery time,1
+inventory management,financial cycles,1
+inventory management,furniture industry,1
+inventory management,microenterprises,1
+inventory management,performance measurement,1
+inventory management,small business management,1
+inventory management,small business sustainability,1
+inventory management,strategic performance indicators,1
 inventory management,color density,1
 inventory management,deep learning,1
 inventory management,ensemble regression,1
@@ -1130,15 +1130,15 @@ chance-constrained programming,transshipment costs,1
 maxwell-boltzmann distribution,delivery time,1
 maxwell-boltzmann distribution,transshipment costs,1
 delivery time,transshipment costs,1
-delivery time,contribution margin,2
-delivery time,customer satisfaction,2
-delivery time,financial cycles,2
-delivery time,furniture industry,2
-delivery time,microenterprises,2
-delivery time,performance measurement,2
-delivery time,small business management,2
-delivery time,small business sustainability,2
-delivery time,strategic performance indicators,2
+delivery time,contribution margin,1
+delivery time,customer satisfaction,1
+delivery time,financial cycles,1
+delivery time,furniture industry,1
+delivery time,microenterprises,1
+delivery time,performance measurement,1
+delivery time,small business management,1
+delivery time,small business sustainability,1
+delivery time,strategic performance indicators,1
 production-inventory systems,base-stock policy,1
 production-inventory systems,convex cost functions,1
 production-inventory systems,lost sales,1
@@ -3645,42 +3645,42 @@ warehouse automation,thingspeak,1
 robot mobility,human-machine interaction,1
 robot mobility,thingspeak,1
 thingspeak,human-machine interaction,1
-performance measurement,contribution margin,2
-performance measurement,customer satisfaction,2
-performance measurement,financial cycles,2
-performance measurement,furniture industry,2
-performance measurement,microenterprises,2
-performance measurement,small business management,2
-performance measurement,small business sustainability,2
-performance measurement,strategic performance indicators,2
-microenterprises,contribution margin,2
-microenterprises,customer satisfaction,2
-microenterprises,financial cycles,2
-microenterprises,furniture industry,2
-microenterprises,small business management,2
-microenterprises,small business sustainability,2
-microenterprises,strategic performance indicators,2
-furniture industry,contribution margin,2
-furniture industry,customer satisfaction,2
-furniture industry,financial cycles,2
-furniture industry,small business management,2
-furniture industry,small business sustainability,2
-furniture industry,strategic performance indicators,2
-strategic performance indicators,contribution margin,2
-strategic performance indicators,customer satisfaction,2
-strategic performance indicators,financial cycles,2
-strategic performance indicators,small business management,2
-strategic performance indicators,small business sustainability,2
-small business management,contribution margin,2
-small business management,customer satisfaction,2
-small business management,financial cycles,2
-small business management,small business sustainability,2
-customer satisfaction,contribution margin,2
-customer satisfaction,financial cycles,2
-customer satisfaction,small business sustainability,2
-financial cycles,contribution margin,2
-financial cycles,small business sustainability,2
-contribution margin,small business sustainability,2
+performance measurement,contribution margin,1
+performance measurement,customer satisfaction,1
+performance measurement,financial cycles,1
+performance measurement,furniture industry,1
+performance measurement,microenterprises,1
+performance measurement,small business management,1
+performance measurement,small business sustainability,1
+performance measurement,strategic performance indicators,1
+microenterprises,contribution margin,1
+microenterprises,customer satisfaction,1
+microenterprises,financial cycles,1
+microenterprises,furniture industry,1
+microenterprises,small business management,1
+microenterprises,small business sustainability,1
+microenterprises,strategic performance indicators,1
+furniture industry,contribution margin,1
+furniture industry,customer satisfaction,1
+furniture industry,financial cycles,1
+furniture industry,small business management,1
+furniture industry,small business sustainability,1
+furniture industry,strategic performance indicators,1
+strategic performance indicators,contribution margin,1
+strategic performance indicators,customer satisfaction,1
+strategic performance indicators,financial cycles,1
+strategic performance indicators,small business management,1
+strategic performance indicators,small business sustainability,1
+small business management,contribution margin,1
+small business management,customer satisfaction,1
+small business management,financial cycles,1
+small business management,small business sustainability,1
+customer satisfaction,contribution margin,1
+customer satisfaction,financial cycles,1
+customer satisfaction,small business sustainability,1
+financial cycles,contribution margin,1
+financial cycles,small business sustainability,1
+contribution margin,small business sustainability,1
 color density,ensemble regression,1
 color density,feature engineering,1
 color density,long short-term memory networks,1

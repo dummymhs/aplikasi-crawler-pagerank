@@ -12,7 +12,7 @@
   <data key="d1">safety stock</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">13</data>
-  <data key="d4">0.0102693176</data>
+  <data key="d4">0.0103523029</data>
   <data key="d5">87</data>
   <data key="d6">110</data>
 </node>
@@ -20,17 +20,17 @@
   <data key="d0">kata_kunci</data>
   <data key="d1">inventory management</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">40</data>
-  <data key="d4">0.0328441306</data>
+  <data key="d3">39</data>
+  <data key="d4">0.0327166444</data>
   <data key="d5">268</data>
-  <data key="d6">327</data>
+  <data key="d6">317</data>
 </node>
 <node id="software agents">
   <data key="d0">kata_kunci</data>
   <data key="d1">software agents</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009979033</data>
+  <data key="d4">0.001007587</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -39,7 +39,7 @@
   <data key="d1">replenishment planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009979033</data>
+  <data key="d4">0.001007587</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -48,7 +48,7 @@
   <data key="d1">stockout prevention</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009979033</data>
+  <data key="d4">0.001007587</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -57,7 +57,7 @@
   <data key="d1">demand uncertainty</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0031245719</data>
+  <data key="d4">0.0031519265</data>
   <data key="d5">28</data>
   <data key="d6">32</data>
 </node>
@@ -66,7 +66,7 @@
   <data key="d1">supply uncertainty</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009979033</data>
+  <data key="d4">0.001007587</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -75,7 +75,7 @@
   <data key="d1">demand forecasting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">11</data>
-  <data key="d4">0.0097565895</data>
+  <data key="d4">0.0098369262</data>
   <data key="d5">86</data>
   <data key="d6">103</data>
 </node>
@@ -84,7 +84,7 @@
   <data key="d1">backorders</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0036714377</data>
+  <data key="d4">0.0037429663</data>
   <data key="d5">37</data>
   <data key="d6">37</data>
 </node>
@@ -93,7 +93,7 @@
   <data key="d1">supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009979033</data>
+  <data key="d4">0.001007587</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -102,7 +102,7 @@
   <data key="d1">dependent demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -111,7 +111,7 @@
   <data key="d1">material requirements planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">6</data>
-  <data key="d4">0.0050930882</data>
+  <data key="d4">0.0051372087</data>
   <data key="d5">44</data>
   <data key="d6">56</data>
 </node>
@@ -120,7 +120,7 @@
   <data key="d1">defective components</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -129,7 +129,7 @@
   <data key="d1">random variables</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -138,7 +138,7 @@
   <data key="d1">supply chain reliability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -147,7 +147,7 @@
   <data key="d1">supply risk</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -156,7 +156,7 @@
   <data key="d1">manufacturing companies</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -165,7 +165,7 @@
   <data key="d1">cost accounting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010393098</data>
+  <data key="d4">0.0010477613</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -174,7 +174,7 @@
   <data key="d1">decision support system</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0016081982</data>
+  <data key="d4">0.0016171318</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -183,7 +183,7 @@
   <data key="d1">procurement decisions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009575913</data>
+  <data key="d4">0.0009646126</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -192,7 +192,7 @@
   <data key="d1">simulation-based optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0012771205</data>
+  <data key="d4">0.0012857649</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -201,7 +201,7 @@
   <data key="d1">cost estimation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009575913</data>
+  <data key="d4">0.0009646126</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -210,7 +210,7 @@
   <data key="d1">textile industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009575913</data>
+  <data key="d4">0.0009646126</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -219,7 +219,7 @@
   <data key="d1">volatile demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009575913</data>
+  <data key="d4">0.0009646126</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -273,7 +273,7 @@
   <data key="d1">economic order quantity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">6</data>
-  <data key="d4">0.0044070672</data>
+  <data key="d4">0.0044352658</data>
   <data key="d5">40</data>
   <data key="d6">45</data>
 </node>
@@ -282,7 +282,7 @@
   <data key="d1">carbon emission cap</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006833407</data>
+  <data key="d4">0.0006855582</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -291,7 +291,7 @@
   <data key="d1">greenhouse gas emissions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006833407</data>
+  <data key="d4">0.0006855582</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -300,7 +300,7 @@
   <data key="d1">green purchasing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006833407</data>
+  <data key="d4">0.0006855582</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -309,7 +309,7 @@
   <data key="d1">inventory cost minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0030999033</data>
+  <data key="d4">0.003122613</data>
   <data key="d5">26</data>
   <data key="d6">26</data>
 </node>
@@ -318,7 +318,7 @@
   <data key="d1">business simulators</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -327,7 +327,7 @@
   <data key="d1">automotive supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -336,7 +336,7 @@
   <data key="d1">production planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">7</data>
-  <data key="d4">0.0060587025</data>
+  <data key="d4">0.0061099778</data>
   <data key="d5">55</data>
   <data key="d6">64</data>
 </node>
@@ -345,7 +345,7 @@
   <data key="d1">supplier evaluation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -354,7 +354,7 @@
   <data key="d1">lead time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0022347941</data>
+  <data key="d4">0.0022478948</data>
   <data key="d5">23</data>
   <data key="d6">23</data>
 </node>
@@ -363,7 +363,7 @@
   <data key="d1">real-time visualization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -372,7 +372,7 @@
   <data key="d1">lean manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019471941</data>
+  <data key="d4">0.0019590338</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -381,7 +381,7 @@
   <data key="d1">Six Sigma</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -390,7 +390,7 @@
   <data key="d1">Industry 5.0</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -399,7 +399,7 @@
   <data key="d1">digital enterprise</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -408,7 +408,7 @@
   <data key="d1">React applications</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -417,7 +417,7 @@
   <data key="d1">interactive dashboard</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012662679</data>
+  <data key="d4">0.0012756732</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -426,7 +426,7 @@
   <data key="d1">order picking efficiency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -435,7 +435,7 @@
   <data key="d1">apparel industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0021234741</data>
+  <data key="d4">0.0021329192</data>
   <data key="d5">15</data>
   <data key="d6">15</data>
 </node>
@@ -444,7 +444,7 @@
   <data key="d1">fabric cutting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -453,7 +453,7 @@
   <data key="d1">value stream mapping</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -462,7 +462,7 @@
   <data key="d1">spaghetti diagram</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -471,7 +471,7 @@
   <data key="d1">work study</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -480,7 +480,7 @@
   <data key="d1">visual management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -489,7 +489,7 @@
   <data key="d1">waste elimination</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -498,7 +498,7 @@
   <data key="d1">bottleneck analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012825908</data>
+  <data key="d4">0.0012846795</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -507,7 +507,7 @@
   <data key="d1">pump manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0012730546</data>
+  <data key="d4">0.0012844019</data>
   <data key="d5">10</data>
   <data key="d6">11</data>
 </node>
@@ -516,7 +516,7 @@
   <data key="d1">level of service</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0028475909</data>
+  <data key="d4">0.0028641991</data>
   <data key="d5">31</data>
   <data key="d6">31</data>
 </node>
@@ -525,7 +525,7 @@
   <data key="d1">raw material inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0027545326</data>
+  <data key="d4">0.0027701531</data>
   <data key="d5">23</data>
   <data key="d6">26</data>
 </node>
@@ -534,7 +534,7 @@
   <data key="d1">finished goods inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0015870499</data>
+  <data key="d4">0.0015953295</data>
   <data key="d5">14</data>
   <data key="d6">15</data>
 </node>
@@ -543,7 +543,7 @@
   <data key="d1">material waste reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -552,7 +552,7 @@
   <data key="d1">offsite construction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -561,7 +561,7 @@
   <data key="d1">multimodal AI</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -570,7 +570,7 @@
   <data key="d1">variational autoencoder</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -579,7 +579,7 @@
   <data key="d1">LiDAR scanning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -588,7 +588,7 @@
   <data key="d1">hierarchical clustering</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -597,7 +597,7 @@
   <data key="d1">resource efficiency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -606,7 +606,7 @@
   <data key="d1">sustainable construction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011461774</data>
+  <data key="d4">0.0011553535</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -615,7 +615,7 @@
   <data key="d1">ABC classification</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009166776</data>
+  <data key="d4">0.0009242015</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -624,7 +624,7 @@
   <data key="d1">multi-attribute group decision making</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009166776</data>
+  <data key="d4">0.0009242015</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -633,7 +633,7 @@
   <data key="d1">Pythagorean fuzzy sets</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009166776</data>
+  <data key="d4">0.0009242015</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -642,7 +642,7 @@
   <data key="d1">best-worst method</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009166776</data>
+  <data key="d4">0.0009242015</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -651,7 +651,7 @@
   <data key="d1">inventory cost</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009166776</data>
+  <data key="d4">0.0009242015</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -660,7 +660,7 @@
   <data key="d1">rework</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -669,7 +669,7 @@
   <data key="d1">failure severity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -678,7 +678,7 @@
   <data key="d1">defective products</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0031933186</data>
+  <data key="d4">0.0032070358</data>
   <data key="d5">34</data>
   <data key="d6">34</data>
 </node>
@@ -687,7 +687,7 @@
   <data key="d1">inspection policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -696,7 +696,7 @@
   <data key="d1">quality control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0031617033</data>
+  <data key="d4">0.003180652</data>
   <data key="d5">32</data>
   <data key="d6">32</data>
 </node>
@@ -705,7 +705,7 @@
   <data key="d1">cycle length optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -714,7 +714,7 @@
   <data key="d1">total cost minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0023697382</data>
+  <data key="d4">0.0023784088</data>
   <data key="d5">21</data>
   <data key="d6">21</data>
 </node>
@@ -723,7 +723,7 @@
   <data key="d1">metaheuristic algorithms</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -732,7 +732,7 @@
   <data key="d1">genetic algorithm</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0025427963</data>
+  <data key="d4">0.0025541053</data>
   <data key="d5">27</data>
   <data key="d6">27</data>
 </node>
@@ -741,7 +741,7 @@
   <data key="d1">invasive weed optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -750,7 +750,7 @@
   <data key="d1">grey wolf optimizer</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -759,7 +759,7 @@
   <data key="d1">Harris Hawks Optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -768,7 +768,7 @@
   <data key="d1">response surface methodology</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -777,7 +777,7 @@
   <data key="d1">TOPSIS</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -786,7 +786,7 @@
   <data key="d1">algorithm ranking</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015158206</data>
+  <data key="d4">0.0015236112</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -795,7 +795,7 @@
   <data key="d1">multi-objective optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.002822617</data>
+  <data key="d4">0.0028906191</data>
   <data key="d5">27</data>
   <data key="d6">27</data>
 </node>
@@ -804,7 +804,7 @@
   <data key="d1">multi-item inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0028809612</data>
+  <data key="d4">0.0029467148</data>
   <data key="d5">26</data>
   <data key="d6">26</data>
 </node>
@@ -813,7 +813,7 @@
   <data key="d1">fuzzy numbers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008632894</data>
+  <data key="d4">0.0009112878</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -822,7 +822,7 @@
   <data key="d1">chance-constrained programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008632894</data>
+  <data key="d4">0.0009112878</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -831,7 +831,7 @@
   <data key="d1">Maxwell-Boltzmann distribution</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008632894</data>
+  <data key="d4">0.0009112878</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -839,17 +839,17 @@
   <data key="d0">kata_kunci</data>
   <data key="d1">delivery time</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">3</data>
-  <data key="d4">0.0023214552</data>
+  <data key="d3">2</data>
+  <data key="d4">0.0019532488</data>
   <data key="d5">17</data>
-  <data key="d6">27</data>
+  <data key="d6">17</data>
 </node>
 <node id="transshipment costs">
   <data key="d0">kata_kunci</data>
   <data key="d1">transshipment costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008632894</data>
+  <data key="d4">0.0009112878</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -858,7 +858,7 @@
   <data key="d1">production-inventory systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -867,7 +867,7 @@
   <data key="d1">lost sales</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -876,7 +876,7 @@
   <data key="d1">base-stock policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -885,7 +885,7 @@
   <data key="d1">convex cost functions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -894,7 +894,7 @@
   <data key="d1">state-dependent service rates</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -903,7 +903,7 @@
   <data key="d1">Norton's theorem</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -912,7 +912,7 @@
   <data key="d1">Poisson demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012633694</data>
+  <data key="d4">0.0012639006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -921,7 +921,7 @@
   <data key="d1">work-in-process inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0022166229</data>
+  <data key="d4">0.002218998</data>
   <data key="d5">14</data>
   <data key="d6">14</data>
 </node>
@@ -930,7 +930,7 @@
   <data key="d1">two-warehouse inventory model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001005469</data>
+  <data key="d4">0.0010082493</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -939,7 +939,7 @@
   <data key="d1">deteriorating items</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0027405758</data>
+  <data key="d4">0.002753368</data>
   <data key="d5">24</data>
   <data key="d6">25</data>
 </node>
@@ -948,7 +948,7 @@
   <data key="d1">preservation technology investment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0025791721</data>
+  <data key="d4">0.0025897687</data>
   <data key="d5">20</data>
   <data key="d6">22</data>
 </node>
@@ -957,7 +957,7 @@
   <data key="d1">interval numbers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001005469</data>
+  <data key="d4">0.0010082493</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -966,7 +966,7 @@
   <data key="d1">time-varying demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019053663</data>
+  <data key="d4">0.0019101638</data>
   <data key="d5">15</data>
   <data key="d6">15</data>
 </node>
@@ -975,7 +975,7 @@
   <data key="d1">backlogging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001005469</data>
+  <data key="d4">0.0010082493</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -984,7 +984,7 @@
   <data key="d1">optimal ordering policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001005469</data>
+  <data key="d4">0.0010082493</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -993,7 +993,7 @@
   <data key="d1">cycle length</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019608921</data>
+  <data key="d4">0.0019660849</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1002,7 +1002,7 @@
   <data key="d1">inflation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000996475</data>
+  <data key="d4">0.0010024309</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -1011,7 +1011,7 @@
   <data key="d1">shortages</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000996475</data>
+  <data key="d4">0.0010024309</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -1020,7 +1020,7 @@
   <data key="d1">partial backlogging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000996475</data>
+  <data key="d4">0.0010024309</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -1029,7 +1029,7 @@
   <data key="d1">quadratic demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000996475</data>
+  <data key="d4">0.0010024309</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -1038,7 +1038,7 @@
   <data key="d1">optimal cycle time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0025199049</data>
+  <data key="d4">0.00253005</data>
   <data key="d5">20</data>
   <data key="d6">21</data>
 </node>
@@ -1047,7 +1047,7 @@
   <data key="d1">holding cost</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0028688317</data>
+  <data key="d4">0.0028831604</data>
   <data key="d5">25</data>
   <data key="d6">27</data>
 </node>
@@ -1056,7 +1056,7 @@
   <data key="d1">inventory model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000946106</data>
+  <data key="d4">0.0009479985</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1065,7 +1065,7 @@
   <data key="d1">stock-dependent demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000946106</data>
+  <data key="d4">0.0009479985</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1074,7 +1074,7 @@
   <data key="d1">promotional effort</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000946106</data>
+  <data key="d4">0.0009479985</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1083,7 +1083,7 @@
   <data key="d1">environmental emissions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000946106</data>
+  <data key="d4">0.0009479985</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1092,7 +1092,7 @@
   <data key="d1">profit sharing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000946106</data>
+  <data key="d4">0.0009479985</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1101,7 +1101,7 @@
   <data key="d1">artificial intelligence integration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009148112</data>
+  <data key="d4">0.0009170563</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1110,7 +1110,7 @@
   <data key="d1">AI adoption drivers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009148112</data>
+  <data key="d4">0.0009170563</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1119,7 +1119,7 @@
   <data key="d1">multi-criteria decision making</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0023256984</data>
+  <data key="d4">0.0023340208</data>
   <data key="d5">19</data>
   <data key="d6">20</data>
 </node>
@@ -1128,7 +1128,7 @@
   <data key="d1">fuzzy analytic hierarchy process</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009148112</data>
+  <data key="d4">0.0009170563</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1137,7 +1137,7 @@
   <data key="d1">sensitivity analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">7</data>
-  <data key="d4">0.0060895012</data>
+  <data key="d4">0.0061317518</data>
   <data key="d5">53</data>
   <data key="d6">58</data>
 </node>
@@ -1146,7 +1146,7 @@
   <data key="d1">industrial process optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009148112</data>
+  <data key="d4">0.0009170563</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1155,7 +1155,7 @@
   <data key="d1">technology adoption</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009148112</data>
+  <data key="d4">0.0009170563</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1164,7 +1164,7 @@
   <data key="d1">digital twin</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020398692</data>
+  <data key="d4">0.0020522589</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1173,7 +1173,7 @@
   <data key="d1">blockchain traceability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1182,7 +1182,7 @@
   <data key="d1">carbon cap-and-trade</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1191,7 +1191,7 @@
   <data key="d1">carbon accounting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1200,7 +1200,7 @@
   <data key="d1">IoT monitoring</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1209,7 +1209,7 @@
   <data key="d1">production cycle time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0024937655</data>
+  <data key="d4">0.0025064568</data>
   <data key="d5">22</data>
   <data key="d6">22</data>
 </node>
@@ -1218,7 +1218,7 @@
   <data key="d1">carbon emission reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1227,7 +1227,7 @@
   <data key="d1">sustainable manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011166676</data>
+  <data key="d4">0.0011207178</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -1236,7 +1236,7 @@
   <data key="d1">Industry 4.0</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">6</data>
-  <data key="d4">0.0045901791</data>
+  <data key="d4">0.0046204348</data>
   <data key="d5">38</data>
   <data key="d6">41</data>
 </node>
@@ -1245,7 +1245,7 @@
   <data key="d1">production control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1254,7 +1254,7 @@
   <data key="d1">deteriorating inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1263,7 +1263,7 @@
   <data key="d1">stochastic demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0018298005</data>
+  <data key="d4">0.0018413948</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -1272,7 +1272,7 @@
   <data key="d1">semi-Markov processes</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1281,7 +1281,7 @@
   <data key="d1">Itô stochastic differential equations</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1290,7 +1290,7 @@
   <data key="d1">discounted cost minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1299,7 +1299,7 @@
   <data key="d1">Hamilton-Jacobi-Bellman equation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1308,7 +1308,7 @@
   <data key="d1">optimal control policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1317,7 +1317,7 @@
   <data key="d1">non-exponential distributions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1326,7 +1326,7 @@
   <data key="d1">coefficient of variation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012806341</data>
+  <data key="d4">0.001289499</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1335,7 +1335,7 @@
   <data key="d1">reserve stock</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009139118</data>
+  <data key="d4">0.0009174679</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -1344,7 +1344,7 @@
   <data key="d1">random yield</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.001464171</data>
+  <data key="d4">0.0014705474</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -1353,7 +1353,7 @@
   <data key="d1">ordering cost</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0013834831</data>
+  <data key="d4">0.0013893764</data>
   <data key="d5">11</data>
   <data key="d6">13</data>
 </node>
@@ -1362,7 +1362,7 @@
   <data key="d1">supply chain uncertainty</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019849945</data>
+  <data key="d4">0.0019912456</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1371,7 +1371,7 @@
   <data key="d1">additive ratio assessment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010435856</data>
+  <data key="d4">0.0010454345</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1380,7 +1380,7 @@
   <data key="d1">warehouse management systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0021455559</data>
+  <data key="d4">0.0021497363</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1389,7 +1389,7 @@
   <data key="d1">material handling technology</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010435856</data>
+  <data key="d4">0.0010454345</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1398,7 +1398,7 @@
   <data key="d1">automated guided vehicles</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0017674284</data>
+  <data key="d4">0.0017700583</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -1407,7 +1407,7 @@
   <data key="d1">collaborative robotics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010435856</data>
+  <data key="d4">0.0010454345</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1416,7 +1416,7 @@
   <data key="d1">unmanned aerial vehicles</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0018511849</data>
+  <data key="d4">0.0018534988</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1425,7 +1425,7 @@
   <data key="d1">technology prioritization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010435856</data>
+  <data key="d4">0.0010454345</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1506,7 +1506,7 @@
   <data key="d1">steel industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007636227</data>
+  <data key="d4">0.0007698112</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1515,7 +1515,7 @@
   <data key="d1">state transition probability matrix</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007636227</data>
+  <data key="d4">0.0007698112</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1524,7 +1524,7 @@
   <data key="d1">differential evolution</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007636227</data>
+  <data key="d4">0.0007698112</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1533,7 +1533,7 @@
   <data key="d1">self-adaptive mutation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007636227</data>
+  <data key="d4">0.0007698112</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1542,7 +1542,7 @@
   <data key="d1">perishable inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000945287</data>
+  <data key="d4">0.0009476303</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1551,7 +1551,7 @@
   <data key="d1">quality defects</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000945287</data>
+  <data key="d4">0.0009476303</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1560,7 +1560,7 @@
   <data key="d1">inspection timing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000945287</data>
+  <data key="d4">0.0009476303</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1569,7 +1569,7 @@
   <data key="d1">replenishment policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000945287</data>
+  <data key="d4">0.0009476303</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1578,7 +1578,7 @@
   <data key="d1">mixed-integer nonlinear programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019796542</data>
+  <data key="d4">0.0019855425</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1587,7 +1587,7 @@
   <data key="d1">decomposition method</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0023247385</data>
+  <data key="d4">0.0023393192</data>
   <data key="d5">24</data>
   <data key="d6">24</data>
 </node>
@@ -1596,7 +1596,7 @@
   <data key="d1">cold chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000945287</data>
+  <data key="d4">0.0009476303</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -1605,7 +1605,7 @@
   <data key="d1">production scheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">5</data>
-  <data key="d4">0.0043797982</data>
+  <data key="d4">0.0044074774</data>
   <data key="d5">39</data>
   <data key="d6">41</data>
 </node>
@@ -1614,7 +1614,7 @@
   <data key="d1">unrelated parallel machines</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1623,7 +1623,7 @@
   <data key="d1">no-wait scheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1632,7 +1632,7 @@
   <data key="d1">outsourcing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1641,7 +1641,7 @@
   <data key="d1">dispatching center</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1650,7 +1650,7 @@
   <data key="d1">fog computing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1659,7 +1659,7 @@
   <data key="d1">mixed-integer linear programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019483</data>
+  <data key="d4">0.0019525881</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -1668,7 +1668,7 @@
   <data key="d1">teaching-learning-based optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1677,7 +1677,7 @@
   <data key="d1">image processing system</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012205665</data>
+  <data key="d4">0.0012241094</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1686,7 +1686,7 @@
   <data key="d1">production cost reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020897185</data>
+  <data key="d4">0.0021015262</data>
   <data key="d5">21</data>
   <data key="d6">21</data>
 </node>
@@ -1695,7 +1695,7 @@
   <data key="d1">lean logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009206901</data>
+  <data key="d4">0.0009223758</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1704,7 +1704,7 @@
   <data key="d1">supplier performance evaluation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009206901</data>
+  <data key="d4">0.0009223758</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1713,7 +1713,7 @@
   <data key="d1">supplier selection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009206901</data>
+  <data key="d4">0.0009223758</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1722,7 +1722,7 @@
   <data key="d1">vehicle routing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0021470762</data>
+  <data key="d4">0.0021494329</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -1731,7 +1731,7 @@
   <data key="d1">inventory synchronization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009206901</data>
+  <data key="d4">0.0009223758</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1740,7 +1740,7 @@
   <data key="d1">lighting industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009206901</data>
+  <data key="d4">0.0009223758</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -1749,7 +1749,7 @@
   <data key="d1">additive manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0039622106</data>
+  <data key="d4">0.003978259</data>
   <data key="d5">37</data>
   <data key="d6">40</data>
 </node>
@@ -1758,7 +1758,7 @@
   <data key="d1">3D printing market</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1767,7 +1767,7 @@
   <data key="d1">economic growth</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1776,7 +1776,7 @@
   <data key="d1">mobility</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1785,7 +1785,7 @@
   <data key="d1">electric vehicles</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1794,7 +1794,7 @@
   <data key="d1">automotive industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1803,7 +1803,7 @@
   <data key="d1">aerospace industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1812,7 +1812,7 @@
   <data key="d1">weight loss</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0023279344</data>
+  <data key="d4">0.0023382906</data>
   <data key="d5">23</data>
   <data key="d6">24</data>
 </node>
@@ -1821,7 +1821,7 @@
   <data key="d1">transport sector</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1830,7 +1830,7 @@
   <data key="d1">supply chain transformation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1839,7 +1839,7 @@
   <data key="d1">European Union</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1848,7 +1848,7 @@
   <data key="d1">macroeconomic indicators</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012312701</data>
+  <data key="d4">0.0012335942</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -1911,7 +1911,7 @@
   <data key="d1">spare parts inventory management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008294781</data>
+  <data key="d4">0.0008314655</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1920,7 +1920,7 @@
   <data key="d1">backorder costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008294781</data>
+  <data key="d4">0.0008314655</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1929,7 +1929,7 @@
   <data key="d1">mean time to failure</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008294781</data>
+  <data key="d4">0.0008314655</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1938,7 +1938,7 @@
   <data key="d1">maintenance strategy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008294781</data>
+  <data key="d4">0.0008314655</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1947,7 +1947,7 @@
   <data key="d1">lot sizing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0014381631</data>
+  <data key="d4">0.0014476899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -1956,7 +1956,7 @@
   <data key="d1">semiconductor manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007290239</data>
+  <data key="d4">0.0007318241</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1965,7 +1965,7 @@
   <data key="d1">stochastic optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007290239</data>
+  <data key="d4">0.0007318241</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -1974,7 +1974,7 @@
   <data key="d1">cost minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0014392123</data>
+  <data key="d4">0.0014479162</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -1983,7 +1983,7 @@
   <data key="d1">big data analytics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0017285589</data>
+  <data key="d4">0.0017401148</data>
   <data key="d5">15</data>
   <data key="d6">15</data>
 </node>
@@ -1992,7 +1992,7 @@
   <data key="d1">digital manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2001,7 +2001,7 @@
   <data key="d1">large language models</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020695218</data>
+  <data key="d4">0.0020796973</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -2010,7 +2010,7 @@
   <data key="d1">computational complexity reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2019,7 +2019,7 @@
   <data key="d1">supply chain management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">5</data>
-  <data key="d4">0.0047846589</data>
+  <data key="d4">0.0048219762</data>
   <data key="d5">43</data>
   <data key="d6">50</data>
 </node>
@@ -2028,7 +2028,7 @@
   <data key="d1">energy efficiency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2037,7 +2037,7 @@
   <data key="d1">environmental monitoring</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2046,7 +2046,7 @@
   <data key="d1">sustainable supply chain design</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2055,7 +2055,7 @@
   <data key="d1">resource allocation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011538395</data>
+  <data key="d4">0.0011622641</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2064,7 +2064,7 @@
   <data key="d1">generative design</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0022587661</data>
+  <data key="d4">0.0022705173</data>
   <data key="d5">22</data>
   <data key="d6">24</data>
 </node>
@@ -2073,7 +2073,7 @@
   <data key="d1">inventory pooling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2082,7 +2082,7 @@
   <data key="d1">spare parts supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0022587661</data>
+  <data key="d4">0.0022705173</data>
   <data key="d5">22</data>
   <data key="d6">24</data>
 </node>
@@ -2091,7 +2091,7 @@
   <data key="d1">cost model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2100,7 +2100,7 @@
   <data key="d1">life cycle cost</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2109,7 +2109,7 @@
   <data key="d1">part durability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2118,7 +2118,7 @@
   <data key="d1">fuel consumption</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2127,7 +2127,7 @@
   <data key="d1">CO2 emissions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.002242767</data>
+  <data key="d4">0.0022531903</data>
   <data key="d5">23</data>
   <data key="d6">23</data>
 </node>
@@ -2136,7 +2136,7 @@
   <data key="d1">raw material use</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2145,7 +2145,7 @@
   <data key="d1">circular economy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0023799952</data>
+  <data key="d4">0.0023982516</data>
   <data key="d5">24</data>
   <data key="d6">25</data>
 </node>
@@ -2154,7 +2154,7 @@
   <data key="d1">economic-environmental trade-off</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012903785</data>
+  <data key="d4">0.0012984376</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2163,7 +2163,7 @@
   <data key="d1">sterile processing department</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2172,7 +2172,7 @@
   <data key="d1">Lean Six Sigma</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2181,7 +2181,7 @@
   <data key="d1">first pass yield</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2190,7 +2190,7 @@
   <data key="d1">staffing and training</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2199,7 +2199,7 @@
   <data key="d1">sterilization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2208,7 +2208,7 @@
   <data key="d1">decontamination</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2217,7 +2217,7 @@
   <data key="d1">hospital process improvement</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001114103</data>
+  <data key="d4">0.0011227009</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2226,7 +2226,7 @@
   <data key="d1">root cause analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0016847141</data>
+  <data key="d4">0.0016964196</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2235,7 +2235,7 @@
   <data key="d1">life cycle impact assessment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2244,7 +2244,7 @@
   <data key="d1">metal additive manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2253,7 +2253,7 @@
   <data key="d1">ReAct framework</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2262,7 +2262,7 @@
   <data key="d1">supervised fine-tuning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2271,7 +2271,7 @@
   <data key="d1">openLCA</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2280,7 +2280,7 @@
   <data key="d1">expert annotation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010912344</data>
+  <data key="d4">0.0010930878</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2370,7 +2370,7 @@
   <data key="d1">singular value decomposition</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2379,7 +2379,7 @@
   <data key="d1">matrix factorization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2388,7 +2388,7 @@
   <data key="d1">Frobenius norm</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2397,7 +2397,7 @@
   <data key="d1">cosine similarity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2406,7 +2406,7 @@
   <data key="d1">heavy manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2415,7 +2415,7 @@
   <data key="d1">product configuration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010069987</data>
+  <data key="d4">0.0010150606</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2424,7 +2424,7 @@
   <data key="d1">spare parts manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2433,7 +2433,7 @@
   <data key="d1">design for additive manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2442,7 +2442,7 @@
   <data key="d1">topology optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2451,7 +2451,7 @@
   <data key="d1">dimensional accuracy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2460,7 +2460,7 @@
   <data key="d1">part quality</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2469,7 +2469,7 @@
   <data key="d1">material availability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2478,7 +2478,7 @@
   <data key="d1">safety stock reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0016642754</data>
+  <data key="d4">0.0016705389</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -2487,7 +2487,7 @@
   <data key="d1">supplier reliability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011625153</data>
+  <data key="d4">0.001166226</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2595,7 +2595,7 @@
   <data key="d1">complex production systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008574091</data>
+  <data key="d4">0.0008600974</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2604,7 +2604,7 @@
   <data key="d1">imperfect maintenance</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008574091</data>
+  <data key="d4">0.0008600974</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2613,7 +2613,7 @@
   <data key="d1">condition-based maintenance</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.001723019</data>
+  <data key="d4">0.0017264503</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2622,7 +2622,7 @@
   <data key="d1">manufacturing defects</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008574091</data>
+  <data key="d4">0.0008600974</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -2631,7 +2631,7 @@
   <data key="d1">inventory routing problem</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2640,7 +2640,7 @@
   <data key="d1">automotive components</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2649,7 +2649,7 @@
   <data key="d1">branch-and-price</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2658,7 +2658,7 @@
   <data key="d1">inbound logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2667,7 +2667,7 @@
   <data key="d1">assembly line</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2676,7 +2676,7 @@
   <data key="d1">transportation cost minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020734687</data>
+  <data key="d4">0.0020832905</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -2685,7 +2685,7 @@
   <data key="d1">mass customization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010855271</data>
+  <data key="d4">0.0010875473</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -2694,7 +2694,7 @@
   <data key="d1">product variety</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2703,7 +2703,7 @@
   <data key="d1">competitive manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2712,7 +2712,7 @@
   <data key="d1">manufacturing complexity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2721,7 +2721,7 @@
   <data key="d1">duopoly</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2730,7 +2730,7 @@
   <data key="d1">monopoly</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2739,7 +2739,7 @@
   <data key="d1">logistics system design</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2748,7 +2748,7 @@
   <data key="d1">incomplete information</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2757,7 +2757,7 @@
   <data key="d1">information disclosure</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2766,7 +2766,7 @@
   <data key="d1">manufacturing technology</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2775,7 +2775,7 @@
   <data key="d1">leader-follower competition</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001249821</data>
+  <data key="d4">0.0012598269</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2856,7 +2856,7 @@
   <data key="d1">system dynamics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2865,7 +2865,7 @@
   <data key="d1">AnyLogic</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2874,7 +2874,7 @@
   <data key="d1">agent-based modeling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019016752</data>
+  <data key="d4">0.001918258</data>
   <data key="d5">17</data>
   <data key="d6">18</data>
 </node>
@@ -2883,7 +2883,7 @@
   <data key="d1">causal loop diagrams</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2892,7 +2892,7 @@
   <data key="d1">stock and flow diagrams</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2901,7 +2901,7 @@
   <data key="d1">profitability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2910,7 +2910,7 @@
   <data key="d1">supply chain optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011653055</data>
+  <data key="d4">0.0011746466</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -2919,7 +2919,7 @@
   <data key="d1">production planning and control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0011448939</data>
+  <data key="d4">0.0011523558</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -2928,7 +2928,7 @@
   <data key="d1">rough cut capacity planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020237241</data>
+  <data key="d4">0.0020411613</data>
   <data key="d5">20</data>
   <data key="d6">22</data>
 </node>
@@ -2937,7 +2937,7 @@
   <data key="d1">capacity requirements planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006416813</data>
+  <data key="d4">0.0006466376</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -2946,7 +2946,7 @@
   <data key="d1">inventory optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0015192593</data>
+  <data key="d4">0.0015241998</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -2955,7 +2955,7 @@
   <data key="d1">cigarette manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006510415</data>
+  <data key="d4">0.0006533748</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -2964,7 +2964,7 @@
   <data key="d1">raw material inventory control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2973,7 +2973,7 @@
   <data key="d1">linear programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0021237653</data>
+  <data key="d4">0.0021290214</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -2982,7 +2982,7 @@
   <data key="d1">cement</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -2991,7 +2991,7 @@
   <data key="d1">foaming agents</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3000,7 +3000,7 @@
   <data key="d1">sand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3009,7 +3009,7 @@
   <data key="d1">production demand</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3018,7 +3018,7 @@
   <data key="d1">warehouse stock</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010526973</data>
+  <data key="d4">0.0010552796</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3027,7 +3027,7 @@
   <data key="d1">raw material procurement</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0031179968</data>
+  <data key="d4">0.0031413087</data>
   <data key="d5">26</data>
   <data key="d6">31</data>
 </node>
@@ -3036,7 +3036,7 @@
   <data key="d1">food industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008108724</data>
+  <data key="d4">0.0008173136</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3045,7 +3045,7 @@
   <data key="d1">perishable goods</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0017353477</data>
+  <data key="d4">0.0017501277</data>
   <data key="d5">15</data>
   <data key="d6">16</data>
 </node>
@@ -3054,7 +3054,7 @@
   <data key="d1">operational efficiency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008108724</data>
+  <data key="d4">0.0008173136</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3063,7 +3063,7 @@
   <data key="d1">closed-loop supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0025832756</data>
+  <data key="d4">0.0025976101</data>
   <data key="d5">19</data>
   <data key="d6">21</data>
 </node>
@@ -3072,7 +3072,7 @@
   <data key="d1">variance amplification</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3081,7 +3081,7 @@
   <data key="d1">on-hand inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3090,7 +3090,7 @@
   <data key="d1">inventory control strategies</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3099,7 +3099,7 @@
   <data key="d1">return rate</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3108,7 +3108,7 @@
   <data key="d1">sustainable operations</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3117,7 +3117,7 @@
   <data key="d1">operating costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011390284</data>
+  <data key="d4">0.0011408724</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3126,7 +3126,7 @@
   <data key="d1">two-echelon supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008352115</data>
+  <data key="d4">0.0008398883</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3135,7 +3135,7 @@
   <data key="d1">kitting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008352115</data>
+  <data key="d4">0.0008398883</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3144,7 +3144,7 @@
   <data key="d1">fill rate</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.001234339</data>
+  <data key="d4">0.0012412049</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3153,7 +3153,7 @@
   <data key="d1">component availability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008352115</data>
+  <data key="d4">0.0008398883</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3162,7 +3162,7 @@
   <data key="d1">inventory shortage</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008352115</data>
+  <data key="d4">0.0008398883</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3171,7 +3171,7 @@
   <data key="d1">job shop scheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009079535</data>
+  <data key="d4">0.0009087421</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3180,7 +3180,7 @@
   <data key="d1">neighborhood search</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009079535</data>
+  <data key="d4">0.0009087421</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3189,7 +3189,7 @@
   <data key="d1">disjunctive graph</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009079535</data>
+  <data key="d4">0.0009087421</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3198,7 +3198,7 @@
   <data key="d1">multi-objective scheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.00213379</data>
+  <data key="d4">0.0021352109</data>
   <data key="d5">18</data>
   <data key="d6">18</data>
 </node>
@@ -3207,7 +3207,7 @@
   <data key="d1">automated manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009079535</data>
+  <data key="d4">0.0009087421</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3216,7 +3216,7 @@
   <data key="d1">deterministic inventory model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3225,7 +3225,7 @@
   <data key="d1">reverse logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3234,7 +3234,7 @@
   <data key="d1">remanufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">4</data>
-  <data key="d4">0.0031255098</data>
+  <data key="d4">0.0031454686</data>
   <data key="d5">25</data>
   <data key="d6">28</data>
 </node>
@@ -3243,7 +3243,7 @@
   <data key="d1">renewable energy allocation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3252,7 +3252,7 @@
   <data key="d1">sensor noise robustness</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3261,7 +3261,7 @@
   <data key="d1">rolling horizon planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3270,7 +3270,7 @@
   <data key="d1">circular manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3279,7 +3279,7 @@
   <data key="d1">low-carbon supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3288,7 +3288,7 @@
   <data key="d1">energy decarbonization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3297,7 +3297,7 @@
   <data key="d1">waste disposal costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012609493</data>
+  <data key="d4">0.0012636184</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -3306,7 +3306,7 @@
   <data key="d1">make-to-stock</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0016639645</data>
+  <data key="d4">0.0016712305</data>
   <data key="d5">16</data>
   <data key="d6">16</data>
 </node>
@@ -3315,7 +3315,7 @@
   <data key="d1">production sequencing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006812753</data>
+  <data key="d4">0.0006837808</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3324,7 +3324,7 @@
   <data key="d1">capacity control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006812753</data>
+  <data key="d4">0.0006837808</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3333,7 +3333,7 @@
   <data key="d1">inventory management system</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008584013</data>
+  <data key="d4">0.0008609242</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3342,7 +3342,7 @@
   <data key="d1">organizational performance</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008584013</data>
+  <data key="d4">0.0008609242</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3351,7 +3351,7 @@
   <data key="d1">mining companies</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008584013</data>
+  <data key="d4">0.0008609242</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3360,7 +3360,7 @@
   <data key="d1">spare parts</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008584013</data>
+  <data key="d4">0.0008609242</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3369,7 +3369,7 @@
   <data key="d1">stockouts</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0020976065</data>
+  <data key="d4">0.002107385</data>
   <data key="d5">16</data>
   <data key="d6">17</data>
 </node>
@@ -3378,7 +3378,7 @@
   <data key="d1">product recovery</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0009117689</data>
+  <data key="d4">0.0009179111</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3387,7 +3387,7 @@
   <data key="d1">setup costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0004581175</data>
+  <data key="d4">0.0004598041</data>
   <data key="d5">2</data>
   <data key="d6">2</data>
 </node>
@@ -3396,7 +3396,7 @@
   <data key="d1">chipless RFID</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3405,7 +3405,7 @@
   <data key="d1">RFID tag detection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3414,7 +3414,7 @@
   <data key="d1">millimeter-wave imaging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3423,7 +3423,7 @@
   <data key="d1">backscattered signal</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3432,7 +3432,7 @@
   <data key="d1">deep learning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0031041207</data>
+  <data key="d4">0.0031142782</data>
   <data key="d5">20</data>
   <data key="d6">20</data>
 </node>
@@ -3441,7 +3441,7 @@
   <data key="d1">fine-tuning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3450,7 +3450,7 @@
   <data key="d1">detection error rate</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3459,7 +3459,7 @@
   <data key="d1">confusion matrix</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012535858</data>
+  <data key="d4">0.0012551762</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3468,7 +3468,7 @@
   <data key="d1">reorder point</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.001564937</data>
+  <data key="d4">0.0015719406</data>
   <data key="d5">14</data>
   <data key="d6">15</data>
 </node>
@@ -3477,7 +3477,7 @@
   <data key="d1">raw material shortages</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.000576188</data>
+  <data key="d4">0.0005784072</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -3486,7 +3486,7 @@
   <data key="d1">order quantity optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0006704989</data>
+  <data key="d4">0.0006752552</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3495,7 +3495,7 @@
   <data key="d1">radio frequency identification</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009136259</data>
+  <data key="d4">0.0009141562</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -3504,7 +3504,7 @@
   <data key="d1">drug inventory management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020235107</data>
+  <data key="d4">0.0020266768</data>
   <data key="d5">14</data>
   <data key="d6">14</data>
 </node>
@@ -3513,7 +3513,7 @@
   <data key="d1">anesthesia machines</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009136259</data>
+  <data key="d4">0.0009141562</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -3522,7 +3522,7 @@
   <data key="d1">patient safety</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009136259</data>
+  <data key="d4">0.0009141562</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -3531,7 +3531,7 @@
   <data key="d1">workflow efficiency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009136259</data>
+  <data key="d4">0.0009141562</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -3621,7 +3621,7 @@
   <data key="d1">supply chain network design</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3630,7 +3630,7 @@
   <data key="d1">order allocation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3639,7 +3639,7 @@
   <data key="d1">stochastic programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3648,7 +3648,7 @@
   <data key="d1">goodness of fit</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3657,7 +3657,7 @@
   <data key="d1">maximum likelihood estimation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3666,7 +3666,7 @@
   <data key="d1">facility location</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3675,7 +3675,7 @@
   <data key="d1">logistics optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011738988</data>
+  <data key="d4">0.0011817565</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3684,7 +3684,7 @@
   <data key="d1">cyber-physical systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008267167</data>
+  <data key="d4">0.0008323139</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3693,7 +3693,7 @@
   <data key="d1">conveyor belt</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008267167</data>
+  <data key="d4">0.0008323139</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3702,7 +3702,7 @@
   <data key="d1">mining industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008267167</data>
+  <data key="d4">0.0008323139</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -3711,7 +3711,7 @@
   <data key="d1">mixed integer programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019025414</data>
+  <data key="d4">0.0019099776</data>
   <data key="d5">14</data>
   <data key="d6">14</data>
 </node>
@@ -3720,7 +3720,7 @@
   <data key="d1">smart manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0029020706</data>
+  <data key="d4">0.0029212167</data>
   <data key="d5">27</data>
   <data key="d6">28</data>
 </node>
@@ -3729,7 +3729,7 @@
   <data key="d1">model predictive control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3738,7 +3738,7 @@
   <data key="d1">Internet of Things</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0027302035</data>
+  <data key="d4">0.0027477969</data>
   <data key="d5">21</data>
   <data key="d6">22</data>
 </node>
@@ -3747,7 +3747,7 @@
   <data key="d1">real-time sensor data</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3756,7 +3756,7 @@
   <data key="d1">Kalman filter</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3765,7 +3765,7 @@
   <data key="d1">state estimation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3774,7 +3774,7 @@
   <data key="d1">RFID sensors</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3783,7 +3783,7 @@
   <data key="d1">perishable supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001113557</data>
+  <data key="d4">0.0011218964</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -3792,7 +3792,7 @@
   <data key="d1">optical network resource allocation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0004441407</data>
+  <data key="d4">0.0004442975</data>
   <data key="d5">1</data>
   <data key="d6">1</data>
 </node>
@@ -3801,7 +3801,7 @@
   <data key="d1">deep reinforcement learning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0013871024</data>
+  <data key="d4">0.0013880244</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -3810,7 +3810,7 @@
   <data key="d1">equipment manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3819,7 +3819,7 @@
   <data key="d1">sequence-dependent setup times</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3828,7 +3828,7 @@
   <data key="d1">changeover costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3837,7 +3837,7 @@
   <data key="d1">batch production</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3846,7 +3846,7 @@
   <data key="d1">minimum order quantity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3855,7 +3855,7 @@
   <data key="d1">order delivery</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3864,7 +3864,7 @@
   <data key="d1">column generation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3873,7 +3873,7 @@
   <data key="d1">matheuristic</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012637855</data>
+  <data key="d4">0.0012655473</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -3882,7 +3882,7 @@
   <data key="d1">cable-driven parallel robots</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3891,7 +3891,7 @@
   <data key="d1">warehouse monitoring</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3900,7 +3900,7 @@
   <data key="d1">static analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3909,7 +3909,7 @@
   <data key="d1">actuation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3918,7 +3918,7 @@
   <data key="d1">camera stabilization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3927,7 +3927,7 @@
   <data key="d1">computer vision</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3936,7 +3936,7 @@
   <data key="d1">reconfigurable robots</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001082082</data>
+  <data key="d4">0.0010907449</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -3990,7 +3990,7 @@
   <data key="d1">snack packaging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -3999,7 +3999,7 @@
   <data key="d1">cardboard packaging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4008,7 +4008,7 @@
   <data key="d1">capacity planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0019935706</data>
+  <data key="d4">0.0020106526</data>
   <data key="d5">20</data>
   <data key="d6">21</data>
 </node>
@@ -4017,7 +4017,7 @@
   <data key="d1">distribution control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4026,7 +4026,7 @@
   <data key="d1">aggregate planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4035,7 +4035,7 @@
   <data key="d1">distribution requirements planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4044,7 +4044,7 @@
   <data key="d1">period order quantity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4053,7 +4053,7 @@
   <data key="d1">ERP simulation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4062,7 +4062,7 @@
   <data key="d1">open source ERP</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4071,7 +4071,7 @@
   <data key="d1">master production schedule</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0015596847</data>
+  <data key="d4">0.0015720521</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4080,7 +4080,7 @@
   <data key="d1">additive decomposition</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010620612</data>
+  <data key="d4">0.0010703073</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -4089,7 +4089,7 @@
   <data key="d1">PVC resin</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010620612</data>
+  <data key="d4">0.0010703073</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -4098,7 +4098,7 @@
   <data key="d1">ceiling panels</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010620612</data>
+  <data key="d4">0.0010703073</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -4107,7 +4107,7 @@
   <data key="d1">system dynamics modeling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010620612</data>
+  <data key="d4">0.0010703073</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -4116,7 +4116,7 @@
   <data key="d1">productivity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010620612</data>
+  <data key="d4">0.0010703073</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -4125,7 +4125,7 @@
   <data key="d1">plywood industry</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007521918</data>
+  <data key="d4">0.0007581845</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4134,7 +4134,7 @@
   <data key="d1">moving average forecast</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007521918</data>
+  <data key="d4">0.0007581845</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4143,7 +4143,7 @@
   <data key="d1">stockout reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007521918</data>
+  <data key="d4">0.0007581845</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4197,7 +4197,7 @@
   <data key="d1">sensor networks</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010218656</data>
+  <data key="d4">0.0010240803</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4206,7 +4206,7 @@
   <data key="d1">STM32 microcontroller</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010218656</data>
+  <data key="d4">0.0010240803</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4215,7 +4215,7 @@
   <data key="d1">weight sensing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010218656</data>
+  <data key="d4">0.0010240803</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4224,7 +4224,7 @@
   <data key="d1">inventory tracking</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">3</data>
-  <data key="d4">0.0025797991</data>
+  <data key="d4">0.0025853976</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -4233,7 +4233,7 @@
   <data key="d1">smart containers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010218656</data>
+  <data key="d4">0.0010240803</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4242,7 +4242,7 @@
   <data key="d1">real-time data transmission</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010218656</data>
+  <data key="d4">0.0010240803</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -4251,7 +4251,7 @@
   <data key="d1">high-mix low-volume production</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007528886</data>
+  <data key="d4">0.0007560723</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4260,7 +4260,7 @@
   <data key="d1">electronic manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007528886</data>
+  <data key="d4">0.0007560723</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4269,7 +4269,7 @@
   <data key="d1">key performance indicators</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0007528886</data>
+  <data key="d4">0.0007560723</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4278,7 +4278,7 @@
   <data key="d1">image classification</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008385742</data>
+  <data key="d4">0.0008455748</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4287,7 +4287,7 @@
   <data key="d1">convolutional neural networks</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0017923692</data>
+  <data key="d4">0.0018088704</data>
   <data key="d5">12</data>
   <data key="d6">13</data>
 </node>
@@ -4296,7 +4296,7 @@
   <data key="d1">EfficientNet</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008385742</data>
+  <data key="d4">0.0008455748</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4305,7 +4305,7 @@
   <data key="d1">transfer learning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008385742</data>
+  <data key="d4">0.0008455748</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4314,7 +4314,7 @@
   <data key="d1">automated quality control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008385742</data>
+  <data key="d4">0.0008455748</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -4323,7 +4323,7 @@
   <data key="d1">fuzzy inference rules</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011631036</data>
+  <data key="d4">0.0011742408</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4332,7 +4332,7 @@
   <data key="d1">membership function optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011631036</data>
+  <data key="d4">0.0011742408</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4341,7 +4341,7 @@
   <data key="d1">supplier disruption</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011631036</data>
+  <data key="d4">0.0011742408</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4350,7 +4350,7 @@
   <data key="d1">explainable optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011631036</data>
+  <data key="d4">0.0011742408</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4359,7 +4359,7 @@
   <data key="d1">Pareto front analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011631036</data>
+  <data key="d4">0.0011742408</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4368,7 +4368,7 @@
   <data key="d1">inventory risk</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4377,7 +4377,7 @@
   <data key="d1">cement production</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4386,7 +4386,7 @@
   <data key="d1">forecast error</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4395,7 +4395,7 @@
   <data key="d1">LSTM</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4404,7 +4404,7 @@
   <data key="d1">seasonal exponential smoothing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4413,7 +4413,7 @@
   <data key="d1">buffer inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4422,7 +4422,7 @@
   <data key="d1">supply chain decision-making</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011621959</data>
+  <data key="d4">0.0011669362</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -4431,7 +4431,7 @@
   <data key="d1">aluminum profiles</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4440,7 +4440,7 @@
   <data key="d1">automated visual inspection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4449,7 +4449,7 @@
   <data key="d1">part classification</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4458,7 +4458,7 @@
   <data key="d1">YOLOv8</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4467,7 +4467,7 @@
   <data key="d1">manufacturing cells</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4476,7 +4476,7 @@
   <data key="d1">image segmentation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4485,7 +4485,7 @@
   <data key="d1">camera-based inspection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011335209</data>
+  <data key="d4">0.0011429838</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -4494,7 +4494,7 @@
   <data key="d1">object detection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0020502502</data>
+  <data key="d4">0.0020610845</data>
   <data key="d5">13</data>
   <data key="d6">13</data>
 </node>
@@ -4503,7 +4503,7 @@
   <data key="d1">YOLOv5</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009445192</data>
+  <data key="d4">0.0009464734</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -4512,7 +4512,7 @@
   <data key="d1">SSD</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009445192</data>
+  <data key="d4">0.0009464734</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -4521,7 +4521,7 @@
   <data key="d1">RetinaNet</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009445192</data>
+  <data key="d4">0.0009464734</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -4530,7 +4530,7 @@
   <data key="d1">specular reflection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009445192</data>
+  <data key="d4">0.0009464734</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -4539,7 +4539,7 @@
   <data key="d1">Ramadan</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4548,7 +4548,7 @@
   <data key="d1">zero waste</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4557,7 +4557,7 @@
   <data key="d1">food waste reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4566,7 +4566,7 @@
   <data key="d1">life cycle assessment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4575,7 +4575,7 @@
   <data key="d1">composting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4584,7 +4584,7 @@
   <data key="d1">nutrient cycling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4593,7 +4593,7 @@
   <data key="d1">portion control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4602,7 +4602,7 @@
   <data key="d1">menu optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4611,7 +4611,7 @@
   <data key="d1">food packaging</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4620,7 +4620,7 @@
   <data key="d1">community participation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4629,7 +4629,7 @@
   <data key="d1">food supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012844378</data>
+  <data key="d4">0.0012946278</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -4638,7 +4638,7 @@
   <data key="d1">YOLOv7</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4647,7 +4647,7 @@
   <data key="d1">YOLOv7-tiny</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4656,7 +4656,7 @@
   <data key="d1">edge computing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4665,7 +4665,7 @@
   <data key="d1">Jetson Nano</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4674,7 +4674,7 @@
   <data key="d1">programmable logic controller</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4683,7 +4683,7 @@
   <data key="d1">industrial automation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4692,7 +4692,7 @@
   <data key="d1">real-time detection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4701,7 +4701,7 @@
   <data key="d1">low energy consumption</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012622511</data>
+  <data key="d4">0.0012712799</data>
   <data key="d5">9</data>
   <data key="d6">9</data>
 </node>
@@ -4944,7 +4944,7 @@
   <data key="d1">artificial neural networks</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0018941497</data>
+  <data key="d4">0.0019085815</data>
   <data key="d5">13</data>
   <data key="d6">14</data>
 </node>
@@ -4953,7 +4953,7 @@
   <data key="d1">random forest</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010286894</data>
+  <data key="d4">0.001036006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -4962,7 +4962,7 @@
   <data key="d1">gradient boosting</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010286894</data>
+  <data key="d4">0.001036006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -4971,7 +4971,7 @@
   <data key="d1">Streamlit web interface</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010286894</data>
+  <data key="d4">0.001036006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -4980,7 +4980,7 @@
   <data key="d1">fabric thickness</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010286894</data>
+  <data key="d4">0.001036006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -4989,7 +4989,7 @@
   <data key="d1">stitch length</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010286894</data>
+  <data key="d4">0.001036006</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -4998,7 +4998,7 @@
   <data key="d1">cloud computing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0024217615</data>
+  <data key="d4">0.0024245593</data>
   <data key="d5">22</data>
   <data key="d6">22</data>
 </node>
@@ -5007,7 +5007,7 @@
   <data key="d1">high-performance computing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5016,7 +5016,7 @@
   <data key="d1">microservices</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5025,7 +5025,7 @@
   <data key="d1">distributed computing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5034,7 +5034,7 @@
   <data key="d1">horizontal scaling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5043,7 +5043,7 @@
   <data key="d1">predictive analytics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5052,7 +5052,7 @@
   <data key="d1">system resilience</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5061,7 +5061,7 @@
   <data key="d1">warehouse logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5070,7 +5070,7 @@
   <data key="d1">real-time data processing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5079,7 +5079,7 @@
   <data key="d1">operational data</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001286785</data>
+  <data key="d4">0.0012891073</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5088,7 +5088,7 @@
   <data key="d1">distributed manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5097,7 +5097,7 @@
   <data key="d1">cooperative coevolutionary algorithm</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5106,7 +5106,7 @@
   <data key="d1">third-party logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5115,7 +5115,7 @@
   <data key="d1">job batching</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5124,7 +5124,7 @@
   <data key="d1">energy optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5133,7 +5133,7 @@
   <data key="d1">Q-learning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5142,7 +5142,7 @@
   <data key="d1">Pareto front</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5151,7 +5151,7 @@
   <data key="d1">electronics supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5160,7 +5160,7 @@
   <data key="d1">job sequencing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5169,7 +5169,7 @@
   <data key="d1">search operators</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5178,7 +5178,7 @@
   <data key="d1">multi-agent reinforcement learning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0014073784</data>
+  <data key="d4">0.0014079899</data>
   <data key="d5">12</data>
   <data key="d6">12</data>
 </node>
@@ -5187,7 +5187,7 @@
   <data key="d1">bullwhip effect</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0005984489</data>
+  <data key="d4">0.0006029677</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -5196,7 +5196,7 @@
   <data key="d1">vertical integration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5205,7 +5205,7 @@
   <data key="d1">forward integration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5214,7 +5214,7 @@
   <data key="d1">backward integration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5223,7 +5223,7 @@
   <data key="d1">inventory performance</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5232,7 +5232,7 @@
   <data key="d1">supply chain position</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5241,7 +5241,7 @@
   <data key="d1">Chinese manufacturing firms</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5250,7 +5250,7 @@
   <data key="d1">transaction cost economics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5259,7 +5259,7 @@
   <data key="d1">resource-based view</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5268,7 +5268,7 @@
   <data key="d1">coordination costs</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012300549</data>
+  <data key="d4">0.0012342827</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5313,7 +5313,7 @@
   <data key="d1">spatio-temporal graph</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010541354</data>
+  <data key="d4">0.0010550102</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -5322,7 +5322,7 @@
   <data key="d1">proximity estimation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010541354</data>
+  <data key="d4">0.0010550102</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -5331,7 +5331,7 @@
   <data key="d1">channel measurement</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010541354</data>
+  <data key="d4">0.0010550102</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -5340,7 +5340,7 @@
   <data key="d1">self-checkout</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010541354</data>
+  <data key="d4">0.0010550102</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -5349,7 +5349,7 @@
   <data key="d1">packaging quality control</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010541354</data>
+  <data key="d4">0.0010550102</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -5358,7 +5358,7 @@
   <data key="d1">spare parts inventory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010271259</data>
+  <data key="d4">0.0010279057</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -5367,7 +5367,7 @@
   <data key="d1">threshold policy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010271259</data>
+  <data key="d4">0.0010279057</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -5376,7 +5376,7 @@
   <data key="d1">Markov decision process</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010271259</data>
+  <data key="d4">0.0010279057</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -5385,7 +5385,7 @@
   <data key="d1">inventory turnover</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5394,7 +5394,7 @@
   <data key="d1">XGBoost</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5403,7 +5403,7 @@
   <data key="d1">two-stage stochastic programming</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5412,7 +5412,7 @@
   <data key="d1">safety stock optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5421,7 +5421,7 @@
   <data key="d1">overproduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5430,7 +5430,7 @@
   <data key="d1">product expiration</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5439,7 +5439,7 @@
   <data key="d1">discrete event simulation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0022634319</data>
+  <data key="d4">0.0022666862</data>
   <data key="d5">17</data>
   <data key="d6">17</data>
 </node>
@@ -5448,7 +5448,7 @@
   <data key="d1">pharmaceutical manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0012624743</data>
+  <data key="d4">0.0012651541</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5457,7 +5457,7 @@
   <data key="d1">batch size</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008903609</data>
+  <data key="d4">0.0008963003</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5466,7 +5466,7 @@
   <data key="d1">shipment frequency</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008903609</data>
+  <data key="d4">0.0008963003</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5475,7 +5475,7 @@
   <data key="d1">employee turnover</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5484,7 +5484,7 @@
   <data key="d1">manufacturing productivity</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5493,7 +5493,7 @@
   <data key="d1">knowledge sharing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5502,7 +5502,7 @@
   <data key="d1">staffing decisions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5511,7 +5511,7 @@
   <data key="d1">efficiency wages</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5520,7 +5520,7 @@
   <data key="d1">consumer electronics manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5529,7 +5529,7 @@
   <data key="d1">cost of defects</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5538,7 +5538,7 @@
   <data key="d1">counterfactual analysis</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011567689</data>
+  <data key="d4">0.0011652344</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -5547,7 +5547,7 @@
   <data key="d1">queueing systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5556,7 +5556,7 @@
   <data key="d1">dynamic pricing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5565,7 +5565,7 @@
   <data key="d1">price-sensitive customers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5574,7 +5574,7 @@
   <data key="d1">revenue maximization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5583,7 +5583,7 @@
   <data key="d1">queue length minimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5592,7 +5592,7 @@
   <data key="d1">bicriteria approximation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5601,7 +5601,7 @@
   <data key="d1">M/M/1 queue</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5610,7 +5610,7 @@
   <data key="d1">M/M/m queue</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5619,7 +5619,7 @@
   <data key="d1">sojourn time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5628,7 +5628,7 @@
   <data key="d1">make-to-order production</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5637,7 +5637,7 @@
   <data key="d1">food delivery</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0013283661</data>
+  <data key="d4">0.0013288416</data>
   <data key="d5">11</data>
   <data key="d6">11</data>
 </node>
@@ -5646,7 +5646,7 @@
   <data key="d1">technological progress</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009254361</data>
+  <data key="d4">0.0009319874</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5655,7 +5655,7 @@
   <data key="d1">production-inventory model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009254361</data>
+  <data key="d4">0.0009319874</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5664,7 +5664,7 @@
   <data key="d1">selling price</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009254361</data>
+  <data key="d4">0.0009319874</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5673,7 +5673,7 @@
   <data key="d1">production time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009254361</data>
+  <data key="d4">0.0009319874</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5682,7 +5682,7 @@
   <data key="d1">production disruption</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009222694</data>
+  <data key="d4">0.00092948</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5691,7 +5691,7 @@
   <data key="d1">inventory replenishment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009222694</data>
+  <data key="d4">0.00092948</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5700,7 +5700,7 @@
   <data key="d1">heuristic optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009222694</data>
+  <data key="d4">0.00092948</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5709,7 +5709,7 @@
   <data key="d1">rescheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009222694</data>
+  <data key="d4">0.00092948</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5718,7 +5718,7 @@
   <data key="d1">order processing time</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009222694</data>
+  <data key="d4">0.00092948</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5727,7 +5727,7 @@
   <data key="d1">multi-echelon supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5736,7 +5736,7 @@
   <data key="d1">joint replenishment</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5745,7 +5745,7 @@
   <data key="d1">loss sharing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5754,7 +5754,7 @@
   <data key="d1">joint economic lot sizing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5763,7 +5763,7 @@
   <data key="d1">supply chain coordination</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5772,7 +5772,7 @@
   <data key="d1">three-echelon supply chain</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5781,7 +5781,7 @@
   <data key="d1">electronic device manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011141008</data>
+  <data key="d4">0.001122079</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -5790,7 +5790,7 @@
   <data key="d1">smart factory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009323408</data>
+  <data key="d4">0.0009347933</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -5799,7 +5799,7 @@
   <data key="d1">process optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009323408</data>
+  <data key="d4">0.0009347933</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -5808,7 +5808,7 @@
   <data key="d1">Industrial Internet of Things</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009323408</data>
+  <data key="d4">0.0009347933</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -5817,7 +5817,7 @@
   <data key="d1">learning factory</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009323408</data>
+  <data key="d4">0.0009347933</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -5826,7 +5826,7 @@
   <data key="d1">data-driven manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009323408</data>
+  <data key="d4">0.0009347933</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -5835,7 +5835,7 @@
   <data key="d1">subcontractors</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008376246</data>
+  <data key="d4">0.0008418454</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5844,7 +5844,7 @@
   <data key="d1">lead time estimation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008376246</data>
+  <data key="d4">0.0008418454</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5853,7 +5853,7 @@
   <data key="d1">raw material availability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008376246</data>
+  <data key="d4">0.0008418454</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5862,7 +5862,7 @@
   <data key="d1">purchase decision</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008376246</data>
+  <data key="d4">0.0008418454</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5871,7 +5871,7 @@
   <data key="d1">Wagner-Whitin algorithm</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008892927</data>
+  <data key="d4">0.0008960699</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5880,7 +5880,7 @@
   <data key="d1">multi-period production planning</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008892927</data>
+  <data key="d4">0.0008960699</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5889,7 +5889,7 @@
   <data key="d1">data visualization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008892927</data>
+  <data key="d4">0.0008960699</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5898,7 +5898,7 @@
   <data key="d1">manufacturing operations</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008892927</data>
+  <data key="d4">0.0008960699</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5907,7 +5907,7 @@
   <data key="d1">automated material handling systems</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009612466</data>
+  <data key="d4">0.00096836</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5916,7 +5916,7 @@
   <data key="d1">warehouse automation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009612466</data>
+  <data key="d4">0.00096836</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5925,7 +5925,7 @@
   <data key="d1">robot mobility</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009612466</data>
+  <data key="d4">0.00096836</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5934,7 +5934,7 @@
   <data key="d1">ThingSpeak</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009612466</data>
+  <data key="d4">0.00096836</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5943,7 +5943,7 @@
   <data key="d1">human-machine interaction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009612466</data>
+  <data key="d4">0.00096836</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -5951,89 +5951,89 @@
   <data key="d0">kata_kunci</data>
   <data key="d1">performance measurement</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="microenterprises">
   <data key="d0">kata_kunci</data>
   <data key="d1">microenterprises</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="furniture industry">
   <data key="d0">kata_kunci</data>
   <data key="d1">furniture industry</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="strategic performance indicators">
   <data key="d0">kata_kunci</data>
   <data key="d1">strategic performance indicators</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="small business management">
   <data key="d0">kata_kunci</data>
   <data key="d1">small business management</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="customer satisfaction">
   <data key="d0">kata_kunci</data>
   <data key="d1">customer satisfaction</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="financial cycles">
   <data key="d0">kata_kunci</data>
   <data key="d1">financial cycles</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="contribution margin">
   <data key="d0">kata_kunci</data>
   <data key="d1">contribution margin</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="small business sustainability">
   <data key="d0">kata_kunci</data>
   <data key="d1">small business sustainability</data>
   <data key="d2">OpenAlex</data>
-  <data key="d3">2</data>
-  <data key="d4">0.0016414006</data>
+  <data key="d3">1</data>
+  <data key="d4">0.0012303805</data>
   <data key="d5">10</data>
-  <data key="d6">20</data>
+  <data key="d6">10</data>
 </node>
 <node id="color density">
   <data key="d0">kata_kunci</data>
   <data key="d1">color density</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010512352</data>
+  <data key="d4">0.0010583505</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6042,7 +6042,7 @@
   <data key="d1">printing resolution</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010512352</data>
+  <data key="d4">0.0010583505</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6051,7 +6051,7 @@
   <data key="d1">feature engineering</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010512352</data>
+  <data key="d4">0.0010583505</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6060,7 +6060,7 @@
   <data key="d1">ensemble regression</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010512352</data>
+  <data key="d4">0.0010583505</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6069,7 +6069,7 @@
   <data key="d1">long short-term memory networks</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010512352</data>
+  <data key="d4">0.0010583505</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6078,7 +6078,7 @@
   <data key="d1">autonomous mobile robots</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6087,7 +6087,7 @@
   <data key="d1">task scheduling</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6096,7 +6096,7 @@
   <data key="d1">electronics manufacturing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6105,7 +6105,7 @@
   <data key="d1">dispatching rules</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6114,7 +6114,7 @@
   <data key="d1">battery charging strategy</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6123,7 +6123,7 @@
   <data key="d1">task prioritization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6132,7 +6132,7 @@
   <data key="d1">queueing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011844926</data>
+  <data key="d4">0.001185092</data>
   <data key="d5">7</data>
   <data key="d6">7</data>
 </node>
@@ -6141,7 +6141,7 @@
   <data key="d1">integrated inventory model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6150,7 +6150,7 @@
   <data key="d1">imperfect production</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6159,7 +6159,7 @@
   <data key="d1">carbon tax</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6168,7 +6168,7 @@
   <data key="d1">secondary market</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6177,7 +6177,7 @@
   <data key="d1">vendor-buyer coordination</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6186,7 +6186,7 @@
   <data key="d1">transport emissions</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6195,7 +6195,7 @@
   <data key="d1">waste reduction</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6204,7 +6204,7 @@
   <data key="d1">supply chain sustainability</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0011448117</data>
+  <data key="d4">0.0011472151</data>
   <data key="d5">10</data>
   <data key="d6">10</data>
 </node>
@@ -6213,7 +6213,7 @@
   <data key="d1">machine selection</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008614311</data>
+  <data key="d4">0.0008639594</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6222,7 +6222,7 @@
   <data key="d1">digital transformation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008614311</data>
+  <data key="d4">0.0008639594</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6231,7 +6231,7 @@
   <data key="d1">robot manipulators</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0008614311</data>
+  <data key="d4">0.0008639594</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6240,7 +6240,7 @@
   <data key="d1">spare parts management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">2</data>
-  <data key="d4">0.0017622506</data>
+  <data key="d4">0.0017635515</data>
   <data key="d5">8</data>
   <data key="d6">8</data>
 </node>
@@ -6249,7 +6249,7 @@
   <data key="d1">supply chain network optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010030418</data>
+  <data key="d4">0.0010040401</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -6258,7 +6258,7 @@
   <data key="d1">dynamic particle swarm optimization</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010030418</data>
+  <data key="d4">0.0010040401</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -6267,7 +6267,7 @@
   <data key="d1">nonlinear programming model</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010030418</data>
+  <data key="d4">0.0010040401</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -6276,7 +6276,7 @@
   <data key="d1">manufacturing supply chains</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0010030418</data>
+  <data key="d4">0.0010040401</data>
   <data key="d5">5</data>
   <data key="d6">5</data>
 </node>
@@ -6375,7 +6375,7 @@
   <data key="d1">conducting polymers</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6384,7 +6384,7 @@
   <data key="d1">piezoresistive sensors</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6393,7 +6393,7 @@
   <data key="d1">real-time inventory management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6402,7 +6402,7 @@
   <data key="d1">screen-printed sensors</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6411,7 +6411,7 @@
   <data key="d1">interdigitated electrodes</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6420,7 +6420,7 @@
   <data key="d1">flexible substrates</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.001166602</data>
+  <data key="d4">0.001168082</data>
   <data key="d5">6</data>
   <data key="d6">6</data>
 </node>
@@ -6429,7 +6429,7 @@
   <data key="d1">intelligent operation</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009128597</data>
+  <data key="d4">0.0009131786</data>
   <data key="d5">3</data>
   <data key="d6">3</data>
 </node>
@@ -6438,7 +6438,7 @@
   <data key="d1">supply chain inventory management</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009128597</data>
+  <data key="d4">0.0009131786</data>
   <data key="d5">3</data>
   <data key="d6">3</data>
 </node>
@@ -6447,7 +6447,7 @@
   <data key="d1">space logistics</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009128597</data>
+  <data key="d4">0.0009131786</data>
   <data key="d5">3</data>
   <data key="d6">3</data>
 </node>
@@ -6456,7 +6456,7 @@
   <data key="d1">tail-sitter aircraft</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009693227</data>
+  <data key="d4">0.0009698159</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -6465,7 +6465,7 @@
   <data key="d1">vertical takeoff and landing</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009693227</data>
+  <data key="d4">0.0009698159</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -6474,7 +6474,7 @@
   <data key="d1">VTOL drones</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009693227</data>
+  <data key="d4">0.0009698159</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -6483,7 +6483,7 @@
   <data key="d1">drone development</data>
   <data key="d2">OpenAlex</data>
   <data key="d3">1</data>
-  <data key="d4">0.0009693227</data>
+  <data key="d4">0.0009698159</data>
   <data key="d5">4</data>
   <data key="d6">4</data>
 </node>
@@ -7502,34 +7502,34 @@
   <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="delivery time">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="furniture industry">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="microenterprises">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="performance measurement">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="strategic performance indicators">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="inventory management" target="color density">
   <data key="d7">1</data>
@@ -9881,31 +9881,31 @@
   <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="furniture industry">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="microenterprises">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="performance measurement">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="delivery time" target="strategic performance indicators">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="production-inventory systems" target="base-stock policy">
   <data key="d7">1</data>
@@ -17426,112 +17426,112 @@
   <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="furniture industry">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="microenterprises">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="performance measurement" target="strategic performance indicators">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="furniture industry">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="microenterprises" target="strategic performance indicators">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="furniture industry" target="strategic performance indicators">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="strategic performance indicators" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="strategic performance indicators" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="strategic performance indicators" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="strategic performance indicators" target="small business management">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="strategic performance indicators" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="small business management" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="small business management" target="customer satisfaction">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="small business management" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="small business management" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="customer satisfaction" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="customer satisfaction" target="financial cycles">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="customer satisfaction" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="financial cycles" target="contribution margin">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="financial cycles" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="contribution margin" target="small business sustainability">
-  <data key="d7">2</data>
+  <data key="d7">1</data>
 </edge>
 <edge source="color density" target="ensemble regression">
   <data key="d7">1</data>

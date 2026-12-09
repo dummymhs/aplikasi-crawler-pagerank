@@ -5,14 +5,14 @@ Jaringan penulis (tak berarah)
   busur         : 816
   density       : 0.009876
   rata-rata derajat: 4.01
-  penulis dengan >=2 paper: 13
+  penulis dengan >=2 paper: 10
 
 Jaringan kata kunci (tak berarah)
   simpul        : 720
   busur         : 3805
   density       : 0.014700
   rata-rata derajat: 10.57
-  kata kunci muncul di >=2 paper: 104
+  kata kunci muncul di >=2 paper: 95
 
 10 penulis dengan paper terbanyak:
    1.  3 paper | Lina Gozali | ID
@@ -27,7 +27,7 @@ Jaringan kata kunci (tak berarah)
   10.  2 paper | Santanu Das | IN
 
 10 kata kunci yang paling sering muncul:
-   1. 40 paper | inventory management
+   1. 39 paper | inventory management
    2. 13 paper | safety stock
    3. 11 paper | demand forecasting
    4.  7 paper | sensitivity analysis

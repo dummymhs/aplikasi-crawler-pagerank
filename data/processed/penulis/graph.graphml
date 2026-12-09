@@ -3653,30 +3653,30 @@
   <data key="d1">Sabrina Ribeiro de Almeida</data>
   <data key="d2">Universidade Federal da Paraíba</data>
   <data key="d3">BR</data>
-  <data key="d4">2</data>
+  <data key="d4">1</data>
   <data key="d5">0.0024987506</data>
   <data key="d6">2</data>
-  <data key="d7">4</data>
+  <data key="d7">2</data>
 </node>
 <node id="A:A5028539992">
   <data key="d0">penulis</data>
   <data key="d1">Emily Tavares Pessoa Maciel</data>
   <data key="d2">Universidade Federal da Paraíba</data>
   <data key="d3">BR</data>
-  <data key="d4">2</data>
+  <data key="d4">1</data>
   <data key="d5">0.0024987506</data>
   <data key="d6">2</data>
-  <data key="d7">4</data>
+  <data key="d7">2</data>
 </node>
 <node id="A:A5019196736">
   <data key="d0">penulis</data>
   <data key="d1">Antônio André Cunha Callado</data>
   <data key="d2">Universidade Federal Rural de Pernambuco</data>
   <data key="d3">BR</data>
-  <data key="d4">2</data>
+  <data key="d4">1</data>
   <data key="d5">0.0024987506</data>
   <data key="d6">2</data>
-  <data key="d7">4</data>
+  <data key="d7">2</data>
 </node>
 <node id="N:iyer a.">
   <data key="d0">penulis</data>
@@ -6311,13 +6311,13 @@
   <data key="d8">1</data>
 </edge>
 <edge source="A:A5065496185" target="A:A5019196736">
-  <data key="d8">2</data>
+  <data key="d8">1</data>
 </edge>
 <edge source="A:A5065496185" target="A:A5028539992">
-  <data key="d8">2</data>
+  <data key="d8">1</data>
 </edge>
 <edge source="A:A5028539992" target="A:A5019196736">
-  <data key="d8">2</data>
+  <data key="d8">1</data>
 </edge>
 <edge source="A:A5121517112" target="A:A5070701508">
   <data key="d8">1</data>

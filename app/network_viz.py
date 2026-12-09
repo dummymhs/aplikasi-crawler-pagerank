@@ -79,8 +79,10 @@ def _tooltip(info: dict[str, Any], simpul: str = "") -> str:
         )
     if info.get("jumlah_dikutip") not in ("", None):
         baris.append(f"dikutip {int(info['jumlah_dikutip'])} paper seed")
+    if info.get("jumlah_referensi") not in ("", None):
+        baris.append(f"memakai {int(info['jumlah_referensi'])} referensi")
     if info.get("bobot_total") not in ("", None):
-        baris.append(f"bobot ko-sitasi {int(info['bobot_total'])}")
+        baris.append(f"bobot hubungan {int(info['bobot_total'])}")
 
     return "<br>".join(baris)
 

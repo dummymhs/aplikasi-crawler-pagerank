@@ -1,19 +1,25 @@
 LAPORAN TAHAP 3 - PEMBANGUNAN JARINGAN
 
 Jaringan sitasi (berarah)
-  simpul        : 3466
-  busur         : 3513
-  density       : 0.000293
-  rata-rata derajat: 2.03
-  paper seed    : 113
+  simpul        : 3465
+  busur         : 3479
+  density       : 0.000290
+  rata-rata derajat: 2.01
+  paper seed    : 112
   paper referensi: 3353
   busur seed -> seed: 2
 
 Jaringan ko-sitasi (bobot >= 2)
-  simpul        : 104
-  busur         : 781
-  density       : 0.145818
-  rata-rata derajat: 15.02
+  simpul        : 70
+  busur         : 220
+  density       : 0.091097
+  rata-rata derajat: 6.29
+
+Jaringan kopling bibliografis (bobot >= 1)
+  simpul        : 61
+  busur         : 76
+  density       : 0.041530
+  rata-rata derajat: 2.49
 
 10 referensi dengan in-degree tertinggi:
    1.  4x | An application of preservation technology in inventory control system with price dependent
@@ -28,13 +34,25 @@ Jaringan ko-sitasi (bobot >= 2)
   10.  3x | The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturin
 
 10 simpul ko-sitasi dengan PageRank tertinggi:
-   1. 0.017618 | On the dynamics of closed-loop supply chains with capacity constraints
-   2. 0.017618 | The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturin
-   3. 0.016801 | On the dynamics of closed-loop supply chains under remanufacturing lead time variability
-   4. 0.013243 | An application of preservation technology in inventory control system with price dependent
-   5. 0.011045 | Optimal disposal policies for a single‐item inventory system with returns
-   6. 0.011045 | Simple optimal replenishment and disposal policies for a product recovery system with lead
-   7. 0.011045 | An (s, Q) inventory model with remanufacturing and disposal
-   8. 0.011045 | Simple heuristics for push and pull remanufacturing policies
-   9. 0.011045 | Strategic design for inventory and production planning in closed-loop hybrid systems
-  10. 0.011045 | The impact of remanufacturing on total inventory cost and order variance
+   1. 0.026175 | On the dynamics of closed-loop supply chains with capacity constraints
+   2. 0.026175 | The value of regulating returns for enhancing the dynamic behaviour of hybrid manufacturin
+   3. 0.024961 | On the dynamics of closed-loop supply chains under remanufacturing lead time variability
+   4. 0.019675 | An application of preservation technology in inventory control system with price dependent
+   5. 0.016409 | Optimal disposal policies for a single‐item inventory system with returns
+   6. 0.016409 | Simple optimal replenishment and disposal policies for a product recovery system with lead
+   7. 0.016409 | An (s, Q) inventory model with remanufacturing and disposal
+   8. 0.016409 | Simple heuristics for push and pull remanufacturing policies
+   9. 0.016409 | Strategic design for inventory and production planning in closed-loop hybrid systems
+  10. 0.016409 | The impact of remanufacturing on total inventory cost and order variance
+
+10 pasangan paper seed dengan referensi sama terbanyak:
+  11 ref | Performance of Multi-criteria Inventory Control Strategies f <> Multi-attributes Inventory Management Policy for a Pump Manu
+  11 ref | The Impact of Return Disposal on Order Variance in a Hybrid  <> An efficient approximation to the pull policy for hybrid man
+  10 ref | An integrated multi-objective multi-product inventory manage <> An efficient stochastic programming approach for solving int
+   7 ref | Inventory Management Under Dependent Demand in the Condition <> A survey on selection of supply strategies in material requi
+   6 ref | The Impact of Return Disposal on Order Variance in a Hybrid  <> Investigating total closed-loop supply chain variance amplif
+   5 ref | The Impact of Preservation Technologies on a Production Mode <> A Green Inventory Model for a Greenhouse Firm System with Co
+   3 ref | Sustainable EOQ Model with Carbon Emission Caps and Renewabl <> A Digital Twin and Blockchain-Enabled Sustainable Industry 4
+   3 ref | An integrated decision-making framework to assess the lean l <> Machine Selection for Inventory Tracking with a Continuous I
+   3 ref | IoT-Enabled Model Predictive Control for Perishable Goods Pr <> Production control problem with semi-Markov jump under stoch
+   3 ref | The Impact of Return Disposal on Order Variance in a Hybrid  <> Managing production and inventory in a remanufacturing suppl

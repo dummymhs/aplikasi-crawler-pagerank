@@ -1,4 +1,4 @@
-"""Halaman jaringan paper: sitasi, ko-sitasi, penulis, dan kata kunci."""
+"""Halaman jaringan paper: sitasi, ko-sitasi, kopling bibliografis, penulis, kata kunci."""
 
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ DATA = BASE / "data" / "processed"
 JARINGAN = {
     "Sitasi": {"folder": "sitasi", "berarah": True},
     "Ko-sitasi": {"folder": "kositasi", "berarah": False},
+    "Kopling bibliografis": {"folder": "kopling", "berarah": False},
     "Penulis": {"folder": "penulis", "berarah": False},
     "Kata kunci": {"folder": "kata_kunci", "berarah": False},
 }
@@ -32,6 +33,7 @@ JARINGAN = {
 KOLOM_CARI = {
     "Sitasi": "judul",
     "Ko-sitasi": "judul",
+    "Kopling bibliografis": "judul",
     "Penulis": "nama",
     "Kata kunci": "kata_kunci",
 }
@@ -39,6 +41,12 @@ KOLOM_CARI = {
 LABEL_BUSUR = {
     "Sitasi": ("judul", "Paper pengutip", "Paper yang dikutip", None),
     "Ko-sitasi": ("judul", "Referensi A", "Referensi B", ("weight", "Dikutip bareng")),
+    "Kopling bibliografis": (
+        "judul",
+        "Paper A",
+        "Paper B",
+        ("weight", "Referensi sama"),
+    ),
     "Penulis": ("nama", "Penulis A", "Penulis B", ("weight", "Paper bareng")),
     "Kata kunci": (
         "kata_kunci",
@@ -50,8 +58,9 @@ LABEL_BUSUR = {
 
 st.title("Jaringan Paper SLR")
 st.caption(
-    "Empat jaringan dari 113 paper hasil crawl: sitasi, ko-sitasi, penulis, "
-    "dan kata kunci. Semua dilengkapi PageRank dan bisa diunduh."
+    "Lima jaringan dari 112 paper hasil crawl: sitasi, ko-sitasi, kopling "
+    "bibliografis, penulis, dan kata kunci. Semua dilengkapi PageRank dan "
+    "bisa diunduh."
 )
 
 
@@ -102,7 +111,7 @@ def saring_sitasi(
     return simpul[simpul["id"].isin(dipakai)], busur_pilih
 
 
-def saring_kositasi(
+def saring_busur_berbobot(
     simpul: pd.DataFrame,
     busur: pd.DataFrame,
     bobot_min: int,
@@ -180,6 +189,7 @@ with st.sidebar:
         help=(
             "Sitasi: paper mengutip paper. "
             "Ko-sitasi: dua referensi sering dikutip bareng. "
+            "Kopling bibliografis: dua paper memakai referensi yang sama. "
             "Penulis: pernah menulis bareng. "
             "Kata kunci: sering muncul bareng di paper yang sama."
         ),
@@ -209,7 +219,20 @@ with st.sidebar:
             2,
             help="Bobot 2 artinya pasangan itu dikutip bareng minimal dua paper seed.",
         )
-        batas_simpul = st.slider("Batas simpul ditampilkan", 20, 300, 104, 10)
+        batas_simpul = st.slider("Batas simpul ditampilkan", 20, 300, 100, 10)
+    elif jaringan == "Kopling bibliografis":
+        min_dikutip = 0
+        bobot_min = st.slider(
+            "Minimal referensi yang sama",
+            1,
+            10,
+            1,
+            help=(
+                "1 artinya semua pasangan paper yang berbagi minimal satu "
+                "referensi. Naikkan kalau graph terasa terlalu padat."
+            ),
+        )
+        batas_simpul = st.slider("Batas simpul ditampilkan", 20, 300, 100, 10)
     elif jaringan == "Penulis":
         min_paper = st.slider(
             "Minimal jumlah paper penulis",
@@ -251,8 +274,8 @@ if jaringan == "Sitasi":
     simpul_tampil, busur_tampil = saring_sitasi(
         simpul, busur, min_dikutip, batas_simpul
     )
-elif jaringan == "Ko-sitasi":
-    simpul_tampil, busur_tampil = saring_kositasi(
+elif jaringan in ("Ko-sitasi", "Kopling bibliografis"):
+    simpul_tampil, busur_tampil = saring_busur_berbobot(
         simpul, busur, bobot_min, batas_simpul
     )
 else:
@@ -275,6 +298,7 @@ seed_count = int((simpul["jenis"] == "seed").sum()) if "jenis" in simpul.columns
 label_kelima = {
     "Sitasi": ("Paper seed", seed_count),
     "Ko-sitasi": ("Referensi", len(simpul)),
+    "Kopling bibliografis": ("Paper seed", len(simpul)),
     "Penulis": ("Penulis unik", len(simpul)),
     "Kata kunci": ("Kata kunci unik", len(simpul)),
 }[jaringan]
@@ -362,6 +386,32 @@ with tab_ranking:
             "pagerank": st.column_config.NumberColumn("PageRank", format="%.6f"),
             "tautan": st.column_config.LinkColumn("DOI", display_text="buka"),
         }
+    elif jaringan == "Kopling bibliografis":
+        tabel["tautan"] = tabel["doi"].apply(
+            lambda d: f"https://doi.org/{d}" if d else ""
+        )
+        kolom_tampil = [
+            "peringkat",
+            "judul",
+            "tahun",
+            "jumlah_referensi",
+            "derajat",
+            "bobot_total",
+            "pagerank",
+            "tautan",
+        ]
+        konfigurasi = {
+            "peringkat": st.column_config.NumberColumn("Peringkat", width="small"),
+            "judul": st.column_config.TextColumn("Judul", width="large"),
+            "tahun": st.column_config.TextColumn("Tahun", width="small"),
+            "jumlah_referensi": st.column_config.NumberColumn(
+                "Referensi", width="small"
+            ),
+            "derajat": st.column_config.NumberColumn("Terhubung", width="small"),
+            "bobot_total": st.column_config.NumberColumn("Total sama", width="small"),
+            "pagerank": st.column_config.NumberColumn("PageRank", format="%.6f"),
+            "tautan": st.column_config.LinkColumn("DOI", display_text="buka"),
+        }
     elif jaringan == "Penulis":
         kolom_tampil = [
             "peringkat",
@@ -441,6 +491,9 @@ with tab_graph:
     legenda = {
         "Sitasi": "Oranye = paper seed, biru = referensi.",
         "Ko-sitasi": "Biru = referensi yang sering dikutip bareng.",
+        "Kopling bibliografis": (
+            "Oranye = paper seed, garis makin tebal kalau referensinya makin banyak yang sama."
+        ),
         "Penulis": "Biru = penulis, ukuran ikut PageRank.",
         "Kata kunci": "Biru = kata kunci, ukuran ikut PageRank.",
     }[jaringan]
@@ -533,35 +586,48 @@ with tab_unduh:
 with tab_catatan:
     st.subheader("Cara kerja dan catatan")
     st.markdown(
-        "**Sumber data.** 113 paper seed dari Scopus dan WoS. Metadata diambil ulang "
-        "dari OpenAlex per DOI, dengan Crossref sebagai cadangan. Daftar referensi "
-        "kebaca untuk 104 paper, total 3.353 referensi unik."
+        "**Sumber data.** 112 paper seed dari Scopus dan WoS. Satu rekaman kembar "
+        "dari WoS sudah digabung karena ID OpenAlex-nya sama. Metadata diambil "
+        "ulang dari OpenAlex per DOI, dengan Crossref sebagai cadangan. Daftar "
+        "referensi kebaca untuk 103 paper, total 3.355 referensi unik; 9 paper "
+        "tidak punya daftar referensi."
     )
 
     if jaringan == "Sitasi":
         st.markdown(
             "**Jaringan sitasi.** Busur berarah dari paper pengutip ke paper yang dikutip. "
-            "Hanya 2 busur yang menghubungkan sesama paper seed, karena kueri masih lebar. "
-            "Sisanya mengarah ke referensi di luar seed."
+            "Dari 112 paper seed terbentuk 3.465 simpul dan 3.479 busur, dengan 3.353 "
+            "simpul berupa referensi. Hanya 2 busur yang menghubungkan sesama paper seed, "
+            "karena kueri masih lebar. Sisanya mengarah ke referensi di luar seed."
         )
     elif jaringan == "Ko-sitasi":
         st.markdown(
             "**Jaringan ko-sitasi.** Dua referensi dihubungkan kalau dikutip bareng oleh "
             "paper seed yang sama. Bobot busur = jumlah paper yang mengutip pasangan itu. "
-            "Dengan bobot minimal 2 terbentuk 104 simpul dan 781 busur."
+            "Dengan bobot minimal 2 terbentuk 70 simpul dan 220 busur. Jaringan ini "
+            "melihat ke belakang: butuh paper lain yang sudah mengutip kedua referensi."
+        )
+    elif jaringan == "Kopling bibliografis":
+        st.markdown(
+            "**Jaringan kopling bibliografis.** Dua paper seed dihubungkan kalau daftar "
+            "referensinya beririsan. Bobot busur = jumlah referensi yang sama. Dengan "
+            "minimal satu referensi sama terbentuk 61 simpul dan 76 busur; pasangan "
+            "terkuat berbagi 11 referensi. Berbeda dengan ko-sitasi, jaringan ini melihat "
+            "ke depan dan bisa dibentuk langsung saat paper terbit, tanpa menunggu sitasi."
         )
     elif jaringan == "Penulis":
         st.markdown(
             "**Jaringan penulis.** Dua penulis dihubungkan kalau pernah menulis bareng. "
             "Bobot busur = jumlah paper yang mereka tulis bersama. Total 407 penulis, "
-            "816 busur, tapi hanya 13 penulis yang menulis lebih dari satu paper seed."
+            "816 busur, tapi hanya 10 penulis yang menulis lebih dari satu paper seed."
         )
     else:
         st.markdown(
             "**Jaringan kata kunci.** Dua kata kunci dihubungkan kalau muncul di paper "
             "yang sama. Bobot busur = jumlah paper tempat keduanya muncul. Total 720 "
-            "kata kunci dan 3.805 busur. Kata kunci paling sering: inventory management "
-            "(40 paper), safety stock (13), demand forecasting (11)."
+            "kata kunci dan 3.805 busur, dengan 95 kata kunci muncul di minimal dua "
+            "paper. Kata kunci paling sering: inventory management (39 paper), safety "
+            "stock (13), demand forecasting (11)."
         )
 
     st.markdown(
