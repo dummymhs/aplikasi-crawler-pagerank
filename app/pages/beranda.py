@@ -6,12 +6,12 @@ import streamlit as st
 
 st.title("Aplikasi Web Mining")
 st.write(
-    "Aplikasi ini menyatukan dua pekerjaan Web Mining: analisis tautan "
-    "antarwebsite dengan PageRank, dan analisis jaringan paper untuk "
-    "systematic literature review."
+    "Aplikasi ini menyatukan tiga pekerjaan Web Mining: analisis tautan "
+    "antarwebsite dengan PageRank, analisis jaringan paper untuk "
+    "systematic literature review, dan ringkasan dokumen dengan TextRank."
 )
 
-kiri, kanan = st.columns(2)
+kiri, tengah, kanan = st.columns(3)
 
 with kiri:
     st.subheader("Crawler + PageRank")
@@ -25,7 +25,7 @@ with kiri:
         width="stretch",
     )
 
-with kanan:
+with tengah:
     st.subheader("Jaringan Paper")
     st.write(
         "Jaringan sitasi, ko-sitasi, kopling bibliografis, penulis, dan kata "
@@ -38,8 +38,21 @@ with kanan:
         width="stretch",
     )
 
+with kanan:
+    st.subheader("TextRank")
+    st.write(
+        "Meringkas dokumen ekstraktif dari URL, DOI paper, unggahan PDF, atau teks manual. "
+        "Kalimat jadi node graph, sisi dibentuk dari cosine similarity, "
+        "lalu diperingkat dengan PageRank."
+    )
+    st.page_link(
+        "pages/3_TextRank.py",
+        label="Buka TextRank",
+        width="stretch",
+    )
+
 st.divider()
 st.caption(
-    "Pilih menu di sidebar untuk berpindah modul. Kedua modul memakai "
+    "Pilih menu di sidebar untuk berpindah modul. Ketiga modul memakai "
     "NetworkX dan pyvis, tetapi datanya terpisah."
 )

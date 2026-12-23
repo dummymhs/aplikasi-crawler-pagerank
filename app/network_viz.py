@@ -139,7 +139,11 @@ def html_graph(
         )
 
     for sumber, tujuan, data in graph.edges(data=True):
-        bobot = int(data.get("weight") or 1)
+        bobot_mentah = data.get("weight") or 1
+        bobot = float(bobot_mentah)
+        bobot_label = (
+            str(int(bobot)) if float(bobot).is_integer() else f"{bobot:.3f}"
+        )
         net.add_edge(
             sumber,
             tujuan,
@@ -149,7 +153,7 @@ def html_graph(
                 f"{potong_judul(judul_simpul(info.get(sumber) or {}, sumber), 45)} "
                 f"{'mengutip' if berarah else '<->'} "
                 f"{potong_judul(judul_simpul(info.get(tujuan) or {}, tujuan), 45)}"
-                + ("" if berarah else f" (bobot {bobot})")
+                + ("" if berarah else f" (bobot {bobot_label})")
             ),
         )
 

@@ -5,16 +5,18 @@ NIM: 230411100060
 
 ## 1. Ringkasan
 
-Aplikasi ini menggabungkan dua modul Web Mining dalam satu antarmuka
+Aplikasi ini menggabungkan tiga modul Web Mining dalam satu antarmuka
 Streamlit. Modul pertama adalah crawler website dengan analisis tautan
 menggunakan PageRank. Modul kedua adalah analisis jaringan paper untuk
-systematic literature review.
+systematic literature review. Modul ketiga adalah peringkasan dokumen
+ekstraktif dengan TextRank.
 
-Kedua modul bisa dibuka lewat menu di sidebar. Modul crawler mengambil halaman
+Ketiga modul bisa dibuka lewat menu di sidebar. Modul crawler mengambil halaman
 dari satu website, membentuk graph tautan antarhalaman, lalu menghitung skor
 PageRank. Modul jaringan paper memakai 112 paper tentang sistem informasi gudang
 label dan membangun jaringan sitasi, ko-sitasi, kopling bibliografis, penulis,
-serta kata kunci.
+serta kata kunci. Modul TextRank memecah dokumen menjadi kalimat, membangun graph
+kemiripan, lalu memilih kalimat paling penting sebagai ringkasan.
 
 Aplikasi disiapkan untuk server kampus dengan Docker pada port 9006.
 
@@ -37,6 +39,8 @@ Tujuan proyek:
 3. Membangun lima jaringan paper dari metadata dan daftar referensi.
 4. Menyediakan visualisasi interaktif serta unduhan CSV dan GraphML.
 5. Menyiapkan deployment Docker untuk server laboratorium.
+6. Meringkas dokumen dengan TextRank dari URL, DOI paper, PDF unggahan, atau
+   teks manual.
 
 ## 3. Batasan
 
@@ -52,6 +56,9 @@ Tujuan proyek:
 - Analisis paper memakai metadata dan daftar referensi, bukan isi penuh PDF.
 - Hanya 2 busur sitasi yang menghubungkan sesama paper seed, karena sampelnya
   kecil dan terbit dalam rentang waktu yang pendek.
+- TextRank memakai judul dan abstrak saat inputnya DOI paper, serta maksimal 25
+  halaman pertama saat inputnya PDF. PDF berbasis gambar tidak bisa diekstrak
+  langsung.
 
 ## 4. Metode
 
@@ -98,10 +105,23 @@ kalau pernah menulis bersama. Dua kata kunci terhubung kalau muncul di paper
 yang sama. Bobot busur menunjukkan jumlah paper yang mendukung hubungan
 tersebut.
 
-### 4.3 Perangkat
+### 4.3 TextRank
 
-Python 3.12, requests, BeautifulSoup, pandas, NetworkX, pyvis, Streamlit, dan
-Docker.
+Ringkasan ekstraktif dibangun dengan memperlakukan tiap kalimat sebagai simpul.
+Tiap kalimat diubah jadi vektor TF-IDF, lalu kemiripan antarkalimat dihitung
+dengan cosine similarity. Sisi graph hanya dibentuk kalau similarity minimal
+0,2; pasangan di bawah batas itu dibuang. PageRank berbobot dijalankan pada
+graph tersebut, dan beberapa kalimat dengan skor tertinggi disusun ulang sesuai
+urutan asli dokumen.
+
+Dokumen bisa berasal dari crawl URL, DOI paper yang diambil lewat OpenAlex atau
+Crossref, file PDF yang diunggah, atau teks manual. Untuk DOI, teks yang
+diperingkat adalah judul dan abstrak.
+
+### 4.4 Perangkat
+
+Python 3.12, requests, BeautifulSoup, pandas, NetworkX, pyvis, scikit-learn,
+pypdf, Streamlit, dan Docker.
 
 ## 5. Hasil
 
@@ -169,8 +189,10 @@ Jaringan kata kunci:
 
 - Seluruh modul Python berhasil dikompilasi.
 - Aplikasi berjalan headless dan merespons HTTP 200.
-- Halaman beranda, crawler, dan jaringan paper bisa dibuka lewat menu.
+- Halaman beranda, crawler, jaringan paper, dan TextRank bisa dibuka lewat menu.
 - Lima mode jaringan paper tampil tanpa error, termasuk kopling bibliografis.
+- TextRank diuji pada empat sumber input (URL, DOI, PDF, teks manual) dan filter
+  threshold 0,2.
 - Build Docker belum diuji lokal karena Docker tidak terpasang di komputer
   pengembang.
 
@@ -202,14 +224,14 @@ jaringan ko-sitasi turun menjadi 70 simpul dan 220 busur. Ini menunjukkan
 pembersihan duplikat bukan cuma merapikan tabel, tapi juga mengubah hasil
 analisis.
 
-Dengan dua modul dalam satu aplikasi, alur kerja jadi lebih singkat. Analisis
-tautan website dan analisis bibliografi paper bisa didemokan dari satu
-deployment.
+Dengan tiga modul dalam satu aplikasi, alur kerja jadi lebih singkat. Analisis
+tautan website, analisis bibliografi paper, dan peringkasan dokumen bisa
+didemokan dari satu deployment.
 
 ## 7. Aplikasi dan Deployment
 
-Aplikasi Streamlit memiliki tiga halaman: Beranda, Crawler + PageRank, dan
-Jaringan Paper. Menu halaman muncul di sidebar.
+Aplikasi Streamlit memiliki empat halaman: Beranda, Crawler + PageRank,
+Jaringan Paper, dan TextRank. Menu halaman muncul di sidebar.
 
 Untuk deployment, repo menyediakan `Dockerfile` dan `docker-compose.yml`. Port
 host yang dipakai 9006, port container 8501. Container bernama `webmining-9006`.
@@ -252,11 +274,13 @@ aplikasi-crawler-pagerank/
 │  ├─ relation_build.py     # pembersihan dan relasi paper
 │  ├─ network_build.py      # jaringan paper dan PageRank
 │  ├─ network_viz.py        # graph pyvis untuk modul paper
+│  ├─ textrank.py           # kemiripan kalimat, graph, dan ringkasan
 │  ├─ streamlit_app.py      # navigasi utama
 │  └─ pages/
 │     ├─ beranda.py
 │     ├─ 1_Crawler_PageRank.py
-│     └─ 2_Jaringan_Paper.py
+│     ├─ 2_Jaringan_Paper.py
+│     └─ 3_TextRank.py
 ├─ data/
 │  ├─ raw/                  # respons mentah OpenAlex dan cache referensi
 │  └─ processed/            # tabel bersih, relasi, dan graf paper
@@ -289,15 +313,18 @@ berisi `nodes.csv`, `edges.csv`, dan `graph.graphml`.
   dan tidak menambah busur ko-sitasi.
 - Satu paper tidak ditemukan di OpenAlex.
 - Hanya 12 dari 115 paper yang PDF-nya berhasil diunduh.
+- Beberapa situs membatasi crawl otomatis lewat robot policy (HTTP 429). Pada
+  modul TextRank, input bisa dialihkan ke DOI, PDF, atau teks manual.
 - Build Docker belum diuji lokal.
 
 ## 10. Kesimpulan
 
-Aplikasi Web Mining sudah menggabungkan crawler PageRank dan jaringan paper
-dalam satu menu. Modul crawler bisa mengambil halaman, membentuk graph tautan,
-dan menghitung PageRank. Modul paper membangun lima jaringan dari 112 paper
-dan 3.355 referensi unik. Aplikasi sudah disiapkan untuk server kampus pada
-port 9006.
+Aplikasi Web Mining sudah menggabungkan crawler PageRank, jaringan paper, dan
+TextRank dalam satu menu. Modul crawler bisa mengambil halaman, membentuk graph
+tautan, dan menghitung PageRank. Modul paper membangun lima jaringan dari 112
+paper dan 3.355 referensi unik. Modul TextRank meringkas dokumen dari URL, DOI,
+PDF, atau teks manual dengan filter kemiripan kalimat. Aplikasi sudah disiapkan
+untuk server kampus pada port 9006.
 
 Pengembangan berikutnya: menyaring paper seed ke satu basis data dan memakai
 isi PDF untuk melengkapi metadata yang tidak tersedia di OpenAlex.
